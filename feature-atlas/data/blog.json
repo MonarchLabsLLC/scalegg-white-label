@@ -1,0 +1,2302 @@
+{
+  "app": "Blog",
+  "slug": "blog",
+  "site_page": "/blog/",
+  "tagline": "The automated AI blogging and publishing platform.",
+  "elevator_pitch": "Blog is an AI blogging platform that turns your sources (URLs, YouTube videos, files, and notes) into reviewable drafts in your own voice. It designs and hosts the blog, schedules evergreen and news posts on autopilot, writes affiliate reviews, and tracks what readers read. You approve what publishes, so you get a growing publication without the grind.",
+  "in_app_guide_route": "/user-guide",
+  "scope_note": "Local SEO lives inside Blog but is mapped separately (local-spark-seo). Only its entry point is referenced here.",
+  "areas": [
+    {
+      "name": "All Blogs & Workspace",
+      "slug": "all-blogs-workspace",
+      "nav_path": "All Blogs (home) + top bar",
+      "summary": "Run many blogs from one account. Create, switch, archive, and move between The CRM Platform apps from the top bar.",
+      "features": [
+        {
+          "name": "All Blogs dashboard",
+          "slug": "all-blogs-dashboard",
+          "route": "/blogs",
+          "nav_path": "All Blogs",
+          "description": "Every blog as a card with name, description, web address, and Live or Draft status.",
+          "feature": "One home screen that lists every blog you run, each with its address and status.",
+          "advantage": "You see your whole publishing business at a glance instead of logging into a separate site for each blog.",
+          "benefit": "You can run a food blog, a review site, and a client blog from one login.",
+          "promised_land": "Which means you can grow a portfolio of sites without the juggling that makes most people quit at one.",
+          "tags": [
+            "dashboard",
+            "multi-blog",
+            "portfolio",
+            "blogs"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Card grid of several blogs shows the multi-site story.",
+            "data_needed": "4-6 blogs with real names, descriptions, mixed Live/Draft badges",
+            "url_hint": "/blogs"
+          },
+          "children": [
+            {
+              "name": "Create New Blog",
+              "slug": "create-blog",
+              "route": "/blogs/new",
+              "nav_path": "All Blogs > Create New Blog",
+              "description": "Name, description, language, and a hosted subdomain create a new blog.",
+              "feature": "A new blog from four fields: name, description, language, and a web address.",
+              "advantage": "The description also teaches the AI your niche, so setup doubles as AI training.",
+              "benefit": "You go from idea to a live address in about a minute.",
+              "promised_land": "Which means the next blog idea gets launched tonight instead of parked in a notes app.",
+              "tags": [
+                "create",
+                "new blog",
+                "subdomain",
+                "language"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Switch blogs",
+              "slug": "switch-blog",
+              "route": "/blogs",
+              "nav_path": "Sidebar > Switch",
+              "description": "Click a card or the Switch button to make another blog the active one.",
+              "feature": "One click swaps the whole workspace to another blog.",
+              "advantage": "Posts, campaigns, themes, and settings all follow the active blog, so nothing crosses wires.",
+              "benefit": "You work on the right blog every time.",
+              "promised_land": "Which means no more publishing the wrong post to the wrong site.",
+              "tags": [
+                "switch",
+                "active blog",
+                "blog selector"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Show archived blogs",
+              "slug": "archived-blogs",
+              "route": "/blogs",
+              "nav_path": "All Blogs > Show archived",
+              "description": "Archived blogs hide from the list; a toggle shows them so you can unarchive.",
+              "feature": "Retire a blog without deleting it.",
+              "advantage": "Your list stays clean, and old work stays safe.",
+              "benefit": "You can bring a blog back any time.",
+              "promised_land": "Which means cleaning up never costs you years of content.",
+              "tags": [
+                "archive",
+                "unarchive",
+                "cleanup"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "AI credits counter",
+          "slug": "ai-credits",
+          "route": "top bar",
+          "nav_path": "Top bar > Credits",
+          "description": "Sparkle counter shows your AI credit balance and opens The CRM Platform credits portal.",
+          "feature": "Your AI balance sits in the top bar, one click from a top-up.",
+          "advantage": "A low-balance message with an Add Credits button stops surprises mid-job.",
+          "benefit": "You always know what you can generate before you start.",
+          "promised_land": "Which means no half-finished batch of drafts because the tank ran dry.",
+          "tags": [
+            "credits",
+            "billing",
+            "ai usage",
+            "top up"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform app launcher",
+          "slug": "app-launcher",
+          "route": "top bar",
+          "nav_path": "Top bar > App launcher (beside logo)",
+          "description": "Grid menu beside the logo opens your other The CRM Platform apps.",
+          "feature": "Jump to Mail, Pages, and the rest from inside Blog.",
+          "advantage": "Your blog is one part of a connected toolkit, not an island.",
+          "benefit": "You move from post to email to page in seconds.",
+          "promised_land": "Which means your content turns into a campaign without new logins or lost tabs.",
+          "tags": [
+            "the crm platform",
+            "app switcher",
+            "launcher"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Avatar menu and light/dark workspace",
+          "slug": "avatar-menu",
+          "route": "top bar",
+          "nav_path": "Top bar > Avatar",
+          "description": "Avatar menu opens User Guide, blog Settings, and Log out; a toggle sets the workspace to light or dark.",
+          "feature": "Help, settings, and theme sit in the same corner of every screen.",
+          "advantage": "You find answers and controls without hunting.",
+          "benefit": "Late-night writing sessions stay easy on the eyes.",
+          "promised_land": "Which means the tool fits how you work, not the other way around.",
+          "tags": [
+            "account",
+            "user guide",
+            "dark mode",
+            "logout"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Content",
+      "slug": "content",
+      "nav_path": "Sidebar > Content",
+      "summary": "Write, edit, organize, schedule, and protect every post: the Posts dashboard, the visual editor, categories, tags, and URL redirects.",
+      "features": [
+        {
+          "name": "Posts dashboard",
+          "slug": "posts-dashboard",
+          "route": "/posts",
+          "nav_path": "Sidebar > Content > Posts",
+          "description": "Every post in one list with search, status and blog filters, grid or list view, and bulk actions.",
+          "feature": "Search and filter by Draft, Scheduled, or Live across one blog or all of them.",
+          "advantage": "You find any post in seconds and fix status problems in bulk.",
+          "benefit": "Your whole content library is under control, not scattered.",
+          "promised_land": "Which means you always know what is live, what is waiting, and what needs you today.",
+          "tags": [
+            "posts",
+            "content library",
+            "filter",
+            "search",
+            "bulk"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Grid of posts with featured visuals and status badges looks like a real publication.",
+            "data_needed": "20+ posts with featured images, mixed Draft/Scheduled/Live statuses, grid view",
+            "url_hint": "/posts"
+          },
+          "children": [
+            {
+              "name": "Search, status and blog filters",
+              "slug": "posts-filters",
+              "route": "/posts",
+              "nav_path": "Posts > filters",
+              "description": "Search by text; filter by All, Draft, Scheduled, Live, and by blog.",
+              "feature": "Three filters narrow hundreds of posts to the one you want.",
+              "advantage": "No scrolling through old drafts to find today's work.",
+              "benefit": "You spend time writing, not searching.",
+              "promised_land": "Which means a big library feels as easy as a small one.",
+              "tags": [
+                "search",
+                "filter",
+                "status"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Grid and list views",
+              "slug": "posts-views",
+              "route": "/posts",
+              "nav_path": "Posts > view toggle",
+              "description": "Switch between a visual card grid and a compact list.",
+              "feature": "See posts as a magazine or as a checklist.",
+              "advantage": "Pick the view that fits the job: design review or bulk cleanup.",
+              "benefit": "The dashboard works the way your brain works.",
+              "promised_land": "Which means less friction every time you open the app.",
+              "tags": [
+                "grid",
+                "list",
+                "view"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Bulk Move to Draft",
+              "slug": "bulk-move-to-draft",
+              "route": "/posts",
+              "nav_path": "Posts > select > Move to Draft",
+              "description": "Select posts (or all shown) and pull them offline in one action.",
+              "feature": "Unpublish many posts at once instead of one by one.",
+              "advantage": "A mistake or an outdated batch comes down in seconds.",
+              "benefit": "You fix problems before readers notice.",
+              "promised_land": "Which means one bad batch never becomes a public embarrassment.",
+              "tags": [
+                "bulk",
+                "unpublish",
+                "draft"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Agent Native introduction card",
+              "slug": "posts-godmode-callout",
+              "route": "/posts",
+              "nav_path": "Posts > Agent Native card",
+              "description": "Collapsible card that explains Agent Native and links to setup.",
+              "feature": "Setup for conversational control starts right where you work.",
+              "advantage": "You learn you can run the blog by talking to an AI agent.",
+              "benefit": "The fastest path is always visible.",
+              "promised_land": "Which means more of your blog runs on a sentence instead of a checklist.",
+              "tags": [
+                "agent native",
+                "onboarding",
+                "ai agent"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Post Editor",
+          "slug": "post-editor",
+          "route": "/posts/new",
+          "nav_path": "Content > Posts > New Post / Edit",
+          "description": "Visual writing desk with a rich-text toolbar, AI Assist, style rewrite, and a four-tab settings panel.",
+          "feature": "Writing, AI editing, SEO, social, and scheduling all live on one screen.",
+          "advantage": "You finish a post start to publish without leaving the editor.",
+          "benefit": "Every post ships complete: formatted, optimized, and scheduled.",
+          "promised_land": "Which means you close the laptop with the post done, not 'almost done'.",
+          "tags": [
+            "editor",
+            "rich text",
+            "write",
+            "wysiwyg"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The core writing workspace with toolbar and settings panel is the hero screen.",
+            "data_needed": "A long, well-formatted AI draft with headings, an inline image, featured visual set, categories and tags filled",
+            "url_hint": "/posts/:id/edit"
+          },
+          "children": [
+            {
+              "name": "Rich-text toolbar",
+              "slug": "editor-toolbar",
+              "route": "/posts/:id/edit",
+              "nav_path": "Post Editor > toolbar",
+              "description": "Headings, bold, italic, lists, quotes, alignment, links, images, embeds, tables, undo/redo, collapsible title.",
+              "feature": "Full formatting without writing HTML.",
+              "advantage": "Posts look professional and scan easily.",
+              "benefit": "Readers stay on the page longer.",
+              "promised_land": "Which means your words get read, not skimmed and closed.",
+              "tags": [
+                "formatting",
+                "tables",
+                "headings",
+                "links"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Visual and Source (HTML) modes",
+              "slug": "editor-source-mode",
+              "route": "/posts/:id/edit",
+              "nav_path": "Post Editor > Source",
+              "description": "Switch between the visual editor and raw HTML source.",
+              "feature": "Edit the code when you need precision; the editor keeps custom HTML safe.",
+              "advantage": "Advanced layouts and pasted code survive editing.",
+              "benefit": "You never fight the editor to keep your design.",
+              "promised_land": "Which means power users get control without losing the easy mode.",
+              "tags": [
+                "html",
+                "source",
+                "code"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Embed code and Affiliate Pages import",
+              "slug": "editor-embed-code",
+              "route": "/posts/:id/edit",
+              "nav_path": "Post Editor > Embed",
+              "description": "Paste embed code or Affiliate Pages content, choose the Blog or WordPress block format, and follow the step-by-step guide.",
+              "feature": "Content built in Affiliate Pages drops straight into a post.",
+              "advantage": "Your affiliate pages become blog posts without rebuilding them.",
+              "benefit": "Work done in one tool pays off in another.",
+              "promised_land": "Which means every review you build reaches more readers.",
+              "tags": [
+                "embed",
+                "affiliate pages",
+                "wordpress",
+                "paste"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "AI Assist",
+              "slug": "editor-ai-assist",
+              "route": "/posts/:id/edit",
+              "nav_path": "Post Editor > AI Assist",
+              "description": "Improve Article, Improve Grammar, Improve for SEO, Make Longer, Make Shorter, or Rewrite; review, apply, or revert.",
+              "feature": "Six one-click AI edits with a preview and an undo.",
+              "advantage": "A rough draft gets tighter, longer, or more search-friendly in seconds.",
+              "benefit": "You stay the editor; the AI does the heavy lifting.",
+              "promised_land": "Which means a weak draft turns into one you're proud to publish.",
+              "tags": [
+                "ai assist",
+                "rewrite",
+                "grammar",
+                "seo",
+                "expand"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "AI suggestion preview next to the original shows AI help with control.",
+                "data_needed": "A draft plus an AI Assist suggestion open for review",
+                "url_hint": "/posts/:id/edit"
+              },
+              "children": []
+            },
+            {
+              "name": "Apply Writing Style",
+              "slug": "editor-apply-style",
+              "route": "/posts/:id/edit",
+              "nav_path": "Post Editor > Apply Writing Style",
+              "description": "Rewrites the draft in one of your saved style guides.",
+              "feature": "Any draft, from any source, comes out sounding like you.",
+              "advantage": "Guest posts and AI drafts match your brand voice.",
+              "benefit": "Readers hear one consistent voice across the blog.",
+              "promised_land": "Which means your blog feels like a person they trust, not a content farm.",
+              "tags": [
+                "voice",
+                "style guide",
+                "rewrite"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "General settings",
+              "slug": "editor-general-settings",
+              "route": "/posts/:id/edit",
+              "nav_path": "Post Editor > General",
+              "description": "Post type, excerpt, categories, tags, author, and bumper (or hide them).",
+              "feature": "Nine post types plus taxonomy and post elements in one tab.",
+              "advantage": "Every post is filed and signed correctly.",
+              "benefit": "Readers find related posts and trust who wrote them.",
+              "promised_land": "Which means each post builds the blog instead of sitting alone.",
+              "tags": [
+                "post type",
+                "excerpt",
+                "categories",
+                "tags",
+                "author"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Featured Visual",
+              "slug": "editor-featured-visual",
+              "route": "/posts/:id/edit",
+              "nav_path": "Post Editor > General > Featured Visual",
+              "description": "Upload or pick from the Media Library, search free stock photos, generate an AI image, choose one of 11 gradients, or add a Subtle or Strong color overlay.",
+              "feature": "Five ways to get a header image without leaving the post.",
+              "advantage": "Every post gets a strong visual, even without a designer.",
+              "benefit": "Your blog looks polished in feeds and on social.",
+              "promised_land": "Which means people click your posts instead of scrolling past.",
+              "tags": [
+                "featured image",
+                "gradient",
+                "overlay",
+                "pexels",
+                "ai image"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Gradient swatches and overlay options are colorful and visual.",
+                "data_needed": "Post with an image selected and the gradient/overlay picker open",
+                "url_hint": "/posts/:id/edit"
+              },
+              "children": []
+            },
+            {
+              "name": "SEO tab",
+              "slug": "editor-seo",
+              "route": "/posts/:id/edit",
+              "nav_path": "Post Editor > SEO",
+              "description": "URL slug, SEO title, SEO description, and keywords.",
+              "feature": "Search fields live next to the content they describe.",
+              "advantage": "Every post is ready for Google the moment it ships.",
+              "benefit": "Search traffic compounds post after post.",
+              "promised_land": "Which means older posts can keep earning search traffic long after you publish them.",
+              "tags": [
+                "seo",
+                "slug",
+                "meta description",
+                "keywords"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Social tab",
+              "slug": "editor-social",
+              "route": "/posts/:id/edit",
+              "nav_path": "Post Editor > Social",
+              "description": "Open Graph title, description, and image with a share preview.",
+              "feature": "See how the post looks when shared before it goes out.",
+              "advantage": "Shared links look clean on Facebook, LinkedIn, and X.",
+              "benefit": "Shares turn into clicks.",
+              "promised_land": "Which means every share works like a free ad.",
+              "tags": [
+                "open graph",
+                "social",
+                "share preview"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Options tab",
+              "slug": "editor-options",
+              "route": "/posts/:id/edit",
+              "nav_path": "Post Editor > Options",
+              "description": "Allow comments, include in RSS, allow search indexing, and set a Displayed Publish Date.",
+              "feature": "Per-post control over comments, feeds, indexing, and the date shown.",
+              "advantage": "Thin or private posts stay out of search; updated posts show the right date.",
+              "benefit": "You decide what the public and Google see.",
+              "promised_land": "Which means your blog's reputation stays in your hands.",
+              "tags": [
+                "noindex",
+                "rss",
+                "comments",
+                "publish date"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Publish, Schedule, Move to Draft",
+              "slug": "editor-publishing",
+              "route": "/posts/:id/edit",
+              "nav_path": "Post Editor > Publish / Schedule",
+              "description": "Publish now, schedule or reschedule for an exact date and time, or pull a post back to draft.",
+              "feature": "Exact-time scheduling plus a one-click take-down.",
+              "advantage": "You write in batches and release on your calendar.",
+              "benefit": "Your blog posts on a steady rhythm.",
+              "promised_land": "Which means readers and Google see a blog that shows up, even on your off days.",
+              "tags": [
+                "publish",
+                "schedule",
+                "reschedule",
+                "draft"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Post Preview",
+              "slug": "post-preview",
+              "route": "/posts/:id/preview",
+              "nav_path": "Post Editor > Preview",
+              "description": "See the post in your blog's real theme before readers do.",
+              "feature": "The preview uses your actual layout and style.",
+              "advantage": "You catch layout problems before publish.",
+              "benefit": "Every post goes live looking right.",
+              "promised_land": "Which means no more fixing a live post while people are reading it.",
+              "tags": [
+                "preview",
+                "theme",
+                "review"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Categories",
+          "slug": "categories",
+          "route": "/categories",
+          "nav_path": "Sidebar > Content > Categories",
+          "description": "Create categories with descriptions, set Active and Show in Navigation, and drag to reorder.",
+          "feature": "Categories double as menu items, sorted by drag and drop.",
+          "advantage": "Readers browse by topic; your menu updates itself.",
+          "benefit": "The blog feels organized as it grows.",
+          "promised_land": "Which means visitors dig deeper instead of bouncing after one post.",
+          "tags": [
+            "categories",
+            "taxonomy",
+            "reorder",
+            "navigation"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Tags",
+          "slug": "tags",
+          "route": "/tags",
+          "nav_path": "Sidebar > Content > Tags",
+          "description": "Create, rename, and delete tags you attach to posts.",
+          "feature": "Fine-grained labels beyond categories.",
+          "advantage": "Related posts connect across topics.",
+          "benefit": "Readers find the next post on the subject they care about.",
+          "promised_land": "Which means more pages per visit from the same traffic.",
+          "tags": [
+            "tags",
+            "taxonomy",
+            "organize"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "URL Redirects",
+          "slug": "url-redirects",
+          "route": "/post-redirects",
+          "nav_path": "Sidebar > Content > URL Redirects",
+          "description": "Automatic permanent redirects when a slug changes, plus manual redirects to a post or an external URL.",
+          "feature": "Renaming a post records a redirect for you; old links keep working.",
+          "advantage": "No dead links from old shares, emails, or search results.",
+          "benefit": "You can fix URLs without fear.",
+          "promised_land": "Which means the traffic you earned years ago still lands somewhere useful.",
+          "tags": [
+            "redirects",
+            "301",
+            "slug",
+            "broken links",
+            "seo"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Automatic rename redirects",
+              "slug": "auto-redirects",
+              "route": "/post-redirects",
+              "nav_path": "URL Redirects > Active redirects",
+              "description": "Changing a post's slug adds a permanent redirect labeled 'Added on rename'.",
+              "feature": "Redirects happen with zero extra work.",
+              "advantage": "Clean up URLs freely.",
+              "benefit": "Google keeps the ranking you already earned.",
+              "promised_land": "Which means tidying your site never costs you traffic.",
+              "tags": [
+                "automatic",
+                "rename",
+                "301"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Manual redirects",
+              "slug": "manual-redirects",
+              "route": "/post-redirects",
+              "nav_path": "URL Redirects > Add a redirect",
+              "description": "Point an old post URL to another post or an http(s) address.",
+              "feature": "Send retired URLs anywhere, including off-site.",
+              "advantage": "Old links always go somewhere helpful.",
+              "benefit": "No reader hits a dead end.",
+              "promised_land": "Which means every click you ever earned still pays.",
+              "tags": [
+                "manual",
+                "external",
+                "redirect rule"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI Tools",
+      "slug": "ai-tools",
+      "nav_path": "Sidebar > AI Tools",
+      "summary": "Research-backed AI writing: reusable campaigns, a Source Library, scheduled auto-posting, affiliate reviews, and voice training.",
+      "features": [
+        {
+          "name": "AI Writer campaigns",
+          "slug": "ai-writer-campaigns",
+          "route": "/campaigns",
+          "nav_path": "Sidebar > AI Tools > AI Writer",
+          "description": "Reusable campaigns that turn your research sources into 1-10 drafts per run.",
+          "feature": "The AI writes from your sources, not from thin air, and the recipe is saved for next time.",
+          "advantage": "You research once and write many posts from it.",
+          "benefit": "Drafts carry real facts and your angle.",
+          "promised_land": "Which means you publish content with substance, fast, without staring at a blank page.",
+          "tags": [
+            "ai writer",
+            "campaigns",
+            "research",
+            "generate posts"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Campaign builder with sources and settings tabs is the signature AI screen.",
+            "data_needed": "A campaign with 3-4 ready sources (URL, YouTube, PDF, note) and Content tab filled",
+            "url_hint": "/campaigns/:id/edit"
+          },
+          "children": [
+            {
+              "name": "Campaign list",
+              "slug": "campaign-list",
+              "route": "/campaigns",
+              "nav_path": "AI Writer > campaign list",
+              "description": "Saved campaigns sortable by Last Used, Recently Updated, or Name.",
+              "feature": "Your best writing recipes wait one click away.",
+              "advantage": "Reuse what worked instead of rebuilding it.",
+              "benefit": "Each new batch starts from your proven setup.",
+              "promised_land": "Which means your content quality climbs instead of resetting.",
+              "tags": [
+                "list",
+                "sort",
+                "reuse"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Create campaign",
+              "slug": "create-campaign",
+              "route": "/campaigns/new",
+              "nav_path": "AI Writer > New campaign",
+              "description": "Name and describe a new campaign in a quick dialog.",
+              "feature": "A campaign starts in seconds.",
+              "advantage": "Each topic gets its own reusable recipe.",
+              "benefit": "Your content plan becomes organized projects.",
+              "promised_land": "Which means you always know where the next post comes from.",
+              "tags": [
+                "create",
+                "new campaign"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Research Sources",
+              "slug": "research-sources",
+              "route": "/campaigns/:id/edit",
+              "nav_path": "AI Writer > Research Sources",
+              "description": "Feed the AI web URLs, YouTube videos, files, text notes, or a topic search.",
+              "feature": "Five source types, including YouTube transcripts pulled automatically and a web topic search.",
+              "advantage": "The AI learns from material you trust.",
+              "benefit": "Drafts are accurate and specific, not generic filler.",
+              "promised_land": "Which means readers get real value and come back for more.",
+              "tags": [
+                "sources",
+                "url",
+                "youtube",
+                "transcript",
+                "pdf",
+                "topic search"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Stack of source cards with READY states shows research-to-draft.",
+                "data_needed": "Sources of each type with ready status",
+                "url_hint": "/campaigns/:id/edit"
+              },
+              "children": [
+                {
+                  "name": "Web URL source",
+                  "slug": "source-url",
+                  "route": "/campaigns/:id/edit",
+                  "nav_path": "Research Sources > URL",
+                  "description": "Scrapes an article, doc, or product page.",
+                  "feature": "Point at any page and the AI reads it.",
+                  "advantage": "Turn a great reference into fresh posts.",
+                  "benefit": "Your research takes minutes, not hours.",
+                  "promised_land": "Which means you cover a topic like an expert without weeks of reading.",
+                  "tags": [
+                    "url",
+                    "scrape"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "YouTube source",
+                  "slug": "source-youtube",
+                  "route": "/campaigns/:id/edit",
+                  "nav_path": "Research Sources > YouTube",
+                  "description": "Extracts the transcript from a YouTube video.",
+                  "feature": "Video knowledge becomes text the AI can use.",
+                  "advantage": "Your videos, or anyone's talks, become blog posts.",
+                  "benefit": "One recording feeds a stack of articles.",
+                  "promised_land": "Which means your best talk keeps working long after you stop filming.",
+                  "tags": [
+                    "youtube",
+                    "transcript",
+                    "video"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "File source",
+                  "slug": "source-file",
+                  "route": "/campaigns/:id/edit",
+                  "nav_path": "Research Sources > File",
+                  "description": "Upload PDFs, text files, or Word documents.",
+                  "feature": "Guides, notes, and reports feed the AI directly.",
+                  "advantage": "Your private know-how becomes public content.",
+                  "benefit": "What sits in folders starts pulling traffic.",
+                  "promised_land": "Which means knowledge you already own finally earns you something.",
+                  "tags": [
+                    "pdf",
+                    "docx",
+                    "upload"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Text note source",
+                  "slug": "source-text",
+                  "route": "/campaigns/:id/edit",
+                  "nav_path": "Research Sources > Text",
+                  "description": "Paste your own research or talking points.",
+                  "feature": "Your opinion and angle guide the draft.",
+                  "advantage": "Posts say what you would say.",
+                  "benefit": "The content sounds like it came from you.",
+                  "promised_land": "Which means readers hear your point of view, not the internet's average.",
+                  "tags": [
+                    "notes",
+                    "talking points"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Topic search source",
+                  "slug": "source-topic-search",
+                  "route": "/campaigns/:id/edit",
+                  "nav_path": "Research Sources > Topic Search",
+                  "description": "Enter a topic and Blog researches the web for you.",
+                  "feature": "No links needed; the research happens for you.",
+                  "advantage": "Start a campaign from a single idea.",
+                  "benefit": "A blank page becomes a researched brief.",
+                  "promised_land": "Which means 'I don't know what to write about' is no longer a reason to skip a week.",
+                  "tags": [
+                    "topic",
+                    "web research"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Source Library",
+              "slug": "source-library",
+              "route": "/campaigns/:id/edit",
+              "nav_path": "AI Writer > Source Library",
+              "description": "Save URLs, videos, files, and notes once, with extracted text stored for reuse.",
+              "feature": "Saved sources skip re-fetching and plug into any campaign.",
+              "advantage": "Your research becomes a growing asset.",
+              "benefit": "Every new campaign starts smarter.",
+              "promised_land": "Which means your library gets more valuable every week you use it.",
+              "tags": [
+                "source library",
+                "bookmark",
+                "reuse",
+                "research"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Content tab",
+              "slug": "campaign-content-tab",
+              "route": "/campaigns/:id/edit",
+              "nav_path": "AI Writer > Content",
+              "description": "Posts per run (1-10), article format or AI-varied, length, voice (style guide or preset tone), author, and bumper.",
+              "feature": "One place sets length, format, voice, and sign-off for a whole batch.",
+              "advantage": "Every draft comes out ready to review, not rebuild.",
+              "benefit": "Batches feel consistent.",
+              "promised_land": "Which means ten posts feel like one editor wrote them all.",
+              "tags": [
+                "format",
+                "length",
+                "tone",
+                "posts per run"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Images tab",
+              "slug": "campaign-images-tab",
+              "route": "/campaigns/:id/edit",
+              "nav_path": "AI Writer > Images",
+              "description": "AI-generated, stock, or no images; style, inline images, and save-to-library.",
+              "feature": "Images are created or sourced with the draft.",
+              "advantage": "Posts arrive with visuals already in place.",
+              "benefit": "No stock-photo hunting after writing.",
+              "promised_land": "Which means a finished post, not a wall of text waiting on you.",
+              "tags": [
+                "images",
+                "ai images",
+                "pexels",
+                "inline"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "SEO tab",
+              "slug": "campaign-seo-tab",
+              "route": "/campaigns/:id/edit",
+              "nav_path": "AI Writer > SEO",
+              "description": "Target keywords and topics for the batch.",
+              "feature": "Search targets are baked in before writing starts.",
+              "advantage": "Drafts aim at what people search for.",
+              "benefit": "Posts have a shot at ranking from day one.",
+              "promised_land": "Which means your writing gets found, not buried.",
+              "tags": [
+                "keywords",
+                "seo",
+                "topics"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Auto-Posting",
+          "slug": "auto-posting",
+          "route": "/auto-posting",
+          "nav_path": "Sidebar > AI Tools > Auto-Posting",
+          "description": "Timezone-aware schedules that draft or publish posts daily, weekly, or monthly.",
+          "feature": "Your blog writes on a calendar, with drafts held for review unless you turn on Auto-Publish.",
+          "advantage": "New posts keep coming even on busy weeks.",
+          "benefit": "The blog never goes quiet.",
+          "promised_land": "Which means your blog keeps a steady publishing schedule, even on the weeks you are busy.",
+          "tags": [
+            "auto posting",
+            "schedule",
+            "automation",
+            "autopilot"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Schedule list with status badges and next-run times shows automation.",
+            "data_needed": "3-4 schedules (Evergreen and News), Active/Paused badges, next run times",
+            "url_hint": "/auto-posting"
+          },
+          "children": [
+            {
+              "name": "Create schedule",
+              "slug": "create-schedule",
+              "route": "/auto-posting",
+              "nav_path": "Auto-Posting > New schedule",
+              "description": "Quick dialog to start an Evergreen or News schedule.",
+              "feature": "A schedule starts in a minute.",
+              "advantage": "Automation is one step away.",
+              "benefit": "You set it once.",
+              "promised_land": "Which means consistency stops depending on willpower.",
+              "tags": [
+                "create",
+                "schedule"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Evergreen mode",
+              "slug": "evergreen-mode",
+              "route": "/auto-posting/:id/edit",
+              "nav_path": "Auto-Posting > Content Source > Evergreen",
+              "description": "Writes from an AI Writer campaign as its knowledge base.",
+              "feature": "Scheduled posts pull from your own research.",
+              "advantage": "Automated content stays on topic and accurate.",
+              "benefit": "Autopilot that still sounds informed.",
+              "promised_land": "Which means automation you're not embarrassed to put your name on.",
+              "tags": [
+                "evergreen",
+                "campaign",
+                "knowledge base"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Topic Queue",
+              "slug": "topic-queue",
+              "route": "/auto-posting/:id/edit",
+              "nav_path": "Auto-Posting > Topic Queue",
+              "description": "Generate 5-50 topics, edit inline, skip, reorder, add, or remove; pause or auto-regenerate when empty.",
+              "feature": "You approve the list of titles before any post is written.",
+              "advantage": "No repeated topics, no surprise subjects.",
+              "benefit": "Automation follows your editorial plan.",
+              "promised_land": "Which means you stay the editor-in-chief while the machine does the typing.",
+              "tags": [
+                "topic queue",
+                "editorial calendar",
+                "reorder",
+                "regenerate"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "An editable, numbered list of upcoming titles with badges is highly visual.",
+                "data_needed": "A queue of 15-20 real topic titles, some skipped, 'X of Y remaining' badge",
+                "url_hint": "/auto-posting/:id/edit"
+              },
+              "children": []
+            },
+            {
+              "name": "News mode",
+              "slug": "news-mode",
+              "route": "/auto-posting/:id/edit",
+              "nav_path": "Auto-Posting > Content Source > News",
+              "description": "Searches recent stories on your keywords, with optional round-ups of 1, 3, 5, or 10 stories and Preview News.",
+              "feature": "Fresh stories each run; already-covered stories are skipped for 90 days.",
+              "advantage": "Your blog covers what's happening now.",
+              "benefit": "You look current without reading the news all day.",
+              "promised_land": "Which means readers treat your blog as the place to check first.",
+              "tags": [
+                "news",
+                "keywords",
+                "round-up",
+                "current events"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Schedule tab",
+              "slug": "schedule-tab",
+              "route": "/auto-posting/:id/edit",
+              "nav_path": "Auto-Posting > Schedule",
+              "description": "Frequency, days, time, timezone, posts per run (1-5), and Auto-Publish.",
+              "feature": "Timezone-aware timing plus a draft-or-publish switch.",
+              "advantage": "Posts land when your readers are awake.",
+              "benefit": "You pick how much control to hand over.",
+              "promised_land": "Which means automation on your terms, never a runaway machine.",
+              "tags": [
+                "frequency",
+                "timezone",
+                "auto-publish"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Schedule status",
+              "slug": "schedule-status",
+              "route": "/auto-posting",
+              "nav_path": "Auto-Posting > status badges",
+              "description": "Active, Paused, or Incomplete, with next-run time.",
+              "feature": "A glance tells you what's running and what needs setup.",
+              "advantage": "No silent failures.",
+              "benefit": "You trust your automation.",
+              "promised_land": "Which means you stop checking and start relying on it.",
+              "tags": [
+                "status",
+                "active",
+                "paused",
+                "next run"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Affiliate Writer",
+          "slug": "affiliate-writer",
+          "route": "/affiliate-campaigns",
+          "nav_path": "Sidebar > AI Tools > Affiliate Writer",
+          "description": "Build Single reviews, VS comparisons, or three-product VS VS shootouts from product data and research.",
+          "feature": "Reviews are built around real products, ratings, links, and chosen sections, not a one-line prompt.",
+          "advantage": "You get structured review pages with proper affiliate links.",
+          "benefit": "Review content that reads like a buyer's guide.",
+          "promised_land": "Which means your recommendations earn trust, and trust earns commissions.",
+          "tags": [
+            "affiliate",
+            "reviews",
+            "comparison",
+            "vs",
+            "commissions"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Products with ratings and a reorderable section list make a strong builder view.",
+            "data_needed": "Two or three products with ratings, winner flag, and the sections list",
+            "url_hint": "/affiliate-campaigns/:id/edit"
+          },
+          "children": [
+            {
+              "name": "Products tab",
+              "slug": "affiliate-products",
+              "route": "/affiliate-campaigns/:id/edit",
+              "nav_path": "Affiliate Writer > Products",
+              "description": "Name, affiliate link, 1-10 rating, Winner flag, and research sources per product.",
+              "feature": "Each product gets its own facts and score.",
+              "advantage": "Reviews reflect your real verdict.",
+              "benefit": "Readers get a clear pick.",
+              "promised_land": "Which means buyers decide faster and click your link to do it.",
+              "tags": [
+                "products",
+                "rating",
+                "winner",
+                "affiliate link"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Sections tab",
+              "slug": "affiliate-sections",
+              "route": "/affiliate-campaigns/:id/edit",
+              "nav_path": "Affiliate Writer > Sections",
+              "description": "Choose and reorder Hero, Introduction, Features, Pros & Cons, Pricing, Comparison Grid, FAQ, Coupon Block, Conclusion.",
+              "feature": "You design the page anatomy before the AI writes.",
+              "advantage": "Every review has the parts buyers look for.",
+              "benefit": "Pages look like pro review sites.",
+              "promised_land": "Which means your small site competes with the big review brands.",
+              "tags": [
+                "sections",
+                "comparison grid",
+                "coupon",
+                "faq",
+                "pros and cons"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Settings tab",
+              "slug": "affiliate-settings",
+              "route": "/affiliate-campaigns/:id/edit",
+              "nav_path": "Affiliate Writer > Settings",
+              "description": "Length, image source, SEO keywords, custom instructions, voice, author, and bumper.",
+              "feature": "Brand, SEO, and disclosure setup in one tab.",
+              "advantage": "Reviews ship on-brand and search-ready.",
+              "benefit": "Less cleanup after generation.",
+              "promised_land": "Which means more reviews published per week.",
+              "tags": [
+                "settings",
+                "instructions",
+                "voice"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Rating-based tone and sponsored links",
+              "slug": "affiliate-tone-links",
+              "route": "/affiliate-campaigns/:id/edit",
+              "nav_path": "Affiliate Writer > generation",
+              "description": "Tone follows your ratings; links are inserted with rel=\"nofollow sponsored\".",
+              "feature": "Low scores read critical, high scores read enthusiastic, and links follow search-engine rules.",
+              "advantage": "Honest-sounding reviews with correct link handling.",
+              "benefit": "Readers trust you and search engines don't penalize you.",
+              "promised_land": "Which means your affiliate income rests on a foundation that lasts.",
+              "tags": [
+                "tone",
+                "nofollow",
+                "sponsored",
+                "compliance"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Affiliate Pages guide",
+              "slug": "affiliate pages-guide",
+              "route": "/affiliate-campaigns",
+              "nav_path": "Affiliate Writer > Affiliate Pages guide",
+              "description": "Step-by-step modal for bringing Affiliate Pages content into Blog.",
+              "feature": "Clear steps link two The CRM Platform tools.",
+              "advantage": "Pages you built elsewhere become posts.",
+              "benefit": "No double work.",
+              "promised_land": "Which means one piece of work shows up in two places that earn.",
+              "tags": [
+                "affiliate pages",
+                "guide",
+                "import"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Writing Style Guide",
+          "slug": "writing-style-guide",
+          "route": "/style-guide",
+          "nav_path": "Sidebar > AI Tools > Writing Style Guide",
+          "description": "Upload 3-5 writing samples; Blog builds a voice profile the AI uses everywhere.",
+          "feature": "The AI learns your tone, vocabulary, sentence structure, and formatting from your own writing.",
+          "advantage": "AI drafts sound like you, not like a robot.",
+          "benefit": "Readers can't tell which posts you typed.",
+          "promised_land": "Which means you scale your output without losing the voice your audience loves.",
+          "tags": [
+            "voice",
+            "style guide",
+            "voice dna",
+            "brand voice",
+            "tone"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Voice profile breakdown (tone, vocabulary, structure) shows AI learning you.",
+            "data_needed": "An analyzed style guide with full profile open",
+            "url_hint": "/style-guide"
+          },
+          "children": [
+            {
+              "name": "Add writing samples",
+              "slug": "style-samples",
+              "route": "/style-guide/new",
+              "nav_path": "Writing Style Guide > New",
+              "description": "Paste text, upload PDF/Word/TXT/Markdown/RTF, or link an article.",
+              "feature": "Teach from what you've already written.",
+              "advantage": "No questionnaire; your best work is the lesson.",
+              "benefit": "Setup takes minutes.",
+              "promised_land": "Which means your voice is captured once and reused in every draft.",
+              "tags": [
+                "samples",
+                "upload",
+                "paste"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Analyze & voice profile",
+              "slug": "style-analyze",
+              "route": "/style-guide",
+              "nav_path": "Writing Style Guide > Full Style Guide",
+              "description": "Analysis covers Tone & Voice, Vocabulary, Sentence Structure, and Formatting.",
+              "feature": "You see exactly what the AI learned.",
+              "advantage": "No black box.",
+              "benefit": "You can trust and tune your voice.",
+              "promised_land": "Which means the AI gets you right, and you know why.",
+              "tags": [
+                "analysis",
+                "tone",
+                "vocabulary"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Activate, rename, delete guides",
+              "slug": "style-manage",
+              "route": "/style-guide",
+              "nav_path": "Writing Style Guide > manage",
+              "description": "Set one guide active for AI Writer, Auto-Posting, and News; rename or delete others.",
+              "feature": "One switch changes the voice across every AI tool.",
+              "advantage": "Run different voices for different blogs.",
+              "benefit": "Each blog keeps its personality.",
+              "promised_land": "Which means a playful blog and a serious one can live in the same account.",
+              "tags": [
+                "activate",
+                "manage"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Preset tones",
+              "slug": "preset-tones",
+              "route": "/campaigns/:id/edit",
+              "nav_path": "AI Writer > Content > Voice",
+              "description": "Professional, Casual, Authoritative, Friendly, Academic, and more when no guide is needed.",
+              "feature": "A ready tone with zero setup.",
+              "advantage": "Good voice on day one.",
+              "benefit": "No excuses to wait.",
+              "promised_land": "Which means you can publish today and refine the voice later.",
+              "tags": [
+                "tone",
+                "presets"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Customize",
+      "slug": "customize",
+      "nav_path": "Sidebar > Customize",
+      "summary": "Shape how the public blog looks and reads: authors and bumpers, menus, six layouts, twelve style presets, and the Media Library.",
+      "features": [
+        {
+          "name": "Post Elements",
+          "slug": "post-elements",
+          "route": "/post-elements",
+          "nav_path": "Sidebar > Customize > Post Elements",
+          "description": "Reusable author profiles and end-of-post bumpers.",
+          "feature": "Set once, attach to any post, and set blog-wide defaults.",
+          "advantage": "Every post ends with a face and a call to action.",
+          "benefit": "Readers know who wrote it and what to do next.",
+          "promised_land": "Which means every post can grow your list or your sales, not just your page views.",
+          "tags": [
+            "authors",
+            "bumpers",
+            "cta",
+            "disclosure"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Authors",
+              "slug": "authors",
+              "route": "/post-elements/authors/new",
+              "nav_path": "Post Elements > Authors",
+              "description": "Name, rich-text bio, circle or square photo, and optional CTA button.",
+              "feature": "Multiple authors, each with a real profile.",
+              "advantage": "Posts feel written by people, not a brand.",
+              "benefit": "Readers connect with the writer.",
+              "promised_land": "Which means trust builds with every post they read.",
+              "tags": [
+                "author",
+                "bio",
+                "photo"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Bumpers",
+              "slug": "bumpers",
+              "route": "/post-elements/bumpers/new",
+              "nav_path": "Post Elements > Bumpers",
+              "description": "Reusable end-of-post blocks: affiliate disclosures, promotions, newsletter CTAs.",
+              "feature": "Write the ending once; reuse it everywhere.",
+              "advantage": "Disclosures and offers never get forgotten.",
+              "benefit": "Every post works as a sales page.",
+              "promised_land": "Which means your archive keeps selling long after you wrote it.",
+              "tags": [
+                "bumper",
+                "disclosure",
+                "newsletter",
+                "promo"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Navigation",
+          "slug": "navigation",
+          "route": "/navigation",
+          "nav_path": "Sidebar > Customize > Navigation",
+          "description": "Header links, footer links, and a header call-to-action button.",
+          "feature": "Drag-to-reorder menus with categories as items.",
+          "advantage": "Readers find your best content and your offer.",
+          "benefit": "The site guides visitors where you want them.",
+          "promised_land": "Which means more visitors turn into subscribers or buyers.",
+          "tags": [
+            "menu",
+            "header",
+            "footer",
+            "cta button"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Header Links",
+              "slug": "nav-header",
+              "route": "/navigation",
+              "nav_path": "Navigation > Header Links",
+              "description": "Add labeled links or categories, new-tab option, drag to reorder.",
+              "feature": "Build the top menu without code.",
+              "advantage": "Key pages are always one click away.",
+              "benefit": "Visitors find their way.",
+              "promised_land": "Which means fewer lost readers.",
+              "tags": [
+                "header",
+                "menu"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Footer Links",
+              "slug": "nav-footer",
+              "route": "/navigation",
+              "nav_path": "Navigation > Footer Links",
+              "description": "A separate footer menu with the same controls.",
+              "feature": "Legal, about, and extra links live in the footer.",
+              "advantage": "The header stays clean.",
+              "benefit": "The site feels complete.",
+              "promised_land": "Which means your blog looks like a real business.",
+              "tags": [
+                "footer",
+                "menu"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Show or Hide a Link",
+              "slug": "nav-show-hide",
+              "route": "/navigation",
+              "nav_path": "Navigation > Link menu > Show on blog / Hide on blog",
+              "description": "Each header or footer link shows whether it is live, and one click shows or hides it on your blog.",
+              "feature": "Hidden links are marked Hidden on blog, so you always know what readers see.",
+              "advantage": "Take a link down without deleting it.",
+              "benefit": "Your menu matches your plans.",
+              "promised_land": "Which means you can park a page and bring it back in seconds.",
+              "tags": [
+                "menu",
+                "visibility",
+                "header",
+                "footer"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "CTA Button",
+              "slug": "nav-cta",
+              "route": "/navigation",
+              "nav_path": "Navigation > CTA Button",
+              "description": "A prominent header button with your text and link.",
+              "feature": "One offer visible on every page.",
+              "advantage": "Every visit carries a clear next step.",
+              "benefit": "Traffic has somewhere to go.",
+              "promised_land": "Which means readers become leads without a pop-up.",
+              "tags": [
+                "cta",
+                "button"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Themes & Layout",
+          "slug": "themes",
+          "route": "/themes",
+          "nav_path": "Sidebar > Customize > Themes",
+          "description": "Six layouts, twelve style presets, custom styles, and display options with a live desktop, tablet, and phone preview.",
+          "feature": "Change the whole look in clicks and see it on every screen size first.",
+          "advantage": "A professional design without a designer.",
+          "benefit": "Your blog looks like it belongs in its niche.",
+          "promised_land": "Which means visitors trust you from the first second on the page.",
+          "tags": [
+            "themes",
+            "design",
+            "layout",
+            "style",
+            "responsive"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Layout gallery with live device preview is the most visual design screen.",
+            "data_needed": "A blog with 8+ posts with images so layouts render full",
+            "url_hint": "/themes"
+          },
+          "children": [
+            {
+              "name": "Layouts",
+              "slug": "theme-layouts",
+              "route": "/themes",
+              "nav_path": "Themes > Layout",
+              "description": "Minimalist, Magazine, Classic, Portfolio, News, and Affiliate.",
+              "feature": "Six layouts built for different editorial jobs.",
+              "advantage": "Pick the structure that fits your content.",
+              "benefit": "Your blog reads the way your niche expects.",
+              "promised_land": "Which means readers feel at home instead of confused.",
+              "tags": [
+                "minimalist",
+                "magazine",
+                "news",
+                "portfolio",
+                "affiliate layout"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Style presets",
+              "slug": "theme-styles",
+              "route": "/themes",
+              "nav_path": "Themes > Style",
+              "description": "12 industry presets from Health & Wellness to Gaming & Entertainment.",
+              "feature": "Colors and fonts matched to your industry.",
+              "advantage": "Instant on-brand look.",
+              "benefit": "Your blog looks like a pro built it.",
+              "promised_land": "Which means you skip the design phase and launch.",
+              "tags": [
+                "style",
+                "presets",
+                "colors",
+                "fonts"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Custom styles",
+              "slug": "theme-custom-styles",
+              "route": "/themes",
+              "nav_path": "Themes > Style > Custom",
+              "description": "Create and save your own style alongside the presets.",
+              "feature": "Your brand colors, saved for reuse.",
+              "advantage": "Every blog can match your brand.",
+              "benefit": "Consistent look across sites.",
+              "promised_land": "Which means your brand is recognizable anywhere readers find you.",
+              "tags": [
+                "custom",
+                "branding"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Live device preview",
+              "slug": "theme-preview",
+              "route": "/themes",
+              "nav_path": "Themes > Preview",
+              "description": "Preview on desktop, tablet, and phone before saving.",
+              "feature": "See mobile before readers do.",
+              "advantage": "No broken phone layouts.",
+              "benefit": "Most readers are on phones; they get a clean site.",
+              "promised_land": "Which means mobile visitors stay instead of pinching and leaving.",
+              "tags": [
+                "preview",
+                "mobile",
+                "responsive"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Visitor color mode",
+              "slug": "theme-color-mode",
+              "route": "/themes",
+              "nav_path": "Themes > Color mode",
+              "description": "User Choice, Light Only, or Dark Only for readers.",
+              "feature": "Readers can toggle light and dark, or you lock one.",
+              "advantage": "Comfortable reading day or night.",
+              "benefit": "Longer reading sessions.",
+              "promised_land": "Which means readers finish your posts.",
+              "tags": [
+                "dark mode",
+                "light mode"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Display options",
+              "slug": "theme-display-options",
+              "route": "/themes",
+              "nav_path": "Themes > Display options",
+              "description": "Dates, excerpts, read time, categories/tags, breadcrumbs, sidebar, search, trust badges, post style, sort order, posts per page (5-25), related articles, previous/next.",
+              "feature": "Switch reading aids on or off without code.",
+              "advantage": "The site shows what your readers need, nothing more.",
+              "benefit": "Visitors keep clicking to the next post.",
+              "promised_land": "Which means each visitor is worth more.",
+              "tags": [
+                "display",
+                "related posts",
+                "breadcrumbs",
+                "trust badges",
+                "pagination"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Post URL Format",
+              "slug": "post-url-format",
+              "route": "/themes",
+              "nav_path": "Themes > Post URL Format",
+              "description": "Choose /posts/post-name or the shorter /post-name; old links keep working.",
+              "feature": "Clean URLs with no broken old links.",
+              "advantage": "Shorter, tidier links to share.",
+              "benefit": "Links look trustworthy.",
+              "promised_land": "Which means more clicks from search and social.",
+              "tags": [
+                "permalinks",
+                "url",
+                "slug"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Media Library",
+          "slug": "media-library",
+          "route": "/posts/:id/edit",
+          "nav_path": "Image picker (editor, featured visual, author photo)",
+          "description": "Your uploads in folders, plus stock photo search and AI image generation.",
+          "feature": "Every image source in one picker, anywhere you add an image.",
+          "advantage": "You find or create the right image without leaving Blog.",
+          "benefit": "Posts look great with zero design skill.",
+          "promised_land": "Which means visuals stop being the thing that delays publishing.",
+          "tags": [
+            "media",
+            "images",
+            "pexels",
+            "ai images",
+            "nano banana"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Image grid with folders and AI generation preview is visual.",
+            "data_needed": "Library with folders and 20+ images, plus an AI image preview",
+            "url_hint": "/posts/:id/edit"
+          },
+          "children": [
+            {
+              "name": "Library and folders",
+              "slug": "media-folders",
+              "route": "/posts/:id/edit",
+              "nav_path": "Media Library > Library",
+              "description": "Folders (create, rename, delete, move), search, and alt text.",
+              "feature": "Organized images you can find again.",
+              "advantage": "Reuse images across posts.",
+              "benefit": "No re-uploading.",
+              "promised_land": "Which means a tidy library that saves time every post.",
+              "tags": [
+                "folders",
+                "alt text",
+                "search"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Upload",
+              "slug": "media-upload",
+              "route": "/posts/:id/edit",
+              "nav_path": "Media Library > Upload",
+              "description": "Add your own image files.",
+              "feature": "Your photos, your brand.",
+              "advantage": "Real images build trust.",
+              "benefit": "Your blog looks like you.",
+              "promised_land": "Which means readers see a real business, not stock.",
+              "tags": [
+                "upload"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Stock photo search",
+              "slug": "media-pexels",
+              "route": "/posts/:id/edit",
+              "nav_path": "Media Library > Stock photos",
+              "description": "Search free stock photos and import them.",
+              "feature": "Stock photos right inside the editor.",
+              "advantage": "A good photo in seconds.",
+              "benefit": "No extra sites or downloads.",
+              "promised_land": "Which means every post gets a picture.",
+              "tags": [
+                "pexels",
+                "stock photos"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "AI Generated images",
+              "slug": "media-ai-images",
+              "route": "/posts/:id/edit",
+              "nav_path": "Media Library > AI Generated",
+              "description": "Describe an image; AI creates it; save it to the library.",
+              "feature": "Custom images made for this post.",
+              "advantage": "Visuals no one else has.",
+              "benefit": "Your blog stands out.",
+              "promised_land": "Which means your posts look original in a sea of the same stock photos.",
+              "tags": [
+                "ai image",
+                "nano banana",
+                "generate"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Prompt plus generated image preview is striking.",
+                "data_needed": "A prompt and a finished AI image",
+                "url_hint": "/posts/:id/edit"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Analytics & SEO",
+      "slug": "analytics-seo",
+      "nav_path": "Sidebar > Customize > Analytics; Settings > SEO & Discovery",
+      "summary": "First-party traffic analytics with CSV export, plus automatic sitemaps and robots discovery.",
+      "features": [
+        {
+          "name": "Analytics dashboard",
+          "slug": "analytics",
+          "route": "/analytics",
+          "nav_path": "Sidebar > Analytics",
+          "description": "Page views, unique visitors, traffic sources, referring sites, and top posts vs the previous period.",
+          "feature": "Built-in, privacy-friendly tracking that starts on its own; no setup, no IP storage.",
+          "advantage": "You see what readers actually read.",
+          "benefit": "Your next post is based on data, not guesses.",
+          "promised_land": "Which means you write more of what works and stop wasting weeks on what doesn't.",
+          "tags": [
+            "analytics",
+            "traffic",
+            "page views",
+            "top posts",
+            "privacy"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Charts, stat cards, and pie of traffic sources look like a real dashboard.",
+            "data_needed": "30+ days of real traffic, several referrers, a clear top-posts list",
+            "url_hint": "/analytics"
+          },
+          "children": [
+            {
+              "name": "Stat cards vs previous period",
+              "slug": "analytics-stat-cards",
+              "route": "/analytics",
+              "nav_path": "Analytics > overview",
+              "description": "Page views and visitors with change vs the previous period.",
+              "feature": "Growth or decline shows in one number.",
+              "advantage": "Know instantly if things are working.",
+              "benefit": "No spreadsheet needed.",
+              "promised_land": "Which means you feel the momentum, and you can prove it.",
+              "tags": [
+                "kpi",
+                "growth"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Traffic sources and referrers",
+              "slug": "analytics-sources",
+              "route": "/analytics",
+              "nav_path": "Analytics > sources",
+              "description": "Chart of where visitors come from and which sites send them.",
+              "feature": "See your best channels.",
+              "advantage": "Double down on what sends readers.",
+              "benefit": "Spend effort where it pays.",
+              "promised_land": "Which means more traffic from the same work.",
+              "tags": [
+                "sources",
+                "referrers"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Top posts",
+              "slug": "analytics-top-posts",
+              "route": "/analytics",
+              "nav_path": "Analytics > top posts",
+              "description": "Your most-read posts for the range.",
+              "feature": "Your winners, ranked.",
+              "advantage": "Know what to write more of.",
+              "benefit": "Content plans built on proof.",
+              "promised_land": "Which means your next hit is easier to find.",
+              "tags": [
+                "top posts"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Date range and CSV export",
+              "slug": "analytics-export",
+              "route": "/analytics",
+              "nav_path": "Analytics > Export CSV",
+              "description": "Pick a range and download the report.",
+              "feature": "Your data leaves with you.",
+              "advantage": "Share reports with clients or partners.",
+              "benefit": "Reporting takes one click.",
+              "promised_land": "Which means proving results to a client takes seconds, not an afternoon.",
+              "tags": [
+                "csv",
+                "export",
+                "report"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Automatic sitemap",
+          "slug": "sitemap",
+          "route": "/settings",
+          "nav_path": "Settings > SEO & Discovery",
+          "description": "An always-current /sitemap.xml listed in robots.txt, with copy link and search-engine submit links.",
+          "feature": "The sitemap updates itself as you publish; drafts and no-index posts stay out.",
+          "advantage": "Google and Bing find new posts fast.",
+          "benefit": "One piece of technical SEO is handled for you.",
+          "promised_land": "Which means you submit once and never think about it again.",
+          "tags": [
+            "sitemap",
+            "robots.txt",
+            "google search console",
+            "indexing"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Blog Settings",
+      "slug": "blog-settings",
+      "nav_path": "Sidebar > Settings",
+      "summary": "Per-blog control: publish switch, domains, SEO discovery, branding, social, defaults, tracking, ads, and the danger zone.",
+      "features": [
+        {
+          "name": "General",
+          "slug": "settings-general",
+          "route": "/settings",
+          "nav_path": "Settings > General",
+          "description": "Publish Blog switch (Live or Draft), name, description, language.",
+          "feature": "Take a whole blog live or offline in one switch.",
+          "advantage": "Build in private, launch when ready.",
+          "benefit": "No half-built site seen by the public.",
+          "promised_land": "Which means you launch with confidence, not apologies.",
+          "tags": [
+            "publish",
+            "language",
+            "name"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Domain",
+          "slug": "settings-domain",
+          "route": "/settings",
+          "nav_path": "Settings > Domain",
+          "description": "hosted subdomain plus a custom domain with CNAME instructions and verification status.",
+          "feature": "A hosted address now, your own domain later, with step-by-step DNS help.",
+          "advantage": "Your blog lives on your brand.",
+          "benefit": "You own the address readers remember.",
+          "promised_land": "Which means every link you earn builds your brand, not someone else's.",
+          "tags": [
+            "custom domain",
+            "cname",
+            "subdomain",
+            "dns"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Domain verification status is a trust moment.",
+            "data_needed": "A verified custom domain",
+            "url_hint": "/settings"
+          },
+          "children": []
+        },
+        {
+          "name": "Branding",
+          "slug": "settings-branding",
+          "route": "/settings",
+          "nav_path": "Settings > Branding",
+          "description": "Logo, favicon, copyright notice.",
+          "feature": "Your brand on every page and browser tab.",
+          "advantage": "Looks like a real company.",
+          "benefit": "Readers remember you.",
+          "promised_land": "Which means return visits instead of one-and-done.",
+          "tags": [
+            "logo",
+            "favicon"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Social",
+          "slug": "settings-social",
+          "route": "/settings",
+          "nav_path": "Settings > Social",
+          "description": "Social profile links including TikTok and Pinterest.",
+          "feature": "Social icons on the blog without code.",
+          "advantage": "Readers follow you elsewhere.",
+          "benefit": "Your audience grows across channels.",
+          "promised_land": "Which means one reader can become a fan everywhere.",
+          "tags": [
+            "social links",
+            "tiktok",
+            "pinterest"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Post Element defaults",
+          "slug": "settings-post-elements",
+          "route": "/settings",
+          "nav_path": "Settings > Post Elements",
+          "description": "Default author, default bumper, and author position.",
+          "feature": "Set once for every new post.",
+          "advantage": "No forgetting disclosures or CTAs.",
+          "benefit": "Every post finishes right.",
+          "promised_land": "Which means compliance and conversions on autopilot.",
+          "tags": [
+            "defaults",
+            "author",
+            "bumper"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Tracking",
+          "slug": "settings-tracking",
+          "route": "/settings",
+          "nav_path": "Settings > Tracking",
+          "description": "Google Analytics ID; header, body-top, and footer code injection.",
+          "feature": "Add pixels and scripts without touching code files.",
+          "advantage": "Retarget and measure with your tools.",
+          "benefit": "Your ad stack works on your blog.",
+          "promised_land": "Which means blog readers become ad audiences you can reach again.",
+          "tags": [
+            "ga4",
+            "pixel",
+            "code injection"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Ads",
+          "slug": "settings-ads",
+          "route": "/settings",
+          "nav_path": "Settings > Ads",
+          "description": "Header, sidebar, and footer ad placements.",
+          "feature": "Ad slots built into the theme.",
+          "advantage": "Monetize traffic without plugins.",
+          "benefit": "Traffic pays you.",
+          "promised_land": "Which means your blog can earn from day one of real traffic.",
+          "tags": [
+            "ads",
+            "monetization",
+            "adsense"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Danger Zone",
+          "slug": "settings-danger-zone",
+          "route": "/settings",
+          "nav_path": "Settings > Danger Zone",
+          "description": "Archive the blog, move all posts to another blog, or delete permanently.",
+          "feature": "Merge or retire blogs cleanly.",
+          "advantage": "Consolidate content without copy-paste.",
+          "benefit": "Your portfolio stays lean.",
+          "promised_land": "Which means you can change strategy without losing work.",
+          "tags": [
+            "archive",
+            "move posts",
+            "delete",
+            "merge"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Import, Automations & Agent Native",
+      "slug": "import-integrations",
+      "nav_path": "All Blogs > Blog import; Mail > Universal Integrations; Campaigns",
+      "summary": "Move a blog over from the legacy blog app on your account, trigger email workflows from post activity, and run Blog by conversation.",
+      "features": [
+        {
+          "name": "Legacy Blog Import",
+          "slug": "legacy-blog-import",
+          "route": "/import/blog-import",
+          "nav_path": "All Blogs > Blog import",
+          "description": "Five-step wizard (Mode, Connect, Options, Import, Done) that moves a blog from your legacy blog account into Blog.",
+          "feature": "Connects to the legacy blog app through your signed-in account; no URL or token needed.",
+          "advantage": "Your old blog moves over with posts, categories, tags, navigation, and images.",
+          "benefit": "Years of content arrive intact.",
+          "promised_land": "Which means switching platforms costs you nothing you've built.",
+          "tags": [
+            "import",
+            "migration",
+            "legacy blog"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Wizard with live progress bar and summary is a visual moment.",
+            "data_needed": "A legacy blog with 30+ posts mid-import",
+            "url_hint": "/import/blog-import"
+          },
+          "children": [
+            {
+              "name": "Complete blog or posts-only mode",
+              "slug": "import-mode",
+              "route": "/import/blog-import",
+              "nav_path": "Import > Mode",
+              "description": "Import a whole blog as new, or add posts to an existing blog.",
+              "feature": "Two paths for two needs.",
+              "advantage": "Merge or migrate.",
+              "benefit": "Your content lands where it belongs.",
+              "promised_land": "Which means no messy manual copying.",
+              "tags": [
+                "mode",
+                "complete",
+                "posts only"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Import options",
+              "slug": "import-options",
+              "route": "/import/blog-import",
+              "nav_path": "Import > Options",
+              "description": "Theme, drafts, navigation, subdomain, and an option to keep the old blog's /blog/post-name addresses.",
+              "feature": "Keep your old URLs so rankings survive.",
+              "advantage": "Search traffic follows you.",
+              "benefit": "No ranking reset.",
+              "promised_land": "Which means migrating doesn't mean starting over on Google.",
+              "tags": [
+                "seo urls",
+                "options"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Live progress and integrity report",
+              "slug": "import-progress",
+              "route": "/import/blog-import",
+              "nav_path": "Import > Import / Done",
+              "description": "Progress bar, log, amber warnings, and a summary with integrity check; images re-hosted with alt text.",
+              "feature": "A progress bar, a live log, and a closing integrity report.",
+              "advantage": "You see exactly what moved and what needs attention.",
+              "benefit": "No guessing whether the import worked.",
+              "promised_land": "Which means you can shut down the old blog knowing nothing got lost.",
+              "tags": [
+                "progress",
+                "integrity",
+                "images"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Connected Automations",
+          "slug": "connected-automations",
+          "route": "Mail > Universal Integrations",
+          "nav_path": "Mail > Universal Integrations",
+          "description": "Trigger workflows when a post is created or marked live, check a post's status, or copy a post into a new draft.",
+          "feature": "Blog activity starts email and marketing workflows.",
+          "advantage": "New posts can kick off promotion automatically.",
+          "benefit": "Publishing and promoting become one motion.",
+          "promised_land": "Which means every post gets pushed to your audience without a reminder on your calendar.",
+          "tags": [
+            "automations",
+            "mail",
+            "workflow",
+            "trigger"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Agent-native conversational control",
+          "slug": "godmode",
+          "route": "app.example.com/settings?tab=god-mode",
+          "nav_path": "Posts > Agent Native card / Campaigns",
+          "description": "Run Blog by talking to an AI agent: create 1-10 articles, manage auto-posters, work in Local SEO.",
+          "feature": "Say what you want; the agent uses your campaigns, style guides, authors, and bumpers. Drafts by default; publishing needs your confirmation.",
+          "advantage": "Whole content jobs happen from a sentence.",
+          "benefit": "You direct; the agent does the clicking.",
+          "promised_land": "Which means you run a content operation in the time it takes to send a text.",
+          "tags": [
+            "agent native",
+            "ai agent",
+            "conversational",
+            "campaigns",
+            "mcp"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Conversational article creation",
+              "slug": "godmode-articles",
+              "route": "app.example.com",
+              "nav_path": "Agent Native > create articles",
+              "description": "Pick campaign, quantity, format, length, SEO, images, voice, and post setup by chatting.",
+              "feature": "No forms, just answers.",
+              "advantage": "Batches of drafts from one conversation.",
+              "benefit": "Content work fits in spare minutes.",
+              "promised_land": "Which means 'no time to blog' stops being true.",
+              "tags": [
+                "articles",
+                "chat"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Auto-poster management",
+              "slug": "godmode-autoposters",
+              "route": "app.example.com",
+              "nav_path": "Agent Native > auto-posters",
+              "description": "Update schedules, modes, keywords, and generate 5-50 topic-queue entries; Auto-Publish needs confirmation.",
+              "feature": "Tune automation by asking.",
+              "advantage": "Adjust schedules without digging through settings.",
+              "benefit": "Automation stays current.",
+              "promised_land": "Which means your autopilot adapts as fast as your plans change.",
+              "tags": [
+                "auto-posting",
+                "topic queue"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Publishing safeguards",
+              "slug": "godmode-safeguards",
+              "route": "app.example.com",
+              "nav_path": "Agent Native > safeguards",
+              "description": "Drafts by default, explicit confirmation to publish, ownership checks, no deletes.",
+              "feature": "Guardrails built in.",
+              "advantage": "The agent can't go rogue on your blog.",
+              "benefit": "You trust it with real work.",
+              "promised_land": "Which means you delegate without worry.",
+              "tags": [
+                "safety",
+                "confirmation"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Public Blog (Reader Experience)",
+      "slug": "public-blog",
+      "nav_path": "Your live blog (subdomain or custom domain)",
+      "summary": "The hosted, reader-facing site: home, archives, categories, post pages, search, and reading aids driven by your theme.",
+      "features": [
+        {
+          "name": "Hosted blog site",
+          "slug": "hosted-blog",
+          "route": "/blog/:subdomain",
+          "nav_path": "Live site > Home",
+          "description": "A hosted blog on a hosted subdomain or your custom domain, rendered in your chosen layout.",
+          "feature": "Hosting, design, and security handled; no WordPress to patch.",
+          "advantage": "You publish; the site just works.",
+          "benefit": "No plugins, no updates, no hacked sites.",
+          "promised_land": "Which means your weekends are for writing, not fixing servers.",
+          "tags": [
+            "hosting",
+            "public site",
+            "custom domain"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The live blog in Magazine or Affiliate layout sells the end result.",
+            "data_needed": "A blog with 12+ posts, featured images, categories, logo, CTA button",
+            "url_hint": "/blog/:subdomain"
+          },
+          "children": [
+            {
+              "name": "Post pages",
+              "slug": "public-post",
+              "route": "/blog/:subdomain/posts/:slug",
+              "nav_path": "Live site > Post",
+              "description": "Post with featured visual, author block, bumper, related articles, and previous/next links.",
+              "feature": "Every post page is built to keep readers moving.",
+              "advantage": "Readers stay for more than one post.",
+              "benefit": "Higher time on site.",
+              "promised_land": "Which means each visitor becomes more valuable.",
+              "tags": [
+                "post page",
+                "related",
+                "author block"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Posts archive and category pages",
+              "slug": "public-archives",
+              "route": "/blog/:subdomain/posts",
+              "nav_path": "Live site > Archive / Category",
+              "description": "Paginated archive and per-category pages.",
+              "feature": "Browseable content library.",
+              "advantage": "Readers explore by topic.",
+              "benefit": "More pages per visit.",
+              "promised_land": "Which means your back catalog keeps working.",
+              "tags": [
+                "archive",
+                "category",
+                "pagination"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Search, breadcrumbs, and mobile nav",
+              "slug": "public-search-nav",
+              "route": "/blog/:subdomain",
+              "nav_path": "Live site > header",
+              "description": "Reader search, breadcrumbs, mobile menu, and social links.",
+              "feature": "Easy navigation on any device.",
+              "advantage": "Readers find what they came for.",
+              "benefit": "Fewer bounces.",
+              "promised_land": "Which means more readers become regulars.",
+              "tags": [
+                "search",
+                "breadcrumbs",
+                "mobile"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Reader light/dark toggle",
+              "slug": "public-theme-toggle",
+              "route": "/blog/:subdomain",
+              "nav_path": "Live site > toggle",
+              "description": "Readers switch light or dark when you allow it.",
+              "feature": "Reader comfort built in.",
+              "advantage": "Easier long reads.",
+              "benefit": "Readers finish posts.",
+              "promised_land": "Which means your message lands in full.",
+              "tags": [
+                "dark mode"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Ad placements on the live site",
+              "slug": "public-ads",
+              "route": "/blog/:subdomain",
+              "nav_path": "Live site > ad slots",
+              "description": "Header, sidebar, and footer ads render in the theme.",
+              "feature": "Ads fit the design.",
+              "advantage": "Earn without ugly pop-ups.",
+              "benefit": "Readers stay; you get paid.",
+              "promised_land": "Which means monetization that doesn't cost you your audience.",
+              "tags": [
+                "ads"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Help",
+      "slug": "help",
+      "nav_path": "Avatar menu > User Guide",
+      "summary": "In-app User Guide with searchable menu and dated What's New entries.",
+      "features": [
+        {
+          "name": "In-app User Guide",
+          "slug": "user-guide",
+          "route": "/user-guide",
+          "nav_path": "Avatar menu > User Guide",
+          "description": "Searchable guide covering every screen, with dated What's New updates.",
+          "feature": "Answers live inside the product, next to the work.",
+          "advantage": "You solve problems without a support ticket.",
+          "benefit": "You learn new features the day they ship.",
+          "promised_land": "Which means you get more out of the tool every month without extra effort.",
+          "tags": [
+            "help",
+            "user guide",
+            "whats new",
+            "docs"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "post-editor",
+    "ai-writer-campaigns",
+    "research-sources",
+    "topic-queue",
+    "affiliate-writer",
+    "themes",
+    "analytics",
+    "hosted-blog",
+    "media-ai-images",
+    "writing-style-guide",
+    "legacy-blog-import",
+    "posts-dashboard"
+  ],
+  "motion_moments": [
+    {
+      "slug": "research-sources",
+      "title": "Sources in, drafts out",
+      "steps": [
+        "Open a campaign",
+        "Paste a YouTube URL into Research Sources and watch it turn READY",
+        "Click Generate",
+        "Cut to the Posts list with new drafts"
+      ],
+      "duration_s": 6,
+      "route": "/campaigns/:id/edit"
+    },
+    {
+      "slug": "topic-queue",
+      "title": "You edit the autopilot's plan",
+      "steps": [
+        "Pick 20 topics and click Generate Topics",
+        "Edit a title inline",
+        "Use the up arrow to move a topic to first",
+        "Tick skip on a weak one"
+      ],
+      "duration_s": 6,
+      "route": "/auto-posting/:id/edit"
+    },
+    {
+      "slug": "themes",
+      "title": "One click, new look",
+      "steps": [
+        "Click Magazine layout",
+        "Click the Food & Recipe style",
+        "Toggle the preview from desktop to phone"
+      ],
+      "duration_s": 5,
+      "route": "/themes"
+    },
+    {
+      "slug": "affiliate-writer",
+      "title": "Build a VS review",
+      "steps": [
+        "Add a second product with a 9/10 rating and Winner flag",
+        "Open Sections and drag Comparison Grid above Pros & Cons",
+        "Click Generate"
+      ],
+      "duration_s": 6,
+      "route": "/affiliate-campaigns/:id/edit"
+    }
+  ]
+}

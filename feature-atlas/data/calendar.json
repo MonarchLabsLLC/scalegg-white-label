@@ -1,0 +1,2093 @@
+{
+  "app": "Calendar",
+  "slug": "calendar",
+  "site_page": "/calendar/",
+  "tagline": "One booking link per conversation, on your brand, on your hours.",
+  "elevator_pitch": "Calendar gives every kind of meeting its own branded booking page. You set your hours, questions, and rules once; guests pick a time that is really free and Calendar keeps your calendars, contacts, emails, and tools in step. No more 'what time works for you?' emails.",
+  "in_app_guide_route": "/instructions (public: /user-guide)",
+  "areas": [
+    {
+      "name": "Getting Started",
+      "slug": "getting-started",
+      "nav_path": "Home page > Sign in / Create account",
+      "summary": "Sign in with The CRM Platform, finish a two-field profile, and reach your first shareable link fast.",
+      "features": [
+        {
+          "name": "Sign in with The CRM Platform SSO",
+          "slug": "platform-sso",
+          "route": "/",
+          "nav_path": "Home > Sign in > Continue with The CRM Platform SSO",
+          "description": "One The CRM Platform login opens Calendar.",
+          "feature": "A Continue with The CRM Platform SSO button that uses the same account you use across The CRM Platform apps.",
+          "advantage": "No new password. No second account to manage.",
+          "benefit": "You get into your scheduling tool in one click.",
+          "promised_land": "Which means you stop hunting for yet another login and just get to work.",
+          "tags": [
+            "sso",
+            "login",
+            "keycloak",
+            "platform account"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Email and password account",
+          "slug": "email-signup",
+          "route": "/",
+          "nav_path": "Home > Create account",
+          "description": "Create an account with name, email, and password.",
+          "feature": "A plain sign-up form: first name, last name, email, an 8+ character password, and an optional company.",
+          "advantage": "Works even without The CRM Platform account.",
+          "benefit": "Anyone on the team can sign up without waiting on an admin.",
+          "promised_land": "Which means nobody waits on IT to start booking calls.",
+          "tags": [
+            "signup",
+            "register",
+            "account"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Complete Your Profile",
+          "slug": "onboarding-profile",
+          "route": "/onboarding",
+          "nav_path": "First sign-in > Complete Your Profile",
+          "description": "A short first-run step that asks for your name.",
+          "feature": "Asks only for first and last name; company is optional and created for you if blank.",
+          "advantage": "Setup takes seconds, not a wizard of twenty screens.",
+          "benefit": "Your booking page shows a real name from day one.",
+          "promised_land": "Which means your first guest sees a person, not a blank template.",
+          "tags": [
+            "onboarding",
+            "first run",
+            "profile"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "App shell and navigation",
+          "slug": "app-shell",
+          "route": "/dashboard",
+          "nav_path": "Sidebar / Top bar / Avatar menu",
+          "description": "Full-height sidebar, top bar, app launcher, and avatar menu.",
+          "feature": "Sidebar lists every area; collapses to icons; opens as a drawer on phones. The Apps launcher jumps to any The CRM Platform app.",
+          "advantage": "Every screen is one click away on desktop or phone.",
+          "benefit": "You always know where you are and where to go next.",
+          "promised_land": "Which means you run your schedule from the car park on your phone just as easily as at your desk.",
+          "tags": [
+            "sidebar",
+            "navigation",
+            "mobile",
+            "app launcher"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Client Services Suite links",
+              "slug": "suite-apps-nav",
+              "route": "/dashboard",
+              "nav_path": "Sidebar > Client Services Suite",
+              "description": "Sidebar section linking CRM, Lead Finder, Projects, Invoices, and Documents.",
+              "feature": "Your client-work apps sit in the same sidebar as your calendar.",
+              "advantage": "Jump from a booked call to the deal, the project, the invoice, or the contract.",
+              "benefit": "Less tab juggling between tools that serve the same client.",
+              "promised_land": "Which means the whole client journey, from first call to signed paper, feels like one place.",
+              "tags": [
+                "suite",
+                "sales suite",
+                "projects",
+                "invoices",
+                "documents"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "The CRM Platform Apps launcher",
+              "slug": "apps-launcher",
+              "route": "/dashboard",
+              "nav_path": "Top bar > Apps",
+              "description": "A grid launcher to open any The CRM Platform app.",
+              "feature": "Switch apps without going back to a dashboard or bookmark.",
+              "advantage": "Move between tools in one click.",
+              "benefit": "Your stack behaves like one product.",
+              "promised_land": "Which means you spend your time on the work, not on finding the tool for it.",
+              "tags": [
+                "apps",
+                "switcher",
+                "launcher"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Avatar menu",
+              "slug": "avatar-menu",
+              "route": "/dashboard",
+              "nav_path": "Top bar > Avatar",
+              "description": "Menu with Profile, Settings, User Guide, and The CRM Platform Dashboard.",
+              "feature": "Account items grouped in the corner where people look for them.",
+              "advantage": "Find your profile, settings, help, or sign-out fast.",
+              "benefit": "No hunting for account basics.",
+              "promised_land": "Which means small chores stay small.",
+              "tags": [
+                "account",
+                "menu",
+                "profile",
+                "sign out"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dashboard",
+      "slug": "dashboard",
+      "nav_path": "Sidebar > Dashboard",
+      "summary": "Home screen with today's numbers, shortcuts, calendar connection status, and recent bookings.",
+      "features": [
+        {
+          "name": "Summary cards",
+          "slug": "dashboard-summary-cards",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Dashboard",
+          "description": "Today's Bookings, This Week, Conversion Rate, and Total Revenue at a glance.",
+          "feature": "Four key scheduling numbers on the first screen you see.",
+          "advantage": "Know how busy you are without opening a report.",
+          "benefit": "You start the day with the picture, not a guess.",
+          "promised_land": "Which means you walk into Monday already knowing where the week stands.",
+          "tags": [
+            "kpi",
+            "stats",
+            "revenue",
+            "conversion"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Stat cards plus recent bookings list make a clean home view.",
+            "data_needed": "A few bookings today and this week, some priced meeting types, real guest names in Recent Bookings.",
+            "url_hint": "/dashboard"
+          },
+          "children": []
+        },
+        {
+          "name": "Quick actions",
+          "slug": "dashboard-quick-actions",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Dashboard > Quick actions",
+          "description": "Create Meeting Type, Set Availability, and Customize Brand buttons.",
+          "feature": "The three setup jobs are one click from home.",
+          "advantage": "New users set up without searching menus.",
+          "benefit": "You go from sign-in to a working link fast.",
+          "promised_land": "Which means your first booking can land the same afternoon you sign up.",
+          "tags": [
+            "shortcuts",
+            "setup"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Calendar connection status",
+          "slug": "dashboard-calendar-status",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Dashboard > Calendar connections",
+          "description": "Shows whether Google, Outlook, and CalDAV are connected, with a Connect button.",
+          "feature": "Connection health sits on the home screen, not buried in settings.",
+          "advantage": "Spot a missing calendar before it causes a double booking.",
+          "benefit": "Your busy times stay protected.",
+          "promised_land": "Which means you never have to apologize for a clash you didn't see coming.",
+          "tags": [
+            "google calendar",
+            "outlook",
+            "caldav",
+            "status"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Recent Bookings",
+          "slug": "dashboard-recent-bookings",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Dashboard > Recent Bookings",
+          "description": "Latest bookings with a View All link, or a Copy Booking Link prompt when empty.",
+          "feature": "New bookings show up where you land, with a shortcut to share when there are none.",
+          "advantage": "See who just booked, or get your link out fast.",
+          "benefit": "Nothing new slips past you.",
+          "promised_land": "Which means you can prep for the call the moment it is booked.",
+          "tags": [
+            "bookings",
+            "recent",
+            "empty state"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Agent",
+      "slug": "agent",
+      "nav_path": "Top bar > Agent",
+      "summary": "A scheduling helper in the top bar that reads your calendar and books meetings only after you approve.",
+      "features": [
+        {
+          "name": "Scheduling Agent",
+          "slug": "scheduling-agent",
+          "route": "/dashboard",
+          "nav_path": "Top bar > Agent",
+          "description": "Open a chat panel from any page. Ask for your meeting types, booking links, upcoming meetings, or open times.",
+          "feature": "It reads your real meeting types and availability, so the times it offers are times you are really free.",
+          "advantage": "Get answers about your schedule without clicking through pages.",
+          "benefit": "You find a time or a link in one question.",
+          "promised_land": "Which means 'when am I free next week?' takes five seconds, not five tabs.",
+          "tags": [
+            "agent",
+            "assistant",
+            "availability",
+            "scheduling"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Approve bookings",
+          "slug": "agent-booking-approval",
+          "route": "/dashboard",
+          "nav_path": "Agent > Approve booking / Reject",
+          "description": "The Agent prepares a booking card with the meeting, time, time zone, and guest. Nothing is booked until you click Approve booking.",
+          "feature": "Approved bookings use the same flow as your booking page, with the same invites, emails, and contacts. Approvals expire after 15 minutes.",
+          "advantage": "Fast booking with you still in control.",
+          "benefit": "No surprise meetings on your calendar or in a client's inbox.",
+          "promised_land": "Which means you get an assistant's speed and keep the final say on every meeting.",
+          "tags": [
+            "agent",
+            "approval",
+            "booking"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Calendar",
+      "slug": "calendar",
+      "nav_path": "Sidebar > Calendar",
+      "summary": "Your Calendar bookings and connected calendars together in month, week, and day views.",
+      "features": [
+        {
+          "name": "Unified calendar view",
+          "slug": "unified-calendar",
+          "route": "/calendar",
+          "nav_path": "Sidebar > Calendar",
+          "description": "Month, Week, and Day views of bookings plus connected calendar events.",
+          "feature": "Calendar bookings and Google, Outlook, Apple, or CalDAV events in one grid.",
+          "advantage": "See your real day, not half of it.",
+          "benefit": "Plan around every commitment from one screen.",
+          "promised_land": "Which means you stop flipping between three calendars to answer 'am I free Thursday?'",
+          "tags": [
+            "calendar",
+            "month",
+            "week",
+            "day",
+            "overlay"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A full week grid with colored events is instantly readable.",
+            "data_needed": "A busy week with several Calendar bookings in different event colors plus connected Google events.",
+            "url_hint": "/calendar"
+          },
+          "children": [
+            {
+              "name": "Filter Calendars",
+              "slug": "calendar-filter",
+              "route": "/calendar",
+              "nav_path": "Sidebar > Calendar > Filter Calendars",
+              "description": "Tick or untick each calendar to show or hide its events.",
+              "feature": "Turn noise off per calendar.",
+              "advantage": "Focus on just the events you care about right now.",
+              "benefit": "A clean view when you need it.",
+              "promised_land": "Which means you can look at only client calls without the family soccer schedule in the way.",
+              "tags": [
+                "filter",
+                "calendars"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Event details and Join Meeting",
+              "slug": "calendar-event-details",
+              "route": "/calendar",
+              "nav_path": "Sidebar > Calendar > Event",
+              "description": "Click an event for time, location, guest details, and a Join Meeting button.",
+              "feature": "The meeting link sits right on the event.",
+              "advantage": "Join the call in one click.",
+              "benefit": "No digging through emails for the link.",
+              "promised_land": "Which means you show up on time, calm, instead of two minutes late and flustered.",
+              "tags": [
+                "join",
+                "meeting link",
+                "details"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Delete connected-calendar event",
+              "slug": "calendar-delete-event",
+              "route": "/calendar",
+              "nav_path": "Sidebar > Calendar > Event > Delete Event",
+              "description": "Remove an event that came from a connected calendar.",
+              "feature": "Clean up external events without leaving Calendar.",
+              "advantage": "Fix clutter in place.",
+              "benefit": "Your calendar stays accurate.",
+              "promised_land": "Which means the times you offer reflect your real week.",
+              "tags": [
+                "delete",
+                "event"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Meeting Types",
+      "slug": "meeting-types",
+      "nav_path": "Sidebar > Meeting Types",
+      "summary": "One meeting type per kind of conversation, each with its own link, rules, questions, and look.",
+      "features": [
+        {
+          "name": "Create Meeting Type",
+          "slug": "create-meeting-type",
+          "route": "/scheduling",
+          "nav_path": "Sidebar > Meeting Types > Create Meeting Type",
+          "description": "Define a meeting: name, description, duration, location, color, price, and target calendar.",
+          "feature": "Each kind of conversation gets its own page and rules instead of one generic calendar.",
+          "advantage": "Prospects book the exact call they need.",
+          "benefit": "Every call starts with the right expectations.",
+          "promised_land": "Which means a sales prospect never lands in your support slot, and you never start a call confused.",
+          "tags": [
+            "event type",
+            "meeting type",
+            "duration",
+            "create"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The create form with live Booking Experience Preview shows how much control you have.",
+            "data_needed": "A filled '45-minute Strategy Session' with description, Zoom Room location, color, price, and two custom questions.",
+            "url_hint": "/scheduling"
+          },
+          "children": [
+            {
+              "name": "Duration presets and custom",
+              "slug": "meeting-duration",
+              "route": "/scheduling",
+              "nav_path": "Meeting Types > Create > Duration",
+              "description": "15, 30, 45 min, 1, 1.5, 2 hours, or Custom.",
+              "feature": "One click for common lengths, full control for odd ones.",
+              "advantage": "Meetings match the real job.",
+              "benefit": "No 60-minute slots for 15-minute chats.",
+              "promised_land": "Which means your day stops leaking time into meetings that should have been short.",
+              "tags": [
+                "duration",
+                "length"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Location options",
+              "slug": "meeting-location",
+              "route": "/scheduling",
+              "nav_path": "Meeting Types > Create > Location",
+              "description": "Phone Call, In Person, Custom, or a Saved Room, with an optional per-type Override URL.",
+              "feature": "Reuse saved video rooms or set one-off details.",
+              "advantage": "Guests always know where to show up.",
+              "benefit": "No 'where are we meeting?' emails.",
+              "promised_land": "Which means everyone lands in the right room at the right minute.",
+              "tags": [
+                "location",
+                "zoom",
+                "phone",
+                "in person",
+                "rooms"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Event color and price",
+              "slug": "meeting-color-price",
+              "route": "/scheduling",
+              "nav_path": "Meeting Types > Create > Event Color / Price",
+              "description": "Pick a color and show a price (0 for free). Calendar does not collect payment.",
+              "feature": "Color-code your calendar and set expectations on cost up front.",
+              "advantage": "Scan your week by color; guests see the price before booking.",
+              "benefit": "No price surprises on the call.",
+              "promised_land": "Which means the people who book already know the number and still said yes.",
+              "tags": [
+                "color",
+                "price",
+                "display price"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Save Events To",
+              "slug": "save-events-to",
+              "route": "/scheduling",
+              "nav_path": "Meeting Types > Create > Save Events To",
+              "description": "Choose which connected calendar receives each booking.",
+              "feature": "Route each meeting type to the right calendar.",
+              "advantage": "Work calls land in work, coaching in coaching.",
+              "benefit": "Calendars stay tidy without manual moving.",
+              "promised_land": "Which means you and your assistant see the right calls in the right place every time.",
+              "tags": [
+                "calendar routing",
+                "target calendar"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Booking Experience Preview",
+              "slug": "booking-experience-preview",
+              "route": "/scheduling",
+              "nav_path": "Meeting Types > Create > Booking Experience Preview",
+              "description": "Summary of duration, buffers, daily limit, notice, and window guests will get.",
+              "feature": "See the guest rules in plain words before saving.",
+              "advantage": "Catch mistakes before guests do.",
+              "benefit": "Confidence the link works as intended.",
+              "promised_land": "Which means you share the link once and never have to send a 'sorry, try again' email.",
+              "tags": [
+                "preview",
+                "rules"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Advanced meeting settings",
+          "slug": "meeting-advanced-settings",
+          "route": "/scheduling",
+          "nav_path": "Meeting Types > Edit > Advanced settings",
+          "description": "Buffers, daily cap, email toggle, extra guests, and post-booking redirect.",
+          "feature": "Fine-grained rules per meeting type, not one global setting.",
+          "advantage": "Each conversation behaves the way it should.",
+          "benefit": "Your calendar enforces your rules for you.",
+          "promised_land": "Which means you stop policing your own schedule.",
+          "tags": [
+            "advanced",
+            "rules"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Buffers and daily cap",
+              "slug": "meeting-type-buffers",
+              "route": "/scheduling",
+              "nav_path": "Meeting Types > Edit > Advanced settings",
+              "description": "Buffer Before, Buffer After (up to 60 minutes), and Max Bookings Per Day.",
+              "feature": "Breathing room and a daily limit per meeting type.",
+              "advantage": "No back-to-back pileups.",
+              "benefit": "You get time to prep and reset between calls.",
+              "promised_land": "Which means you walk into call number four as sharp as call number one.",
+              "tags": [
+                "buffer",
+                "limit",
+                "daily cap"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Email notifications toggle",
+              "slug": "meeting-type-emails",
+              "route": "/scheduling",
+              "nav_path": "Meeting Types > Edit > Send Email Notifications",
+              "description": "Turn confirmation and reminder emails on for a meeting type.",
+              "feature": "Per-meeting-type control over guest emails.",
+              "advantage": "Guests get confirmations and reminders automatically.",
+              "benefit": "Fewer forgotten calls.",
+              "promised_land": "Which means fewer no-shows and fewer awkward 'are you still coming?' messages.",
+              "tags": [
+                "email",
+                "reminders",
+                "notifications"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Allow additional guests",
+              "slug": "allow-additional-guests",
+              "route": "/scheduling",
+              "nav_path": "Meeting Types > Edit > Allow additional guests",
+              "description": "Let bookers add extra attendees.",
+              "feature": "The person booking brings their team in one step.",
+              "advantage": "Decision makers show up to the same call.",
+              "benefit": "One meeting instead of three.",
+              "promised_land": "Which means you close in one conversation instead of repeating your pitch to each stakeholder.",
+              "tags": [
+                "guests",
+                "attendees",
+                "group"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "After-booking redirect",
+              "slug": "after-booking-redirect",
+              "route": "/scheduling",
+              "nav_path": "Meeting Types > Edit > After Booking Confirmation",
+              "description": "Show the thank-you page or redirect to your own URL.",
+              "feature": "Send guests to your next step after they book.",
+              "advantage": "Keep momentum: a video, a form, or an offer.",
+              "benefit": "The booking becomes the start of your funnel.",
+              "promised_land": "Which means your guest shows up already warmed up by what you showed them next.",
+              "tags": [
+                "redirect",
+                "thank you page",
+                "funnel"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Custom questions and qualifying",
+          "slug": "questions-and-qualifying",
+          "route": "/scheduling",
+          "nav_path": "Meeting Types > Edit > Questions",
+          "description": "Ask booking questions and screen out bad fits.",
+          "feature": "Intake and qualification happen on the booking page itself.",
+          "advantage": "Better calls with better people.",
+          "benefit": "Your time goes to buyers.",
+          "promised_land": "Which means your calendar looks like a pipeline, not a lottery.",
+          "tags": [
+            "questions",
+            "qualify"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Question builder with disqualifying answers is a distinctive differentiator.",
+            "data_needed": "A Multiple Choice budget question with one option marked disqualifying, threshold 1, redirect URL and message filled.",
+            "url_hint": "/scheduling"
+          },
+          "children": [
+            {
+              "name": "Custom booking questions",
+              "slug": "custom-questions",
+              "route": "/scheduling",
+              "nav_path": "Meeting Types > Edit > Add Question",
+              "description": "Short Answer, Long Answer, Multiple Choice, Additional email, and Additional phone questions.",
+              "feature": "Ask what you need at booking time, with Required toggles.",
+              "advantage": "Arrive at every call with context.",
+              "benefit": "No 'so, tell me about yourself' warm-up.",
+              "promised_land": "Which means the first five minutes of every call are about their problem, not their job title.",
+              "tags": [
+                "questions",
+                "intake",
+                "form"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Qualifying and disqualifying answers",
+              "slug": "disqualification",
+              "route": "/scheduling",
+              "nav_path": "Meeting Types > Edit > Disqualifying Answers",
+              "description": "Mark Multiple Choice answers as disqualifying, set a threshold, redirect URL, and message.",
+              "feature": "Screens bookings before they reach your calendar; rejected visitors are logged as Not qualified.",
+              "advantage": "Only the right people get your time.",
+              "benefit": "Your calendar fills with real prospects.",
+              "promised_land": "Which means you stop giving your best hour of the day to someone who was never going to buy.",
+              "tags": [
+                "qualify",
+                "screening",
+                "disqualify",
+                "lead filter"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Manage meeting types",
+          "slug": "manage-meeting-types",
+          "route": "/scheduling",
+          "nav_path": "Sidebar > Meeting Types",
+          "description": "Search, filter Live/Paused, sort, and switch List or Grid view.",
+          "feature": "Find any meeting type fast, even with dozens.",
+          "advantage": "Your offers stay organized.",
+          "benefit": "No scrolling to find the one you need.",
+          "promised_land": "Which means you can grow to twenty offers without losing control of any of them.",
+          "tags": [
+            "search",
+            "filter",
+            "sort",
+            "grid",
+            "list"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Grid of colored meeting-type cards is a strong product hero image.",
+            "data_needed": "6-8 meeting types with distinct colors, durations, prices, and a mix of Live and Paused.",
+            "url_hint": "/scheduling"
+          },
+          "children": [
+            {
+              "name": "Pause and resume switch",
+              "slug": "meeting-type-toggle",
+              "route": "/scheduling",
+              "nav_path": "Meeting Types > on/off switch",
+              "description": "Turn bookings off and on without deleting anything.",
+              "feature": "Pause a meeting type and keep its link and settings.",
+              "advantage": "Take a break without rebuilding.",
+              "benefit": "Control over when people can book.",
+              "promised_land": "Which means you can go on vacation and come back to everything exactly as you left it.",
+              "tags": [
+                "pause",
+                "toggle",
+                "resume"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Share Link and Preview",
+              "slug": "share-link-preview",
+              "route": "/scheduling",
+              "nav_path": "Meeting Types > Share Link / Preview",
+              "description": "Copy the booking link or open the page as guests see it.",
+              "feature": "One click to share, one click to check.",
+              "advantage": "Send links fast and trust what they show.",
+              "benefit": "No surprises for guests.",
+              "promised_land": "Which means you paste your link into any email knowing it looks right.",
+              "tags": [
+                "share",
+                "copy link",
+                "preview"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Duplicate meeting type",
+              "slug": "duplicate-meeting-type",
+              "route": "/scheduling",
+              "nav_path": "Meeting Types > Duplicate",
+              "description": "Make a paused copy of a meeting type to edit.",
+              "feature": "Build new offers from a proven one.",
+              "advantage": "Launch variations in seconds.",
+              "benefit": "No rebuilding questions and rules from scratch.",
+              "promised_land": "Which means testing a new offer costs you a minute, not an afternoon.",
+              "tags": [
+                "duplicate",
+                "copy",
+                "clone"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Edit and Delete",
+              "slug": "edit-delete-meeting-type",
+              "route": "/scheduling",
+              "nav_path": "Meeting Types > ⋯ > Edit / Copy Link / Delete",
+              "description": "Change settings (link stays the same) or remove a meeting type.",
+              "feature": "Edits never break links you already shared.",
+              "advantage": "Improve offers anytime.",
+              "benefit": "Old emails and pages keep working.",
+              "promised_land": "Which means you can polish your offer tonight without breaking the link you sent yesterday.",
+              "tags": [
+                "edit",
+                "delete",
+                "stable link"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Share & Embed",
+      "slug": "share-embed",
+      "nav_path": "Meeting Types > Links",
+      "summary": "Customize the full booking page and drop booking widgets onto your own website.",
+      "features": [
+        {
+          "name": "Full Page booking customizer",
+          "slug": "full-page-customizer",
+          "route": "/scheduling",
+          "nav_path": "Meeting Types > Links > Full Page",
+          "description": "Tune your booking page layout, width, background, date style, logo, description, and welcome message.",
+          "feature": "Change the look without changing the URL, with Desktop and Mobile live preview.",
+          "advantage": "A booking page that looks like your brand.",
+          "benefit": "Guests trust the page they land on.",
+          "promised_land": "Which means prospects feel they are booking with a real business, not a random scheduling link.",
+          "tags": [
+            "booking page",
+            "customize",
+            "layout",
+            "welcome message"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Side-by-side settings and live desktop/mobile preview is highly visual.",
+            "data_needed": "A branded meeting type with logo, primary color, welcome message, and open times in the preview.",
+            "url_hint": "/scheduling"
+          },
+          "children": [
+            {
+              "name": "Layout, width, and background",
+              "slug": "page-layout-options",
+              "route": "/scheduling",
+              "nav_path": "Links > Full Page > Page layout / width / Background",
+              "description": "Side by side or Stacked, Standard or Wide, Soft color, White, or Warm.",
+              "feature": "Pick a page style without code.",
+              "advantage": "Page fits your brand's feel.",
+              "benefit": "A polished first impression.",
+              "promised_land": "Which means your booking page looks as considered as the rest of your business.",
+              "tags": [
+                "layout",
+                "background",
+                "width"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Date display and view switch",
+              "slug": "date-display",
+              "route": "/scheduling",
+              "nav_path": "Links > Full Page > Date display",
+              "description": "Grid or list dates, and let visitors switch between them.",
+              "feature": "Guests pick dates the way they like.",
+              "advantage": "Easier booking on any device.",
+              "benefit": "Fewer people give up mid-booking.",
+              "promised_land": "Which means more of the people who click your link actually end up on your calendar.",
+              "tags": [
+                "grid",
+                "list",
+                "dates"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Welcome message and logo",
+              "slug": "welcome-message",
+              "route": "/scheduling",
+              "nav_path": "Links > Full Page > Welcome message",
+              "description": "Up to 180 characters of welcome text, plus logo or profile photo and description toggles.",
+              "feature": "Speak to the guest before they pick a time.",
+              "advantage": "Set the tone for the call.",
+              "benefit": "Guests arrive knowing what to expect.",
+              "promised_land": "Which means the meeting feels personal before it even starts.",
+              "tags": [
+                "welcome",
+                "logo",
+                "message"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Desktop and Mobile live preview",
+              "slug": "live-preview",
+              "route": "/scheduling",
+              "nav_path": "Links > Full Page > Live Preview",
+              "description": "Preview the page on desktop or mobile before saving.",
+              "feature": "See both screens without opening a phone.",
+              "advantage": "Catch layout issues early.",
+              "benefit": "Confident sharing.",
+              "promised_land": "Which means the guest scrolling on their phone gets the same great page you saw at your desk.",
+              "tags": [
+                "preview",
+                "mobile",
+                "desktop"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Website booking widgets",
+          "slug": "website-widgets",
+          "route": "/scheduling",
+          "nav_path": "Meeting Types > Links > Widget styles",
+          "description": "Minimal, Branded, or Popup Button widgets with a copy-paste code snippet.",
+          "feature": "Booking lives on your own website; later changes update automatically.",
+          "advantage": "Visitors book without leaving your site.",
+          "benefit": "Your site turns visits into calls.",
+          "promised_land": "Which means visitors can book a meeting from your site without waiting on you to reply.",
+          "tags": [
+            "embed",
+            "widget",
+            "popup",
+            "website"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Three widget styles with a live preview and code box are very visual.",
+            "data_needed": "Branded style selected with company colors and logo; popup button with custom text and colors.",
+            "url_hint": "/scheduling"
+          },
+          "children": [
+            {
+              "name": "Minimal widget",
+              "slug": "widget-minimal",
+              "route": "/scheduling",
+              "nav_path": "Links > Minimal",
+              "description": "A compact date and time picker.",
+              "feature": "Fits tight spaces on a page.",
+              "advantage": "Booking without clutter.",
+              "benefit": "Clean pages still convert.",
+              "promised_land": "Which means you add booking to any page without wrecking its design.",
+              "tags": [
+                "minimal",
+                "inline"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Branded widget",
+              "slug": "widget-branded",
+              "route": "/scheduling",
+              "nav_path": "Links > Branded",
+              "description": "The full booking experience with your colors and logo.",
+              "feature": "Your brand carries into the embed.",
+              "advantage": "A seamless look from site to booking.",
+              "benefit": "Visitors never feel handed off.",
+              "promised_land": "Which means the trust you built on the page carries straight into the booking.",
+              "tags": [
+                "branded",
+                "inline"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Popup Button widget",
+              "slug": "widget-popup",
+              "route": "/scheduling",
+              "nav_path": "Links > Popup Button",
+              "description": "A button that opens booking in a window, with custom text, size, and colors.",
+              "feature": "Put a Book a Call button anywhere.",
+              "advantage": "Booking is one click from any page.",
+              "benefit": "No page redesign needed.",
+              "promised_land": "Which means every page on your site can end with a real next step.",
+              "tags": [
+                "popup",
+                "button",
+                "cta"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Auto-resize and sizing",
+              "slug": "widget-sizing",
+              "route": "/scheduling",
+              "nav_path": "Links > Auto-resize Height",
+              "description": "Auto-resize height or set a fixed size; Grid or List date format.",
+              "feature": "The widget fits its container.",
+              "advantage": "No awkward scrollbars.",
+              "benefit": "Looks built-in.",
+              "promised_land": "Which means your embed looks like it was always part of your site.",
+              "tags": [
+                "resize",
+                "height",
+                "size"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Booked Meetings",
+      "slug": "booked-meetings",
+      "nav_path": "Sidebar > Booked Meetings",
+      "summary": "Every booking in one place: find, review, reschedule, cancel, invite groups, and export.",
+      "features": [
+        {
+          "name": "Meeting list and calendar view",
+          "slug": "meetings-views",
+          "route": "/meetings",
+          "nav_path": "Sidebar > Booked Meetings",
+          "description": "Upcoming, Past, and All tabs in List or Calendar view, with connected calendars optional.",
+          "feature": "Bookings side by side with your other events when you want them.",
+          "advantage": "See what's coming and what happened.",
+          "benefit": "One list for every appointment.",
+          "promised_land": "Which means you never scroll through your inbox to remember who you're talking to today.",
+          "tags": [
+            "meetings",
+            "list",
+            "calendar view",
+            "upcoming",
+            "past"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A full meetings table with statuses and filters shows the operational core.",
+            "data_needed": "20+ bookings across meeting types with Confirmed, Pending, Cancelled, and Not qualified statuses.",
+            "url_hint": "/meetings"
+          },
+          "children": []
+        },
+        {
+          "name": "Search, filter, and sort",
+          "slug": "meetings-filters",
+          "route": "/meetings",
+          "nav_path": "Booked Meetings > filters",
+          "description": "Search guests, filter by status, meeting type, calendar, and dates; sort by order.",
+          "feature": "Date shortcuts (Today, Next 7 days, Next 30 days) and Clear filters.",
+          "advantage": "Find any meeting in seconds.",
+          "benefit": "Answer 'when did I talk to them?' instantly.",
+          "promised_land": "Which means you look prepared every time a client asks about your last call.",
+          "tags": [
+            "search",
+            "filter",
+            "status",
+            "date range",
+            "sort"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Meeting Details",
+          "slug": "meeting-details",
+          "route": "/meetings",
+          "nav_path": "Booked Meetings > View Details",
+          "description": "Time, status, guest details and answers, extra guests, Booking Source, and Meeting Notes.",
+          "feature": "All context for a call in one window, including where it was booked from.",
+          "advantage": "Walk in prepared.",
+          "benefit": "No scrambling before the call.",
+          "promised_land": "Which means you open every call with 'I saw you mentioned…' instead of 'so what brings you here?'",
+          "tags": [
+            "details",
+            "notes",
+            "answers",
+            "booking source"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Detail dialog with answers and notes shows prep value.",
+            "data_needed": "A booking with guest answers to custom questions, one extra guest, a booking source, and notes.",
+            "url_hint": "/meetings"
+          },
+          "children": []
+        },
+        {
+          "name": "Reschedule",
+          "slug": "reschedule-meeting",
+          "route": "/meetings",
+          "nav_path": "Booked Meetings > Reschedule",
+          "description": "Copy Booking Link or Send Reschedule Email from a ready-made email.",
+          "feature": "Hand the guest the choice of a new time.",
+          "advantage": "Rescheduling takes one message.",
+          "benefit": "No back-and-forth email chains.",
+          "promised_land": "Which means a moved meeting costs you ten seconds, not ten emails.",
+          "tags": [
+            "reschedule",
+            "email"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Cancel and delete",
+          "slug": "cancel-delete-meeting",
+          "route": "/meetings",
+          "nav_path": "Booked Meetings > Cancel / Delete",
+          "description": "Cancel with confirmation; permanently delete cancelled meetings.",
+          "feature": "Cancellation updates connected calendars and notifications; deletion cleans history silently.",
+          "advantage": "Clean, accurate records.",
+          "benefit": "Your list reflects reality.",
+          "promised_land": "Which means your meeting history is something you can trust, not something you have to double-check.",
+          "tags": [
+            "cancel",
+            "delete",
+            "history"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Invite a group",
+          "slug": "invite-group",
+          "route": "/meetings",
+          "nav_path": "Booked Meetings > Invite group",
+          "description": "Invite contacts, a whole contact tag, or typed emails to one meeting.",
+          "feature": "Everyone gets the same confirmation and calendar invite as a normal booking.",
+          "advantage": "Fill a workshop or group call in one step.",
+          "benefit": "No copy-pasting invites one by one.",
+          "promised_land": "Which means your group session is full and on everyone's calendar before your coffee gets cold.",
+          "tags": [
+            "group",
+            "invite",
+            "tags",
+            "webinar",
+            "workshop"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A dialog picking a tag and contacts shows group power simply.",
+            "data_needed": "Contacts with tags like 'Clients' and 'Cohort A', a selected meeting type and start time.",
+            "url_hint": "/meetings"
+          },
+          "children": []
+        },
+        {
+          "name": "Bulk cancel",
+          "slug": "bulk-cancel",
+          "route": "/meetings",
+          "nav_path": "Booked Meetings > Select > Cancel",
+          "description": "Select meetings (or all visible) and cancel them together, with a review step.",
+          "feature": "Clear a day in one action, with Keep meetings to back out.",
+          "advantage": "Handle sick days and emergencies fast.",
+          "benefit": "One action, not twenty.",
+          "promised_land": "Which means a bad day doesn't turn into an evening of cancelling calls one at a time.",
+          "tags": [
+            "bulk",
+            "cancel",
+            "select all"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Exports and summary",
+          "slug": "meetings-exports",
+          "route": "/meetings",
+          "nav_path": "Booked Meetings > Export CSV / More Exports",
+          "description": "Export CSV, export calendar (.ics), and a Meeting Summary of total, upcoming, and past.",
+          "feature": "Take your data anywhere: spreadsheets or any calendar.",
+          "advantage": "Your records are yours.",
+          "benefit": "Reporting without retyping.",
+          "promised_land": "Which means your bookkeeper or VA gets the data in one click, not a screenshot.",
+          "tags": [
+            "export",
+            "csv",
+            "ics",
+            "summary"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Rooms",
+      "slug": "rooms",
+      "nav_path": "Sidebar > Rooms",
+      "summary": "Saved, reusable meeting links like your permanent Zoom or Meet room.",
+      "features": [
+        {
+          "name": "Saved Rooms",
+          "slug": "saved-rooms",
+          "route": "/rooms",
+          "nav_path": "Sidebar > Rooms > New Room",
+          "description": "Save a named meeting link for Zoom, Google Meet, Microsoft Teams, or Other.",
+          "feature": "Set your room once and pick it on any meeting type.",
+          "advantage": "No pasting the same link into every meeting type.",
+          "benefit": "Every booking gets the right link automatically.",
+          "promised_land": "Which means you never send a guest to last month's expired meeting link.",
+          "tags": [
+            "rooms",
+            "zoom",
+            "google meet",
+            "teams",
+            "video link"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Simple card list of rooms with platform icons.",
+            "data_needed": "3-4 rooms: Zoom Sales Room, Google Meet Coaching, Teams Client Room.",
+            "url_hint": "/rooms"
+          },
+          "children": [
+            {
+              "name": "Copy, edit, and delete rooms",
+              "slug": "manage-rooms",
+              "route": "/rooms",
+              "nav_path": "Rooms > Copy URL / edit / delete",
+              "description": "Copy a room link, edit it, or delete it; in-use rooms are protected.",
+              "feature": "Rooms in use can't be deleted until swapped out.",
+              "advantage": "No broken locations on live meeting types.",
+              "benefit": "Safe cleanup.",
+              "promised_land": "Which means tidying up never breaks a guest's booking.",
+              "tags": [
+                "copy",
+                "edit",
+                "delete"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Availability",
+      "slug": "availability",
+      "nav_path": "Sidebar > Availability",
+      "summary": "Decide exactly which times guests can pick: weekly hours, date overrides, and booking rules.",
+      "features": [
+        {
+          "name": "Weekly Hours",
+          "slug": "weekly-hours",
+          "route": "/availability",
+          "nav_path": "Sidebar > Availability > Weekly Hours",
+          "description": "Turn days on or off and add multiple time blocks per day.",
+          "feature": "Morning, Afternoon, Evening quick blocks, custom blocks, and drag to reorder.",
+          "advantage": "Offer only the hours you want to meet.",
+          "benefit": "Your calendar isn't open season.",
+          "promised_land": "Which means you protect your mornings for deep work and still never miss a sales call.",
+          "tags": [
+            "hours",
+            "schedule",
+            "time blocks",
+            "working hours"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Weekly grid of colored time blocks is a clear, attractive visual.",
+            "data_needed": "Mon-Fri with morning and afternoon blocks, weekend off, Weekly Summary showing hours and timezone.",
+            "url_hint": "/availability"
+          },
+          "children": [
+            {
+              "name": "Templates and copy shortcuts",
+              "slug": "availability-templates",
+              "route": "/availability",
+              "nav_path": "Availability > Copy Mon → All Weekdays / Templates",
+              "description": "Copy Monday to all weekdays; 9-5 Weekdays, Weekends Only, and Clear All templates with confirmation.",
+              "feature": "Set a full week in one click.",
+              "advantage": "Setup in seconds.",
+              "benefit": "No clicking through seven days.",
+              "promised_land": "Which means your schedule is done before you'd normally have finished Tuesday.",
+              "tags": [
+                "template",
+                "copy",
+                "9-5"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Unsaved-changes banner and Weekly Summary",
+              "slug": "availability-summary",
+              "route": "/availability",
+              "nav_path": "Availability > Weekly Summary",
+              "description": "A banner warns about unsaved changes; the summary shows active days, blocks, hours, and timezone.",
+              "feature": "You always know what's saved and what guests see.",
+              "advantage": "No silent mistakes.",
+              "benefit": "Confidence in your hours.",
+              "promised_land": "Which means you never discover a week later that your changes never went live.",
+              "tags": [
+                "summary",
+                "unsaved",
+                "reset"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Date Overrides",
+          "slug": "date-overrides",
+          "route": "/availability",
+          "nav_path": "Availability > Date Overrides > Add Override",
+          "description": "Mark specific dates Unavailable or give them Custom Hours.",
+          "feature": "Handle vacations and odd days without touching your weekly schedule.",
+          "advantage": "Real life fits into your calendar rules.",
+          "benefit": "No bookings on your day off.",
+          "promised_land": "Which means your beach day stays a beach day.",
+          "tags": [
+            "override",
+            "vacation",
+            "holiday",
+            "day off"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Add US Holidays",
+              "slug": "us-holidays",
+              "route": "/availability",
+              "nav_path": "Availability > Add US Holidays",
+              "description": "Tick US federal holidays and block them all at once.",
+              "feature": "A year of holidays blocked in one step.",
+              "advantage": "No holiday bookings by accident.",
+              "benefit": "Time off is protected automatically.",
+              "promised_land": "Which means Thanksgiving is for family, not a surprise discovery call.",
+              "tags": [
+                "holidays",
+                "us holidays"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Advanced booking rules",
+          "slug": "availability-rules",
+          "route": "/availability",
+          "nav_path": "Availability > Advanced Options",
+          "description": "Buffer before and after, Max Meetings Per Day, Minimum Notice, and Booking Window.",
+          "feature": "Global rules shape every slot guests see.",
+          "advantage": "No last-minute surprise calls, no bookings a year out.",
+          "benefit": "A schedule that respects your energy.",
+          "promised_land": "Which means you end the day with gas left in the tank instead of running on fumes.",
+          "tags": [
+            "buffer",
+            "minimum notice",
+            "booking window",
+            "limit"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Invitee Preview",
+          "slug": "availability-preview",
+          "route": "/availability",
+          "nav_path": "Availability > Preview",
+          "description": "A card showing what invitees will see with sample times and rules.",
+          "feature": "Check your settings from the guest's side.",
+          "advantage": "Know your link works before sharing.",
+          "benefit": "Peace of mind.",
+          "promised_land": "Which means you share your link knowing exactly what the other person sees.",
+          "tags": [
+            "preview",
+            "invitee"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Analytics",
+      "slug": "analytics",
+      "nav_path": "Sidebar > Analytics",
+      "summary": "How booking pages perform, with charts and exports. The guide marks this page as still in development.",
+      "features": [
+        {
+          "name": "Booking analytics dashboard",
+          "slug": "analytics-dashboard",
+          "route": "/analytics",
+          "nav_path": "Sidebar > Analytics",
+          "description": "Date ranges, summary cards, Booking Trends, Popular Time Slots, Event Type Performance, Booking Status, and Conversion Insights.",
+          "feature": "See which meeting types and times actually get booked.",
+          "advantage": "Know where your calls come from and when.",
+          "benefit": "Decisions based on real booking data.",
+          "promised_land": "Which means you put your best hours where your buyers actually want them.",
+          "tags": [
+            "analytics",
+            "charts",
+            "trends",
+            "conversion",
+            "time slots"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Charts dashboard is visual, but the page is in development; capture only with real data.",
+            "data_needed": "At least 30 days of bookings across several meeting types and statuses, plus page views.",
+            "url_hint": "/analytics"
+          },
+          "children": [
+            {
+              "name": "Analytics CSV export",
+              "slug": "analytics-export",
+              "route": "/analytics",
+              "nav_path": "Analytics > Export CSV",
+              "description": "Download the analytics numbers as CSV.",
+              "feature": "Take your numbers into any spreadsheet.",
+              "advantage": "Share and report easily.",
+              "benefit": "No manual copying.",
+              "promised_land": "Which means your weekly numbers are in the team sheet in one click.",
+              "tags": [
+                "export",
+                "csv",
+                "report"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Contacts",
+      "slug": "contacts",
+      "nav_path": "Sidebar > Contacts",
+      "summary": "Everyone who books is saved automatically, with tags, custom fields, and export.",
+      "features": [
+        {
+          "name": "Auto-built contact list",
+          "slug": "contacts-list",
+          "route": "/contacts",
+          "nav_path": "Sidebar > Contacts",
+          "description": "Every booker is added and updated automatically, with company, engagement, tags, and last booking.",
+          "feature": "Your list builds itself from bookings.",
+          "advantage": "A growing client list with zero data entry.",
+          "benefit": "Every relationship tracked.",
+          "promised_land": "Which means you never lose track of the person who booked six months ago and is ready now.",
+          "tags": [
+            "contacts",
+            "crm",
+            "list",
+            "auto"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Table with tags and engagement plus overview stats.",
+            "data_needed": "30+ contacts with companies, tags, bookings counts, and last booking dates.",
+            "url_hint": "/contacts"
+          },
+          "children": [
+            {
+              "name": "Search and tag filter",
+              "slug": "contacts-search",
+              "route": "/contacts",
+              "nav_path": "Contacts > Search / All Tags",
+              "description": "Search contacts and filter by tag.",
+              "feature": "Slice your list by segment.",
+              "advantage": "Find the right people fast.",
+              "benefit": "Targeted follow-up.",
+              "promised_land": "Which means you can pull every past workshop attendee in seconds.",
+              "tags": [
+                "search",
+                "tags",
+                "filter"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Add, edit, and delete contacts",
+              "slug": "contacts-crud",
+              "route": "/contacts",
+              "nav_path": "Contacts > Add Contact / row menu",
+              "description": "Add a contact with name and email plus optional phone, company, notes, and Custom Fields.",
+              "feature": "Add people who haven't booked yet, with your own fields.",
+              "advantage": "Keep everyone in one list.",
+              "benefit": "Complete records.",
+              "promised_land": "Which means your list matches your real relationships, not just your bookings.",
+              "tags": [
+                "add contact",
+                "custom fields",
+                "edit",
+                "delete"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Contact export",
+              "slug": "contacts-export",
+              "route": "/contacts",
+              "nav_path": "Contacts > Export",
+              "description": "Download contacts as CSV.",
+              "feature": "Your list is portable.",
+              "advantage": "Use it in any tool.",
+              "benefit": "You own your data.",
+              "promised_land": "Which means your list goes wherever your business goes.",
+              "tags": [
+                "export",
+                "csv"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Contact Overview",
+              "slug": "contacts-overview",
+              "route": "/contacts",
+              "nav_path": "Contacts > Contact Overview",
+              "description": "Total Contacts, Active Clients, Companies, and Total Bookings.",
+              "feature": "Your relationship numbers at a glance.",
+              "advantage": "See your client base grow.",
+              "benefit": "Proof of progress.",
+              "promised_land": "Which means you can see, in numbers, that your network is growing.",
+              "tags": [
+                "overview",
+                "stats"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Invite group from Contacts",
+              "slug": "contacts-invite-group",
+              "route": "/contacts",
+              "nav_path": "Contacts > Invite group",
+              "description": "Invite contacts or a tag to one meeting from the Contacts page.",
+              "feature": "Go from list to invites without switching screens.",
+              "advantage": "Group calls filled from your own people.",
+              "benefit": "Fast outreach.",
+              "promised_land": "Which means your next client roundtable is set up in one screen.",
+              "tags": [
+                "invite",
+                "group",
+                "tags"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Integrations",
+      "slug": "integrations",
+      "nav_path": "Sidebar > Integrations",
+      "summary": "Connect up to 4 calendars plus automation tools, team chat, CRM, and The CRM Platform automations.",
+      "features": [
+        {
+          "name": "Calendar connections",
+          "slug": "calendar-connections",
+          "route": "/integrations",
+          "nav_path": "Sidebar > Integrations > Calendars",
+          "description": "Connect up to 4 calendars across Google, Outlook, Apple, and CalDAV.",
+          "feature": "Busy times block your booking page; new bookings land on the calendar you pick.",
+          "advantage": "No double bookings.",
+          "benefit": "One source of truth across calendars.",
+          "promised_land": "Which means you never have to email a guest 'sorry, I'm actually busy then.'",
+          "tags": [
+            "google calendar",
+            "outlook",
+            "icloud",
+            "caldav",
+            "sync",
+            "conflicts"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Integration cards grid with connected statuses reads well.",
+            "data_needed": "Google and Outlook connected, Apple and CalDAV available, Zapier and Slack cards visible.",
+            "url_hint": "/integrations"
+          },
+          "children": [
+            {
+              "name": "Google Calendar",
+              "slug": "google-calendar",
+              "route": "/integrations",
+              "nav_path": "Integrations > Google Calendar > Configure",
+              "description": "Connect Google, name it, and pick up to 3 calendars to check for conflicts.",
+              "feature": "Check several Google calendars for busy times.",
+              "advantage": "Personal and work events both protect your slots.",
+              "benefit": "Accurate availability.",
+              "promised_land": "Which means your dentist appointment on the family calendar still blocks that hour.",
+              "tags": [
+                "google",
+                "oauth",
+                "conflicts"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Microsoft Outlook",
+              "slug": "outlook-calendar",
+              "route": "/integrations",
+              "nav_path": "Integrations > Outlook",
+              "description": "Connect Outlook; bookings are created there and Outlook busy times block your page.",
+              "feature": "Works with Microsoft 365 users.",
+              "advantage": "Outlook shops can use Calendar.",
+              "benefit": "No calendar migration.",
+              "promised_land": "Which means you keep the calendar your company already lives in.",
+              "tags": [
+                "outlook",
+                "microsoft",
+                "365"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Apple Calendar (iCloud)",
+              "slug": "apple-calendar",
+              "route": "/integrations",
+              "nav_path": "Integrations > Apple Calendar",
+              "description": "Connect with an Apple ID email and app-specific password, test, then pick a calendar.",
+              "feature": "Step-by-step help for app-specific passwords, plus Test Connection.",
+              "advantage": "iCloud users get sync too.",
+              "benefit": "Apple calendars count.",
+              "promised_land": "Which means your iPhone calendar and your booking page finally agree.",
+              "tags": [
+                "apple",
+                "icloud",
+                "app-specific password"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "CalDAV",
+              "slug": "caldav-calendar",
+              "route": "/integrations",
+              "nav_path": "Integrations > CalDAV (Beta)",
+              "description": "Connect Fastmail, Nextcloud, Synology, and other CalDAV servers.",
+              "feature": "Works with open calendar servers, not just the big three.",
+              "advantage": "Private and self-hosted calendars supported.",
+              "benefit": "Freedom of calendar choice.",
+              "promised_land": "Which means you don't have to switch providers to get clean scheduling.",
+              "tags": [
+                "caldav",
+                "fastmail",
+                "nextcloud",
+                "synology"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Automation webhook",
+          "slug": "zapier",
+          "route": "/integrations",
+          "nav_path": "Integrations > Automation webhook",
+          "description": "Send each booking to your automation tool, with Send Test.",
+          "feature": "Pass bookings to thousands of apps without code.",
+          "advantage": "Automate what happens after a booking.",
+          "benefit": "No manual follow-up tasks.",
+          "promised_land": "Which means the moment someone books, your other tools already know.",
+          "tags": [
+            "zapier",
+            "webhook",
+            "automation"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Slack notifications",
+          "slug": "slack",
+          "route": "/integrations",
+          "nav_path": "Integrations > Slack",
+          "description": "Post each new booking to a Slack channel with guest, time, location, and answers.",
+          "feature": "The team sees bookings where they already talk.",
+          "advantage": "Everyone knows who's coming.",
+          "benefit": "Faster team prep.",
+          "promised_land": "Which means your team cheers the new booking in Slack before you even open your email.",
+          "tags": [
+            "slack",
+            "webhook",
+            "notifications"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "CRM webhook",
+          "slug": "crm-webhook",
+          "route": "/integrations",
+          "nav_path": "Integrations > CRM",
+          "description": "Send each booking to your CRM as a lead with name, email, phone, time, and answers.",
+          "feature": "Bookings become CRM leads automatically, with a timezone option and Send Test Lead.",
+          "advantage": "No retyping bookings into your CRM.",
+          "benefit": "Pipeline stays current.",
+          "promised_land": "Which means no booked prospect ever falls through the crack between calendar and CRM.",
+          "tags": [
+            "sales suite",
+            "crm",
+            "lead",
+            "webhook"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform automations and Sales Suite booking",
+          "slug": "platform-automations",
+          "route": "/integrations",
+          "nav_path": "Integrations > The CRM Platform automations",
+          "description": "New, rescheduled, and canceled bookings can start Mail automations; Sales Suite can book meetings.",
+          "feature": "Connected from The CRM Platform side, nothing to set up here; Suite bookings follow the normal path.",
+          "advantage": "Bookings drive follow-up automatically, and your CRM can book for you.",
+          "benefit": "Scheduling becomes part of your full marketing and sales system.",
+          "promised_land": "Which means a booked call quietly kicks off the right emails while you focus on the conversation.",
+          "tags": [
+            "mail",
+            "automations",
+            "sales suite",
+            "the crm platform"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Request Integration and Support",
+          "slug": "request-integration",
+          "route": "/integrations",
+          "nav_path": "Integrations > Request Integration / Contact Support",
+          "description": "Ask for a missing integration or contact support.",
+          "feature": "A direct line from the page where you noticed the gap.",
+          "advantage": "Your needs get heard.",
+          "benefit": "Less friction.",
+          "promised_land": "Which means you're not stuck when the tool you use isn't listed yet.",
+          "tags": [
+            "request",
+            "support"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Settings",
+      "slug": "settings",
+      "nav_path": "Sidebar > Settings",
+      "summary": "Company details, booking address, branding, your public meeting page, and email setup in four tabs.",
+      "features": [
+        {
+          "name": "General settings",
+          "slug": "settings-general",
+          "route": "/settings",
+          "nav_path": "Settings > General",
+          "description": "Company Name, Booking URL Slug, Time Zone, Time Slot Intervals, and Booking Preferences.",
+          "feature": "Short, branded booking addresses and slot spacing you control.",
+          "advantage": "Clean links and times that make sense.",
+          "benefit": "Professional first impression.",
+          "promised_land": "Which means your link reads like your business, not a string of random characters.",
+          "tags": [
+            "slug",
+            "timezone",
+            "intervals",
+            "company"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Branding",
+          "slug": "settings-branding",
+          "route": "/settings",
+          "nav_path": "Settings > Branding",
+          "description": "Upload a logo (up to 200KB) and set Primary and Accent colors.",
+          "feature": "Brand once; booking pages and widgets follow.",
+          "advantage": "Everything guests see matches your brand.",
+          "benefit": "Consistent look everywhere.",
+          "promised_land": "Which means your booking page feels like your front door, not someone else's.",
+          "tags": [
+            "logo",
+            "colors",
+            "brand"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Logo and color pickers are visual but simple.",
+            "data_needed": "Uploaded company logo and brand primary/accent colors.",
+            "url_hint": "/settings"
+          },
+          "children": []
+        },
+        {
+          "name": "Meeting page builder",
+          "slug": "meeting-page-builder",
+          "route": "/settings",
+          "nav_path": "Settings > Meeting page",
+          "description": "Design the public page at your own link that lists your meetings: headline, welcome text, grid or list layout, card order, a featured meeting, and a website link. Preview it on desktop and phone.",
+          "feature": "Hide any meeting card or turn the whole page off. Each meeting's own booking link keeps working.",
+          "advantage": "One branded link shows every way to book you.",
+          "benefit": "Guests pick the right meeting without you sending three links.",
+          "promised_land": "Which means your link in bio or email signature works like a mini booking site.",
+          "tags": [
+            "meeting page",
+            "directory",
+            "branding",
+            "settings"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Email sender",
+          "slug": "email-sender",
+          "route": "/settings",
+          "nav_path": "Settings > Email > Email Sender",
+          "description": "Send booking emails through your own email sending provider from your own verified domain.",
+          "feature": "Emails come from your domain, with its own save and test.",
+          "advantage": "Better deliverability and your name in the inbox.",
+          "benefit": "Guests actually see your emails.",
+          "promised_land": "Which means your confirmation lands in the inbox, not the spam folder where nobody looks.",
+          "tags": [
+            "resend",
+            "sendgrid",
+            "email",
+            "deliverability"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Account Booking Notifications",
+          "slug": "account-notifications",
+          "route": "/settings",
+          "nav_path": "Settings > Email > Account Booking Notifications",
+          "description": "One email to an address you choose whenever a meeting is booked or canceled.",
+          "feature": "A single alert address, including connected-calendar cancellations.",
+          "advantage": "You or your assistant always know what changed.",
+          "benefit": "No missed changes.",
+          "promised_land": "Which means you never show up to a call that was cancelled an hour ago.",
+          "tags": [
+            "alerts",
+            "notifications",
+            "cancel"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Booking Confirmation Email editor",
+          "slug": "confirmation-email-editor",
+          "route": "/settings",
+          "nav_path": "Settings > Email > Edit Template",
+          "description": "Edit subject and message in Visual or HTML mode with variables and live preview.",
+          "feature": "Click-to-copy variables and a live preview; Load Default Template to reset.",
+          "advantage": "Confirmations sound like you.",
+          "benefit": "A branded, personal touch.",
+          "promised_land": "Which means guests read your confirmation and feel looked after before the call starts.",
+          "tags": [
+            "email template",
+            "html",
+            "variables",
+            "preview"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Split editor with live preview of a branded email.",
+            "data_needed": "A customized subject and message using guest name and meeting time variables.",
+            "url_hint": "/settings"
+          },
+          "children": []
+        },
+        {
+          "name": "Email Reminders",
+          "slug": "email-reminders",
+          "route": "/settings",
+          "nav_path": "Settings > Email > Add Reminder",
+          "description": "Add reminders hours or minutes before the meeting, each with its own template.",
+          "feature": "Multiple reminders on your timing.",
+          "advantage": "Guests remember to show up.",
+          "benefit": "Fewer no-shows.",
+          "promised_land": "Which means the time you blocked turns into an actual conversation.",
+          "tags": [
+            "reminders",
+            "no-shows",
+            "email"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Profile",
+      "slug": "profile",
+      "nav_path": "Avatar menu > Profile",
+      "summary": "Your name, time zone, and bio.",
+      "features": [
+        {
+          "name": "Profile editor",
+          "slug": "profile-editor",
+          "route": "/profile",
+          "nav_path": "Avatar menu > Profile",
+          "description": "Edit first name, last name, time zone, and bio; email is shown read-only.",
+          "feature": "Personal details kept separate from company settings.",
+          "advantage": "Your booking page introduces you properly.",
+          "benefit": "Accurate personal info.",
+          "promised_land": "Which means guests know who they're meeting before they say hello.",
+          "tags": [
+            "profile",
+            "bio",
+            "timezone"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Public Booking Page",
+      "slug": "booking-page",
+      "nav_path": "Your shared links (/{your-slug} and /book/...)",
+      "summary": "What guests see when they open your link, and what happens after they book.",
+      "features": [
+        {
+          "name": "Your meeting page",
+          "slug": "public-meeting-page",
+          "route": "/:userSlug",
+          "nav_path": "Your link (/{your-slug})",
+          "description": "Guests who open your main link see a branded page with a card for each active meeting. Each card opens its booking page.",
+          "feature": "Private meetings and turned-off meeting types never show.",
+          "advantage": "Your main link always lands somewhere useful.",
+          "benefit": "No dead-end page when someone shortens your link.",
+          "promised_land": "Which means every visitor who wants a meeting finds the right one.",
+          "tags": [
+            "meeting page",
+            "public",
+            "directory"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Guest booking flow",
+          "slug": "guest-booking-flow",
+          "route": "/book/:userSlug/:meetingSlug",
+          "nav_path": "Shared link",
+          "description": "Guests see meeting details, pick a date and time in their own timezone, and fill your form.",
+          "feature": "Only times that pass your hours, overrides, buffers, limits, notice, window, and busy calendars are shown.",
+          "advantage": "Guests book the right time with no back-and-forth.",
+          "benefit": "Scheduling takes one visit.",
+          "promised_land": "Which means 'what time works for you?' email ping-pong is gone for good.",
+          "tags": [
+            "booking page",
+            "public",
+            "timezone",
+            "self-service"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The guest-facing page is the product's hero image.",
+            "data_needed": "A branded meeting type with logo, colors, description, price, open times across several days, and custom questions.",
+            "url_hint": "/book/your-company/strategy-session"
+          },
+          "children": [
+            {
+              "name": "Automatic guest timezone",
+              "slug": "guest-timezone",
+              "route": "/book/:userSlug/:meetingSlug",
+              "nav_path": "Booking page > Your timezone",
+              "description": "Detects the guest's timezone and shows times in it.",
+              "feature": "No mental math for guests.",
+              "advantage": "Fewer missed calls across time zones.",
+              "benefit": "Global clients book with ease.",
+              "promised_land": "Which means your client in London and your client in LA both show up at the right hour.",
+              "tags": [
+                "timezone",
+                "global"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Invite others",
+              "slug": "guest-invite-others",
+              "route": "/book/:userSlug/:meetingSlug",
+              "nav_path": "Booking page > Invite others",
+              "description": "Guests add extra attendees when allowed.",
+              "feature": "The booker brings the team.",
+              "advantage": "All the right people on the call.",
+              "benefit": "Fewer repeat meetings.",
+              "promised_land": "Which means the decision gets made on the first call.",
+              "tags": [
+                "guests",
+                "attendees"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Booking Confirmed and Add to Calendar",
+              "slug": "booking-confirmed",
+              "route": "/book/:userSlug/:meetingSlug",
+              "nav_path": "Booking page > Booking Confirmed!",
+              "description": "A confirmation screen with Add to Calendar, or your custom redirect.",
+              "feature": "Guests save the meeting in one click.",
+              "advantage": "The meeting lands on their calendar.",
+              "benefit": "Fewer no-shows.",
+              "promised_land": "Which means the call you booked is the call that happens.",
+              "tags": [
+                "confirmation",
+                "add to calendar",
+                "ics"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "What happens after booking",
+              "slug": "post-booking-fanout",
+              "route": "/book/:userSlug/:meetingSlug",
+              "nav_path": "Booking page > after submit",
+              "description": "Emails, reminders, Booked Meetings, Calendar, Contacts, connected calendars, team chat, automation tools, CRM, and The CRM Platform automations all update.",
+              "feature": "One booking updates every system at once.",
+              "advantage": "No manual data entry after a booking.",
+              "benefit": "Everything stays in step.",
+              "promised_land": "Which means one click from a stranger sets your whole follow-up machine in motion.",
+              "tags": [
+                "automation",
+                "sync",
+                "notifications"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "User Guide",
+      "slug": "user-guide",
+      "nav_path": "Sidebar > User Guide / Avatar menu / website footer",
+      "summary": "Searchable in-app guide, public at /user-guide and signed-in at /instructions.",
+      "features": [
+        {
+          "name": "Searchable User Guide",
+          "slug": "user-guide-search",
+          "route": "/instructions",
+          "nav_path": "Sidebar > User Guide",
+          "description": "A full guide with a section per area, What's New, FAQ, search, and a Support button.",
+          "feature": "Help lives inside the app and on the public site, with search.",
+          "advantage": "Answers in seconds, without a ticket.",
+          "benefit": "Self-serve confidence.",
+          "promised_land": "Which means you fix your own question at 10pm instead of waiting until tomorrow for support.",
+          "tags": [
+            "help",
+            "docs",
+            "guide",
+            "faq",
+            "whats new",
+            "search"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Administration",
+      "slug": "administration",
+      "nav_path": "Sidebar > Administration (admins only)",
+      "summary": "Admin tools to manage accounts in your Calendar tenant.",
+      "features": [
+        {
+          "name": "Tenant and user administration",
+          "slug": "tenant-admin",
+          "route": "/administration",
+          "nav_path": "Sidebar > Administration",
+          "description": "Account totals, Add Tenant, and a Registered Users table with roles and activity.",
+          "feature": "Create accounts, change roles (Standard, Admin, Super Admin), and delete accounts safely.",
+          "advantage": "Manage the whole team from one screen.",
+          "benefit": "Control who can do what.",
+          "promised_land": "Which means you can onboard a new rep in a minute and remove a departing one just as fast.",
+          "tags": [
+            "admin",
+            "tenants",
+            "users",
+            "roles"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "guest-booking-flow",
+    "manage-meeting-types",
+    "create-meeting-type",
+    "full-page-customizer",
+    "website-widgets",
+    "weekly-hours",
+    "unified-calendar",
+    "meetings-views",
+    "confirmation-email-editor",
+    "invite-group"
+  ],
+  "motion_moments": [
+    {
+      "slug": "guest-books-a-call",
+      "title": "A guest books in three clicks",
+      "steps": [
+        "Open the public booking link",
+        "Click a date on the calendar",
+        "Click an open time",
+        "Type name and email",
+        "Click confirm and land on Booking Confirmed!"
+      ],
+      "duration_s": 7,
+      "route": "/book/:userSlug/:meetingSlug"
+    },
+    {
+      "slug": "set-weekly-hours",
+      "title": "Set a week of hours in one click",
+      "steps": [
+        "Open Availability",
+        "Click the 9-5 Weekdays template and confirm",
+        "Add an Evening block on Tuesday",
+        "Click Save Changes"
+      ],
+      "duration_s": 6,
+      "route": "/availability"
+    },
+    {
+      "slug": "customize-full-page",
+      "title": "Restyle the booking page live",
+      "steps": [
+        "Click Links on a meeting type",
+        "Open Full Page",
+        "Switch layout from Side by side to Stacked",
+        "Change background to Warm",
+        "Toggle the Live Preview from Desktop to Mobile"
+      ],
+      "duration_s": 6,
+      "route": "/scheduling"
+    },
+    {
+      "slug": "popup-widget-code",
+      "title": "Put a Book a Call button on your site",
+      "steps": [
+        "Click Links on a meeting type",
+        "Choose Popup Button",
+        "Change the button text and color",
+        "Click Copy Code"
+      ],
+      "duration_s": 5,
+      "route": "/scheduling"
+    }
+  ]
+}

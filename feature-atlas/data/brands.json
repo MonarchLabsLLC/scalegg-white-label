@@ -1,0 +1,1732 @@
+{
+  "app": "Brands",
+  "slug": "brands",
+  "site_page": "/brands/",
+  "tagline": "Answer 27 questions once. Every AI tool knows your business.",
+  "elevator_pitch": "Brands is a brand-intelligence workspace. You answer 27 guided questions once, and it turns your answers into an editable Brand Base, four Ideal Client Profiles with 32 campaign hooks each, a visual Brand Kit, and task-ready Action Briefs. Export the context you approve, or let other The CRM Platform apps use it, so every AI chat starts already knowing your offer, your buyer, and your look.",
+  "in_app_guide_route": "/user-guide",
+  "areas": [
+    {
+      "name": "Brand Documents",
+      "slug": "brand-documents",
+      "nav_path": "Sidebar > Brand Documents",
+      "summary": "Home screen. Build, read, edit, clone, export, and delete Brand Bases: the permanent written source of truth about your business.",
+      "features": [
+        {
+          "name": "Brand Base Library",
+          "slug": "brand-base-library",
+          "route": "/documents",
+          "nav_path": "Sidebar > Brand Documents",
+          "description": "Card grid of every Brand Base you own, with sort, status badges, and a per-card action menu.",
+          "feature": "One page lists every Brand Base you have made, with its name, description, and status.",
+          "advantage": "Your business facts live in named, sortable documents instead of old chats and scattered files.",
+          "benefit": "You find the right brand context in seconds and keep one version per product or brand.",
+          "promised_land": "Which means you stop digging through old chats to remember how you described your own offer.",
+          "tags": [
+            "brand base",
+            "documents",
+            "home",
+            "library",
+            "dashboard"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Shows the product's core object at a glance: a shelf of named brand documents with AI and Incomplete badges.",
+            "data_needed": "4-6 Brand Bases with real business names and descriptions, one AI-enhanced (sparkle) and one Incomplete.",
+            "url_hint": "/documents"
+          },
+          "children": [
+            {
+              "name": "Sort Documents",
+              "slug": "sort-documents",
+              "route": "/documents",
+              "nav_path": "Sidebar > Brand Documents > Sort dropdown",
+              "description": "Sort by Newest, Oldest, A to Z, or Z to A.",
+              "feature": "A sort dropdown orders your Brand Bases by date or name.",
+              "advantage": "The list reorders instantly, however many brands you manage.",
+              "benefit": "The document you need sits at the top.",
+              "promised_land": "Which means a big client roster still feels tidy.",
+              "tags": [
+                "sort",
+                "order",
+                "filter"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Incomplete Badge and Resume",
+              "slug": "incomplete-resume",
+              "route": "/wizard/:id",
+              "nav_path": "Sidebar > Brand Documents > Card > Continue",
+              "description": "Unfinished Brand Bases show an Incomplete badge and reopen where you stopped.",
+              "feature": "Unfinished questionnaires are marked Incomplete and reopen at the last answer.",
+              "advantage": "Progress is saved, so a half-done Brand Base is never lost.",
+              "benefit": "You can do the 27 questions in short sittings.",
+              "promised_land": "Which means you finish your Brand Base between calls instead of waiting for a free afternoon that never comes.",
+              "tags": [
+                "resume",
+                "continue",
+                "incomplete",
+                "draft"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Create Brand Base",
+          "slug": "create-brand-base",
+          "route": "/documents",
+          "nav_path": "Sidebar > Brand Documents > Create Brand Base",
+          "description": "Start a Brand Base three ways: guided wizard, offline worksheet, or upload a finished document.",
+          "feature": "A start dialog offers three paths: use the wizard, work in a document first, or upload a finished file.",
+          "advantage": "It meets you where your answers already live, instead of forcing one way to work.",
+          "benefit": "You start in whatever way suits you and never retype work you already did.",
+          "promised_land": "Which means the hardest step, getting started, stops being the reason you stall.",
+          "tags": [
+            "create",
+            "new brand base",
+            "start",
+            "onboarding"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Use the Wizard",
+              "slug": "start-with-wizard",
+              "route": "/wizard",
+              "nav_path": "Create Brand Base > Use the wizard (recommended)",
+              "description": "Name the document, add a description, and start the guided 27-question wizard.",
+              "feature": "Name your Brand Base and launch the guided questionnaire.",
+              "advantage": "Saving, guidance, and voice input are built in from the first question.",
+              "benefit": "You are walked through every question that matters for AI copy.",
+              "promised_land": "Which means you never stare at a blank page wondering what to tell the AI.",
+              "tags": [
+                "wizard",
+                "questionnaire",
+                "start"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Work in a Document First",
+              "slug": "work-offline-first",
+              "route": "/brand-base-guide",
+              "nav_path": "Create Brand Base > Work in a document first",
+              "description": "Opens the 27 Key Questions Prep Guide to download a blank worksheet.",
+              "feature": "Download the questions as a worksheet and answer them in Word or Google Docs.",
+              "advantage": "You can draft with your team or offline, then bring it back.",
+              "benefit": "Big answers get the time and input they deserve.",
+              "promised_land": "Which means your partner, your VA, and you can all shape the brand story before it goes live.",
+              "tags": [
+                "worksheet",
+                "offline",
+                "docx",
+                "prep"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Upload a Finished Document",
+              "slug": "upload-brand-base",
+              "route": "/documents",
+              "nav_path": "Create Brand Base > Upload a finished document",
+              "description": "Drag in a DOC, DOCX, PDF, TXT, MD, RTF, or HTML file and save it as a Brand Base.",
+              "feature": "Drag and drop an answered document and save it as a Brand Base.",
+              "advantage": "Seven common file types import directly, with no copy and paste.",
+              "benefit": "Existing brand docs become usable AI context right away.",
+              "promised_land": "Which means the brand work you already paid for finally gets used.",
+              "tags": [
+                "upload",
+                "import",
+                "pdf",
+                "docx",
+                "markdown",
+                "drag and drop"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "27 Key Questions Wizard",
+          "slug": "brand-base-wizard",
+          "route": "/wizard/:id",
+          "nav_path": "Sidebar > Brand Documents > Create Brand Base > Start Wizard",
+          "description": "Guided questionnaire in six sections with guidance, voice answers, and auto-save.",
+          "feature": "27 guided questions in six sections: Founder's Journey, Business Identity, Ideal Customer, Offer and Pricing, Pain and Objections, Competition and Partners.",
+          "advantage": "It asks for the strategic details most prompts leave out: your story, buyer language, objections, and difference.",
+          "benefit": "You end with a complete written picture of your business that any AI can read.",
+          "promised_land": "Which means you stop re-explaining your business to every new AI chat and start getting copy that sounds like you.",
+          "tags": [
+            "27 questions",
+            "wizard",
+            "questionnaire",
+            "brand base",
+            "founder story",
+            "ideal customer",
+            "offer",
+            "objections",
+            "usp"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The signature experience: section list with progress counts, a question, a filled answer, and the Guidance panel.",
+            "data_needed": "A Brand Base midway through (about 19/27 answered) with realistic, specific answers and the Saved indicator showing.",
+            "url_hint": "/wizard/:id"
+          },
+          "children": [
+            {
+              "name": "Section Progress Rail",
+              "slug": "wizard-section-rail",
+              "route": "/wizard/:id",
+              "nav_path": "Wizard > Left section list",
+              "description": "Six sections with answered counts; sections unlock in order.",
+              "feature": "A left rail shows each section and how many questions you have answered.",
+              "advantage": "Sections unlock in order, so the story builds logically.",
+              "benefit": "You always know where you are and how much is left.",
+              "promised_land": "Which means the finish line is always in sight, so you actually reach it.",
+              "tags": [
+                "progress",
+                "sections",
+                "navigation"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Guidance Panel",
+              "slug": "wizard-guidance",
+              "route": "/wizard/:id",
+              "nav_path": "Wizard > Guidance panel",
+              "description": "Explains what each question means, why it matters for AI copy, and shows an example.",
+              "feature": "Each question comes with its meaning, why it matters, and an example answer.",
+              "advantage": "A built-in coach tells you what a strong answer looks like.",
+              "benefit": "You write answers with real detail instead of vague lines.",
+              "promised_land": "Which means the AI gets your real edge, not generic filler like \"great service.\"",
+              "tags": [
+                "guidance",
+                "examples",
+                "help",
+                "coaching"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Voice Answers",
+              "slug": "wizard-voice-input",
+              "route": "/wizard/:id",
+              "nav_path": "Wizard > Question > Microphone",
+              "description": "Speak an answer and Brands transcribes it into the box.",
+              "feature": "Click the microphone and talk; your words are transcribed into the answer.",
+              "advantage": "Talking is faster and more natural than typing long stories.",
+              "benefit": "You capture your story the way you would tell it to a customer.",
+              "promised_land": "Which means your brand voice sounds like you on a good day, not like a form you filled out.",
+              "tags": [
+                "voice",
+                "microphone",
+                "speech to text",
+                "dictation",
+                "transcribe"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Auto-Save and Save Controls",
+              "slug": "wizard-autosave",
+              "route": "/wizard/:id",
+              "nav_path": "Wizard > Header status / Save My Work / Save & Next / Save & Complete",
+              "description": "Saves as you type with Saving, Saved, or Save failed status plus manual save buttons.",
+              "feature": "Answers save as you work, with a live status and Save My Work, Back, Save & Next, and Save & Complete buttons.",
+              "advantage": "You can see that your work is safe at every moment.",
+              "benefit": "You can close the tab without losing an answer.",
+              "promised_land": "Which means you never have to rewrite your founder story because a browser crashed.",
+              "tags": [
+                "autosave",
+                "save",
+                "complete",
+                "status"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Brand Base Reader",
+          "slug": "brand-base-reader",
+          "route": "/docs/:id",
+          "nav_path": "Sidebar > Brand Documents > Click a card",
+          "description": "Read the full finished Brand Base, with an Edit button.",
+          "feature": "Click any card to read the whole Brand Base in a clean reader.",
+          "advantage": "All 27 answers read as one organized document.",
+          "benefit": "You can review your positioning end to end before you use it.",
+          "promised_land": "Which means you see your business clearly on one page, maybe for the first time.",
+          "tags": [
+            "read",
+            "view",
+            "document",
+            "reader"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Brand Base Editor",
+          "slug": "brand-base-editor",
+          "route": "/documents",
+          "nav_path": "Sidebar > Brand Documents > Card menu > Edit",
+          "description": "Change any answer, save, and export from inside the editor.",
+          "feature": "Edit any answer after the fact, then save or export from the same screen.",
+          "advantage": "Your Brand Base stays a living document instead of a one-time snapshot.",
+          "benefit": "When your offer changes, your AI context changes with it.",
+          "promised_land": "Which means your AI never pitches last year's price or a retired product.",
+          "tags": [
+            "edit",
+            "update",
+            "editor"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Brand Base Card Actions",
+          "slug": "brand-base-card-actions",
+          "route": "/documents",
+          "nav_path": "Sidebar > Brand Documents > Card > three-dot menu",
+          "description": "Clone, clone with AI, rename, create ICP, export, and delete from each card.",
+          "feature": "A three-dot menu on every card holds the power actions.",
+          "advantage": "Every next step for a Brand Base is one click from the library.",
+          "benefit": "You reuse, polish, and share brand context without hunting.",
+          "promised_land": "Which means one good Brand Base can power many products and campaigns.",
+          "tags": [
+            "menu",
+            "actions",
+            "clone",
+            "export",
+            "rename",
+            "delete"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Clone",
+              "slug": "clone-brand-base",
+              "route": "/documents",
+              "nav_path": "Card menu > Clone",
+              "description": "Make an exact copy, for example for a second product.",
+              "feature": "Duplicate a Brand Base in one click.",
+              "advantage": "A new product starts from your proven answers, not from zero.",
+              "benefit": "You only change the parts that differ.",
+              "promised_land": "Which means launching a second offer takes minutes of brand work, not days.",
+              "tags": [
+                "clone",
+                "duplicate",
+                "copy"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Clone with AI Enhancements",
+              "slug": "clone-ai-enhance",
+              "route": "/documents",
+              "nav_path": "Card menu > Clone with AI Enhancements",
+              "description": "Copy the document and let AI polish it for clarity and flow; sparkle icon marks AI docs.",
+              "feature": "Makes a copy and has AI rewrite it for clarity and flow.",
+              "advantage": "Your original stays untouched while the AI version is prepared beside it.",
+              "benefit": "Rough, rushed answers become clean, readable context.",
+              "promised_land": "Which means you can talk fast and messy, and still end up with a document you are proud to hand to your team.",
+              "tags": [
+                "ai",
+                "enhance",
+                "polish",
+                "rewrite",
+                "clone"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Rename",
+              "slug": "rename-brand-base",
+              "route": "/documents",
+              "nav_path": "Card menu > Rename",
+              "description": "Change the name and description.",
+              "feature": "Update a Brand Base name and description.",
+              "advantage": "Labels stay accurate as products evolve.",
+              "benefit": "Anyone on your team can pick the right document.",
+              "promised_land": "Which means nobody feeds the AI the wrong brand by mistake.",
+              "tags": [
+                "rename",
+                "name",
+                "description"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Create ICP from Brand Base",
+              "slug": "create-icp-from-document",
+              "route": "/ideal-client-profiles?documentId=:id",
+              "nav_path": "Card menu > Create ICP",
+              "description": "Jump straight into Ideal Client Profiles with this document as the source.",
+              "feature": "Start buyer profiles directly from a Brand Base.",
+              "advantage": "The source is preselected, so there are no extra steps.",
+              "benefit": "You go from brand facts to buyer profiles in one move.",
+              "promised_land": "Which means you know exactly who you are talking to before you write a word.",
+              "tags": [
+                "icp",
+                "ideal client",
+                "shortcut"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Export Brand Base",
+              "slug": "export-brand-base",
+              "route": "/documents",
+              "nav_path": "Card menu > Export",
+              "description": "Download as Plain Text, Rich Text, Markdown, or PDF.",
+              "feature": "Download your Brand Base as TXT, RTF, Markdown, or PDF.",
+              "advantage": "Markdown and TXT drop cleanly into any AI project.",
+              "benefit": "Your brand context works in any AI tool, not just this one.",
+              "promised_land": "Which means you own your brand knowledge and can take it anywhere.",
+              "tags": [
+                "export",
+                "download",
+                "pdf",
+                "markdown",
+                "txt",
+                "rtf",
+                "ai project"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Safe Delete with Kit Handling",
+              "slug": "delete-brand-base",
+              "route": "/documents",
+              "nav_path": "Card menu > Delete",
+              "description": "If Brand Kits depend on the document, choose to keep them, move them to another Brand Base, or delete them too.",
+              "feature": "Deleting a Brand Base shows which Brand Kits use it and asks what to do with them.",
+              "advantage": "You choose to keep the kits, reconnect them to another Brand Base, or remove them, and your ICPs are kept either way.",
+              "benefit": "Cleanup never silently breaks your visual kits.",
+              "promised_land": "Which means you can tidy up without the fear of wiping out work you still need.",
+              "tags": [
+                "delete",
+                "remove",
+                "brand kits",
+                "safety"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "27 Key Questions Guide",
+      "slug": "key-questions-guide",
+      "nav_path": "Avatar menu > 27 Key Questions Guide",
+      "summary": "A prep guide that lists every question by section, with downloadable worksheets.",
+      "features": [
+        {
+          "name": "27 Key Questions Prep Guide",
+          "slug": "prep-guide",
+          "route": "/brand-base-guide",
+          "nav_path": "Avatar menu > 27 Key Questions Guide",
+          "description": "Read every question and its guidance before you start.",
+          "feature": "The full question list, grouped by section, with guidance for each.",
+          "advantage": "You see the whole path before you take the first step.",
+          "benefit": "You gather stories, proof, and customer words ahead of time.",
+          "promised_land": "Which means your first pass is a strong pass, not a rough draft you have to redo.",
+          "tags": [
+            "prep",
+            "guide",
+            "questions",
+            "worksheet"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Download Worksheet (DOCX or PDF)",
+              "slug": "prep-guide-download",
+              "route": "/brand-base-guide",
+              "nav_path": "27 Key Questions Guide > Download DOCX / Download PDF",
+              "description": "Editable DOCX worksheet or printable PDF.",
+              "feature": "Download the questions as an editable DOCX or a printable PDF.",
+              "advantage": "Answer on paper, in Word, or in Google Docs, then upload it back.",
+              "benefit": "You can work away from the screen or hand the worksheet to a teammate.",
+              "promised_land": "Which means your brand story can be written on a plane, on a porch, or in a team workshop.",
+              "tags": [
+                "download",
+                "docx",
+                "pdf",
+                "print"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Brand Kits",
+      "slug": "brand-kits",
+      "nav_path": "Sidebar > Brand Kits",
+      "summary": "Pair a Brand Base with a visual identity: colors, fonts, spacing, and rules, or a full DESIGN.md design system.",
+      "features": [
+        {
+          "name": "Brand Kit Library",
+          "slug": "brand-kit-library",
+          "route": "/brand-kits",
+          "nav_path": "Sidebar > Brand Kits",
+          "description": "Cards show each kit's colors, name, description, and DESIGN.md badge, with View, Edit, ICP, and Delete icons.",
+          "feature": "Every Brand Kit shown as a card with its color swatches and quick actions.",
+          "advantage": "You spot the right kit by its colors, not by guessing a file name.",
+          "benefit": "View, edit, open ICPs, or delete a kit in one click.",
+          "promised_land": "Which means every brand you run has its look ready to grab.",
+          "tags": [
+            "brand kit",
+            "library",
+            "colors",
+            "design.md"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Colorful grid of kits with swatches reads instantly as a design tool.",
+            "data_needed": "4-6 kits with distinct palettes, at least one with the DESIGN.md active badge.",
+            "url_hint": "/brand-kits"
+          },
+          "children": [
+            {
+              "name": "Campaigns Upgrade Panel",
+              "slug": "campaigns-panel",
+              "route": "/brand-kits",
+              "nav_path": "Sidebar > Brand Kits > Take your Brand Kit further in Campaigns",
+              "description": "Link out to Campaigns for a more advanced ICP workflow.",
+              "feature": "A panel links your kit work to Campaigns.",
+              "advantage": "It shows the next step when you are ready for full campaigns.",
+              "benefit": "Your brand and buyers carry into campaign production.",
+              "promised_land": "Which means brand setup turns into live campaigns instead of sitting in a folder.",
+              "tags": [
+                "campaigns",
+                "upgrade",
+                "integration"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Delete Brand Kit",
+              "slug": "delete-brand-kit",
+              "route": "/brand-kits",
+              "nav_path": "Brand Kits > Card > Trash icon",
+              "description": "Delete a kit after confirming.",
+              "feature": "Remove a kit you no longer need, with a confirm step.",
+              "advantage": "The confirm step stops accidental deletes.",
+              "benefit": "Your kit list stays current.",
+              "promised_land": "Which means only live brands show up when you are in a hurry.",
+              "tags": [
+                "delete",
+                "remove"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Brand Kit Builder",
+          "slug": "brand-kit-builder",
+          "route": "/brand-kits/new",
+          "nav_path": "Sidebar > Brand Kits > Create Brand Kit",
+          "description": "Three-step builder: Brand Details, Visual Guide, Attach Brand Base, with a live preview.",
+          "feature": "A three-step builder: name the kit, choose its look, and attach its Brand Base.",
+          "advantage": "Words and visuals are stored together in one kit.",
+          "benefit": "Every page, email, and ad can pull the same colors, fonts, and message.",
+          "promised_land": "Which means your business looks like one polished brand everywhere, not five different freelancers.",
+          "tags": [
+            "create",
+            "brand kit",
+            "builder",
+            "style guide",
+            "visual identity"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Builder with the live website preview beside the controls is the most visual screen in the app.",
+            "data_needed": "A named kit with a strong theme selected and the Preview panel showing a styled website mockup.",
+            "url_hint": "/brand-kits/new"
+          },
+          "children": [
+            {
+              "name": "Brand Details",
+              "slug": "kit-brand-details",
+              "route": "/brand-kits/new",
+              "nav_path": "Create Brand Kit > 1. Brand Details",
+              "description": "Brand Kit Name and optional Description.",
+              "feature": "Name and describe the kit.",
+              "advantage": "Clear labels when you run several brands or products.",
+              "benefit": "Each kit is easy to find and reuse.",
+              "promised_land": "Which means you can switch between brands without mixing them up.",
+              "tags": [
+                "name",
+                "details"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Design Template Gallery (75 Templates)",
+              "slug": "design-template-gallery",
+              "route": "/brand-kits/new",
+              "nav_path": "Create Brand Kit > 2. Visual Guide > Templates",
+              "description": "75 complete website design systems grouped by category, with Premium badges and a category filter.",
+              "feature": "Browse 75 complete website design systems, filtered by category.",
+              "advantage": "Each template is a full design system, not just a color swatch.",
+              "benefit": "You pick a professional look in minutes, with no designer.",
+              "promised_land": "Which means your site can look like a funded company's on day one.",
+              "tags": [
+                "templates",
+                "design system",
+                "gallery",
+                "website",
+                "premium",
+                "design.md"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "A grid of 75 designed website thumbnails is pure visual proof.",
+                "data_needed": "Gallery loaded with thumbnails; one category selected and one template marked Selected.",
+                "url_hint": "/brand-kits/new"
+              },
+              "children": [
+                {
+                  "name": "Multi-Page Template Preview",
+                  "slug": "template-preview-modal",
+                  "route": "/brand-kits/new",
+                  "nav_path": "Templates > Preview",
+                  "description": "Preview every page of a template at desktop, tablet, or mobile width, then Use this Design System.",
+                  "feature": "A preview window shows each page of a template at desktop, tablet, or mobile width.",
+                  "advantage": "You see the real multi-page site on every screen size before you choose.",
+                  "benefit": "You pick with confidence, not from a thumbnail.",
+                  "promised_land": "Which means no regret after you have built pages on a look that falls apart on phones.",
+                  "tags": [
+                    "preview",
+                    "responsive",
+                    "mobile",
+                    "tablet",
+                    "desktop"
+                  ],
+                  "screenshot": {
+                    "priority": 1,
+                    "why": "Full website preview with device toggles looks like a finished product.",
+                    "data_needed": "A striking template open on its home page at desktop width.",
+                    "url_hint": "/brand-kits/new"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Simple Style Guide Tools",
+              "slug": "simple-style-guide",
+              "route": "/brand-kits/new",
+              "nav_path": "Create Brand Kit > 2. Visual Guide > Simple",
+              "description": "Five ways to build a style guide: Library, Modify, Build, From Image, From URL.",
+              "feature": "Five ways to make a style guide: pick, tweak, build, pull from an image, or pull from a website.",
+              "advantage": "Start from whatever you already have: a logo, a site, or nothing at all.",
+              "benefit": "You get a usable style guide however much design work exists today.",
+              "promised_land": "Which means you stop telling a designer or an AI \"just make it look nice\" and hoping.",
+              "tags": [
+                "style guide",
+                "theme",
+                "simple"
+              ],
+              "screenshot": null,
+              "children": [
+                {
+                  "name": "Theme Library",
+                  "slug": "theme-library",
+                  "route": "/brand-kits/new",
+                  "nav_path": "Simple > Library",
+                  "description": "20+ ready-made themes filtered by All, Professional, Direct Response, Favorites, and Custom.",
+                  "feature": "Over 20 ready-made themes with filters and a star to save favorites.",
+                  "advantage": "Themes are grouped by use, including Direct Response styles built to sell.",
+                  "benefit": "You land on a fitting look fast.",
+                  "promised_land": "Which means a good-looking brand is one click away, even on a busy day.",
+                  "tags": [
+                    "themes",
+                    "library",
+                    "favorites",
+                    "direct response",
+                    "professional"
+                  ],
+                  "screenshot": {
+                    "priority": 2,
+                    "why": "Theme cards with color palettes are visually rich.",
+                    "data_needed": "Library view with several themes, one starred favorite.",
+                    "url_hint": "/brand-kits/new"
+                  },
+                  "children": []
+                },
+                {
+                  "name": "Modify a Theme",
+                  "slug": "modify-theme",
+                  "route": "/brand-kits/new",
+                  "nav_path": "Simple > Modify",
+                  "description": "Pick a library theme, then adjust it.",
+                  "feature": "Start from a library theme and change what you want.",
+                  "advantage": "You keep a proven base and only change the details.",
+                  "benefit": "The result is custom without starting from scratch.",
+                  "promised_land": "Which means you get a look that is yours in minutes, not weeks.",
+                  "tags": [
+                    "modify",
+                    "customize",
+                    "theme"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Build from Blank",
+                  "slug": "build-theme",
+                  "route": "/brand-kits/new",
+                  "nav_path": "Simple > Build",
+                  "description": "Start from a blank theme and set everything yourself.",
+                  "feature": "A blank theme where you set every value.",
+                  "advantage": "Full control for brands with exact standards.",
+                  "benefit": "Your existing brand rules are captured exactly.",
+                  "promised_land": "Which means your official brand colors finally show up the same everywhere.",
+                  "tags": [
+                    "build",
+                    "custom",
+                    "blank"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Extract from Image",
+                  "slug": "theme-from-image",
+                  "route": "/brand-kits/new",
+                  "nav_path": "Simple > From Image",
+                  "description": "Upload a logo or brand image (PNG or JPG up to 5 MB); AI pulls colors and suggests fonts.",
+                  "feature": "Upload a logo or brand image and AI pulls out the colors and suggests fonts.",
+                  "advantage": "Your logo turns into a full palette without a designer.",
+                  "benefit": "Your kit matches the brand you already have.",
+                  "promised_land": "Which means everything new you make finally matches your logo.",
+                  "tags": [
+                    "image",
+                    "logo",
+                    "ai",
+                    "color extraction",
+                    "fonts"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Extract from URL",
+                  "slug": "theme-from-url",
+                  "route": "/brand-kits/new",
+                  "nav_path": "Simple > From URL",
+                  "description": "Enter a website address; AI extracts the site's colors and fonts.",
+                  "feature": "Paste a website address and AI pulls its colors and fonts.",
+                  "advantage": "Your live site becomes a style guide in one step.",
+                  "benefit": "New pages, emails, and ads match your current site.",
+                  "promised_land": "Which means customers feel they are in the same place every time they meet your brand.",
+                  "tags": [
+                    "url",
+                    "website",
+                    "ai",
+                    "extract",
+                    "colors",
+                    "fonts"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Fine-Tune Editor",
+                  "slug": "theme-fine-tune",
+                  "route": "/brand-kits/new",
+                  "nav_path": "Simple > editor controls",
+                  "description": "Adjust primary, secondary, accent, background, text, muted, and border colors; fonts, sizes, weights; spacing, rounding, shadows, gradients.",
+                  "feature": "Controls for seven colors, heading and body fonts, sizes, weights, spacing, corner rounding, shadows, and gradients.",
+                  "advantage": "Every visual rule is set in one place and saved with the kit.",
+                  "benefit": "Small details stay consistent across everything you make.",
+                  "promised_land": "Which means your brand looks deliberate, the way premium brands do.",
+                  "tags": [
+                    "colors",
+                    "typography",
+                    "fonts",
+                    "spacing",
+                    "shadows",
+                    "gradients"
+                  ],
+                  "screenshot": null,
+                  "children": [
+                    {
+                      "name": "Searchable Font Picker",
+                      "slug": "font-picker",
+                      "route": "/brand-kits/new",
+                      "nav_path": "Simple > editor controls > Fonts",
+                      "description": "Search a scrolling list of fonts with live previews, or type in any font name you already use.",
+                      "feature": "Type to search fonts and see each one in its own style before you pick it.",
+                      "advantage": "You are not stuck with a short dropdown. Your own font name works too.",
+                      "benefit": "You find the right font fast and know how it looks before you commit.",
+                      "promised_land": "Which means your headlines and body text look exactly like your brand.",
+                      "tags": [
+                        "fonts",
+                        "typography",
+                        "font picker",
+                        "search"
+                      ],
+                      "screenshot": null,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Custom DESIGN.md Upload",
+              "slug": "custom-design-md",
+              "route": "/brand-kits/new",
+              "nav_path": "Create Brand Kit > 2. Visual Guide > Custom",
+              "description": "Upload a DESIGN.md, or a brand-kit PDF or DOC/DOCX/TXT/MD/RTF guidelines file that Brands converts into DESIGN.md.",
+              "feature": "Upload your own DESIGN.md, or upload brand guidelines and Brands converts them into one.",
+              "advantage": "Brand-kit PDFs and plain guideline docs become an AI-readable design system.",
+              "benefit": "Your existing brand book is usable by AI builders.",
+              "promised_land": "Which means the brand book you paid for stops gathering dust and starts shaping every page.",
+              "tags": [
+                "design.md",
+                "canva",
+                "upload",
+                "guidelines",
+                "convert"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Attach Brand Base",
+              "slug": "attach-brand-base",
+              "route": "/brand-kits/new",
+              "nav_path": "Create Brand Kit > 3. Attach Brand Base",
+              "description": "Pick the Brand Document this kit belongs to.",
+              "feature": "Link one Brand Base to the kit.",
+              "advantage": "The kit carries both your look and your message.",
+              "benefit": "Any tool that imports the kit also gets your offer and buyer facts.",
+              "promised_land": "Which means pages come out on-brand in both looks and words.",
+              "tags": [
+                "attach",
+                "brand base",
+                "link"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Live Preview and Full-Page Mockup",
+              "slug": "kit-live-preview",
+              "route": "/brand-kits/new",
+              "nav_path": "Create Brand Kit > Preview panel > Expand",
+              "description": "See changes live; expand to a full-page website mockup.",
+              "feature": "A preview updates as you change the kit, and expands to a full-page website mockup.",
+              "advantage": "You see real layout, not isolated swatches.",
+              "benefit": "You catch bad color or font pairs before saving.",
+              "promised_land": "Which means you save a kit you already know looks good.",
+              "tags": [
+                "preview",
+                "mockup",
+                "live"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Brand Kit Detail View",
+          "slug": "brand-kit-view",
+          "route": "/brand-kits/:id/view",
+          "nav_path": "Sidebar > Brand Kits > View",
+          "description": "Palette, typography, website preview (light or dark), Brand Base summary, DESIGN.md summary, and ICPs.",
+          "feature": "One page shows a kit's colors, fonts, website preview, Brand Base summary, DESIGN.md summary, and buyer profiles.",
+          "advantage": "Visual identity, message, and buyers sit side by side.",
+          "benefit": "You or a teammate can understand the whole brand in one scroll.",
+          "promised_land": "Which means onboarding a designer or contractor takes one link instead of a two-hour call.",
+          "tags": [
+            "brand kit",
+            "view",
+            "palette",
+            "typography",
+            "preview",
+            "summary"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Palette, type specimen, and website preview in one view is the best brand showcase.",
+            "data_needed": "A complete kit with attached Brand Base, DESIGN.md, and at least two ICPs.",
+            "url_hint": "/brand-kits/:id/view"
+          },
+          "children": [
+            {
+              "name": "Website Preview (Light and Dark)",
+              "slug": "kit-website-preview",
+              "route": "/brand-kits/:id/view",
+              "nav_path": "Brand Kit View > Website Preview",
+              "description": "Mock website rendered in the kit's style, in light or dark.",
+              "feature": "A sample website in your kit's style, in light or dark.",
+              "advantage": "You see the brand in context, both ways.",
+              "benefit": "You know how it will look before anything is built.",
+              "promised_land": "Which means no surprises when the real site goes live.",
+              "tags": [
+                "preview",
+                "dark mode",
+                "website"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "DESIGN.md Summary",
+              "slug": "kit-design-md-summary",
+              "route": "/brand-kits/:id/view",
+              "nav_path": "Brand Kit View > DESIGN.md Summary",
+              "description": "Detected color tokens, design system sections, and the full DESIGN.md.",
+              "feature": "Shows detected color tokens, design system sections, and the full DESIGN.md text.",
+              "advantage": "A long spec becomes a scannable summary.",
+              "benefit": "You check what AI builders will follow at a glance.",
+              "promised_land": "Which means you trust what gets built from it.",
+              "tags": [
+                "design.md",
+                "tokens",
+                "summary"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Export Assets",
+              "slug": "kit-export-assets",
+              "route": "/brand-kits/:id/view",
+              "nav_path": "Brand Kit View > Export Assets",
+              "description": "Download Style Guide (MD), DESIGN.md, Brand Base (TXT/RTF/MD/PDF), Combined (MD), or All (ZIP).",
+              "feature": "Download the style guide, DESIGN.md, Brand Base, a combined file, or everything as a ZIP.",
+              "advantage": "One ZIP holds your whole brand, ready for any designer or AI tool.",
+              "benefit": "You hand over a complete brand package in one click.",
+              "promised_land": "Which means every freelancer and AI project starts on-brand from minute one.",
+              "tags": [
+                "export",
+                "zip",
+                "download",
+                "style guide",
+                "design.md",
+                "combined"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Create ICP from Brand Kit",
+              "slug": "kit-create-icp",
+              "route": "/brand-kits/:id/view",
+              "nav_path": "Brand Kit View > Ideal Client Profiles card > Create ICP",
+              "description": "AI reads the kit and suggests profiles; keep the ones you want and create them.",
+              "feature": "AI reads the kit and suggests buyer profiles you can keep and create.",
+              "advantage": "Buyers are drawn from the same source as the kit's message.",
+              "benefit": "Your kit comes with the people it is meant to win.",
+              "promised_land": "Which means your look, your words, and your buyer all point the same way.",
+              "tags": [
+                "icp",
+                "ai",
+                "suggestions",
+                "brand kit"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Edit Kit and Download Kit",
+              "slug": "kit-edit",
+              "route": "/brand-kits/:id",
+              "nav_path": "Brand Kit View > Edit / Brand Kits > pencil",
+              "description": "Reopen the builder to change the kit; Download Kit available while editing.",
+              "feature": "Reopen any kit in the builder to change it, with Download Kit at the top.",
+              "advantage": "Kits update as the brand grows.",
+              "benefit": "One kit stays the current truth instead of many old copies.",
+              "promised_land": "Which means a rebrand is an afternoon, not a scavenger hunt.",
+              "tags": [
+                "edit",
+                "update",
+                "download"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ideal Client Profiles",
+      "slug": "ideal-client-profiles",
+      "nav_path": "Sidebar > Ideal Client Profiles",
+      "summary": "Turn a Brand Base or Brand Kit into up to four distinct buyer profiles, each with 32 Pain, Prize, Problems, and Path hooks.",
+      "features": [
+        {
+          "name": "ICP Project Creation",
+          "slug": "icp-create",
+          "route": "/ideal-client-profiles",
+          "nav_path": "Sidebar > Ideal Client Profiles > Create ICP",
+          "description": "Choose a source Brand Base, review four AI-suggested segments, then create the profiles.",
+          "feature": "Pick a Brand Base; AI suggests the four strongest buyer segments and writes full profiles for the ones you keep.",
+          "advantage": "Four real buying contexts instead of one made-up customer profile, with the best fit marked Recommended.",
+          "benefit": "You know exactly which buyers to target and how each one thinks.",
+          "promised_land": "Which means your marketing speaks to a real person, so the right people feel like you read their mind.",
+          "tags": [
+            "icp",
+            "ideal client profile",
+            "ideal customer",
+            "buyer persona",
+            "segments",
+            "ai"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Choose Source",
+              "slug": "icp-source",
+              "route": "/ideal-client-profiles",
+              "nav_path": "Create ICP > Source",
+              "description": "Pick an unused Brand Base from the document library.",
+              "feature": "Pick the Brand Base the profiles come from.",
+              "advantage": "Each Brand Base feeds one project, so profiles never duplicate.",
+              "benefit": "Profiles are grounded in your own answers.",
+              "promised_land": "Which means your buyers come from your real business, not AI guesswork.",
+              "tags": [
+                "source",
+                "brand base"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Review Suggested Profiles",
+              "slug": "icp-review-suggestions",
+              "route": "/ideal-client-profiles",
+              "nav_path": "Create ICP > Review",
+              "description": "AI proposes four segments, one marked Recommended; keep the ones you want.",
+              "feature": "AI proposes four buyer segments and flags the strongest as Recommended.",
+              "advantage": "You approve each segment before anything is written.",
+              "benefit": "You only get profiles you actually want to target.",
+              "promised_land": "Which means you stay in charge of who your business serves.",
+              "tags": [
+                "suggestions",
+                "recommended",
+                "review"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Four segment cards with one Recommended badge show AI insight clearly.",
+                "data_needed": "Four realistic suggested segments from a filled Brand Base, one marked Recommended.",
+                "url_hint": "/ideal-client-profiles"
+              },
+              "children": []
+            },
+            {
+              "name": "Generate Profiles",
+              "slug": "icp-generate",
+              "route": "/ideal-client-profiles",
+              "nav_path": "Create ICP > Create",
+              "description": "Brands writes and saves up to four ICP documents.",
+              "feature": "Brands writes and saves a full document for each chosen profile.",
+              "advantage": "Detailed buyer write-ups in minutes, not a week of research.",
+              "benefit": "You get reusable profiles for ads, emails, and pages.",
+              "promised_land": "Which means you start every campaign already knowing who it is for.",
+              "tags": [
+                "generate",
+                "ai",
+                "profiles"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "ICP Project Library",
+          "slug": "icp-library",
+          "route": "/ideal-client-profiles",
+          "nav_path": "Sidebar > Ideal Client Profiles > ICP Project Library",
+          "description": "Searchable list of saved ICP projects; open any to see its profiles.",
+          "feature": "A searchable list of your ICP projects.",
+          "advantage": "Every buyer profile you have made is one search away.",
+          "benefit": "You reuse profiles instead of redoing them.",
+          "promised_land": "Which means your customer research keeps paying off, campaign after campaign.",
+          "tags": [
+            "library",
+            "search",
+            "projects"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Profile Editor",
+          "slug": "icp-profile-editor",
+          "route": "/ideal-client-profiles",
+          "nav_path": "Ideal Client Profiles > Project > Select profile",
+          "description": "Read and edit a profile, then Save changes.",
+          "feature": "Read and edit any profile, then save.",
+          "advantage": "AI gives the draft; you add what only you know.",
+          "benefit": "Profiles reflect your real customers.",
+          "promised_land": "Which means your team writes to the buyer you actually meet on sales calls.",
+          "tags": [
+            "edit",
+            "profile",
+            "save"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A named buyer profile with rich detail makes the output tangible.",
+            "data_needed": "A complete profile (named persona, role, pains, goals) selected in a project.",
+            "url_hint": "/ideal-client-profiles"
+          },
+          "children": [
+            {
+              "name": "Profile Actions",
+              "slug": "icp-actions",
+              "route": "/ideal-client-profiles",
+              "nav_path": "Profile > Actions",
+              "description": "Download ICP, Download 4Ps, Clone profile, or Delete ICP.",
+              "feature": "An Actions menu to download, clone, or delete a profile.",
+              "advantage": "Profiles and hooks leave the app as files any tool can read.",
+              "benefit": "You share buyers with your team or AI projects in one click.",
+              "promised_land": "Which means everyone who writes for you writes to the same person.",
+              "tags": [
+                "download",
+                "clone",
+                "delete",
+                "export"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "4P Campaign Hooks",
+          "slug": "icp-4p-hooks",
+          "route": "/ideal-client-profiles",
+          "nav_path": "Ideal Client Profiles > Profile > Create 4Ps",
+          "description": "32 hooks per profile: 8 Pain, 8 Prize, 8 Problems, 8 Path.",
+          "feature": "Each profile gets 32 hooks: 8 Pain, 8 Prize, 8 Problems, and 8 Path angles.",
+          "advantage": "Hooks are sorted by angle and written for one specific buyer.",
+          "benefit": "You always have a fresh opening line for an ad, email, or page.",
+          "promised_land": "Which means you never sit staring at a blank headline field again.",
+          "tags": [
+            "hooks",
+            "4p",
+            "pain",
+            "prize",
+            "problems",
+            "path",
+            "angles",
+            "headlines",
+            "ads"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "32 categorized hooks is the most copy-ready, 'wow' output in the app.",
+            "data_needed": "A profile with all four hook sets generated and visible.",
+            "url_hint": "/ideal-client-profiles"
+          },
+          "children": [
+            {
+              "name": "Save and Refresh 4Ps",
+              "slug": "icp-refresh-4ps",
+              "route": "/ideal-client-profiles",
+              "nav_path": "Profile > Save and refresh 4Ps",
+              "description": "After editing a profile, regenerate hooks to match.",
+              "feature": "Regenerate the hooks after you edit a profile.",
+              "advantage": "Hooks stay in step with your latest buyer picture.",
+              "benefit": "Your angles never go stale.",
+              "promised_land": "Which means your ads keep hitting the pain your buyer feels today.",
+              "tags": [
+                "refresh",
+                "regenerate",
+                "update"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Download or Delete 4Ps",
+              "slug": "icp-download-delete-4ps",
+              "route": "/ideal-client-profiles",
+              "nav_path": "Profile > Download 4Ps / Delete 4Ps",
+              "description": "Export the hooks or clear them to start over.",
+              "feature": "Export the hooks as a file, or clear them and start over.",
+              "advantage": "Hooks move straight into your swipe file or AI project.",
+              "benefit": "You use them anywhere you write.",
+              "promised_land": "Which means you build a bank of proven angles you can reach for any time.",
+              "tags": [
+                "download",
+                "delete",
+                "export",
+                "swipe file"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Project Instructions",
+      "slug": "project-instructions",
+      "nav_path": "Sidebar > Project Instructions",
+      "summary": "Expert-written instructions you paste into your AI tool's project so the AI knows its role, tone, and structure for one content type.",
+      "features": [
+        {
+          "name": "Instruction Library",
+          "slug": "instruction-library",
+          "route": "/magic-prompts",
+          "nav_path": "Sidebar > Project Instructions",
+          "description": "12 instruction sets: Direct Response Emails, Content Emails, SEO Blogs, Long Form Sales Letter, VSL, Webinar Slides, Brand Website, Social Post, Facebook Ads, PPC and Keywords, Landing Pages & Funnels, Webinar Registration Pages.",
+          "feature": "Twelve expert instruction sets, one per content type, from emails to VSLs to PPC.",
+          "advantage": "The AI gets a pro copywriter's playbook for each format instead of a one-line prompt.",
+          "benefit": "Your AI projects write in the right structure every time.",
+          "promised_land": "Which means you get copy that reads like a pro wrote it, without paying pro rates for every piece.",
+          "tags": [
+            "instructions",
+            "system prompt",
+            "emails",
+            "vsl",
+            "sales letter",
+            "facebook ads",
+            "ppc",
+            "landing pages",
+            "webinar",
+            "ai project"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Card grid of twelve content types shows breadth.",
+            "data_needed": "All twelve instruction cards visible.",
+            "url_hint": "/magic-prompts"
+          },
+          "children": [
+            {
+              "name": "Read and Copy Instructions",
+              "slug": "instruction-copy",
+              "route": "/magic-prompts",
+              "nav_path": "Project Instructions > Card > Copy",
+              "description": "Open the full instructions and copy them with one button.",
+              "feature": "Open any card to read the full instructions and copy them in one click.",
+              "advantage": "Paste once into a project and it applies to every chat there.",
+              "benefit": "You set up a specialist AI writer in about a minute.",
+              "promised_land": "Which means you have a team of AI specialists, one for each job, on call.",
+              "tags": [
+                "copy",
+                "clipboard",
+                "setup"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Create Action Brief",
+      "slug": "action-brief",
+      "nav_path": "Sidebar > Create Action Brief",
+      "summary": "A chat wizard that asks nine quick questions and hands you a ready-to-paste brief for today's specific piece of content.",
+      "features": [
+        {
+          "name": "Action Brief Wizard",
+          "slug": "action-brief-wizard",
+          "route": "/prompt-wizard",
+          "nav_path": "Sidebar > Create Action Brief",
+          "description": "Pick a content type, answer nine questions in chat, and copy the final brief.",
+          "feature": "A chat asks nine quick questions and writes a finished brief for the piece you need.",
+          "advantage": "Instructions tell AI how to write; the brief tells it exactly what to write today.",
+          "benefit": "You get the right email, ad, or page on the first try.",
+          "promised_land": "Which means less back-and-forth with the AI and more finished work before lunch.",
+          "tags": [
+            "action brief",
+            "prompt",
+            "wizard",
+            "chat",
+            "perfect prompt"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Chat interface with questions and answers shows the guided flow.",
+            "data_needed": "A mid-way Email brief conversation with several real answers.",
+            "url_hint": "/prompt-wizard"
+          },
+          "children": [
+            {
+              "name": "Content Type Picker",
+              "slug": "brief-content-type",
+              "route": "/prompt-wizard",
+              "nav_path": "Create Action Brief > Content type",
+              "description": "Email, Blog, Brand Website, Sales Letter/VSL, Social Media, Webinar Slides, Facebook Ads, Landing Pages, PPC Ads.",
+              "feature": "Choose from nine content types before you start.",
+              "advantage": "Questions fit the format you picked.",
+              "benefit": "The brief covers exactly what that format needs.",
+              "promised_land": "Which means no key detail gets forgotten, whatever you are making.",
+              "tags": [
+                "content type",
+                "email",
+                "blog",
+                "vsl",
+                "social",
+                "ads",
+                "ppc"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Voice Answers",
+              "slug": "brief-voice-input",
+              "route": "/prompt-wizard",
+              "nav_path": "Create Action Brief > Microphone",
+              "description": "Speak answers; they are transcribed into the chat.",
+              "feature": "Click the microphone and speak your answer.",
+              "advantage": "Faster than typing, and closer to how you think.",
+              "benefit": "Briefs get done in minutes.",
+              "promised_land": "Which means you can brief your AI from the car, between meetings.",
+              "tags": [
+                "voice",
+                "microphone",
+                "transcribe"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Read Aloud and Copy Message",
+              "slug": "brief-read-aloud",
+              "route": "/prompt-wizard",
+              "nav_path": "Create Action Brief > Message actions",
+              "description": "Have any message read aloud (click again to stop) or copy a single message.",
+              "feature": "Play any message out loud or copy it on its own.",
+              "advantage": "Hear or grab exactly the part you need.",
+              "benefit": "Easier to review while multitasking.",
+              "promised_land": "Which means you can work the way your brain works best.",
+              "tags": [
+                "text to speech",
+                "read aloud",
+                "copy"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Copy Final Prompt",
+              "slug": "brief-copy-final",
+              "route": "/prompt-wizard",
+              "nav_path": "Create Action Brief > Copy Final Prompt",
+              "description": "Copy the finished brief to paste into your AI project.",
+              "feature": "One button copies the finished brief.",
+              "advantage": "It pairs with your Project Instructions and Brand Base for full context.",
+              "benefit": "Paste it and get a strong first draft.",
+              "promised_land": "Which means your AI output is ready to ship, not ready to fix.",
+              "tags": [
+                "copy",
+                "prompt",
+                "final"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "My Chats",
+      "slug": "my-chats",
+      "nav_path": "Sidebar > My Chats",
+      "summary": "Every Action Brief conversation, saved to reopen or delete.",
+      "features": [
+        {
+          "name": "Saved Brief Conversations",
+          "slug": "chat-history",
+          "route": "/my-chats",
+          "nav_path": "Sidebar > My Chats",
+          "description": "Reopen any Action Brief chat to keep going, or delete it.",
+          "feature": "A list of every Action Brief chat you have started.",
+          "advantage": "Each conversation is saved automatically and reopens where you left off.",
+          "benefit": "You reuse and adapt past briefs instead of starting over.",
+          "promised_land": "Which means your best briefs become templates you can reuse whenever a campaign repeats.",
+          "tags": [
+            "history",
+            "chats",
+            "saved",
+            "conversations",
+            "delete"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "User Guide",
+      "slug": "user-guide",
+      "nav_path": "Sidebar > User Guide",
+      "summary": "Public, searchable guide to every part of Brands, with What's New and video tutorials.",
+      "features": [
+        {
+          "name": "Searchable User Guide",
+          "slug": "user-guide-page",
+          "route": "/user-guide",
+          "nav_path": "Sidebar > User Guide / Avatar menu > User Guide / Website footer",
+          "description": "Section menu, search box, What's New, embedded walkthrough videos, and Back to Dashboard.",
+          "feature": "One public guide with a section menu, search, What's New, and walkthrough videos.",
+          "advantage": "It follows the app's own menu and is shareable with your team.",
+          "benefit": "Answers are a search away, without waiting on support.",
+          "promised_land": "Which means you and your team get unstuck in seconds and keep moving.",
+          "tags": [
+            "help",
+            "guide",
+            "docs",
+            "search",
+            "videos",
+            "what's new",
+            "tutorial"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Growth Tools",
+      "slug": "growth-tools",
+      "nav_path": "Sidebar > Growth Tools",
+      "summary": "Cards for companion products that pair with Brands.",
+      "features": [
+        {
+          "name": "Growth Tools Directory",
+          "slug": "growth-tools-directory",
+          "route": "/growth-tools",
+          "nav_path": "Sidebar > Growth Tools",
+          "description": "The CRM Platform, Campaigns, ChatAgent.ai, High Ticket Offers.com, and GPTs.com with Visit links.",
+          "feature": "A directory of companion tools with a Visit button for each.",
+          "advantage": "Tools that use your brand context are gathered in one place.",
+          "benefit": "You find the next tool for your stack quickly.",
+          "promised_land": "Which means your brand work keeps growing into more of your marketing.",
+          "tags": [
+            "tools",
+            "directory",
+            "campaigns",
+            "chatagent"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Account and Appearance",
+      "slug": "account",
+      "nav_path": "Top bar / Avatar menu",
+      "summary": "The CRM Platform single sign-on, app launcher, profile, dark mode, and log out.",
+      "features": [
+        {
+          "name": "The CRM Platform Sign-In",
+          "slug": "scale-plus-sso",
+          "route": "/login",
+          "nav_path": "Brands > Sign in",
+          "description": "Sign in with your The CRM Platform account; opens directly if already signed in to another The CRM Platform app.",
+          "feature": "Sign in with the same The CRM Platform account you use across The CRM Platform.",
+          "advantage": "If you are already signed in to another The CRM Platform app, Brands usually opens right away.",
+          "benefit": "One login for the whole suite.",
+          "promised_land": "Which means one fewer password to remember and no friction moving between apps.",
+          "tags": [
+            "login",
+            "sso",
+            "account",
+            "the crm platform"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform App Launcher",
+          "slug": "app-launcher",
+          "route": "/documents",
+          "nav_path": "Top bar > App launcher",
+          "description": "Jump to your other The CRM Platform apps from the top bar.",
+          "feature": "A launcher in the top bar opens your other The CRM Platform apps.",
+          "advantage": "The same app frame across the suite.",
+          "benefit": "You switch tools in one click.",
+          "promised_land": "Which means your whole marketing stack feels like one product.",
+          "tags": [
+            "launcher",
+            "apps",
+            "switcher",
+            "suite"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Dark Mode",
+          "slug": "dark-mode",
+          "route": "/documents",
+          "nav_path": "Avatar menu > Dark mode / Light mode",
+          "description": "Switch light or dark; remembered per device, defaults to device setting.",
+          "feature": "Switch between light and dark mode from the avatar menu.",
+          "advantage": "It remembers your choice on each device and never changes your brand colors or exports.",
+          "benefit": "Comfortable to use day or night.",
+          "promised_land": "Which means late-night brand work does not leave you squinting.",
+          "tags": [
+            "dark mode",
+            "theme",
+            "appearance"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Profile and Log Out",
+          "slug": "profile",
+          "route": "/profile",
+          "nav_path": "Avatar menu > Profile / Log Out",
+          "description": "View your name and email (managed by The CRM Platform sign-in) and sign out.",
+          "feature": "See your account name and email, and sign out.",
+          "advantage": "Profile details are managed in one place for the whole suite.",
+          "benefit": "Your details stay consistent everywhere.",
+          "promised_land": "Which means you update yourself once, not app by app.",
+          "tags": [
+            "profile",
+            "logout",
+            "account"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Mobile-Friendly Menu",
+          "slug": "responsive-sidebar",
+          "route": "/documents",
+          "nav_path": "Top bar > Menu icon (phone or narrow window)",
+          "description": "On small screens the left menu opens from a top-bar icon.",
+          "feature": "On a phone or narrow window, the left menu opens from a top-bar icon.",
+          "advantage": "The full app works on small screens.",
+          "benefit": "You can review brand docs and briefs on your phone.",
+          "promised_land": "Which means good ideas get captured wherever they show up.",
+          "tags": [
+            "mobile",
+            "responsive",
+            "phone"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Connected Apps",
+      "slug": "connected-apps",
+      "nav_path": "Works with The CRM Platform family (no menu item)",
+      "summary": "Other The CRM Platform apps, The CRM Platform AI assistants, and automations can use your Brand Kits and Brand Bases.",
+      "features": [
+        {
+          "name": "Brand Kit Import into The CRM Platform Apps",
+          "slug": "brand-kit-import",
+          "route": null,
+          "nav_path": "Connected app (e.g. Campaigns) > Import Brand Kit",
+          "description": "Connected apps import your Brand Kits, including linked Ideal Client Profiles, with an option to leave the profiles out.",
+          "feature": "Campaigns and other The CRM Platform apps can import your Brand Kits, with their linked Ideal Client Profiles.",
+          "advantage": "The app shows how many profiles are linked and lets you turn them off before importing.",
+          "benefit": "Your brand, colors, and buyers are ready inside other apps without re-entry.",
+          "promised_land": "Which means you set up your brand once and every tool in your stack already knows it.",
+          "tags": [
+            "integration",
+            "import",
+            "campaigns",
+            "brand kit",
+            "icp"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Brand Kits Saved from Campaigns",
+          "slug": "campaigns-brand-kit-sync",
+          "route": "/brand-kits",
+          "nav_path": "Campaigns > Save Brand Kit > Brands Brand Kits",
+          "description": "A Brand Kit you build in Campaigns is saved to your Brands library, and later saves update that same kit.",
+          "feature": "Build a kit in Campaigns and it shows up in your Brands Brand Kits.",
+          "advantage": "Saving again updates the same kit instead of making copies.",
+          "benefit": "One clean library of kits, no matter which app you made them in.",
+          "promised_land": "Which means your brand lives in one place and stays current everywhere.",
+          "tags": [
+            "integration",
+            "campaigns",
+            "brand kit",
+            "sync"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Superpowers AI Assistant Access",
+          "slug": "superpowers-read-access",
+          "route": null,
+          "nav_path": "The CRM Platform AI assistants (Superpowers)",
+          "description": "With permission, The CRM Platform AI assistants read Brand Bases and Brand Kits when creating marketing. Read-only.",
+          "feature": "The CRM Platform AI assistants can read your Brand Bases and Brand Kits, with your permission, when making marketing.",
+          "advantage": "Read-only access: the assistant uses your context but cannot change it.",
+          "benefit": "Ask an assistant for marketing and it already knows your brand.",
+          "promised_land": "Which means you get on-brand drafts from a single sentence, with no copy and paste.",
+          "tags": [
+            "ai assistant",
+            "superpowers",
+            "mcp",
+            "read only",
+            "codex",
+            "ai project"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Brand Kit Automation Triggers",
+          "slug": "automation-triggers",
+          "route": null,
+          "nav_path": "The CRM Platform automations",
+          "description": "The CRM Platform automations can start a workflow when a Brand Kit is created or updated.",
+          "feature": "Creating or updating a Brand Kit can start The CRM Platform automation.",
+          "advantage": "Brand changes flow on to other tools without manual steps.",
+          "benefit": "Downstream work kicks off the moment your brand is ready.",
+          "promised_land": "Which means brand updates reach the rest of your business without you chasing them.",
+          "tags": [
+            "automation",
+            "workflow",
+            "trigger",
+            "webhook"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Admin",
+      "slug": "admin",
+      "nav_path": "Sidebar > Admin (admins only)",
+      "summary": "Admin-only tools for managing instruction content and users. Not visible to customers.",
+      "features": [
+        {
+          "name": "Admin Console",
+          "slug": "admin-console",
+          "route": "/admin",
+          "nav_path": "Sidebar > Admin",
+          "description": "Tabs for Edit Instructions and User Management (admins only).",
+          "feature": "Admins edit shared instruction content and manage users.",
+          "advantage": "Content updates happen in the app, with no code release.",
+          "benefit": "Customers always get the current instructions.",
+          "promised_land": "Which means the playbooks customers rely on stay fresh.",
+          "tags": [
+            "admin",
+            "users",
+            "instructions",
+            "internal"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "brand-base-wizard",
+    "design-template-gallery",
+    "template-preview-modal",
+    "brand-kit-builder",
+    "brand-kit-view",
+    "icp-4p-hooks",
+    "action-brief-wizard",
+    "icp-review-suggestions",
+    "brand-base-library"
+  ],
+  "motion_moments": [
+    {
+      "slug": "template-to-design-system",
+      "title": "Pick a website look in seconds",
+      "steps": [
+        "Open Create Brand Kit and click the Templates tab",
+        "Choose a category from the filter",
+        "Click Preview on a template",
+        "Toggle desktop, tablet, then mobile width",
+        "Click Use this Design System"
+      ],
+      "duration_s": 7,
+      "route": "/brand-kits/new"
+    },
+    {
+      "slug": "speak-your-brand",
+      "title": "Talk your answer, watch it save",
+      "steps": [
+        "Open a Brand Base question in the wizard",
+        "Click the microphone and speak",
+        "Transcribed text fills the answer box",
+        "Header flips from Saving to Saved and the answered count ticks up"
+      ],
+      "duration_s": 6,
+      "route": "/wizard/:id"
+    },
+    {
+      "slug": "generate-4p-hooks",
+      "title": "32 hooks from one buyer profile",
+      "steps": [
+        "Select a profile in an ICP project",
+        "Click Create 4Ps",
+        "Progress state shows while hooks are written",
+        "Scroll through Pain, Prize, Problems, and Path sets"
+      ],
+      "duration_s": 7,
+      "route": "/ideal-client-profiles"
+    },
+    {
+      "slug": "brand-from-url",
+      "title": "Turn any website into a style guide",
+      "steps": [
+        "In Create Brand Kit, open Simple > From URL",
+        "Type a website address and click analyze",
+        "Extracted colors and fonts populate the editor",
+        "Live preview restyles to match"
+      ],
+      "duration_s": 6,
+      "route": "/brand-kits/new"
+    }
+  ]
+}

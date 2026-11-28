@@ -1,0 +1,2551 @@
+{
+  "app": "Campaigns",
+  "slug": "campaigns",
+  "site_page": "/campaigns/",
+  "tagline": "Your AI campaign operating system.",
+  "elevator_pitch": "Campaigns turns one campaign goal into finished marketing. Alex, the AI campaign strategist, builds the plan and hands the work to 21 AI specialists who write the pages, emails, ads, scripts, decks, and even full websites, all from your Brand Kit and your buyer. You review, edit, keep versions, and choose what leaves the workspace.",
+  "in_app_guide_route": "/user-guide",
+  "areas": [
+    {
+      "name": "Welcome Dashboard",
+      "slug": "dashboard",
+      "nav_path": "Dashboard (/welcome)",
+      "summary": "Home base. Credits, quick links, campaign stats, recent activity, and latest assets on one screen.",
+      "features": [
+        {
+          "name": "Welcome Dashboard",
+          "slug": "welcome-dashboard",
+          "route": "/welcome",
+          "nav_path": "Dashboard",
+          "description": "Home screen with quick links, stats, recent activity, and latest assets.",
+          "feature": "One home screen. Quick links to every tool, plus counts of active campaigns, finished campaigns, quick chats, and total assets.",
+          "advantage": "Your whole marketing operation sits on one page. No hunting through menus to find last week's work.",
+          "benefit": "You open the app and know what is running, what is done, and where to go next.",
+          "promised_land": "Which means Monday morning starts with a clear head, not a scavenger hunt through tabs and folders.",
+          "tags": [
+            "dashboard",
+            "home",
+            "stats",
+            "quick links"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Stat tiles, quick-link row, and asset feed show the breadth of the app at a glance.",
+            "data_needed": "Several active and completed campaigns, a dozen recent assets with real titles, healthy credit balance.",
+            "url_hint": "/welcome"
+          },
+          "children": [
+            {
+              "name": "Quick Links Row",
+              "slug": "quick-links-row",
+              "route": "/welcome",
+              "nav_path": "Dashboard > Quick links",
+              "description": "Icon row: New Campaign, Agents, Workspace, Campaigns, Brand Kits, ICPs, Settings, User Guide, Admin.",
+              "feature": "One row of icons that jumps to every major area.",
+              "advantage": "Every tool is one click from home.",
+              "benefit": "You spend time making campaigns, not navigating.",
+              "promised_land": "Which means the app feels like your desk, not a maze.",
+              "tags": [
+                "navigation",
+                "shortcuts"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Campaign Stats Tiles",
+              "slug": "campaign-stats-tiles",
+              "route": "/welcome",
+              "nav_path": "Dashboard > Stats",
+              "description": "Counts of active campaigns, completed campaigns, quick chats, and total assets.",
+              "feature": "Live counts of what is in progress, finished, and produced.",
+              "advantage": "Progress is a number, not a feeling.",
+              "benefit": "You see output pile up in real time.",
+              "promised_land": "Which means you can point to proof that the marketing actually got made.",
+              "tags": [
+                "stats",
+                "progress",
+                "counts"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Recent Activity",
+              "slug": "recent-activity",
+              "route": "/welcome",
+              "nav_path": "Dashboard > Recent Activity",
+              "description": "Latest campaigns, chats, and builds with rename and delete; View All opens the Campaigns list.",
+              "feature": "A running list of your latest work with inline rename and delete.",
+              "advantage": "Pick up exactly where you left off.",
+              "benefit": "No lost threads between sessions.",
+              "promised_land": "Which means you never restart a campaign because you forgot where you put it.",
+              "tags": [
+                "recent",
+                "activity",
+                "resume",
+                "rename"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Latest Assets Feed",
+              "slug": "latest-assets-feed",
+              "route": "/welcome",
+              "nav_path": "Dashboard > Latest Assets",
+              "description": "Newest assets; click one to reopen the campaign, chat, or ICP run that made it.",
+              "feature": "The newest emails, pages, and scripts, each linked back to its source.",
+              "advantage": "Jump from a finished asset straight into the work that made it.",
+              "benefit": "You find and reuse your best pieces fast.",
+              "promised_land": "Which means that great email from last Tuesday is two clicks away, not buried.",
+              "tags": [
+                "assets",
+                "feed",
+                "latest"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Credit Balance and Top-Up",
+              "slug": "credit-balance-and-top-up",
+              "route": "/welcome",
+              "nav_path": "Dashboard > Top bar > Credit balance",
+              "description": "Live credit balance with low and negative warnings; click to add credits.",
+              "feature": "Your credit balance in the top bar, with warnings before you run dry and a one-click top-up.",
+              "advantage": "No surprise stalls mid-campaign.",
+              "benefit": "You always know how much AI work you can run.",
+              "promised_land": "Which means a launch never dies at 11 p.m. because the meter hit zero without warning.",
+              "tags": [
+                "credits",
+                "billing",
+                "balance",
+                "low credits"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Changelog",
+              "slug": "changelog",
+              "route": "/changelog",
+              "nav_path": "Dashboard > Top bar > Clock icon",
+              "description": "Full history of product updates.",
+              "feature": "A dated list of every product update.",
+              "advantage": "New tools show up where you already look.",
+              "benefit": "You use new features the week they ship.",
+              "promised_land": "Which means you keep getting more from the same membership without chasing announcements.",
+              "tags": [
+                "changelog",
+                "updates",
+                "whats new"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Avatar Menu",
+              "slug": "avatar-menu",
+              "route": "/welcome",
+              "nav_path": "Dashboard > Top bar > Avatar",
+              "description": "Account Settings, Integrations, and User Guide.",
+              "feature": "A top-right menu with account settings, integrations, and the guide.",
+              "advantage": "Settings and help are always in the same spot.",
+              "benefit": "Answers and account changes take seconds.",
+              "promised_land": "Which means you are never stuck wondering where a setting lives.",
+              "tags": [
+                "account",
+                "menu",
+                "help"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "The CRM Platform App Launcher",
+              "slug": "scale-plus-app-launcher",
+              "route": "/welcome",
+              "nav_path": "Dashboard > Top bar > App launcher",
+              "description": "Jump to other The CRM Platform apps from next to the logo.",
+              "feature": "A launcher that opens the other The CRM Platform apps under the same sign-in.",
+              "advantage": "One login, whole suite.",
+              "benefit": "You move from campaign to email to pages without new passwords.",
+              "promised_land": "Which means your marketing stack feels like one company, not twelve logins.",
+              "tags": [
+                "the crm platform",
+                "app switcher",
+                "sso"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "App Overview Intro",
+              "slug": "app-overview-intro",
+              "route": "/welcome",
+              "nav_path": "Dashboard > App overview",
+              "description": "A short first-run introduction that collapses to a slim bar once dismissed.",
+              "feature": "A short guided intro for new users.",
+              "advantage": "New users learn the map before they get lost.",
+              "benefit": "Your first session ends with something built.",
+              "promised_land": "Which means day one feels like progress, not homework.",
+              "tags": [
+                "onboarding",
+                "intro",
+                "first run"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "New Campaign Chooser",
+      "slug": "new-campaign",
+      "nav_path": "Dashboard > New Campaign",
+      "summary": "One screen to pick how to start: Campaign Wizard, AI Marketing Strategist, One-Click Webinar Funnel, Professional Brand Website, or Ideal Client Profiles. Ads, the Facebook ad builder, lives inside Campaigns and has its own card when it is on for your account.",
+      "features": [
+        {
+          "name": "New Campaign Chooser",
+          "slug": "new-campaign-chooser",
+          "route": "/welcome",
+          "nav_path": "Dashboard > New Campaign",
+          "description": "Four start cards plus an Ideal Client Profiles bar, and a Ads card when Ads is on for your account.",
+          "feature": "Four ways to start: a full wizard, a chat with Alex, a one-form webinar funnel, or a brand website. Plus a shortcut to buyer profiles.",
+          "advantage": "Each start path fits a different job, so you pick by goal instead of learning one rigid flow.",
+          "benefit": "You get to the right tool for today's job in one click.",
+          "promised_land": "Which means you start building the thing you need, not fighting the thing the software assumed you needed.",
+          "tags": [
+            "new campaign",
+            "start",
+            "chooser"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Four big cards read clearly as the app's main paths.",
+            "data_needed": "Default state; nothing special needed.",
+            "url_hint": "/welcome"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Campaign Wizard",
+      "slug": "campaign-wizard",
+      "nav_path": "Dashboard > New Campaign > Campaign Wizard",
+      "summary": "Seven-step builder. Pick funnels and tasks from the catalog, attach a Brand Kit, set details and context, customize, review, and launch.",
+      "features": [
+        {
+          "name": "Campaign Wizard",
+          "slug": "campaign-wizard",
+          "route": "/create-campaign",
+          "nav_path": "Dashboard > New Campaign > Campaign Wizard",
+          "description": "Seven steps from task catalog to launch, with a breadcrumb.",
+          "feature": "A seven-step builder: Tasks, Brand Kit, Details, Settings, Customize, Review, Launch.",
+          "advantage": "Every piece of the campaign shares one brief, one brand, and one set of instructions before any work starts.",
+          "benefit": "You get a full campaign where the emails, pages, and ads all say the same thing.",
+          "promised_land": "Which means your launch feels like one voice talking to your buyer, not five freelancers who never met.",
+          "tags": [
+            "wizard",
+            "campaign builder",
+            "steps"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The task catalog tile grid is the most visual proof of how much the app can build.",
+            "data_needed": "Funnels tab open with several funnel types and tasks checked, summary sidebar filled.",
+            "url_hint": "/create-campaign"
+          },
+          "children": [
+            {
+              "name": "Task Catalog",
+              "slug": "task-catalog",
+              "route": "/create-campaign",
+              "nav_path": "Dashboard > New Campaign > Campaign Wizard > Step 1 Select Work",
+              "description": "Two tabs: Choose Funnel Type for complete funnels, and Choose Tasks for single pieces like emails, ads, copy, and custom tasks.",
+              "feature": "A catalog of funnel types and marketing tasks, grouped in tabs, with a live summary sidebar.",
+              "advantage": "You shop for deliverables like a menu instead of writing prompts from scratch.",
+              "benefit": "You order a full campaign's worth of work in minutes.",
+              "promised_land": "Which means you stop staring at a blank prompt box wondering what to ask for.",
+              "tags": [
+                "catalog",
+                "tasks",
+                "funnels",
+                "emails",
+                "ads",
+                "copywriting"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Colorful tile grid of funnel types and task categories.",
+                "data_needed": "Funnels tab with 3-4 tiles selected and the summary sidebar listing picked pages.",
+                "url_hint": "/create-campaign"
+              },
+              "children": [
+                {
+                  "name": "Funnel Types and Page Picker",
+                  "slug": "funnel-types-and-page-picker",
+                  "route": "/create-campaign",
+                  "nav_path": "Dashboard > New Campaign > Campaign Wizard > Step 1 > Funnels",
+                  "description": "23 funnel types (VSL, webinar, quiz, challenge, product launch, e-commerce, and more); open one to pick its pages.",
+                  "feature": "Pick a funnel type, then check the exact pages you want.",
+                  "advantage": "Build the whole funnel or only the pages you are missing.",
+                  "benefit": "No paying for pages you already have.",
+                  "promised_land": "Which means you fill the gap in your funnel tonight instead of rebuilding it from zero.",
+                  "tags": [
+                    "funnels",
+                    "vsl",
+                    "webinar",
+                    "quiz",
+                    "pages"
+                  ],
+                  "screenshot": {
+                    "priority": 2,
+                    "why": "Page checklist modal shows funnel depth.",
+                    "data_needed": "Webinar funnel open with registration, replay, and thank-you pages checked.",
+                    "url_hint": "/create-campaign"
+                  },
+                  "children": []
+                },
+                {
+                  "name": "Modern or Classic Funnel Design",
+                  "slug": "modern-or-classic-funnel-design",
+                  "route": "/create-campaign",
+                  "nav_path": "Dashboard > New Campaign > Campaign Wizard > Step 1 > Funnels > Design style",
+                  "description": "Modern AI Design (default) or Classic Direct Response.",
+                  "feature": "Two design styles. Modern builds one shared design system per funnel; Classic follows long-form direct-response layout.",
+                  "advantage": "Every page in a Modern funnel matches, from opt-in to thank-you.",
+                  "benefit": "Your funnel looks like one brand, not a patchwork.",
+                  "promised_land": "Which means buyers trust the page because nothing about it looks stitched together.",
+                  "tags": [
+                    "design",
+                    "modern",
+                    "classic",
+                    "direct response"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Quick Settings Windows",
+                  "slug": "quick-settings-windows",
+                  "route": "/create-campaign",
+                  "nav_path": "Dashboard > New Campaign > Campaign Wizard > Step 1 > item settings",
+                  "description": "Settings for lead magnet images and AI cover, slide-deck length (30/60/90 min), sales-letter length, email series, and video-script duration.",
+                  "feature": "Small settings windows for the details that matter: deck length, letter length, script duration, email count, lead magnet cover.",
+                  "advantage": "You shape each deliverable before it is written, not after.",
+                  "benefit": "Fewer rewrites.",
+                  "promised_land": "Which means the first draft already fits your webinar slot and your ad length.",
+                  "tags": [
+                    "settings",
+                    "duration",
+                    "slide deck",
+                    "lead magnet",
+                    "vsl length"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Smart Dependencies",
+                  "slug": "smart-dependencies",
+                  "route": "/create-campaign",
+                  "nav_path": "Dashboard > New Campaign > Campaign Wizard > Step 1",
+                  "description": "Adds required pieces automatically, like a welcome email for an opt-in page.",
+                  "feature": "When one task needs another, the wizard adds it for you.",
+                  "advantage": "No broken funnels with a missing piece.",
+                  "benefit": "Everything you launch connects.",
+                  "promised_land": "Which means no new lead ever lands on an opt-in page and then hears nothing.",
+                  "tags": [
+                    "dependencies",
+                    "auto add"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Quick Start Templates",
+                  "slug": "quick-start-templates",
+                  "route": "/create-campaign",
+                  "nav_path": "Dashboard > New Campaign > Campaign Wizard > Step 1 > Templates",
+                  "description": "Preset bundles: Product Launch, High Ticket, Evergreen Webinar, Tripwire/SLO, Local Lead Gen.",
+                  "feature": "One-click bundles of the tasks a common campaign needs.",
+                  "advantage": "Start from a known campaign shape instead of a blank list.",
+                  "benefit": "A full plan in one click.",
+                  "promised_land": "Which means you can launch a standard campaign type even on your first try.",
+                  "tags": [
+                    "templates",
+                    "presets",
+                    "product launch",
+                    "tripwire"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Custom Tasks",
+                  "slug": "custom-tasks",
+                  "route": "/create-campaign",
+                  "nav_path": "Dashboard > New Campaign > Campaign Wizard > Step 1 > Custom Tasks",
+                  "description": "Add your own deliverable when the catalog does not have it.",
+                  "feature": "Describe any deliverable the catalog lacks and add it to the campaign.",
+                  "advantage": "The catalog never boxes you in.",
+                  "benefit": "Odd, specific asks still get done.",
+                  "promised_land": "Which means your weird-but-brilliant idea gets built too.",
+                  "tags": [
+                    "custom",
+                    "tasks"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Variants",
+                  "slug": "variants",
+                  "route": "/create-campaign",
+                  "nav_path": "Dashboard > New Campaign > Campaign Wizard > Step 1 > Configure Variant",
+                  "description": "Pick a variant for an item, such as copy only or VSL.",
+                  "feature": "Choose the version of a deliverable you want, like copy only or a VSL version.",
+                  "advantage": "You get the format you will actually use.",
+                  "benefit": "No converting formats later.",
+                  "promised_land": "Which means the asset drops straight into the tool you already use.",
+                  "tags": [
+                    "variants",
+                    "copy only",
+                    "vsl"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "BNSN Copy Option",
+                  "slug": "bnsn-copy-option",
+                  "route": "/create-campaign",
+                  "nav_path": "Dashboard > New Campaign > Campaign Wizard > Step 1 > BNSN banner",
+                  "description": "Optional BNSN direct-response copy for VSL scripts, sales pages, and long sales letters.",
+                  "feature": "An optional BNSN copy engine for long-form sales copy; Ryan writes it when BNSN is off.",
+                  "advantage": "Choose a dedicated direct-response engine for your biggest sales pieces.",
+                  "benefit": "Stronger long-form copy options.",
+                  "promised_land": "Which means your most important sales page gets your strongest writer.",
+                  "tags": [
+                    "bnsn",
+                    "copywriting",
+                    "sales letter"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Task Code Pills",
+                  "slug": "task-code-pills",
+                  "route": "/create-campaign",
+                  "nav_path": "Dashboard > New Campaign > Campaign Wizard > Step 1 > catalog items",
+                  "description": "Superpowers members see a short code on each catalog item.",
+                  "feature": "A short code on each catalog item that your AI tool understands.",
+                  "advantage": "Order the same deliverable from your own AI assistant by code.",
+                  "benefit": "Repeat work gets fast.",
+                  "promised_land": "Which means you can say 'build this page' to your desktop agent and it knows exactly what you mean.",
+                  "tags": [
+                    "task code",
+                    "superpowers",
+                    "codes"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Brand Kit Step",
+              "slug": "brand-kit-step",
+              "route": "/create-campaign",
+              "nav_path": "Dashboard > New Campaign > Campaign Wizard > Step 2 Brand Kit",
+              "description": "Pick or create a Brand Kit, choose the visual guide, attach an ICP, and set funnel color preference. Kits made from a premium template build pages that match the template.",
+              "feature": "Attach your brand, your style guide or DESIGN.md, an ideal client profile, and a color rule (Direct Response, Brand Kit Colors, or Brand Hints). When your kit came from a premium template, Brand Kit Colors is picked for you and every funnel page is built from that template's look.",
+              "advantage": "Every specialist builds from the same brand facts and the same buyer, and template kits give you pages that look like the preview you picked.",
+              "benefit": "Assets look and sound like you.",
+              "promised_land": "Which means nobody reads your ads and thinks a stranger wrote them.",
+              "tags": [
+                "brand kit",
+                "icp",
+                "colors",
+                "design.md",
+                "premium templates"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Campaign Details",
+              "slug": "campaign-details",
+              "route": "/create-campaign",
+              "nav_path": "Dashboard > New Campaign > Campaign Wizard > Step 3 Details",
+              "description": "Name and short description.",
+              "feature": "Name the campaign and describe it in a sentence.",
+              "advantage": "A clear label keeps the list tidy.",
+              "benefit": "You find it later without guessing.",
+              "promised_land": "Which means your campaign list reads like a plan, not a junk drawer.",
+              "tags": [
+                "details",
+                "name"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Settings and Context Documents",
+              "slug": "settings-and-context-documents",
+              "route": "/create-campaign",
+              "nav_path": "Dashboard > New Campaign > Campaign Wizard > Step 4 Settings",
+              "description": "Campaign instructions, context uploads (PDF, Word, text, Markdown, HTML, RTF, PowerPoint, images), language, tone, reading level.",
+              "feature": "Upload your notes, decks, and docs, then set language, tone, and reading level.",
+              "advantage": "Specialists write from your real material, not guesses.",
+              "benefit": "Copy that knows your offer.",
+              "promised_land": "Which means the AI talks about your product like someone who has actually read your notes.",
+              "tags": [
+                "context",
+                "uploads",
+                "tone",
+                "language",
+                "reading level"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Per-Task Customization",
+              "slug": "per-task-customization",
+              "route": "/create-campaign",
+              "nav_path": "Dashboard > New Campaign > Campaign Wizard > Step 5 Customize",
+              "description": "Add instructions or a document to any single task, and add to or replace the defaults.",
+              "feature": "Give one task its own instructions and files.",
+              "advantage": "Fine control on the pieces you care most about.",
+              "benefit": "The sales page gets your special angle; the rest runs on defaults.",
+              "promised_land": "Which means you steer the parts that matter and let the team handle the rest.",
+              "tags": [
+                "customize",
+                "instructions",
+                "per task"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Review Step",
+              "slug": "review-step",
+              "route": "/create-campaign",
+              "nav_path": "Dashboard > New Campaign > Campaign Wizard > Step 6 Review",
+              "description": "Summary of everything the team will create.",
+              "feature": "One summary of every deliverable before launch.",
+              "advantage": "Catch mistakes before credits are spent.",
+              "benefit": "Launch with confidence.",
+              "promised_land": "Which means you press launch knowing exactly what will land on your desk.",
+              "tags": [
+                "review",
+                "summary"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Launch Options",
+              "slug": "launch-options",
+              "route": "/create-campaign",
+              "nav_path": "Dashboard > New Campaign > Campaign Wizard > Step 7 Launch",
+              "description": "Collaborative Workspace, Conversational Chat, or Superpowers / External Agent.",
+              "feature": "Three ways to run it: parallel specialists in a workspace, a chat with live feedback, or a token and context ZIP for your desktop AI.",
+              "advantage": "The same campaign runs where you like to work.",
+              "benefit": "You choose speed, conversation, or local control.",
+              "promised_land": "Which means the tool bends to your workflow instead of forcing you into its own.",
+              "tags": [
+                "launch",
+                "execution mode",
+                "superpowers",
+                "token"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Campaign Workspace",
+      "slug": "campaign-workspace",
+      "nav_path": "Campaigns > open a campaign",
+      "summary": "Where the campaign runs. Live specialist progress, Alex's messages, the Assets Shelf, editor, exports, and retries.",
+      "features": [
+        {
+          "name": "Campaign Collaboration Workspace",
+          "slug": "campaign-collaboration-workspace",
+          "route": "/campaign/:id/collaborate",
+          "nav_path": "Campaigns > Campaign > Collaboration",
+          "description": "Live progress header, specialist status, and Alex's updates while work runs in parallel.",
+          "feature": "A live room where Alex hands tasks to specialists and you watch each one work.",
+          "advantage": "Many specialists work at once, all on one plan, and you see every step.",
+          "benefit": "A full campaign arrives in one sitting while you watch it get built.",
+          "promised_land": "Which means the work of a whole marketing team shows up without you managing a whole marketing team.",
+          "tags": [
+            "workspace",
+            "collaboration",
+            "live",
+            "specialists",
+            "progress"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Live parallel progress with specialist avatars is the product's signature moment.",
+            "data_needed": "A running campaign with 4-6 specialists mid-task, some assets done, progress bar around 60 percent.",
+            "url_hint": "/campaign/:id/collaborate"
+          },
+          "children": [
+            {
+              "name": "Auto or Manual Execution",
+              "slug": "auto-or-manual-execution",
+              "route": "/campaign/:id/collaborate",
+              "nav_path": "Campaigns > Campaign > Collaboration > Execution controls",
+              "description": "Auto runs the full plan; Manual runs one task at a time.",
+              "feature": "Run the whole plan at once, or step through it task by task.",
+              "advantage": "Full speed or full control, your pick.",
+              "benefit": "You review as much or as little as you want.",
+              "promised_land": "Which means you can trust the machine on a busy day and steer every line on a big launch.",
+              "tags": [
+                "auto",
+                "manual",
+                "execution"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Plan Approval",
+              "slug": "plan-approval",
+              "route": "/campaign/:id/collaborate",
+              "nav_path": "Campaigns > Campaign > Collaboration > Execution Plan",
+              "description": "Review Alex's execution plan and request modifications.",
+              "feature": "See Alex's plan before work starts and ask for changes.",
+              "advantage": "You approve the strategy, not just the output.",
+              "benefit": "No wasted credits on the wrong plan.",
+              "promised_land": "Which means you stay the boss of the campaign even when AI does the work.",
+              "tags": [
+                "plan",
+                "approval",
+                "alex"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Conversation Tab",
+              "slug": "conversation-tab",
+              "route": "/campaign/:id/collaborate",
+              "nav_path": "Campaigns > Campaign > Conversation",
+              "description": "Chat thread with Alex and each specialist; attach images or docs.",
+              "feature": "A message thread with Alex and each specialist, with file attachments.",
+              "advantage": "Give feedback in plain words, right where the work happens.",
+              "benefit": "Revisions without leaving the page.",
+              "promised_land": "Which means fixing a headline is a sentence, not a meeting.",
+              "tags": [
+                "conversation",
+                "chat",
+                "feedback",
+                "attachments"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Retry and Restart Pending Steps",
+              "slug": "retry-and-restart-pending-steps",
+              "route": "/campaign/:id/collaborate",
+              "nav_path": "Campaigns > Campaign > Collaboration > Retry",
+              "description": "Retry failed steps or restart pending ones; Alex replays delegated work.",
+              "feature": "Retry any failed step and restart the ones that stalled.",
+              "advantage": "One hiccup does not sink the whole campaign.",
+              "benefit": "Work finishes even after an error.",
+              "promised_land": "Which means a glitch costs you a click, not a weekend.",
+              "tags": [
+                "retry",
+                "restart",
+                "recovery"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Start Fresh or Clone",
+              "slug": "start-fresh-or-clone",
+              "route": "/campaign/:id/collaborate",
+              "nav_path": "Campaigns > Campaign > Start Fresh / Clone",
+              "description": "Reset the campaign, or clone it to generate new assets under a new name.",
+              "feature": "Reset a campaign or clone it into a new one with fresh assets.",
+              "advantage": "Reuse a winning setup without retyping it.",
+              "benefit": "New versions in seconds.",
+              "promised_land": "Which means your best campaign becomes a template you can run again next month.",
+              "tags": [
+                "clone",
+                "reset",
+                "reroll",
+                "duplicate"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Download All Assets",
+              "slug": "download-all-assets",
+              "route": "/campaign/:id/collaborate",
+              "nav_path": "Campaigns > Campaign > Download All",
+              "description": "Download everything, or a quick download in default formats.",
+              "feature": "Download every asset in one go.",
+              "advantage": "No copying pieces one by one.",
+              "benefit": "The whole campaign on your drive.",
+              "promised_land": "Which means handing a campaign to your VA or client is one file, not forty.",
+              "tags": [
+                "download",
+                "zip",
+                "export"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Completion Summary",
+              "slug": "completion-summary",
+              "route": "/campaign/:id/collaborate",
+              "nav_path": "Campaigns > Campaign > Collaboration > Summary",
+              "description": "Tasks completed, assets created, specialists involved, completion rate, and the campaign team.",
+              "feature": "A finish-line report with task, asset, and specialist counts.",
+              "advantage": "Clear proof of what got done.",
+              "benefit": "You see the full haul at a glance.",
+              "promised_land": "Which means you can show your team exactly what one afternoon produced.",
+              "tags": [
+                "summary",
+                "completion",
+                "report"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Add Tasks and Funnels",
+              "slug": "add-tasks-and-funnels",
+              "route": "/campaign/:id/collaborate",
+              "nav_path": "Campaigns > Campaign > Assets Shelf > Add",
+              "description": "Open the wizard to add more work; new assets appear on return.",
+              "feature": "Add more deliverables to a running campaign.",
+              "advantage": "Grow a campaign instead of starting another.",
+              "benefit": "One campaign holds everything for one offer.",
+              "promised_land": "Which means your whole launch lives in one place as it grows.",
+              "tags": [
+                "add tasks",
+                "expand"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Assets Shelf",
+          "slug": "assets-shelf",
+          "route": "/campaign/:id/collaborate",
+          "nav_path": "Campaigns > Campaign > Assets Shelf",
+          "description": "Every finished asset, with search, type and status filters (Scratchpad, Revisions, Final), and bulk export.",
+          "feature": "A shelf of every asset with search and filters for draft, revision, and final.",
+          "advantage": "Drafts and finals never get mixed up.",
+          "benefit": "You grab the right version every time.",
+          "promised_land": "Which means the email you send is the one you approved, not the one from three drafts ago.",
+          "tags": [
+            "assets",
+            "shelf",
+            "search",
+            "filter",
+            "final",
+            "revisions"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A full shelf of named assets is the clearest picture of volume.",
+            "data_needed": "20+ assets across emails, pages, ads, and scripts with Final and Revision badges.",
+            "url_hint": "/campaign/:id/collaborate"
+          },
+          "children": [
+            {
+              "name": "Asset Editor with Versions",
+              "slug": "asset-editor-with-versions",
+              "route": "/campaign/:id/collaborate",
+              "nav_path": "Campaigns > Campaign > Assets Shelf > open asset",
+              "description": "Rich-text editor; each save makes a new version and keeps earlier ones.",
+              "feature": "A full editor with formatting, links, and highlights. Every save keeps the old version.",
+              "advantage": "Edit freely without losing the original.",
+              "benefit": "Safe, fast edits.",
+              "promised_land": "Which means you can rewrite boldly because the last good version is always one click back.",
+              "tags": [
+                "editor",
+                "versions",
+                "history",
+                "edit"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Editor with a real sales email open shows the output quality.",
+                "data_needed": "A long-form sales email or page copy with headings and bullets.",
+                "url_hint": "/campaign/:id/collaborate"
+              },
+              "children": []
+            },
+            {
+              "name": "HTML Preview",
+              "slug": "html-preview",
+              "route": "/campaign/:id/collaborate",
+              "nav_path": "Campaigns > Campaign > Assets Shelf > asset > Preview",
+              "description": "Preview page assets as rendered HTML, in the panel or a new window.",
+              "feature": "See funnel pages as real web pages, not code.",
+              "advantage": "Judge the page the way a buyer will see it.",
+              "benefit": "Faster sign-off.",
+              "promised_land": "Which means you approve pages by looking at them, like a normal person.",
+              "tags": [
+                "preview",
+                "html",
+                "pages"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Rendered funnel pages are the most visual output in the app.",
+                "data_needed": "A Modern-design sales or registration page with brand colors and imagery.",
+                "url_hint": "/campaign/:id/collaborate"
+              },
+              "children": []
+            },
+            {
+              "name": "Multi-Format Export",
+              "slug": "multi-format-export",
+              "route": "/campaign/:id/collaborate",
+              "nav_path": "Campaigns > Campaign > Assets Shelf > asset menu > Export",
+              "description": "Export as .txt, .rtf, .doc, .docx, .pdf, .html, or .md; copy; Google Docs.",
+              "feature": "Export any asset in seven file formats, copy it, or send it to Google Docs.",
+              "advantage": "Assets fit whatever tool your team already uses.",
+              "benefit": "No reformatting.",
+              "promised_land": "Which means your copywriter, designer, and VA each get the file type they like.",
+              "tags": [
+                "export",
+                "pdf",
+                "docx",
+                "markdown",
+                "google docs"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Export to Page Builders",
+              "slug": "export-to-page-builders",
+              "route": "/campaign/:id/collaborate",
+              "nav_path": "Campaigns > Campaign > asset > Export to Page Builder",
+              "description": "Page code ready for other page builders.",
+              "feature": "Pull a page out as code ready for other page builders.",
+              "advantage": "Pages move to where your funnels already live.",
+              "benefit": "Go live without a rebuild.",
+              "promised_land": "Which means the page you approved today can be taking leads tonight.",
+              "tags": [
+                "gohighlevel",
+                "clickfunnels",
+                "page builders",
+                "export"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Open in your code editor",
+              "slug": "open-in-vs-code-or-cursor",
+              "route": "/campaign/:id/collaborate",
+              "nav_path": "Campaigns > Campaign > asset menu > Open in Editor",
+              "description": "Open an asset in your code editor, in the current project or a new window.",
+              "feature": "Send an asset straight into your code editor.",
+              "advantage": "Developers edit in their own tool.",
+              "benefit": "No copy-paste handoff.",
+              "promised_land": "Which means your developer starts on the real file, not a screenshot in Slack.",
+              "tags": [
+                "vs code",
+                "cursor",
+                "developer"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Final Assets HTML and ZIP Export",
+              "slug": "final-assets-html-and-zip-export",
+              "route": "/campaign/:id/collaborate",
+              "nav_path": "Campaigns > Campaign > Assets Shelf > export menu",
+              "description": "Export all final assets as one HTML document or one ZIP of separate files; export a campaign summary.",
+              "feature": "Bundle every final asset into one HTML doc or a ZIP.",
+              "advantage": "Hand off the whole campaign in one file.",
+              "benefit": "Clean client and team handoffs.",
+              "promised_land": "Which means your client opens one link and sees a finished campaign, not a pile of drafts.",
+              "tags": [
+                "zip",
+                "html",
+                "bundle",
+                "handoff"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Presentation Kit",
+              "slug": "presentation-kit",
+              "route": "/campaign/:id/collaborate",
+              "nav_path": "Campaigns > Campaign > Assets Shelf > See how to use this kit",
+              "description": "Webinar decks arrive as a paste-ready kit for an AI slide tool, with a See how tutorial.",
+              "feature": "Deck content packaged to paste into an AI slide tool, with a how-to.",
+              "advantage": "Turn a script into real slides fast.",
+              "benefit": "A presentable deck without design work.",
+              "promised_land": "Which means you walk into your webinar with slides that look designed, not thrown together the night before.",
+              "tags": [
+                "presentation",
+                "slides",
+                "gamma",
+                "webinar deck"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Slide Viewer and HTML Slideshow",
+              "slug": "slide-viewer-and-html-slideshow",
+              "route": "/campaign/:id/collaborate",
+              "nav_path": "Campaigns > Campaign > Assets Shelf > View Slides",
+              "description": "View real slide decks and download them as an HTML slideshow.",
+              "feature": "View slides in the app and download them as a slideshow.",
+              "advantage": "Present from any browser.",
+              "benefit": "No slide software needed.",
+              "promised_land": "Which means you can present from any laptop in the room.",
+              "tags": [
+                "slides",
+                "slideshow",
+                "view slides"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Rendered slide thumbnails are strongly visual.",
+                "data_needed": "A 10+ slide deck with a real title and brand theme.",
+                "url_hint": "/campaign/:id/collaborate"
+              },
+              "children": []
+            },
+            {
+              "name": "Branded Lead Magnet PDFs",
+              "slug": "branded-lead-magnet-pdfs",
+              "route": "/campaign/:id/collaborate",
+              "nav_path": "Campaigns > Campaign > Assets Shelf > lead magnet",
+              "description": "Lead magnets download as branded PDFs.",
+              "feature": "Lead magnets come out as branded PDFs.",
+              "advantage": "Ready to give away the moment they finish.",
+              "benefit": "No designer needed.",
+              "promised_land": "Which means your opt-in bribe looks as good as the brand behind it.",
+              "tags": [
+                "lead magnet",
+                "pdf",
+                "ebook"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Superpowers Asset Code",
+              "slug": "superpowers-asset-code",
+              "route": "/campaign/:id/collaborate",
+              "nav_path": "Campaigns > Campaign > asset menu > Get Superpowers Code",
+              "description": "An ax- code points your AI tool at one asset; revoke or rotate; expires in 30 days.",
+              "feature": "A short code that lets your desktop AI edit or clone one exact asset.",
+              "advantage": "Precise edits without re-sending the whole campaign.",
+              "benefit": "Surgical changes from your own AI assistant.",
+              "promised_land": "Which means 'tighten the headline on that page' just works, on the right page.",
+              "tags": [
+                "asset code",
+                "superpowers",
+                "ax"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Campaign Overview",
+          "slug": "campaign-overview",
+          "route": "/campaign/:id/overview",
+          "nav_path": "Campaigns > Campaign > Overview",
+          "description": "Messages, active specialists, inputs, selected work, brand kit, settings, plan preview, and next steps.",
+          "feature": "A dashboard for one campaign: stats, brand kit, settings, selected work, the specialist team, and a plan preview.",
+          "advantage": "Everything about one campaign on a single page.",
+          "benefit": "You brief a teammate in one screen.",
+          "promised_land": "Which means anyone can pick up the campaign without a 30-minute catch-up call.",
+          "tags": [
+            "overview",
+            "campaign details",
+            "plan preview"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Stat cards and campaign details give a clean dashboard shot.",
+            "data_needed": "A finished campaign with messages, assets, brand kit, and several specialists.",
+            "url_hint": "/campaign/:id/overview"
+          },
+          "children": [
+            {
+              "name": "Campaign Token and Instruction File",
+              "slug": "campaign-token-and-instruction-file",
+              "route": "/campaign/:id/overview",
+              "nav_path": "Campaigns > Campaign > Overview > Generate Campaign Token",
+              "description": "Generate a cc- token or download the instruction context file for an external agent.",
+              "feature": "A token and context file that load this campaign into your own AI assistant.",
+              "advantage": "Build the campaign locally with your own AI tool.",
+              "benefit": "Full control on your own machine.",
+              "promised_land": "Which means your campaign is never trapped inside one browser tab.",
+              "tags": [
+                "token",
+                "cc",
+                "context file",
+                "superpowers"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI Marketing Strategist (Agentic Chat)",
+      "slug": "agentic-chat",
+      "nav_path": "Dashboard > New Campaign > AI Marketing Strategist",
+      "summary": "Talk with Alex. He asks discovery questions, recommends work, hands tasks to specialists, and shows progress and assets in a side panel.",
+      "features": [
+        {
+          "name": "AI Marketing Strategist Chat",
+          "slug": "ai-marketing-strategist-chat",
+          "route": "/agentic-chat",
+          "nav_path": "Dashboard > New Campaign > AI Marketing Strategist",
+          "description": "A conversation with Alex, who plans and delegates to specialists.",
+          "feature": "A chat with Alex, the campaign manager. He asks questions, recommends work, and hands tasks to the right specialist.",
+          "advantage": "You describe the goal; Alex figures out the deliverables and who should make them.",
+          "benefit": "Strategy and production in one conversation.",
+          "promised_land": "Which means you get a marketing strategist on call at 2 a.m., without the retainer.",
+          "tags": [
+            "chat",
+            "alex",
+            "strategist",
+            "agentic"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Chat with choice buttons and a live side panel shows the agentic flow.",
+            "data_needed": "A session where Alex has asked questions, offered choice buttons, and 2-3 assets are done in the side panel.",
+            "url_hint": "/agentic-chat"
+          },
+          "children": [
+            {
+              "name": "Choice Buttons",
+              "slug": "choice-buttons",
+              "route": "/agentic-chat",
+              "nav_path": "Dashboard > New Campaign > AI Marketing Strategist > message options",
+              "description": "Single or multiple-choice buttons when Alex offers options, plus a type-your-own field.",
+              "feature": "Click an answer instead of typing it.",
+              "advantage": "Discovery goes fast.",
+              "benefit": "Less typing, faster plans.",
+              "promised_land": "Which means you can brief a campaign from your phone between meetings.",
+              "tags": [
+                "choices",
+                "buttons",
+                "discovery"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "File Attachments and Drag-Drop",
+              "slug": "file-attachments-and-drag-drop",
+              "route": "/agentic-chat",
+              "nav_path": "Dashboard > New Campaign > AI Marketing Strategist > message box",
+              "description": "Drop images, PDFs, and documents into any message with instant previews.",
+              "feature": "Drop files into the chat and Alex reads them.",
+              "advantage": "Share your real material, not a summary of it.",
+              "benefit": "Sharper answers.",
+              "promised_land": "Which means Alex works from your actual sales deck, not your memory of it.",
+              "tags": [
+                "attachments",
+                "upload",
+                "drag and drop"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Editing Context",
+              "slug": "editing-context",
+              "route": "/agentic-chat",
+              "nav_path": "Dashboard > New Campaign > AI Marketing Strategist > Editing Context",
+              "description": "Pin existing assets as context for your next message.",
+              "feature": "Point Alex at specific assets before you ask for changes.",
+              "advantage": "Revisions target the right piece.",
+              "benefit": "Edits land where you meant.",
+              "promised_land": "Which means 'make this punchier' improves the email you picked, not a random one.",
+              "tags": [
+                "context",
+                "edit",
+                "assets"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Side Panel: Progress, Assets, Details",
+              "slug": "side-panel-progress-assets-details",
+              "route": "/agentic-chat",
+              "nav_path": "Dashboard > New Campaign > AI Marketing Strategist > right panel",
+              "description": "Active specialist, live progress list, finished assets, brand kit details, and your answers.",
+              "feature": "A side panel showing who is working, what is done, and what Alex knows about you.",
+              "advantage": "You watch the work and the brief side by side.",
+              "benefit": "No wondering what is happening.",
+              "promised_land": "Which means you feel in control while the AI does the heavy lifting.",
+              "tags": [
+                "progress",
+                "assets",
+                "details",
+                "panel"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Brand Kit Attach",
+              "slug": "brand-kit-attach",
+              "route": "/agentic-chat",
+              "nav_path": "Dashboard > New Campaign > AI Marketing Strategist > Brand Kit",
+              "description": "Attach a Brand Kit to the chat.",
+              "feature": "Plug your brand into the conversation.",
+              "advantage": "Every answer follows your brand.",
+              "benefit": "On-brand output from chat one.",
+              "promised_land": "Which means quick asks still come out sounding like your company.",
+              "tags": [
+                "brand kit"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Chat Session List",
+              "slug": "chat-session-list",
+              "route": "/agentic-chat",
+              "nav_path": "Dashboard > New Campaign > AI Marketing Strategist > sidebar",
+              "description": "Search, rename, and delete past AI campaign chats.",
+              "feature": "A searchable list of past chats with rename and delete.",
+              "advantage": "Old strategy sessions stay findable.",
+              "benefit": "Reuse past thinking.",
+              "promised_land": "Which means last quarter's brainstorm is still there when you need it.",
+              "tags": [
+                "sessions",
+                "history",
+                "search"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "One-Click Webinar Funnel",
+      "slug": "webinar-funnel",
+      "nav_path": "Dashboard > New Campaign > One-Click Webinar Funnel",
+      "summary": "One form builds registration, replay, checkout, and thank-you pages, a Presentation Kit, and 26 emails in six sequences.",
+      "features": [
+        {
+          "name": "One-Click Webinar Funnel",
+          "slug": "one-click-webinar-funnel",
+          "route": "/create-webinar-funnel",
+          "nav_path": "Dashboard > New Campaign > One-Click Webinar Funnel",
+          "description": "One page, one form, one launch for a complete webinar campaign.",
+          "feature": "One form that builds the pages, the presentation, and 26 emails for a webinar.",
+          "advantage": "The whole webinar machine comes from one form instead of a dozen separate projects.",
+          "benefit": "A full webinar campaign ready to load and run.",
+          "promised_land": "Which means you can announce a webinar on Monday and have every page and email ready by lunch.",
+          "tags": [
+            "webinar",
+            "funnel",
+            "one click",
+            "emails"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A single form that yields a whole funnel is a strong before-and-after story.",
+            "data_needed": "Form filled: campaign name, main brand kit, transcript uploaded with Timestamps found, date and time set.",
+            "url_hint": "/create-webinar-funnel"
+          },
+          "children": [
+            {
+              "name": "Main Product and Upsell",
+              "slug": "main-product-and-upsell",
+              "route": "/create-webinar-funnel",
+              "nav_path": "Dashboard > New Campaign > One-Click Webinar Funnel > Brand Kit / Upsell",
+              "description": "Required main-product Brand Kit and optional upsell from a brand kit or one document.",
+              "feature": "Pick the main offer and add an optional upsell.",
+              "advantage": "The upsell page is built into the funnel.",
+              "benefit": "More revenue per buyer.",
+              "promised_land": "Which means every webinar sale has a natural next step built in.",
+              "tags": [
+                "upsell",
+                "brand kit",
+                "offer"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Webinar Source Material",
+              "slug": "webinar-source-material",
+              "route": "/create-webinar-funnel",
+              "nav_path": "Dashboard > New Campaign > One-Click Webinar Funnel > Source material",
+              "description": "Upload a transcript and/or a PowerPoint or PDF deck; timestamps detected automatically.",
+              "feature": "Upload the transcript or deck you already have.",
+              "advantage": "Emails and pages come from what you actually said.",
+              "benefit": "Copy that matches your talk.",
+              "promised_land": "Which means your follow-up emails quote the webinar your audience just watched.",
+              "tags": [
+                "transcript",
+                "slides",
+                "upload",
+                "timestamps"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Deck Choice and Presentation Critique",
+              "slug": "deck-choice-and-presentation-critique",
+              "route": "/create-webinar-funnel",
+              "nav_path": "Dashboard > New Campaign > One-Click Webinar Funnel > Deck choice",
+              "description": "Improve my presentation (with a critique), build a new one from the webinar, or skip.",
+              "feature": "Improve your deck with a critique, build a new one, or skip slides.",
+              "advantage": "Fix a weak deck before you present it.",
+              "benefit": "A stronger talk.",
+              "promised_land": "Which means you stop losing sales in the middle of slide 34.",
+              "tags": [
+                "deck",
+                "critique",
+                "presentation"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Schedule and Event Theme",
+              "slug": "schedule-and-event-theme",
+              "route": "/create-webinar-funnel",
+              "nav_path": "Dashboard > New Campaign > One-Click Webinar Funnel > Date, time, theme",
+              "description": "Date, time, and timezone in 15-minute steps, plus an optional event theme like Black Friday.",
+              "feature": "Set the date and time and pick a seasonal theme.",
+              "advantage": "Dates and themes flow into every email.",
+              "benefit": "Launch-ready copy with the right dates.",
+              "promised_land": "Which means nobody has to hand-edit the date in 26 emails.",
+              "tags": [
+                "schedule",
+                "timezone",
+                "theme",
+                "black friday"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Replay Expiration Countdown",
+              "slug": "replay-expiration-countdown",
+              "route": "/create-webinar-funnel",
+              "nav_path": "Dashboard > New Campaign > One-Click Webinar Funnel > Replay expiration",
+              "description": "Adds a live countdown and urgency to replay emails.",
+              "feature": "A replay deadline with a live countdown.",
+              "advantage": "Real urgency, built in.",
+              "benefit": "More replay viewers act.",
+              "promised_land": "Which means fence-sitters decide before the replay disappears.",
+              "tags": [
+                "replay",
+                "countdown",
+                "urgency"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Launch Workspace or Superpowers",
+              "slug": "launch-workspace-or-superpowers",
+              "route": "/create-webinar-funnel",
+              "nav_path": "Dashboard > New Campaign > One-Click Webinar Funnel > Where should we build it?",
+              "description": "Build in the Launch Workspace or with Superpowers from your own AI assistant.",
+              "feature": "Build in the browser or hand it to your desktop AI.",
+              "advantage": "Same funnel, your choice of engine.",
+              "benefit": "Work the way you like.",
+              "promised_land": "Which means the funnel gets built even if you live in your AI assistant all day.",
+              "tags": [
+                "launch",
+                "superpowers",
+                "codex"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "26-Email Webinar Sequences",
+              "slug": "26-email-webinar-sequences",
+              "route": "/create-webinar-funnel",
+              "nav_path": "Dashboard > New Campaign > One-Click Webinar Funnel > output",
+              "description": "Promotion (5), replay (3), indoctrination (3), no-show (5), left early (5), saw offer but didn't buy (5).",
+              "feature": "Six email sequences, one for each audience moment: promo, reminders, no-shows, early leavers, and non-buyers.",
+              "advantage": "Each group gets the message that fits what they did.",
+              "benefit": "More people show up and more buy.",
+              "promised_land": "Which means the people who missed the live event still hear the pitch that fits them.",
+              "tags": [
+                "emails",
+                "sequences",
+                "no-show",
+                "replay"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Replay Timestamp Bullets",
+              "slug": "replay-timestamp-bullets",
+              "route": "/create-webinar-funnel",
+              "nav_path": "Dashboard > New Campaign > One-Click Webinar Funnel > output > replay page",
+              "description": "One bullet per 5 minutes when your transcript has timestamps.",
+              "feature": "Replay pages list what happens every five minutes.",
+              "advantage": "Viewers jump to the part they care about.",
+              "benefit": "More replay watch time.",
+              "promised_land": "Which means a busy prospect skips straight to the offer and still buys.",
+              "tags": [
+                "replay",
+                "timestamps",
+                "bullets"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Brand Kits",
+      "slug": "brand-kits",
+      "nav_path": "Dashboard > Brand Kits",
+      "summary": "Saved brand facts, colors, fonts, and design direction that every specialist uses.",
+      "features": [
+        {
+          "name": "Brand Kit Library",
+          "slug": "brand-kit-library",
+          "route": "/welcome",
+          "nav_path": "Dashboard > Brand Kits",
+          "description": "All kits in one library: use, edit, duplicate, add a knowledge doc, or delete.",
+          "feature": "A library of saved brands you can reuse across every campaign.",
+          "advantage": "Set your brand once and every specialist uses it.",
+          "benefit": "Consistent brand across every asset.",
+          "promised_land": "Which means you never paste your brand story into a prompt again.",
+          "tags": [
+            "brand kit",
+            "library",
+            "brand"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Grid of kits with color swatches is visually rich.",
+            "data_needed": "4-6 kits with distinct palettes and logos.",
+            "url_hint": "/welcome"
+          },
+          "children": [
+            {
+              "name": "Create Brand Kit",
+              "slug": "create-brand-kit",
+              "route": "/welcome",
+              "nav_path": "Dashboard > Brand Kits > Create Brand Kit",
+              "description": "From documents, pasted text, a business template, a website URL, or Brands.",
+              "feature": "Build a kit from docs, text, a template, a website, or Brands.",
+              "advantage": "Start from whatever you already have.",
+              "benefit": "A usable brand in minutes.",
+              "promised_land": "Which means a brand-new client gets on-brand work on day one.",
+              "tags": [
+                "create",
+                "upload",
+                "url",
+                "template"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Import from Brands",
+              "slug": "import-from-brands",
+              "route": "/welcome",
+              "nav_path": "Dashboard > Brand Kits > Create > Use Brands",
+              "description": "Import a full BrandKit or just the knowledge base; linked ICPs import too.",
+              "feature": "Pull your Brands brand and buyer profiles straight in.",
+              "advantage": "No retyping across apps.",
+              "benefit": "One source of brand truth.",
+              "promised_land": "Which means a brand update in Brands shows up in your next campaign.",
+              "tags": [
+                "brands",
+                "import",
+                "icp"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Visual Theme Selector",
+              "slug": "visual-theme-selector",
+              "route": "/welcome",
+              "nav_path": "Dashboard > Brand Kits > Create > Visual Theme",
+              "description": "Library, Modify, Build, From Image, or From URL, with live preview.",
+              "feature": "Pick a theme from a library, tweak one, build one, or pull one from an image or a website.",
+              "advantage": "Get a polished look without a designer.",
+              "benefit": "Pro visuals fast.",
+              "promised_land": "Which means your pages look like you paid an agency even when you didn't.",
+              "tags": [
+                "theme",
+                "colors",
+                "fonts",
+                "preview"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Theme tiles and live preview are colorful and clear.",
+                "data_needed": "Library tab with Professional and Direct Response themes and one selected in preview.",
+                "url_hint": "/welcome"
+              },
+              "children": []
+            },
+            {
+              "name": "DESIGN.md Template Gallery",
+              "slug": "design-md-template-gallery",
+              "route": "/welcome",
+              "nav_path": "Dashboard > Brand Kits > Create > DESIGN.md",
+              "description": "Browse 75 DESIGN.md templates by category, or upload a DESIGN.md or brand-kit PDF.",
+              "feature": "Pick a design-system document that tells agents how your assets should look, beyond colors and fonts.",
+              "advantage": "Specialists follow spacing, imagery, and component rules, not just a palette.",
+              "benefit": "Assets that look designed, not generated.",
+              "promised_land": "Which means your funnel stops looking like every other AI page on the internet.",
+              "tags": [
+                "design.md",
+                "design system",
+                "templates"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "A gallery of 75 design templates is a strong visual.",
+                "data_needed": "Gallery open on 'All 75 templates' with preview modal of one.",
+                "url_hint": "/welcome"
+              },
+              "children": []
+            },
+            {
+              "name": "Theme Editor",
+              "slug": "theme-editor",
+              "route": "/welcome",
+              "nav_path": "Dashboard > Brand Kits > Create > Modify",
+              "description": "Edit colors and heading and body fonts.",
+              "feature": "Adjust colors and fonts by hand.",
+              "advantage": "Exact brand match.",
+              "benefit": "Your colors, your fonts.",
+              "promised_land": "Which means your brand guide is respected down to the hex code.",
+              "tags": [
+                "colors",
+                "typography",
+                "fonts"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Duplicate and Manage Kits",
+              "slug": "duplicate-and-manage-kits",
+              "route": "/welcome",
+              "nav_path": "Dashboard > Brand Kits > kit menu",
+              "description": "Edit, duplicate, or delete kits.",
+              "feature": "Copy a kit to make a variation.",
+              "advantage": "Test a new look without touching the original.",
+              "benefit": "Safe experiments.",
+              "promised_land": "Which means you can try a bold rebrand for one campaign and keep the classic for the rest.",
+              "tags": [
+                "duplicate",
+                "edit",
+                "delete"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Buyer Intelligence (Ideal Client Profiles)",
+      "slug": "buyer-intelligence",
+      "nav_path": "Dashboard > ICPs",
+      "summary": "A mini-app for ideal client profiles, 32 4P angles per profile, and ICP Campaign Concepts.",
+      "features": [
+        {
+          "name": "ICP Projects",
+          "slug": "icp-projects",
+          "route": "/ideal-client-profiles",
+          "nav_path": "Dashboard > ICPs > Projects",
+          "description": "Projects that group profiles for one brand, with Back to Campaigns always available.",
+          "feature": "A studio for building and storing ideal client profiles by brand.",
+          "advantage": "Your buyer research lives in one place and feeds every campaign.",
+          "benefit": "You know exactly who each campaign talks to.",
+          "promised_land": "Which means you stop writing to 'everyone' and start writing to the one person who buys.",
+          "tags": [
+            "icp",
+            "ideal client",
+            "buyer",
+            "projects"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Profile cards with personas look rich and human.",
+            "data_needed": "A project with 4 named profiles and filled summaries.",
+            "url_hint": "/ideal-client-profiles"
+          },
+          "children": [
+            {
+              "name": "Create Profiles from a BrandKit",
+              "slug": "create-profiles-from-a-brandkit",
+              "route": "/ideal-client-profiles",
+              "nav_path": "Dashboard > ICPs > Create from BrandKit",
+              "description": "Make 1, 2, 4, 6, or 8 profiles; let AI decide or steer each one with a note.",
+              "feature": "Generate several buyer profiles from your brand, steering each if you want.",
+              "advantage": "Distinct buyers, not one vague persona.",
+              "benefit": "Sharper targeting.",
+              "promised_land": "Which means each segment hears a pitch that feels written just for them.",
+              "tags": [
+                "generate",
+                "profiles",
+                "steer ai"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Import ICP Projects from Brands",
+              "slug": "import-icp-projects-from-brands",
+              "route": "/ideal-client-profiles",
+              "nav_path": "Dashboard > ICPs > Import from Brands",
+              "description": "Bring in a full ICP project and optionally attach it to a local BrandKit.",
+              "feature": "Pull full buyer projects from Brands.",
+              "advantage": "Research done once, used everywhere.",
+              "benefit": "No duplicate work.",
+              "promised_land": "Which means your buyer research keeps paying off across every app.",
+              "tags": [
+                "brands",
+                "import"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Profile Editor and Exports",
+              "slug": "profile-editor-and-exports",
+              "route": "/ideal-client-profiles/profiles",
+              "nav_path": "Dashboard > ICPs > Ideal Client Profiles",
+              "description": "Markdown editor; clone, delete, add with AI, upload .md; copy or download as Markdown or HTML; project ZIP.",
+              "feature": "Edit, clone, and export profiles in several formats.",
+              "advantage": "Profiles travel to any doc or team.",
+              "benefit": "Easy sharing.",
+              "promised_land": "Which means your whole team writes to the same buyer, not their own guess.",
+              "tags": [
+                "editor",
+                "markdown",
+                "export",
+                "zip"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "4P Angles",
+              "slug": "4p-angles",
+              "route": "/ideal-client-profiles/4ps",
+              "nav_path": "Dashboard > ICPs > 4P Angles",
+              "description": "32 angles per profile: 8 Pain, 8 Problem, 8 Path, 8 Prize, each with a hook, takeaway, and suggested use.",
+              "feature": "32 message angles per buyer, grouped as Pain, Problem, Path, and Prize.",
+              "advantage": "A ready bank of hooks instead of brainstorming from nothing.",
+              "benefit": "Endless fresh angles.",
+              "promised_land": "Which means you never run out of things to say in your ads.",
+              "tags": [
+                "4p",
+                "angles",
+                "hooks",
+                "pain",
+                "prize"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "A 4x8 grid of angles is dense, striking proof of depth.",
+                "data_needed": "A profile with all 32 angles generated and one expanded.",
+                "url_hint": "/ideal-client-profiles/4ps"
+              },
+              "children": []
+            },
+            {
+              "name": "How It Works and Tutorial",
+              "slug": "how-it-works-and-tutorial",
+              "route": "/ideal-client-profiles/how-it-works",
+              "nav_path": "Dashboard > ICPs > How It Works",
+              "description": "Workflow explainer and video tutorial.",
+              "feature": "A walkthrough and video of the whole Buyer Intelligence flow.",
+              "advantage": "Learn it once, use it right.",
+              "benefit": "Faster start.",
+              "promised_land": "Which means you get value from the studio in your first session.",
+              "tags": [
+                "tutorial",
+                "how it works",
+                "video"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "ICP Campaign Concepts",
+          "slug": "icp-campaign-concepts",
+          "route": "/icp-campaigns",
+          "nav_path": "Dashboard > ICPs > Campaign Concepts",
+          "description": "Pick a project, one ICP, and up to 5 concept types; each type yields 32 concepts plus a concept map.",
+          "feature": "Turn one buyer and their 32 angles into campaign concepts across up to five formats, from ads to VSL hooks to blog posts.",
+          "advantage": "Every concept ties back to a real pain, problem, path, or prize.",
+          "benefit": "A deep bank of on-target campaign ideas.",
+          "promised_land": "Which means you walk into planning with up to 160 concepts aimed at the right buyer, instead of a blank whiteboard.",
+          "tags": [
+            "concepts",
+            "icp campaigns",
+            "ads",
+            "hooks",
+            "swipes"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Concept cards grouped by type show volume and variety.",
+            "data_needed": "A completed run with 3 concept types, concept maps, and one expanded full draft.",
+            "url_hint": "/icp-campaign/:id"
+          },
+          "children": [
+            {
+              "name": "ICP Campaign Wizard",
+              "slug": "icp-campaign-wizard",
+              "route": "/create-icp-campaign",
+              "nav_path": "Dashboard > ICPs > Campaign Concepts > Create",
+              "description": "Project, ICP, concept types, review, launch.",
+              "feature": "A four-step wizard for concept runs.",
+              "advantage": "Simple setup for deep output.",
+              "benefit": "Launch in minutes.",
+              "promised_land": "Which means strategy work that took a week fits into a coffee break.",
+              "tags": [
+                "wizard",
+                "concept types"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Expand to Full Draft",
+              "slug": "expand-to-full-draft",
+              "route": "/icp-campaign/:id",
+              "nav_path": "Dashboard > ICPs > ICP Campaign > concept",
+              "description": "Turn any concept into a full draft.",
+              "feature": "Promote a concept into a finished draft.",
+              "advantage": "Only write out the winners.",
+              "benefit": "Less waste.",
+              "promised_land": "Which means your credits go to the ideas you actually like.",
+              "tags": [
+                "expand",
+                "draft"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Add Concepts, Continue, Restart",
+              "slug": "add-concepts-continue-restart",
+              "route": "/icp-campaign/:id",
+              "nav_path": "Dashboard > ICPs > ICP Campaign",
+              "description": "Add new concept types, continue an incomplete run, restart, or delete; runs continue in the background.",
+              "feature": "Grow or resume a run anytime, even after closing the page.",
+              "advantage": "Nothing is lost to a closed tab.",
+              "benefit": "Reliable long runs.",
+              "promised_land": "Which means you can start a big run, go to dinner, and come back to finished work.",
+              "tags": [
+                "continue",
+                "background",
+                "restart"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Concept Export",
+              "slug": "concept-export",
+              "route": "/icp-campaign/:id",
+              "nav_path": "Dashboard > ICPs > ICP Campaign > Export",
+              "description": "Export all concepts as one HTML document or a ZIP.",
+              "feature": "Download every concept in one file.",
+              "advantage": "Share with your team or client in one go.",
+              "benefit": "Clean handoff.",
+              "promised_land": "Which means your planning meeting starts with everyone holding the same doc.",
+              "tags": [
+                "export",
+                "html",
+                "zip"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Professional Brand Websites",
+      "slug": "brand-websites",
+      "nav_path": "Dashboard > New Campaign > Professional Brand Website",
+      "summary": "Builds a complete multi-page website from your brand, previews it, polishes it for mobile, and publishes it.",
+      "features": [
+        {
+          "name": "Brand Website Builder",
+          "slug": "brand-website-builder",
+          "route": "/create-brand-website",
+          "nav_path": "Dashboard > New Campaign > Professional Brand Website",
+          "description": "Choose format, images, theme, ICP, SEO, and pages, then a specialist team builds the site.",
+          "feature": "A builder that makes a complete multi-page website from your Brand Kit.",
+          "advantage": "A team of specialists plans SEO, sitemap, copy, imagery, and design, instead of one prompt making loose pages.",
+          "benefit": "A real website with working internal links, ready to publish.",
+          "promised_land": "Which means you can send prospects to a site you are proud of by the end of the day.",
+          "tags": [
+            "website",
+            "builder",
+            "multi-page",
+            "seo"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A finished multi-page site preview is the most impressive visual in the app.",
+            "data_needed": "A completed 5-7 page site for a real-sounding local business with generated images.",
+            "url_hint": "/brand-website/:id"
+          },
+          "children": [
+            {
+              "name": "Export Format",
+              "slug": "export-format",
+              "route": "/create-brand-website",
+              "nav_path": "Dashboard > New Campaign > Professional Brand Website > Delivery",
+              "description": "Ready-to-publish static HTML/CSS ZIP or a developer edition.",
+              "feature": "Pick plain static files or a developer-ready code project.",
+              "advantage": "Fits a quick launch or a dev team.",
+              "benefit": "No lock-in.",
+              "promised_land": "Which means the site is yours to host wherever you choose.",
+              "tags": [
+                "html",
+                "react",
+                "vite",
+                "zip"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Images, Theme, and Style Guide",
+              "slug": "images-theme-and-style-guide",
+              "route": "/create-brand-website",
+              "nav_path": "Dashboard > New Campaign > Professional Brand Website > Options",
+              "description": "AI images, free stock photos, or placeholders; light, dark, or both; pick a DESIGN.md.",
+              "feature": "Choose image source, light or dark mode, and a design system.",
+              "advantage": "Control the look and the build speed.",
+              "benefit": "A site that matches your brand.",
+              "promised_land": "Which means your site looks custom, not like a template everyone recognizes.",
+              "tags": [
+                "images",
+                "pexels",
+                "dark mode",
+                "design.md"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "SEO Planning with Dylan",
+              "slug": "seo-planning-with-dylan",
+              "route": "/create-brand-website",
+              "nav_path": "Dashboard > New Campaign > Professional Brand Website > SEO",
+              "description": "Add keywords as chips, local-business details, or let Dylan decide from your brand docs.",
+              "feature": "An SEO specialist plans keywords and pages before the copy is written.",
+              "advantage": "SEO is designed in, not bolted on.",
+              "benefit": "Pages built to rank.",
+              "promised_land": "Which means your site can get found by people searching for what you sell.",
+              "tags": [
+                "seo",
+                "keywords",
+                "local seo"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Website Superpowers Token",
+              "slug": "website-superpowers-token",
+              "route": "/create-brand-website",
+              "nav_path": "Dashboard > New Campaign > Professional Brand Website > Get Superpowers Token",
+              "description": "Build the site in your own AI tool instead of the browser.",
+              "feature": "A token that lets your own AI assistant build the site locally.",
+              "advantage": "Use your own AI setup.",
+              "benefit": "Local control.",
+              "promised_land": "Which means developers can own the build without leaving their editor.",
+              "tags": [
+                "token",
+                "superpowers"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Website Workspace",
+          "slug": "website-workspace",
+          "route": "/brand-website/:id",
+          "nav_path": "Campaigns > Brand Websites > open",
+          "description": "Follow the build, see the team and checkpoints, and use Preview, Mobile, Publish, Recipe, and Developer tabs.",
+          "feature": "A workspace that shows the build live, then lets you preview, polish, and publish.",
+          "advantage": "Watch the agency-style production room, then ship from the same page.",
+          "benefit": "From build to live site without switching tools.",
+          "promised_land": "Which means your website goes from idea to live link without a single agency invoice.",
+          "tags": [
+            "workspace",
+            "website",
+            "preview",
+            "publish"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Page preview with tabs shows a real, finished site.",
+            "data_needed": "Completed site with home page selected in preview.",
+            "url_hint": "/brand-website/:id"
+          },
+          "children": [
+            {
+              "name": "Site Preview",
+              "slug": "site-preview",
+              "route": "/brand-website/:id",
+              "nav_path": "Brand Website > Preview",
+              "description": "Preview each page with working internal links, or open a full preview.",
+              "feature": "Click through the site like a visitor.",
+              "advantage": "Judge the real experience.",
+              "benefit": "Confident sign-off.",
+              "promised_land": "Which means you see exactly what your customer sees before anyone else does.",
+              "tags": [
+                "preview",
+                "pages"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Mobile Mastery Polish",
+              "slug": "mobile-mastery-polish",
+              "route": "/brand-website/:id",
+              "nav_path": "Brand Website > Mobile",
+              "description": "A mobile scan on every page at no credit cost, then an optional polish pass with a per-page credit estimate.",
+              "feature": "A scan finds mobile issues on each page at no credit cost, then an optional pass fixes them.",
+              "advantage": "You see the fix list and cost before paying.",
+              "benefit": "A site that works on phones.",
+              "promised_land": "Which means the prospect who finds you on their phone doesn't bounce in two seconds.",
+              "tags": [
+                "mobile",
+                "responsive",
+                "polish"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Per-page scan results with pass/fix badges are clear and visual.",
+                "data_needed": "A site with 2-3 pages needing polish and some marked excellent.",
+                "url_hint": "/brand-website/:id"
+              },
+              "children": []
+            },
+            {
+              "name": "Publish to Pages or your own host",
+              "slug": "publish-to-pages-vercel-or-cloudflare",
+              "route": "/brand-website/:id",
+              "nav_path": "Brand Website > Publish",
+              "description": "One-click import to Pages or deploy to your own web host; download the ZIP.",
+              "feature": "Push the site live in one click, or download it.",
+              "advantage": "No hosting setup headaches.",
+              "benefit": "Live site fast.",
+              "promised_land": "Which means your new website is live today, not 'once the developer gets to it.'",
+              "tags": [
+                "publish",
+                "pages"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Client Feedback Preview Link",
+              "slug": "client-feedback-preview-link",
+              "route": "/brand-website/:id",
+              "nav_path": "Brand Website > Publish > Client feedback preview",
+              "description": "A temporary 30-day share link for rough-draft feedback; copy, open, or renew.",
+              "feature": "A shareable preview link that lasts 30 days.",
+              "advantage": "Clients review without accounts or files.",
+              "benefit": "Faster approvals.",
+              "promised_land": "Which means your client says yes by text message instead of three rounds of email.",
+              "tags": [
+                "share",
+                "feedback",
+                "preview link",
+                "client"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Recipe and Site Blueprint PDF",
+              "slug": "recipe-and-site-blueprint-pdf",
+              "route": "/brand-website/:id",
+              "nav_path": "Brand Website > Recipe",
+              "description": "Every ingredient used to build the site, plus a downloadable Site Blueprint PDF.",
+              "feature": "A record of the brand inputs, images, and plan behind the site, plus a blueprint PDF.",
+              "advantage": "See why the site looks the way it does.",
+              "benefit": "Easy to repeat or hand off.",
+              "promised_land": "Which means you can explain every choice on the site to your client with confidence.",
+              "tags": [
+                "recipe",
+                "blueprint",
+                "pdf"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Developer Tab",
+              "slug": "developer-tab-mcp",
+              "route": "/brand-website/:id",
+              "nav_path": "Brand Website > Developer",
+              "description": "Pull the site into your own AI assistant through Campaigns, with a paste-ready prompt, token, and connection settings.",
+              "feature": "Hand the site to your AI assistant to edit pages, regenerate sections, or extend it.",
+              "advantage": "AI-assisted edits on real code.",
+              "benefit": "The site keeps growing.",
+              "promised_land": "Which means your website is never frozen the day it launches.",
+              "tags": [
+                "developer",
+                "mcp"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Agents (Specialists)",
+      "slug": "agents",
+      "nav_path": "Dashboard > Agents",
+      "summary": "Alex plus 21 AI marketing specialists. Browse, filter, view details, and customize.",
+      "features": [
+        {
+          "name": "Specialist Team",
+          "slug": "specialist-team",
+          "route": "/specialists",
+          "nav_path": "Dashboard > Agents",
+          "description": "Alex and 21 specialists with search, category filter, and NEW badges.",
+          "feature": "A team of named AI specialists, each with a role, goals, and background, led by Alex.",
+          "advantage": "Work goes to a specialist built for that job, not one generic assistant.",
+          "benefit": "Better copy, strategy, and design from the right expert.",
+          "promised_land": "Which means you get a full marketing department's range without hiring one.",
+          "tags": [
+            "specialists",
+            "agents",
+            "team",
+            "alex"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Faces and roles make the 'team' idea tangible.",
+            "data_needed": "Full roster with photos, roles, and categories.",
+            "url_hint": "/specialists"
+          },
+          "children": [
+            {
+              "name": "Specialist Details",
+              "slug": "specialist-details",
+              "route": "/specialists",
+              "nav_path": "Dashboard > Agents > View More",
+              "description": "Role and expertise, primary goals, background, and base instructions.",
+              "feature": "See exactly what each specialist knows and how it works.",
+              "advantage": "No black box.",
+              "benefit": "Trust the output.",
+              "promised_land": "Which means you know who wrote your sales page and why it reads the way it does.",
+              "tags": [
+                "details",
+                "roles"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Agent Settings per Campaign",
+              "slug": "agent-settings-per-campaign",
+              "route": "/campaign/:id/collaborate",
+              "nav_path": "Campaign > Agent Settings",
+              "description": "Focus tasks, marketing framework, tone, style, output length and type, reading level, and language per specialist.",
+              "feature": "Tune each specialist for one campaign: framework, tone, length, and focus tasks.",
+              "advantage": "Custom output without rewriting prompts.",
+              "benefit": "Assets fit the job.",
+              "promised_land": "Which means your specialists behave like a team you trained yourself.",
+              "tags": [
+                "settings",
+                "framework",
+                "tone",
+                "customize"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Campaigns List and Workspace",
+      "slug": "campaigns",
+      "nav_path": "Dashboard > Campaigns",
+      "summary": "Every campaign, ICP run, AI chat, and brand website in four tabs, plus the chat-style Workspace.",
+      "features": [
+        {
+          "name": "Campaigns List",
+          "slug": "campaigns-list",
+          "route": "/campaigns",
+          "nav_path": "Dashboard > Campaigns",
+          "description": "Four tabs: Campaigns, ICP Campaigns, AI Chats, Brand Websites; search, sort, grid or list, rename, delete.",
+          "feature": "One list of everything you have made, split into four tabs.",
+          "advantage": "Every type of work is findable from one screen.",
+          "benefit": "You reopen any project in seconds.",
+          "promised_land": "Which means your marketing history is an asset you can build on, not a mess you avoid.",
+          "tags": [
+            "campaigns",
+            "list",
+            "search",
+            "sort"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Useful for context but mostly a list.",
+            "data_needed": "20+ items across all four tabs with real names.",
+            "url_hint": "/campaigns"
+          },
+          "children": []
+        },
+        {
+          "name": "Workspace",
+          "slug": "workspace",
+          "route": "/workspace",
+          "nav_path": "Dashboard > Workspace",
+          "description": "Sidebar of campaigns and chats with search, a chat area with your team, and live work.",
+          "feature": "A chat-style workspace with your campaigns and conversations in a sidebar.",
+          "advantage": "Talk to your team and watch work in one view.",
+          "benefit": "Quick back-and-forth.",
+          "promised_land": "Which means small asks get done without starting a new campaign.",
+          "tags": [
+            "workspace",
+            "sidebar",
+            "chat"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Settings",
+      "slug": "settings",
+      "nav_path": "Dashboard > Settings",
+      "summary": "Account, integrations (Connected Apps, Services & Deployment, BNSN), security, and Superpowers.",
+      "features": [
+        {
+          "name": "Account Details",
+          "slug": "account-details",
+          "route": "/settings?tab=account",
+          "nav_path": "Dashboard > Settings > Account",
+          "description": "Profile photo, name, and email.",
+          "feature": "Update your photo and personal details.",
+          "advantage": "Your profile stays current.",
+          "benefit": "A personal workspace.",
+          "promised_land": "Which means the app feels like yours.",
+          "tags": [
+            "account",
+            "profile"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Connected Apps via Mail",
+          "slug": "connected-apps-via-mail",
+          "route": "/settings?tab=integrations",
+          "nav_path": "Dashboard > Settings > Integrations > Connected Apps",
+          "description": "Connect apps through Mail; Alex prepares an action plan you approve or reject.",
+          "feature": "Send assets to apps you connect through Mail, after you approve Alex's exact plan.",
+          "advantage": "Every destination, tool, and field is shown before anything runs.",
+          "benefit": "Assets land in your other tools without copy-paste, safely.",
+          "promised_land": "Which means you get the speed of automation without the fear of an AI blasting your list by mistake.",
+          "tags": [
+            "connected apps",
+            "mail",
+            "composio",
+            "approval"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "The action-plan approval card is a strong trust visual.",
+            "data_needed": "A Mail workspace with 3-4 connected apps and one pending action plan.",
+            "url_hint": "/settings?tab=integrations"
+          },
+          "children": []
+        },
+        {
+          "name": "Deployment Connections",
+          "slug": "deployment-connections",
+          "route": "/settings?tab=integrations",
+          "nav_path": "Dashboard > Settings > Integrations > Services & Deployment",
+          "description": "Connect your own web host for one-click website publishing.",
+          "feature": "Link your hosting once.",
+          "advantage": "Websites publish in one click.",
+          "benefit": "No manual uploads.",
+          "promised_land": "Which means shipping a site is a button, not a project.",
+          "tags": [
+            "deploy"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Own AI Key Option",
+          "slug": "openrouter-key-option",
+          "route": "/settings?tab=integrations",
+          "nav_path": "Dashboard > Settings > Integrations > Services & Deployment",
+          "description": "On enabled accounts, use your own AI key or credits billing.",
+          "feature": "Choose credits or your own AI key on enabled accounts.",
+          "advantage": "Billing that fits how you work.",
+          "benefit": "Cost control.",
+          "promised_land": "Which means heavy users can run big volumes on their own terms.",
+          "tags": [
+            "api key",
+            "billing",
+            "own key"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "BNSN Connection",
+          "slug": "bnsn-connection",
+          "route": "/settings?tab=integrations",
+          "nav_path": "Dashboard > Settings > Integrations > BNSN",
+          "description": "Connect BNSN; see status, words remaining, and plan.",
+          "feature": "Link your BNSN account for long-form copy.",
+          "advantage": "Your copy engine plugs into every campaign.",
+          "benefit": "Better sales copy.",
+          "promised_land": "Which means your best copy tool works inside your campaigns.",
+          "tags": [
+            "bnsn",
+            "copy"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Security",
+          "slug": "security",
+          "route": "/settings?tab=security",
+          "nav_path": "Dashboard > Settings > Security",
+          "description": "Shows your sign-in method; passwords are managed by The CRM Platform single sign-on.",
+          "feature": "One secure sign-in for the whole suite.",
+          "advantage": "No extra passwords.",
+          "benefit": "Simple, safe access.",
+          "promised_land": "Which means one login protects everything.",
+          "tags": [
+            "security",
+            "sso"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Superpowers",
+      "slug": "superpowers",
+      "nav_path": "Dashboard > Settings > Superpowers",
+      "summary": "Connect Campaigns and The CRM Platform apps to the AI assistants you run yourself.",
+      "features": [
+        {
+          "name": "Superpowers Plugin Setup",
+          "slug": "superpowers-plugin-setup",
+          "route": "/settings?tab=superpowers",
+          "nav_path": "Dashboard > Settings > Superpowers > Plugin Setup",
+          "description": "Step-by-step install for popular desktop AI assistants, plus a let-the-agent-do-it prompt.",
+          "feature": "A guided install that connects your desktop AI to Campaigns and the other The CRM Platform apps.",
+          "advantage": "Your AI tool can read and draft across the whole suite from one chat.",
+          "benefit": "Run your marketing from the AI tool you already use.",
+          "promised_land": "Which means one sentence to your AI assistant can draft a campaign, a sequence, and a page across three apps.",
+          "tags": [
+            "superpowers",
+            "plugin",
+            "codex",
+            "cursor"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Setup cards for each desktop app show the integration story.",
+            "data_needed": "Plugin Setup section with app cards visible.",
+            "url_hint": "/settings?tab=superpowers"
+          },
+          "children": [
+            {
+              "name": "Superpowers Connection",
+              "slug": "superpowers-mcp-connection",
+              "route": "/settings?tab=superpowers",
+              "nav_path": "Dashboard > Settings > Superpowers > Superpowers Connection",
+              "description": "The connection link and settings for any AI assistant that supports app connections.",
+              "feature": "Direct connection details for your AI assistant.",
+              "advantage": "Works beyond the four main apps.",
+              "benefit": "Flexible setup.",
+              "promised_land": "Which means your favorite AI tool is invited too.",
+              "tags": [
+                "mcp",
+                "connector"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Task Code Menu",
+              "slug": "task-code-menu",
+              "route": "/settings?tab=superpowers",
+              "nav_path": "Dashboard > Settings > Superpowers > Superpowers Connection > Task Code Menu",
+              "description": "Browse funnel types and tasks; click a tile to see its codes.",
+              "feature": "A menu of short codes for every catalog deliverable.",
+              "advantage": "Order work by code from your AI tool.",
+              "benefit": "Fast, exact requests.",
+              "promised_land": "Which means 'build task X' gets the exact page you meant.",
+              "tags": [
+                "task codes",
+                "menu"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Keep Up to Date",
+              "slug": "keep-up-to-date",
+              "route": "/settings?tab=superpowers",
+              "nav_path": "Dashboard > Settings > Superpowers > Keep Up to Date",
+              "description": "Update the plugin, or type 'update plugin' in your AI tool.",
+              "feature": "One-step plugin updates.",
+              "advantage": "New tools arrive without reinstalling.",
+              "benefit": "Always current.",
+              "promised_land": "Which means you get new abilities the day they ship.",
+              "tags": [
+                "update",
+                "plugin"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Connected The CRM Platform Apps",
+              "slug": "connected-scale-plus-apps",
+              "route": "/settings?tab=superpowers",
+              "nav_path": "Dashboard > Settings > Superpowers > See the apps",
+              "description": "Work with Mail, Pages, Blog, Brands, HelpDesk, Pay, Testing, Courses, ChatAgent, CRM, Projects, Lead Finder, and Webinar.",
+              "feature": "One AI connection that reaches 13 The CRM Platform apps; anything that sends or publishes waits for your approval.",
+              "advantage": "Drafting is safe; sending always needs a yes.",
+              "benefit": "Cross-app work with guard rails.",
+              "promised_land": "Which means your AI can prepare a whole week of marketing while you keep the final say.",
+              "tags": [
+                "apps",
+                "mail",
+                "pages",
+                "approval"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Superpowers Guide",
+              "slug": "superpowers-guide",
+              "route": "/superpowers-guide",
+              "nav_path": "Dashboard > Settings > Superpowers > User Guide",
+              "description": "The full Superpowers guide.",
+              "feature": "A full guide for Superpowers users.",
+              "advantage": "Answers without a support ticket.",
+              "benefit": "Self-serve help.",
+              "promised_land": "Which means you get unstuck in minutes.",
+              "tags": [
+                "guide",
+                "help"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "CLI Authentication Tokens",
+              "slug": "cli-authentication-tokens",
+              "route": "/cli-auth",
+              "nav_path": "Dashboard > Settings > Superpowers > CLI Authentication",
+              "description": "Generate and list tokens for the local Campaigns CLI.",
+              "feature": "Tokens that sign a local tool into your account.",
+              "advantage": "Secure local access.",
+              "benefit": "Scriptable workflows.",
+              "promised_land": "Which means power users can automate their own routines safely.",
+              "tags": [
+                "cli",
+                "token",
+                "auth"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Help and User Guide",
+      "slug": "help",
+      "nav_path": "Dashboard > User Guide",
+      "summary": "Public, searchable in-app guide with What's New and Support.",
+      "features": [
+        {
+          "name": "User Guide",
+          "slug": "user-guide",
+          "route": "/user-guide",
+          "nav_path": "Dashboard > User Guide / Avatar > User Guide / Settings > User Guide / site footer",
+          "description": "Public, searchable guide with What's New, Support, and tabs that follow the app.",
+          "feature": "A searchable guide inside the product, open to anyone.",
+          "advantage": "Help sits one click from any screen.",
+          "benefit": "Fast answers.",
+          "promised_land": "Which means you spend your time building campaigns, not waiting on support.",
+          "tags": [
+            "user guide",
+            "help",
+            "search",
+            "whats new"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Admin Tools",
+      "slug": "admin",
+      "nav_path": "Dashboard > Admin",
+      "summary": "Admins only: specialists, business templates, users, external chatbots, and the affiliate portal.",
+      "features": [
+        {
+          "name": "Admin Dashboard",
+          "slug": "admin-dashboard",
+          "route": "/admin",
+          "nav_path": "Dashboard > Admin",
+          "description": "Entry to Specialists, Business Templates, and Users.",
+          "feature": "A control room for the team that runs the app.",
+          "advantage": "Manage the whole platform from one place.",
+          "benefit": "Fast admin work.",
+          "promised_land": "Which means the platform stays healthy for every member.",
+          "tags": [
+            "admin"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Specialist Manager",
+              "slug": "specialist-manager",
+              "route": "/admin/specialists",
+              "nav_path": "Dashboard > Admin > Specialists",
+              "description": "Create and edit specialists: name, photo, backstory, instructions, categories, active status.",
+              "feature": "Shape every specialist's role and instructions.",
+              "advantage": "Improve the whole team at once.",
+              "benefit": "Better output for all users.",
+              "promised_land": "Which means one improvement lifts every campaign on the platform.",
+              "tags": [
+                "specialists",
+                "admin"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Business Templates",
+              "slug": "business-templates",
+              "route": "/admin/business-templates",
+              "nav_path": "Dashboard > Admin > Business Templates",
+              "description": "Manage the brand-kit business templates.",
+              "feature": "Maintain the starter templates for brand kits.",
+              "advantage": "Members start faster.",
+              "benefit": "Better defaults.",
+              "promised_land": "Which means a dentist or gym owner gets a strong start on day one.",
+              "tags": [
+                "templates",
+                "admin"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "User Management",
+              "slug": "user-management",
+              "route": "/admin/users",
+              "nav_path": "Dashboard > Admin > Users",
+              "description": "Search users, manage plans, suspend or reinstate, and allow own AI keys.",
+              "feature": "Search and manage every account.",
+              "advantage": "Quick account fixes.",
+              "benefit": "Clean support.",
+              "promised_land": "Which means member issues get solved in one screen.",
+              "tags": [
+                "users",
+                "suspend",
+                "plans"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "External Chatbots",
+              "slug": "external-chatbots",
+              "route": "/settings?tab=chatbots",
+              "nav_path": "Settings > External Chatbots",
+              "description": "Link Slack, Telegram, Discord, Teams, or WhatsApp with a code so people can chat with Alex there.",
+              "feature": "Chat with Alex from the messaging apps your team already uses.",
+              "advantage": "Marketing help inside your team chat.",
+              "benefit": "No context switching.",
+              "promised_land": "Which means your team asks Alex in Slack like they would ask a coworker.",
+              "tags": [
+                "slack",
+                "telegram",
+                "discord",
+                "chatbots"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Affiliate Portal Admin",
+              "slug": "affiliate-portal-admin",
+              "route": "/portal-admin",
+              "nav_path": "Dashboard > Admin > Portal Admin",
+              "description": "Edit affiliate swipe emails and the launch calendar.",
+              "feature": "Manage the affiliate portal's swipes and launch dates.",
+              "advantage": "Partners always get current material.",
+              "benefit": "Smoother launches.",
+              "promised_land": "Which means affiliates promote with the right copy on the right day.",
+              "tags": [
+                "affiliate",
+                "portal",
+                "swipes"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "campaign-wizard",
+    "task-catalog",
+    "campaign-collaboration-workspace",
+    "assets-shelf",
+    "html-preview",
+    "ai-marketing-strategist-chat",
+    "one-click-webinar-funnel",
+    "design-md-template-gallery",
+    "4p-angles",
+    "icp-campaign-concepts",
+    "brand-website-builder",
+    "website-workspace",
+    "welcome-dashboard",
+    "campaign-overview",
+    "brand-kit-library",
+    "icp-projects"
+  ],
+  "motion_moments": [
+    {
+      "slug": "campaign-collaboration-workspace",
+      "title": "Specialists build a campaign in parallel",
+      "steps": [
+        "Open a running campaign",
+        "Watch specialist avatars switch to Working",
+        "Progress bar climbs",
+        "A new asset drops onto the Assets Shelf"
+      ],
+      "duration_s": 6,
+      "route": "/campaign/:id/collaborate"
+    },
+    {
+      "slug": "task-catalog",
+      "title": "Order a funnel from the catalog",
+      "steps": [
+        "Click the Funnels tab",
+        "Open Webinar funnel",
+        "Check Registration (Replay auto-checks)",
+        "Summary sidebar fills in"
+      ],
+      "duration_s": 5,
+      "route": "/create-campaign"
+    },
+    {
+      "slug": "ai-marketing-strategist-chat",
+      "title": "Alex asks, you click, work starts",
+      "steps": [
+        "Type the campaign goal",
+        "Alex replies with choice buttons",
+        "Click two options",
+        "Side panel shows a specialist starting and an asset appearing"
+      ],
+      "duration_s": 7,
+      "route": "/agentic-chat"
+    },
+    {
+      "slug": "site-preview",
+      "title": "Click through a finished brand website",
+      "steps": [
+        "Open Preview tab",
+        "Click Home",
+        "Click an internal nav link to About",
+        "Switch to the Mobile tab scan results"
+      ],
+      "duration_s": 6,
+      "route": "/brand-website/:id"
+    }
+  ]
+}

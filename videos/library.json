@@ -1,0 +1,541 @@
+{
+ "_note": "Source for the Video Library (/videos/) and for the product video on each Feature Atlas app page. Edit here, then run: node scripts/build-video-library.mjs && node scripts/build-feature-atlas.mjs. A video with no youtubeId is shown as 'Coming soon'. See docs/video-library.md.",
+ "groups": [
+  {
+   "title": "Start here",
+   "videos": [
+    {
+     "slug": "platform-tour",
+     "name": "Platform tour",
+     "title": "The CRM Platform Tour",
+     "youtubeId": "IvPyw23qs_E",
+     "duration": "36:02",
+     "uploadDate": "2026-10-10",
+     "poster": "platform-tour-poster",
+     "playX": "8.2%",
+     "playY": "65.3%",
+     "page": "/pricing/",
+     "pageLabel": "See plans and pricing",
+     "description": "The full 36-minute tour of The CRM Platform: why it was rebuilt from scratch, what agent native means, every app in the suite, and what comes with your plan."
+    },
+    {
+     "slug": "webinar-replay",
+     "name": "Watch the replay",
+     "title": "Running a Business With a Team of AI Agents",
+     "youtubeId": "B7Y0mJRJoMk",
+     "duration": "1:44:17",
+     "uploadDate": "2026-10-13",
+     "poster": "webinar-replay-poster",
+     "description": "The full webinar replay. [Owner Name] opens up the business, shows the team of AI agents that runs it, then has those agents build three complete campaigns live in about 15 minutes."
+    },
+    {
+     "slug": "overview",
+     "name": "The CRM Platform overview",
+     "title": "Introducing The CRM Platform",
+     "youtubeId": "JfftineXqXI",
+     "duration": "2:37",
+     "uploadDate": "2026-09-28",
+     "poster": "homepage-poster-v2",
+     "page": "/",
+     "pageLabel": "Go to The CRM Platform home page",
+     "description": "Every app your business needs behind one login. A short tour of the whole suite and how the apps work together."
+    }
+   ]
+  },
+  {
+   "title": "Core applications: Sales and Marketing",
+   "videos": [
+    {
+     "slug": "campaigns",
+     "name": "Campaigns",
+     "title": "Introducing Campaigns",
+     "youtubeId": "lwP1fhdhE9g",
+     "duration": "1:57",
+     "uploadDate": "2026-10-09",
+     "poster": "clickcampaigns-poster-v3",
+     "playX": "8.4%",
+     "playY": "66.8%",
+     "page": "/campaigns/",
+     "description": "Give one brief to an AI campaign team that keeps the whole launch connected."
+    },
+    {
+     "slug": "pages",
+     "name": "Pages",
+     "title": "Introducing Pages",
+     "youtubeId": "ejgZvA8uIdI",
+     "duration": "1:52",
+     "uploadDate": "2026-09-28",
+     "poster": "pagebuilder-poster-v2",
+     "page": "/pages/",
+     "description": "Build pages and sites on brand, and own the files when you are done."
+    },
+    {
+     "slug": "apps",
+     "name": "Apps",
+     "title": "Introducing Apps",
+     "youtubeId": "tzWIQLWEzog",
+     "duration": "2:00",
+     "uploadDate": "2026-10-09",
+     "poster": "appbuilder-poster",
+     "playX": "47.4%",
+     "playY": "55.6%",
+     "page": "/apps/",
+     "description": "Describe the app you need and get a working one, with sign-in and a database."
+    },
+    {
+     "slug": "store",
+     "name": "Store",
+     "title": "Introducing Store",
+     "youtubeId": "Vdg7dY7Woxc",
+     "duration": "1:52",
+     "uploadDate": "2026-09-28",
+     "poster": "mystore-poster-v2",
+     "page": "/store/",
+     "description": "Launch a store that keeps selling: storefront design, products, checkout, orders, and fulfillment."
+    },
+    {
+     "slug": "courses",
+     "name": "Courses",
+     "title": "Introducing Courses",
+     "youtubeId": "w84fuX6yNCk",
+     "duration": "1:47",
+     "uploadDate": "2026-09-28",
+     "poster": "courses-poster-v2",
+     "page": "/courses/",
+     "description": "Courses, community, and live sessions in one place for your members."
+    },
+    {
+     "slug": "pay",
+     "name": "Pay",
+     "title": "Introducing the Pay",
+     "youtubeId": "ccBsZlmYXI4",
+     "duration": "1:49",
+     "uploadDate": "2026-09-28",
+     "poster": "scalegg-poster-v2",
+     "page": "/pay/",
+     "description": "Build the offer and the affiliates behind it: sales flows, branded checkout, affiliate tools, contests, and reporting."
+    },
+    {
+     "slug": "mail",
+     "name": "Mail",
+     "title": "Introducing Mail",
+     "youtubeId": "WnIr6eXxKYo",
+     "duration": "1:52",
+     "uploadDate": "2026-09-28",
+     "poster": "mailbaser-poster",
+     "playX": "59.4%",
+     "page": "/mail/",
+     "description": "Email design, audience segments, automations, Smart Forms, and follow-up in one focused workspace."
+    },
+    {
+     "slug": "blog",
+     "name": "Blog",
+     "title": "Introducing Blog",
+     "youtubeId": "36iMeRggRQU",
+     "duration": "1:54",
+     "uploadDate": "2026-09-28",
+     "poster": "blogbaser-poster-v2",
+     "page": "/blog/",
+     "description": "Turn one research batch into a blog that keeps growing."
+    },
+    {
+     "slug": "video",
+     "name": "Video",
+     "title": "Introducing Video",
+     "youtubeId": "s1ybQBV_QfA",
+     "duration": "1:47",
+     "uploadDate": "2026-09-28",
+     "poster": "videoplayer-poster-v2",
+     "page": "/video/",
+     "description": "Branded player themes, timed calls to action, opt-in layers, lead capture, and viewer analytics."
+    },
+    {
+     "slug": "webinar",
+     "name": "Webinar",
+     "title": "Introducing Webinar",
+     "youtubeId": "vqWfz5bxfbI",
+     "duration": "1:52",
+     "uploadDate": "2026-09-28",
+     "poster": "webinarbaser-poster",
+     "playX": "85.3%",
+     "page": "/webinar/",
+     "description": "Record once and run it every day: schedule the automated room, script timed moments, and follow up automatically."
+    },
+    {
+     "slug": "local-seo",
+     "name": "Local SEO",
+     "title": "Introducing Local SEO",
+     "youtubeId": "54zXA4ROV7Q",
+     "duration": "1:53",
+     "uploadDate": "2026-09-28",
+     "poster": "localsparkseo-poster-v2",
+     "page": "/local-seo/",
+     "description": "Real local pages that help a business get found in the places it serves."
+    }
+   ]
+  },
+  {
+   "title": "CRM & client services",
+   "videos": [
+    {
+     "slug": "leadfinder",
+     "name": "LeadFinder",
+     "title": "Introducing LeadFinder",
+     "youtubeId": "ICNvg_pUN4s",
+     "duration": "1:56",
+     "uploadDate": "2026-09-28",
+     "poster": "pipeleads-leadfinder-poster-v2",
+     "page": "/leadfinder/",
+     "description": "Find, score, and convert the right prospects."
+    },
+    {
+     "slug": "crm",
+     "name": "CRM",
+     "title": "Introducing CRM",
+     "youtubeId": "-nuz0eyLRuQ",
+     "duration": "1:56",
+     "uploadDate": "2026-09-28",
+     "poster": "pipeleads-crm-poster-v2",
+     "page": "/crm/",
+     "description": "The visual pipeline board, deal records, contacts, companies, and activities in one CRM."
+    },
+    {
+     "slug": "outreach-agent",
+     "name": "Outreach Agent",
+     "title": "Introducing Outreach Agent",
+     "youtubeId": "IDyGzbMdYXY",
+     "duration": "2:03",
+     "uploadDate": "2026-11-19",
+     "poster": "pipeleads-outreach-agent-poster-v2",
+     "playX": "45%",
+     "playY": "49.4%",
+     "page": "/outreach-agent/",
+     "description": "An AI sales rep that writes, sends and follows up on your cold email from your own mailbox."
+    },
+    {
+     "slug": "calendar",
+     "name": "Calendar",
+     "title": "Introducing Calendar",
+     "youtubeId": "fzFrlYnpAFY",
+     "duration": "1:47",
+     "uploadDate": "2026-09-28",
+     "poster": "calendarbug-poster-v2",
+     "page": "/calendar/",
+     "description": "Booking pages that get a meeting on the calendar in three clicks."
+    },
+    {
+     "slug": "invoices",
+     "name": "Invoices",
+     "title": "Introducing Invoices",
+     "youtubeId": "-plMsb7wtv0",
+     "duration": "1:47",
+     "uploadDate": "2026-09-28",
+     "poster": "invoicer-poster-v2",
+     "page": "/invoices/",
+     "description": "Invoices, payment pages, recurring billing, and payment activity in one place."
+    },
+    {
+     "slug": "documents",
+     "name": "Documents",
+     "title": "Introducing Documents",
+     "youtubeId": "eZVUe_S8FlY",
+     "duration": "1:50",
+     "uploadDate": "2026-09-28",
+     "poster": "docsigner-poster-v2",
+     "page": "/documents/",
+     "description": "Draft the document, place signer fields, send a branded signing request, and keep the signed PDF on file."
+    }
+   ]
+  },
+  {
+   "title": "AI tools & branding",
+   "videos": [
+    {
+     "slug": "studio",
+     "name": "Studio",
+     "title": "Introducing Studio",
+     "youtubeId": "axDaEf4VIMY",
+     "duration": "1:53",
+     "uploadDate": "2026-09-28",
+     "poster": "creatorstudio-poster-v2",
+     "page": "/studio/",
+     "description": "Seven AI studios for video, UGC ads, storyboards, thumbnails, and visual explainers, with one gallery for the work you keep."
+    },
+    {
+     "slug": "images",
+     "name": "Images",
+     "title": "Introducing Images",
+     "youtubeId": "YoGqCADpew0",
+     "duration": "1:59",
+     "uploadDate": "2026-09-28",
+     "poster": "imager-poster-v2",
+     "page": "/images/",
+     "description": "Image creation, editing, mockups, campaign assets, thumbnails, headshots, and upscaling in one searchable workspace."
+    },
+    {
+     "slug": "brands",
+     "name": "Brands",
+     "title": "Introducing Brands",
+     "youtubeId": "kjqW6IW7d5w",
+     "duration": "1:55",
+     "uploadDate": "2026-09-28",
+     "poster": "brandbaser-poster-v2",
+     "page": "/brands/",
+     "description": "Answer 27 questions once and reuse the Brand Base, ideal-client profiles, campaign hooks, and Brand Kit everywhere."
+    },
+    {
+     "slug": "gpts",
+     "name": "GPTs",
+     "title": "Introducing GPTs",
+     "youtubeId": "l_CHNWb-8Fc",
+     "duration": "1:49",
+     "uploadDate": "2026-09-28",
+     "poster": "scalegpts-poster-v2",
+     "page": "/gpts/",
+     "description": "A library of 40+ official GPTs, plus custom GPTs you build with your own knowledge."
+    },
+    {
+     "slug": "high-ticket-offers",
+     "name": "High Ticket Offers",
+     "title": "Introducing High Ticket Offers",
+     "youtubeId": "88xBStbWCBk",
+     "duration": "1:49",
+     "uploadDate": "2026-09-28",
+     "poster": "highticketgpt-poster-v2",
+     "page": "/high-ticket-offers/",
+     "description": "The VSL Generator and the Sales Script Generator, with your brand context attached and drafts you can export."
+    },
+    {
+     "slug": "terms-docs",
+     "name": "Terms Docs",
+     "title": "Introducing Terms Docs",
+     "youtubeId": "NvGIxD0uKeA",
+     "duration": "1:46",
+     "uploadDate": "2026-09-28",
+     "poster": "tosdocs-poster-v2",
+     "page": "/terms-docs/",
+     "description": "Create and maintain the core legal pages your websites need from one website profile."
+    }
+   ]
+  },
+  {
+   "title": "Additional sales tools",
+   "videos": [
+    {
+     "slug": "quiz",
+     "name": "Quiz",
+     "title": "Introducing Quiz",
+     "youtubeId": "0W0k0nCtmxs",
+     "duration": "1:53",
+     "uploadDate": "2026-09-28",
+     "poster": "quizfunnels-poster-v2",
+     "page": "/quiz/",
+     "description": "Branching quizzes and surveys with rule-based outcomes, result pages, and qualified lead capture."
+    },
+    {
+     "slug": "funnel-mapping",
+     "name": "Funnel Mapping",
+     "title": "Introducing Funnel Mapping",
+     "youtubeId": "xj65hES1V1Q",
+     "duration": "1:52",
+     "uploadDate": "2026-09-28",
+     "poster": "funnelmapper-poster-v2",
+     "page": "/funnel-mapping/",
+     "description": "Map the funnel and see what pays before you launch."
+    },
+    {
+     "slug": "affiliate-pages",
+     "name": "Affiliate Pages",
+     "title": "Introducing Affiliate Pages",
+     "youtubeId": "GX7nWjmSqO4",
+     "duration": "1:53",
+     "uploadDate": "2026-09-28",
+     "poster": "affiliatepages-poster-v2",
+     "page": "/affiliate-pages/",
+     "description": "Research an offer once and publish affiliate pages faster."
+    },
+    {
+     "slug": "testing",
+     "name": "Testing",
+     "title": "Introducing Testing",
+     "youtubeId": "O2bxhZVgIG8",
+     "duration": "1:50",
+     "uploadDate": "2026-09-28",
+     "poster": "ab-lincoln-poster-v2",
+     "page": "/testing/",
+     "description": "Page split tests, live-page optimization, goals, confidence, and tracked links, so you know which page wins."
+    }
+   ]
+  },
+  {
+   "title": "Help desk & ops",
+   "videos": [
+    {
+     "slug": "chatagent",
+     "name": "ChatAgent",
+     "title": "Introducing ChatAgent",
+     "youtubeId": "NhUDYIW7M8M",
+     "duration": "1:51",
+     "uploadDate": "2026-09-28",
+     "poster": "chatbaser-poster-v2",
+     "page": "/chatagent/",
+     "description": "Give an AI agent one job, ground it in approved knowledge, test it, and learn from every conversation."
+    },
+    {
+     "slug": "helpdesk",
+     "name": "HelpDesk",
+     "title": "Introducing HelpDesk",
+     "youtubeId": "bFOvFR7CYoQ",
+     "duration": "1:58",
+     "uploadDate": "2026-09-28",
+     "poster": "hdhelpdesk-poster-v2",
+     "page": "/helpdesk/",
+     "description": "Tickets, live chat, a branded customer portal, internal notes, and support analytics in one place."
+    },
+    {
+     "slug": "projects",
+     "name": "Projects",
+     "title": "Introducing Projects",
+     "youtubeId": "DTc42Bi-p4I",
+     "duration": "1:49",
+     "uploadDate": "2026-09-28",
+     "poster": "projectbaser-poster-v2",
+     "page": "/projects/",
+     "description": "Boards, cards, a calendar, and the hand-off from a won deal to work that gets done."
+    }
+   ]
+  },
+  {
+   "title": "Built-in features",
+   "videos": [
+    {
+     "slug": "forms",
+     "name": "Forms",
+     "title": "Introducing The CRM Platform Forms",
+     "youtubeId": "baGS5tDssNc",
+     "duration": "1:48",
+     "uploadDate": "2026-09-28",
+     "poster": "forms-poster-v2",
+     "page": "/forms/",
+     "description": "Capture, tag, and follow up: forms inside Mail with list, tag, sequence, notification, and redirect actions."
+    },
+    {
+     "slug": "smart-forms",
+     "name": "Smart Forms",
+     "title": "Introducing The CRM Platform Smart Forms",
+     "youtubeId": "LAYI18Do7-Q",
+     "duration": "1:51",
+     "uploadDate": "2026-09-28",
+     "poster": "smart-forms-poster-v2",
+     "page": "/features/smart-forms/",
+     "description": "Multi-step forms that ask better questions and send each person to a better next step."
+    },
+    {
+     "slug": "sequences",
+     "name": "Sequences",
+     "title": "Introducing The CRM Platform Sequences",
+     "youtubeId": "SR4LxCSLk0c",
+     "duration": "1:53",
+     "uploadDate": "2026-09-28",
+     "poster": "dynamic-sequencing-follow-up-poster-v2",
+     "page": "/sequences/",
+     "description": "Behavior-based email automation in Mail: reusable sequences that branch on opens and clicks."
+    },
+    {
+     "slug": "proof-widget",
+     "name": "Proof Widget",
+     "title": "Introducing the Proof Widget",
+     "youtubeId": "iY474cI9bvM",
+     "duration": "1:57",
+     "uploadDate": "2026-09-28",
+     "poster": "proof-widget-poster-v2",
+     "page": "/proof-widget/",
+     "description": "Show real completed sales on your page while protecting customer privacy."
+    },
+    {
+     "slug": "ideal-client-profile",
+     "name": "Ideal Client Profile",
+     "title": "Introducing The CRM Platform Ideal Client Profile",
+     "youtubeId": "UhxZbLz0D1s",
+     "duration": "1:51",
+     "uploadDate": "2026-09-28",
+     "poster": "ideal-client-profile-generator-poster-v2",
+     "page": "/ideal-client-profile/",
+     "description": "Turn your brand knowledge into clear buyer contexts, messaging angles, and campaign concepts."
+    },
+    {
+     "slug": "integrations-and-automations",
+     "name": "Integrations & Automations",
+     "title": "Introducing The CRM Platform Integrations and Automations",
+     "youtubeId": "8okY7mn799k",
+     "duration": "2:03",
+     "uploadDate": "2026-09-28",
+     "poster": "integrations-and-automations-poster-v2",
+     "page": "/integrations-and-automations/",
+     "description": "Native connections, webhooks, REST APIs, and a visual automation builder, so real events trigger the next step."
+    },
+    {
+     "slug": "team-and-workspaces",
+     "name": "Team & Workspaces",
+     "title": "Introducing The CRM Platform Team and Workspaces",
+     "youtubeId": "tpkOCN9dqD4",
+     "duration": "1:55",
+     "uploadDate": "2026-09-28",
+     "poster": "team-and-workspaces-poster-v2",
+     "page": "/team-and-workspaces/",
+     "description": "Bring assistants, writers, editors, and clients into your work without sharing a password."
+    },
+    {
+     "slug": "client-accounts",
+     "name": "Client Sub-Accounts",
+     "title": "Introducing The CRM Platform Client Sub-Accounts",
+     "youtubeId": "SDW_BbSdXrs",
+     "duration": "1:52",
+     "uploadDate": "2026-09-28",
+     "poster": "agency-poster-v2",
+     "description": "A separate workspace for every client, with roles, access controls, and one dashboard to manage them."
+    }
+   ]
+  },
+  {
+   "title": "Platform",
+   "videos": [
+    {
+     "slug": "plugin-store",
+     "name": "Plugin Store",
+     "title": "Introducing the Plugin Store for Developers",
+     "youtubeId": "f9Qr8nHS628",
+     "duration": "2:01",
+     "uploadDate": "2026-10-09",
+     "poster": "plugin-store-poster",
+     "playX": "8.4%",
+     "playY": "71.2%",
+     "page": "/plugins/",
+     "pageLabel": "Explore the Plugin Store",
+     "description": "One platform API for 16 apps, with the platform SDK and developer docs. Now in preview."
+    },
+    {
+     "slug": "agent-native",
+     "name": "Agent Native",
+     "title": "Introducing Agent Native",
+     "youtubeId": "YxIk1A7qG-c",
+     "duration": "2:01",
+     "uploadDate": "2026-10-06",
+     "poster": "agent-native-poster",
+     "page": "/agent-native/",
+     "description": "Your AI agent beside the work inside The CRM Platform: ask in plain English, review the draft, and approve the actions that matter."
+    },
+    {
+     "slug": "coaching-program",
+     "name": "Agentic Marketing Community",
+     "title": "Introducing the Agentic Marketing Community",
+     "youtubeId": "mom-l-4gZPI",
+     "duration": "1:59",
+     "poster": "mastermind-poster",
+     "playX": "10.7%",
+     "description": "Live sessions on agentic marketing, with transcripts and supporting resources."
+    }
+   ]
+  }
+ ]
+}

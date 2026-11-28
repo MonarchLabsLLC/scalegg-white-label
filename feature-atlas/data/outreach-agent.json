@@ -1,0 +1,2337 @@
+{
+  "app": "Outreach Agent",
+  "slug": "outreach-agent",
+  "site_page": "/outreach-agent/",
+  "tagline": "An AI sales rep that writes, sends and follows up on your cold email.",
+  "elevator_pitch": "Outreach Agent is an AI sales rep for cold email. It takes leads from LeadFinder, writes each person a short personal sequence from real findings, sends it from your own mailbox after you approve it, reads the replies, drafts your answers, and hands interested people to CRM. It writes on the AI plan you already pay for.",
+  "in_app_guide_route": "/guide",
+  "areas": [
+    {
+      "name": "Today",
+      "slug": "today",
+      "nav_path": "Sidebar > Today",
+      "summary": "The home screen: headline numbers with 14-day trends, everything waiting on you, leads by stage, what the agent is doing now, and setup steps until they are done.",
+      "features": [
+        {
+          "name": "Today dashboard",
+          "slug": "today-dashboard",
+          "route": "/today",
+          "nav_path": "Sidebar > Today",
+          "description": "Leads added, emails sent, conversations and emails waiting on you, each with a 14-day trend.",
+          "feature": "Today shows four headline numbers with 14-day trends, your leads by stage, and everything that needs a decision.",
+          "advantage": "You see the whole outreach picture on one screen instead of piecing it together from your inbox.",
+          "benefit": "Know in ten seconds what needs you and whether outreach is working.",
+          "promised_land": "Which means you start each day on the emails and replies that matter most.",
+          "tags": [
+            "dashboard",
+            "today",
+            "metrics",
+            "trends"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Waiting on you",
+              "slug": "waiting-on-you",
+              "route": "/today",
+              "nav_path": "Today",
+              "description": "Everything that needs a decision, with a count beside each sidebar item.",
+              "feature": "Emails to approve and threads that need you are listed on Today, and the sidebar shows a count beside each item with work waiting.",
+              "advantage": "Nothing that needs a person gets lost under emails the agent is handling on its own.",
+              "benefit": "Every decision that is yours shows up where you look first.",
+              "promised_land": "Which means no interested reply sits unanswered because you missed it.",
+              "tags": [
+                "approvals",
+                "notifications",
+                "outbox",
+                "conversations"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "What the agent is doing now",
+              "slug": "agent-status",
+              "route": "/today",
+              "nav_path": "Today",
+              "description": "A live line on what the agent is working on, and a plain note when the helper is offline.",
+              "feature": "Today shows what the agent is doing right now and says plainly when writing is waiting for the helper.",
+              "advantage": "You never have to guess whether the agent is working, stuck or waiting for your computer.",
+              "benefit": "You always know whether your sales rep is on the job.",
+              "promised_land": "Which means you trust the agent because you can see what it is doing.",
+              "tags": [
+                "agent",
+                "status",
+                "helper"
+              ],
+              "screenshot": null,
+              "children": [
+                {
+                  "name": "Recent cycle log",
+                  "slug": "recent-cycles",
+                  "route": "/today",
+                  "nav_path": "Today > Recent cycles",
+                  "description": "The agent's last ten cycles, with when each ran, how long it took and what it did.",
+                  "feature": "Today lists the agent's recent cycles, newest first, each with when it ran, how long it took and what it did, such as sent 3 emails, or the problem it hit.",
+                  "advantage": "You can see the agent's work cycle by cycle instead of trusting a spinner.",
+                  "benefit": "Check in seconds that the agent is doing real work for you.",
+                  "promised_land": "Which means you can leave it running and still know exactly what happened.",
+                  "tags": [
+                    "cycles",
+                    "log",
+                    "agent",
+                    "today"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pause the agent",
+          "slug": "pause-agent",
+          "route": "/today",
+          "nav_path": "Today",
+          "description": "Stop the agent completely, with an optional note, and resume it on the next cycle.",
+          "feature": "Pause the agent on Today stops every cycle: no mail checked, nothing sent, nothing written. Resume starts it again on the next cycle, and both are logged with who did it.",
+          "advantage": "You can make everything stand still while you change your offer or your plan.",
+          "benefit": "Freeze the whole agent in one click while you rethink.",
+          "promised_land": "Which means nothing goes out while you are still deciding.",
+          "tags": [
+            "agent",
+            "pause",
+            "resume",
+            "today"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Sending held when replies are unread",
+          "slug": "sending-hold",
+          "route": "/today",
+          "nav_path": "Today",
+          "description": "When replies could not all be read, sending is held and Today says why.",
+          "feature": "Whenever the agent cannot read all of a workspace's new replies, sending is held and Today shows the reason, so nobody is emailed after they replied. The hold lifts by itself.",
+          "advantage": "A mailbox problem can never lead to a follow-up after someone already said stop.",
+          "benefit": "Never email someone who already answered you.",
+          "promised_land": "Which means one broken connection cannot embarrass you in a prospect's inbox.",
+          "tags": [
+            "sending",
+            "replies",
+            "safety",
+            "today"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Setup steps",
+          "slug": "setup-steps",
+          "route": "/today",
+          "nav_path": "Today > Setup steps",
+          "description": "The steps to get sending, shown on Today until each one is done.",
+          "feature": "Setup steps show on Today until each one is done, so you always know what is left before your first send.",
+          "advantage": "You are walked through setup in order, with nothing to remember and nothing to skip by accident.",
+          "benefit": "Go from sign-in to your first approved email without a manual.",
+          "promised_land": "Which means you are writing to real prospects on day one, set up the right way.",
+          "tags": [
+            "setup",
+            "onboarding",
+            "getting started"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Leads",
+      "slug": "leads",
+      "nav_path": "Sidebar > Leads",
+      "summary": "Where leads come in from LeadFinder or a CSV, with each address checked, duplicates merged, blocked people kept out and the reason shown for anyone not contacted.",
+      "features": [
+        {
+          "name": "Send to Outreach Agent from Lead Finder",
+          "slug": "from-lead-finder",
+          "route": null,
+          "nav_path": "Lead Finder > Leads or Lists > Send to Outreach Agent",
+          "description": "Pick leads or a whole list in LeadFinder and send them across in one click.",
+          "feature": "A Send to Outreach Agent action in Lead Finder carries each lead's name, title, company, website, location, email, email status, findings and score.",
+          "advantage": "The facts Lead Finder found arrive with the lead, so the agent writes from real research, not a bare email address.",
+          "benefit": "Go from a fresh lead list to written first emails with one click.",
+          "promised_land": "Which means finding prospects and contacting them become one smooth step.",
+          "tags": [
+            "lead finder",
+            "import",
+            "leads",
+            "sales suite"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Upload a CSV",
+          "slug": "csv-upload",
+          "route": "/leads",
+          "nav_path": "Leads > Import CSV",
+          "description": "Upload leads from a file and match the columns on upload.",
+          "feature": "Upload a CSV on the Leads page and map its columns to the same fields Lead Finder sends, plus the address source, an evidence link, a free-text location, the company's own description and whether the address is a company inbox.",
+          "advantage": "Leads you already have work exactly like leads from Lead Finder.",
+          "benefit": "Use the lists you already own without retyping a single lead.",
+          "promised_land": "Which means every lead you have can go to work, wherever it came from.",
+          "tags": [
+            "csv",
+            "import",
+            "leads",
+            "upload"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Company inboxes greeted as a team",
+              "slug": "company-inbox",
+              "route": "/leads",
+              "nav_path": "Leads > Import CSV",
+              "description": "An address such as info@ or office@ is greeted as a team, never with a guessed name.",
+              "feature": "When a lead's address is a shared company inbox, the writer greets the team and never guesses a person's name.",
+              "advantage": "Emails to shared inboxes read like they were written for whoever opens them.",
+              "benefit": "No awkward first names on emails to info@ addresses.",
+              "promised_land": "Which means even a generic inbox gets an email that sounds written by a person.",
+              "tags": [
+                "company inbox",
+                "personalization",
+                "writing",
+                "leads"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Email address status",
+          "slug": "address-status",
+          "route": "/leads",
+          "nav_path": "Leads",
+          "description": "Every address is verified, risky, guess or invalid, and only verified and risky addresses are ever emailed.",
+          "feature": "Each lead's address carries a status. Verified and risky addresses can be written to; guess and invalid leads are kept, shown with the reason, and never emailed.",
+          "advantage": "Bad addresses are stopped before a single email is written, not after they bounce.",
+          "benefit": "Protect your mailbox from bounces before you send anything.",
+          "promised_land": "Which means your sending domain keeps the reputation it took weeks to build.",
+          "tags": [
+            "email verification",
+            "deliverability",
+            "bounces",
+            "leads"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Bounced addresses stay blocked",
+              "slug": "bounce-suppression",
+              "route": "/leads",
+              "nav_path": "Leads",
+              "description": "An address that bounced is suppressed for good, so a later import cannot make it sendable again.",
+              "feature": "A bounced address is suppressed permanently. Importing the same lead again later never makes it sendable.",
+              "advantage": "Old lists can never sneak a dead address back into your sends.",
+              "benefit": "Re-import any list without bringing bounces back.",
+              "promised_land": "Which means one bad address can only ever hurt your domain once.",
+              "tags": [
+                "bounces",
+                "suppression",
+                "deliverability",
+                "import"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Duplicate matching",
+          "slug": "duplicates",
+          "route": "/leads",
+          "nav_path": "Leads",
+          "description": "A lead is matched on email address, then on name plus company domain.",
+          "feature": "When a lead arrives twice, it updates the existing lead instead of creating a copy, and it never restarts a sequence.",
+          "advantage": "Importing the same person again can never send them the first email twice.",
+          "benefit": "Import freely without worrying about emailing someone twice.",
+          "promised_land": "Which means every prospect gets one clean conversation with you.",
+          "tags": [
+            "duplicates",
+            "leads",
+            "data quality"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Blocked on arrival",
+          "slug": "blocked-on-arrival",
+          "route": "/leads",
+          "nav_path": "Leads",
+          "description": "Anyone on your do-not-contact list or who has opted out is stored as blocked.",
+          "feature": "Leads on the do-not-contact list, or who opted out before, are stored as blocked the moment they arrive and are never emailed.",
+          "advantage": "The block is checked at the door, so an old opt-out can never slip back in through a new list.",
+          "benefit": "People who said no stay untouched, whatever list they turn up on.",
+          "promised_land": "Which means you never burn goodwill by emailing someone who asked you to stop.",
+          "tags": [
+            "do not contact",
+            "opt-out",
+            "compliance",
+            "leads"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Two people per company",
+          "slug": "two-per-company",
+          "route": "/leads",
+          "nav_path": "Leads",
+          "description": "At most two people per company are in an active sequence at once.",
+          "feature": "The agent never has more than two people from the same company in an active sequence at the same time.",
+          "advantage": "A company never gets flooded with the same pitch across its whole team.",
+          "benefit": "Reach a company without looking like spam inside it.",
+          "promised_land": "Which means your outreach feels personal even when you target many people.",
+          "tags": [
+            "sequences",
+            "limits",
+            "companies",
+            "leads"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Lead list and status",
+          "slug": "lead-list",
+          "route": "/leads",
+          "nav_path": "Sidebar > Leads",
+          "description": "Companies and contacts, searchable, with status, the reason a lead was not contacted, and CSV export.",
+          "feature": "The Leads page lists companies and contacts with their status: emailed, draft waiting, or exactly why they were not contacted. Search it and export it as CSV.",
+          "advantage": "A skipped lead always comes with its reason, so you can fix the cause instead of wondering.",
+          "benefit": "See every lead's status and the reason behind it at a glance.",
+          "promised_land": "Which means no lead silently falls through the cracks.",
+          "tags": [
+            "leads",
+            "search",
+            "export",
+            "csv",
+            "status"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "CSV export",
+          "slug": "csv-export",
+          "route": "/leads",
+          "nav_path": "Leads > Export CSV",
+          "description": "Export leads to CSV. Do-not-contact and opted-out people are left out unless you ask for everything.",
+          "feature": "Export your leads as a CSV. Do-not-contact and opted-out people are left out unless you ask for everything.",
+          "advantage": "An export can never quietly put someone who opted out back on a list.",
+          "benefit": "Take your leads anywhere without re-mailing opt-outs.",
+          "promised_land": "Which means your opt-outs stay honored even outside the app.",
+          "tags": [
+            "csv",
+            "export",
+            "leads",
+            "opt-out"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Your company",
+      "slug": "your-company",
+      "nav_path": "Sidebar > Your company",
+      "summary": "Teach the agent what you sell: training from your website, the offer every first email makes, the sender details emails are signed with, and the playbooks it writes from.",
+      "features": [
+        {
+          "name": "Training from your website",
+          "slug": "training",
+          "route": "/company",
+          "nav_path": "Your company > Training",
+          "description": "Enter your website and the agent writes up what you sell, who it is for, benefits, pricing, the pain it solves and likely objections.",
+          "feature": "The agent reads your site and writes a product summary you can edit in full, and you can re-run training whenever you like.",
+          "advantage": "You start from a full write-up of your business instead of a blank form.",
+          "benefit": "Teach the agent your product in minutes, not hours of briefing.",
+          "promised_land": "Which means every email speaks about your business the way you would.",
+          "tags": [
+            "training",
+            "product knowledge",
+            "ai",
+            "website"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Competitors and who you sell to",
+              "slug": "competitors-icp",
+              "route": "/company",
+              "nav_path": "Your company > Training",
+              "description": "Training also writes notes on your competitors and an editable who-you-sell-to: industries, titles, company size, geography.",
+              "feature": "Training writes notes on your competitors and how you differ, and an editable who-you-sell-to with industries, job titles, company size and geography.",
+              "advantage": "The writer knows who you are up against and who you are for, not just what you sell.",
+              "benefit": "Emails that position you against the alternatives your leads know.",
+              "promised_land": "Which means every first email speaks to the buyer you actually want.",
+              "tags": [
+                "training",
+                "competitors",
+                "ideal customer",
+                "icp"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Work out your offer",
+          "slug": "offer",
+          "route": "/company",
+          "nav_path": "Your company > Offer",
+          "description": "The one useful, no-cost thing every first email offers, worked out with you.",
+          "feature": "The agent proposes two or three offers tied to findings it can see about your leads, shows a sample email for each, and you pick and word the final one. Only you can change it.",
+          "advantage": "The offer is specific, valuable on its own and deliverable within a week. It is never a discount, a generic call or a demo.",
+          "benefit": "Lead with an offer prospects actually want to say yes to.",
+          "promised_land": "Which means first emails start conversations instead of getting ignored.",
+          "tags": [
+            "offer",
+            "cold email",
+            "copywriting",
+            "lead magnet"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Sender identity",
+          "slug": "sender-identity",
+          "route": "/company",
+          "nav_path": "Your company > Sender identity",
+          "description": "The name, role and company emails are signed with, plus an optional booking link.",
+          "feature": "Set the name, role and company every email is signed with, and add a booking link, which you can pick from your Calendar meeting types.",
+          "advantage": "Emails come from a real person with a real role, not from a faceless brand.",
+          "benefit": "Every email reads like it came from you personally.",
+          "promised_land": "Which means prospects reply to a person, and book time with that person.",
+          "tags": [
+            "sender",
+            "signature",
+            "booking link",
+            "calendar"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Playbooks",
+          "slug": "playbooks",
+          "route": "/company",
+          "nav_path": "Your company > Playbooks",
+          "description": "Editable sales knowledge the agent writes from, with sensible defaults.",
+          "feature": "Email style, how to open from a finding, objection handling, qualification and offer rules are plain text you can edit, starting from defaults we wrote ourselves.",
+          "advantage": "You shape how the agent sells by editing words, not by learning a tool.",
+          "benefit": "Make the agent sell the way your best rep sells.",
+          "promised_land": "Which means your outreach follows your playbook, not a generic one.",
+          "tags": [
+            "playbooks",
+            "sales",
+            "objections",
+            "qualification"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Writing and campaigns",
+      "slug": "writing",
+      "nav_path": "Sidebar > Campaigns",
+      "summary": "How each lead's emails are written: a short three-email sequence built on one real finding, plain text, honest subjects and an opt-out line, plus the Campaigns screen with results and your notes.",
+      "features": [
+        {
+          "name": "Three-email sequence",
+          "slug": "sequence",
+          "route": "/campaigns",
+          "nav_path": "Campaigns",
+          "description": "A first email, a follow-up with a new angle, and a short last note.",
+          "feature": "Each lead gets three emails: email 1 and email 2 under 75 words, email 3 under 40. Follow-ups go out on their delays unless something stops them.",
+          "advantage": "Short emails get read. Every follow-up brings something new instead of bumping the last one.",
+          "benefit": "Every lead gets a full, personal follow-up sequence without you writing one.",
+          "promised_land": "Which means no prospect goes cold because you forgot to follow up.",
+          "tags": [
+            "sequences",
+            "follow-up",
+            "cold email",
+            "campaigns"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Follow-ups wait for the real send",
+              "slug": "follow-up-timing",
+              "route": "/campaigns",
+              "nav_path": "Campaigns > a campaign",
+              "description": "A follow-up is due only after the email before it was actually sent, at least a day later.",
+              "feature": "A follow-up's delay counts from when the email before it really went out, never less than one day. If that email will never go, the follow-up ends too.",
+              "advantage": "No follow-up ever lands before or without the email it follows.",
+              "benefit": "Every follow-up arrives in the right order, at the right gap.",
+              "promised_land": "Which means your sequence reads like a patient person, not a broken robot.",
+              "tags": [
+                "follow-ups",
+                "timing",
+                "sequence"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "First email from a real finding",
+          "slug": "first-email",
+          "route": "/campaigns",
+          "nav_path": "Campaigns",
+          "description": "Email 1 names one real finding about the lead, says what it costs them, asks one question and makes your offer.",
+          "feature": "The first email opens with something true about the lead, such as no online booking on their site, says what it costs them, asks one question and offers your offer. No pitch, no link.",
+          "advantage": "Prospects see you noticed something real about their business, not a mail merge.",
+          "benefit": "Open every conversation with something the prospect cares about.",
+          "promised_land": "Which means more replies from people who never answer cold email.",
+          "tags": [
+            "personalization",
+            "cold email",
+            "findings",
+            "copywriting"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Nothing made up",
+          "slug": "facts-rule",
+          "route": "/campaigns",
+          "nav_path": "Campaigns",
+          "description": "Nothing about a lead is invented; with no finding to open with, the lead is skipped with the reason shown.",
+          "feature": "If there is no real finding to open with, the agent skips the lead and the Leads page says why. It never writes a guess.",
+          "advantage": "An AI writer that skips a lead is far safer than one that makes something up about it.",
+          "benefit": "Never send a prospect a claim about their business that is not true.",
+          "promised_land": "Which means your name stays attached to accurate, credible emails.",
+          "tags": [
+            "accuracy",
+            "ai",
+            "findings",
+            "trust"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Plain text, written like a person",
+          "slug": "plain-text",
+          "route": "/campaigns",
+          "nav_path": "Campaigns",
+          "description": "Plain-text emails with machine-sounding phrases banned outright.",
+          "feature": "Emails are plain text, written the way a real person writes, and a list of machine-sounding phrases is banned outright.",
+          "advantage": "Your emails look like a note from a colleague, not a marketing blast.",
+          "benefit": "Emails that sound human and land in the inbox.",
+          "promised_land": "Which means prospects read your email as a message, not as an ad.",
+          "tags": [
+            "plain text",
+            "copywriting",
+            "deliverability"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Opt-out line and footer",
+          "slug": "opt-out-footer",
+          "route": "/settings/compliance",
+          "nav_path": "Settings > Compliance",
+          "description": "The product adds a line on how to stop the emails, then your name, company and postal address.",
+          "feature": "Under every cold email the product itself, not the AI, adds a short opt-out line and your name, company and postal address. You set the opt-out line in Settings > Compliance, and a List-Unsubscribe header is added wherever your mail provider allows it.",
+          "advantage": "The footer is added by the product every time, so the AI can never forget or reword it.",
+          "benefit": "Every cold email carries a working opt-out and your address.",
+          "promised_land": "Which means you send with the basics of cold-email law covered on every message.",
+          "tags": [
+            "opt-out",
+            "compliance",
+            "footer",
+            "unsubscribe"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Opt-out line rules",
+              "slug": "opt-out-line-rules",
+              "route": "/settings/compliance",
+              "nav_path": "Settings > Compliance",
+              "description": "The opt-out line must say the emails will stop and cannot hold a link. It can be left blank, with a warning.",
+              "feature": "Your opt-out line must say the emails will stop and cannot contain a link, because people opt out by replying. You can leave it blank on purpose, and the page warns you.",
+              "advantage": "Your opt-out wording always works the way the law and your prospects expect.",
+              "benefit": "An opt-out line that always does its job.",
+              "promised_land": "Which means your compliance holds even when you rewrite the wording.",
+              "tags": [
+                "opt-out",
+                "compliance",
+                "footer"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Honest subjects",
+          "slug": "honest-subjects",
+          "route": "/campaigns",
+          "nav_path": "Campaigns",
+          "description": "No fake Re:, and no pretending to be someone else.",
+          "feature": "Subjects are truthful: no fake reply prefixes, and no pretending to be someone you are not.",
+          "advantage": "Honest subjects protect your reputation and keep spam filters on your side.",
+          "benefit": "Opens you earn honestly, from people who trust the sender.",
+          "promised_land": "Which means the replies you get are from people who want to talk.",
+          "tags": [
+            "subject lines",
+            "compliance",
+            "trust"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Your own writing rules",
+          "slug": "own-rules",
+          "route": "/campaigns",
+          "nav_path": "Campaigns",
+          "description": "Replace the built-in shape with your own written rules: longer, with a link, with a price.",
+          "feature": "You can swap the built-in email shape for your own written rules, while the facts rule and the send check still apply.",
+          "advantage": "You get full control over style without losing the safety checks.",
+          "benefit": "Write the way your market expects, not the way a template says.",
+          "promised_land": "Which means the agent fits your sales style instead of forcing you into its own.",
+          "tags": [
+            "custom rules",
+            "copywriting",
+            "campaigns"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Campaigns and feedback",
+          "slug": "campaigns",
+          "route": "/campaigns",
+          "nav_path": "Sidebar > Campaigns",
+          "description": "Each sequence, who it is going to, results, and notes the writer follows.",
+          "feature": "The Campaigns page shows each sequence, who it is going to and how it is doing. Leave notes like \"too formal\" or \"never mention price\" and the writer follows them from then on.",
+          "advantage": "You coach the agent once in plain words, and the correction sticks for every email after.",
+          "benefit": "Steer every future email with one short note.",
+          "promised_land": "Which means your outreach keeps getting better the longer you use it.",
+          "tags": [
+            "campaigns",
+            "feedback",
+            "results",
+            "ai"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Rewrite unusable drafts",
+              "slug": "rewrite-drafts",
+              "route": "/leads",
+              "nav_path": "Leads > a lead > Retry",
+              "description": "A draft that fails the send check is rewritten; after three unusable drafts the lead is set aside for a retry.",
+              "feature": "When a draft fails the send check it is rewritten. After three unusable drafts the lead is set aside and can be retried later.",
+              "advantage": "Bad drafts are fixed or parked automatically, never handed to you as ready to send.",
+              "benefit": "Only drafts worth reading ever reach your Outbox.",
+              "promised_land": "Which means your review time goes to good emails, not to fixing broken ones.",
+              "tags": [
+                "drafts",
+                "quality",
+                "send check"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Send only the first email",
+              "slug": "first-email-only",
+              "route": "/campaigns",
+              "nav_path": "Campaigns > a campaign",
+              "description": "Turn a campaign into first-email-only, with no follow-ups.",
+              "feature": "Turn on Send only the first email on a campaign and its follow-ups not yet sent are cancelled.",
+              "advantage": "You choose how persistent each campaign is, campaign by campaign.",
+              "benefit": "Run a single, light touch when a full sequence is too much.",
+              "promised_land": "Which means you match the follow-up to the audience, not the other way round.",
+              "tags": [
+                "campaigns",
+                "follow-ups",
+                "sequence"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Limit a campaign to some mailboxes",
+              "slug": "campaign-mailboxes",
+              "route": "/campaigns",
+              "nav_path": "Campaigns > a campaign",
+              "description": "Tick the mailboxes a campaign may send from; new conversations start only from those.",
+              "feature": "On a campaign, tick the mailboxes it may send from. New conversations for that campaign start only from those, and leaving all unticked uses every mailbox.",
+              "advantage": "Each campaign goes out under the sender and domain that suits it.",
+              "benefit": "Keep each offer on the mailbox that fits it.",
+              "promised_land": "Which means one test campaign can never touch your best mailbox.",
+              "tags": [
+                "mailboxes",
+                "campaigns",
+                "sending"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Writing settings",
+              "slug": "writing-settings",
+              "route": "/campaigns",
+              "nav_path": "Campaigns > Writing settings",
+              "description": "Settings for every campaign: a fit-score floor, risky addresses, and website findings.",
+              "feature": "The writing settings at the bottom of the Campaigns page apply to every campaign and decide who gets written to and what the writer may use.",
+              "advantage": "You set the quality bar once and the writer keeps to it on every lead.",
+              "benefit": "Decide once who is worth an email and what may go in it.",
+              "promised_land": "Which means your best leads get written to and the rest wait.",
+              "tags": [
+                "writing",
+                "settings",
+                "campaigns"
+              ],
+              "screenshot": null,
+              "children": [
+                {
+                  "name": "Minimum fit score",
+                  "slug": "fit-score-floor",
+                  "route": "/campaigns",
+                  "nav_path": "Campaigns > Writing settings",
+                  "description": "Only write to leads with a fit score of at least the number you set. Off by default.",
+                  "feature": "Turn on a minimum fit score and the agent only writes to leads that reach it. A lead without a score waits until it has one.",
+                  "advantage": "Your AI plan is spent on leads that fit, not on everyone in the list.",
+                  "benefit": "Spend every email on a lead that is worth it.",
+                  "promised_land": "Which means your reply rate reflects your best prospects.",
+                  "tags": [
+                    "fit score",
+                    "lead scoring",
+                    "writing"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Send to risky addresses",
+                  "slug": "risky-addresses",
+                  "route": "/campaigns",
+                  "nav_path": "Campaigns > Writing settings",
+                  "description": "Risky addresses are sent to and labelled by default. Owners and admins can turn this off.",
+                  "feature": "By default, risky addresses (the domain accepts everything) are emailed and labelled Risky address in the Outbox. Owners and admins can switch this off to stop cold email to them.",
+                  "advantage": "You decide how much risk your domain takes, instead of a hidden default.",
+                  "benefit": "Choose reach or caution, and change it any time.",
+                  "promised_land": "Which means a cautious sender can keep bounces close to zero.",
+                  "tags": [
+                    "risky addresses",
+                    "deliverability",
+                    "catch-all"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Keep website findings out",
+                  "slug": "no-website-findings",
+                  "route": "/campaigns",
+                  "nav_path": "Campaigns > Writing settings",
+                  "description": "Keep the writer away from what an automated read of a lead's website found.",
+                  "feature": "One switch keeps automated website findings away from the writer, so emails open only from the other findings you have.",
+                  "advantage": "You can rule out a whole kind of claim when you would rather not make it.",
+                  "benefit": "Never send a claim about a site you did not check.",
+                  "promised_land": "Which means every first email rests on facts you trust.",
+                  "tags": [
+                    "findings",
+                    "writing",
+                    "accuracy"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The send check",
+      "slug": "send-check",
+      "nav_path": "Outbox",
+      "summary": "A check with no AI involved that every email must pass before it can be sent. A rejected email goes back for a rewrite or is set aside with the reason.",
+      "features": [
+        {
+          "name": "Automatic send check",
+          "slug": "automatic-send-check",
+          "route": "/outbox",
+          "nav_path": "Outbox",
+          "description": "A rule-based check, with no AI involved, that every email must pass before it can be sent.",
+          "feature": "Before anything can be sent, a fixed check rejects an email with an unfilled placeholder, a banned phrase, more than 220 words, more than one link or HTML where plain text is expected.",
+          "advantage": "The safety net is plain rules, so it cannot be talked around the way an AI can.",
+          "benefit": "Broken or spammy emails are caught before you ever see them.",
+          "promised_land": "Which means nothing embarrassing leaves your mailbox with your name on it.",
+          "tags": [
+            "send check",
+            "quality",
+            "safety",
+            "deliverability"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Recipient checks",
+              "slug": "recipient-checks",
+              "route": "/outbox",
+              "nav_path": "Outbox",
+              "description": "Rejects an address that is not verified or risky, a recipient that does not match the lead, or anyone opted out or on do-not-contact.",
+              "feature": "The check rejects any email to an address that is not verified or risky, a recipient that does not match the lead on record, or anyone who opted out or is on the do-not-contact list.",
+              "advantage": "The right email can only go to the right person, and never to someone who said no.",
+              "benefit": "Every email reaches the person it was written for.",
+              "promised_land": "Which means a mix-up can never send a stranger someone else's email.",
+              "tags": [
+                "recipients",
+                "do not contact",
+                "opt-out",
+                "safety"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "First-email subject check",
+              "slug": "subject-check",
+              "route": "/outbox",
+              "nav_path": "Outbox",
+              "description": "On a first email, rejects a subject that starts with a reply or forward prefix or is in all capitals.",
+              "feature": "A first email is rejected if its subject starts with a reply or forward prefix or is written in all capitals.",
+              "advantage": "Tricks that fool readers and trip spam filters are blocked by rule.",
+              "benefit": "First emails that open honestly and stay out of spam.",
+              "promised_land": "Which means your sending domain stays trusted by inbox providers.",
+              "tags": [
+                "subject lines",
+                "send check",
+                "deliverability"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Postal address required",
+              "slug": "postal-address-check",
+              "route": "/settings/compliance",
+              "nav_path": "Settings > Compliance",
+              "description": "No cold email can be sent until a postal address is on file for the workspace.",
+              "feature": "The send check rejects every cold email while the workspace has no postal address on file.",
+              "advantage": "You cannot accidentally send a non-compliant cold email on day one.",
+              "benefit": "Start sending with your legal footer already in place.",
+              "promised_land": "Which means compliance is built in, not something you remember later.",
+              "tags": [
+                "postal address",
+                "compliance",
+                "send check"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Outbox",
+      "slug": "outbox",
+      "nav_path": "Sidebar > Outbox",
+      "summary": "Every email waiting for a decision or a send time. Review one email at a time with its evidence beside it, approve by keyboard, or let autopilot send inside every limit.",
+      "features": [
+        {
+          "name": "One email at a time",
+          "slug": "review-screen",
+          "route": "/outbox",
+          "nav_path": "Sidebar > Outbox",
+          "description": "One email fills the screen with the queue beside it, plus the company, how the address was found and checked, and the findings it draws on.",
+          "feature": "The Outbox shows one email full screen with the rest in a queue beside it, and next to it the company, the address source and check, and the findings the email uses.",
+          "advantage": "The evidence sits beside the email, so you judge each claim without opening another tab.",
+          "benefit": "Review each email with everything you need to judge it in view.",
+          "promised_land": "Which means you approve with confidence, not with crossed fingers.",
+          "tags": [
+            "outbox",
+            "approval",
+            "review",
+            "findings"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Keyboard approvals",
+              "slug": "keyboard",
+              "route": "/outbox",
+              "nav_path": "Outbox",
+              "description": "A to approve, E to edit, R to reject, J and K to move.",
+              "feature": "Work the Outbox from the keyboard: A approve, E edit, R reject, J and K for next and previous.",
+              "advantage": "You clear a queue in a fraction of the clicks a mouse would take.",
+              "benefit": "Approve a full morning's emails in a few minutes.",
+              "promised_land": "Which means a daily review fits between your other work.",
+              "tags": [
+                "keyboard shortcuts",
+                "outbox",
+                "speed"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Check-the-claim reminder",
+              "slug": "claim-reminder",
+              "route": "/outbox",
+              "nav_path": "Outbox",
+              "description": "A reminder to check what a draft says about the lead's website before approving.",
+              "feature": "When an email makes a claim about the lead's website, the Outbox reminds you to confirm it before you approve.",
+              "advantage": "A quick check catches a wrong claim before it becomes a bad first impression.",
+              "benefit": "Every claim you send is one you have checked.",
+              "promised_land": "Which means your first impression is always an accurate one.",
+              "tags": [
+                "accuracy",
+                "review",
+                "outbox"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Approved and scheduled",
+              "slug": "scheduled-sends",
+              "route": "/outbox",
+              "nav_path": "Outbox",
+              "description": "Approved emails stay in the Outbox until their send time.",
+              "feature": "The Outbox holds every email waiting for a decision or a send time, so an approved email stays there until its scheduled moment to go out.",
+              "advantage": "You see what is about to leave, not only what still needs a decision.",
+              "benefit": "See every email that is waiting to go out before it goes.",
+              "promised_land": "Which means nothing leaves your mailbox that you could not see coming.",
+              "tags": [
+                "outbox",
+                "scheduling",
+                "sending"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "The footer as it will be sent",
+              "slug": "outbox-footer",
+              "route": "/outbox",
+              "nav_path": "Outbox",
+              "description": "Each draft shows the opt-out line, sender and postal address exactly as they will be sent.",
+              "feature": "Under each draft in the Outbox you see the opt-out line, your name and company and your postal address exactly as they will go out, and a warning until a postal address is set.",
+              "advantage": "You approve the whole email the prospect will read, not just the part the AI wrote.",
+              "benefit": "See exactly what lands in the prospect's inbox.",
+              "promised_land": "Which means there are no surprises after you click approve.",
+              "tags": [
+                "footer",
+                "opt-out",
+                "compliance",
+                "outbox"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Sending mode and Pause at the top",
+              "slug": "outbox-top-bar",
+              "route": "/outbox",
+              "nav_path": "Outbox",
+              "description": "The Outbox shows whether you are on approval or autopilot, with a Pause button beside it.",
+              "feature": "The bar at the top of the Outbox shows the sending mode, approval or autopilot, and a Pause all sending button.",
+              "advantage": "The two things that matter most about sending are in view while you decide.",
+              "benefit": "Always know the mode, and stop everything in one click.",
+              "promised_land": "Which means you are never one menu away from pulling the brake.",
+              "tags": [
+                "outbox",
+                "pause",
+                "autopilot",
+                "approval"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "I emailed them myself",
+              "slug": "emailed-myself",
+              "route": "/outbox",
+              "nav_path": "Outbox",
+              "description": "Cancel the agent's queued emails to someone you wrote to yourself, and undo it if needed.",
+              "feature": "I emailed them myself cancels the agent's queued email to that person. Undo it and the emails return to review, rescheduled from now with their original gaps.",
+              "advantage": "Your own emails and the agent's never collide in one prospect's inbox.",
+              "benefit": "Step in personally without the agent talking over you.",
+              "promised_land": "Which means a prospect hears one voice from you, even when two of you are writing.",
+              "tags": [
+                "outbox",
+                "manual",
+                "cancel",
+                "sequence"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "One email per step",
+              "slug": "one-live-email",
+              "route": "/outbox",
+              "nav_path": "Outbox",
+              "description": "Only one live email can exist for a lead and a step, so a retry never queues a copy.",
+              "feature": "Only one live email can exist for each lead and each step of its sequence, so no retry can ever queue a second copy.",
+              "advantage": "A glitch can never send the same person the same email twice.",
+              "benefit": "No double sends, even when something is retried.",
+              "promised_land": "Which means your prospects only ever see you at your most careful.",
+              "tags": [
+                "duplicates",
+                "safety",
+                "outbox"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Approval mode",
+          "slug": "approval-mode",
+          "route": "/settings/sending",
+          "nav_path": "Settings > Sending",
+          "description": "The default: first emails, follow-ups and replies all wait for your approval.",
+          "feature": "In approval mode, which is the default, every first email, follow-up and reply waits in the Outbox until you approve, edit or reject it.",
+          "advantage": "Nothing is sent that you did not approve, so you stay in charge from the first email.",
+          "benefit": "Every email that leaves is one you said yes to.",
+          "promised_land": "Which means you get an AI sales rep without handing over your reputation.",
+          "tags": [
+            "approval",
+            "outbox",
+            "control",
+            "safety"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Autopilot",
+          "slug": "autopilot",
+          "route": "/settings/sending",
+          "nav_path": "Settings > Sending",
+          "description": "Off by default. Emails send on their own inside every limit; turning it on requires typing autopilot.",
+          "feature": "Autopilot sends emails on their own inside every limit. You turn it on by typing the word autopilot, and turning it off is one click that pulls back anything autopilot approved that has not gone out. Emails you approved by hand stay approved.",
+          "advantage": "Switching on takes deliberate effort, and switching off is instant, with hand-approved emails left as they were.",
+          "benefit": "Let outreach run itself once you trust it, and stop it in one click.",
+          "promised_land": "Which means your pipeline keeps filling even on days you never open the app.",
+          "tags": [
+            "autopilot",
+            "automation",
+            "sending",
+            "control"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Held for a person",
+              "slug": "held-emails",
+              "route": "/outbox",
+              "nav_path": "Outbox",
+              "description": "Even on autopilot, risky emails are held for a person with the reason shown.",
+              "feature": "On autopilot, an email is held for you when it links to or gives an address at a domain that is not yours, gives a phone number that is not yours, asks for money, quotes the agent's own instructions, or is the first reply after an opt-out was undone.",
+              "advantage": "The emails most likely to cause harm always get human eyes, even with autopilot on.",
+              "benefit": "Autopilot handles the routine and saves the risky ones for you.",
+              "promised_land": "Which means automation never sends the one email you would have stopped.",
+              "tags": [
+                "autopilot",
+                "safety",
+                "held",
+                "review"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Approve all",
+          "slug": "approve-all",
+          "route": "/outbox",
+          "nav_path": "Outbox",
+          "description": "Approve a batch at once; held emails are skipped so each one is read.",
+          "feature": "Approve all clears the queue in one action and skips every held email, so each of those is still read by a person.",
+          "advantage": "Batch approval is fast without letting a risky email ride along unread.",
+          "benefit": "Clear the routine queue in one click and still read what matters.",
+          "promised_land": "Which means speed and safety stop being a trade-off.",
+          "tags": [
+            "outbox",
+            "batch",
+            "approval"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Sending",
+      "slug": "sending",
+      "nav_path": "Settings > Mailboxes; Settings > Sending; Settings > Readiness check",
+      "summary": "Email goes out from your own mailboxes, as you, at a human pace: daily limits, warmup, office hours in the recipient's time zone, stop on reply, bounce protection, a pause switch, a do-not-contact list and a readiness check.",
+      "features": [
+        {
+          "name": "Your own mailbox",
+          "slug": "own-mailbox",
+          "route": "/settings/mailboxes",
+          "nav_path": "Settings > Mailboxes",
+          "description": "Send as you from Gmail or Google Workspace, Microsoft 365, or any SMTP and IMAP mailbox.",
+          "feature": "Connect Gmail or Google Workspace, Microsoft 365, or any mailbox with SMTP and IMAP. Emails go out as you and replies land in that mailbox.",
+          "advantage": "There is no third-party sending platform in between: your email comes from you, and replies come back to you.",
+          "benefit": "Prospects get an email from you, and their replies land in your inbox.",
+          "promised_land": "Which means cold email feels like your own correspondence, because it is.",
+          "tags": [
+            "mailbox",
+            "gmail",
+            "microsoft 365",
+            "smtp",
+            "sending"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Several mailboxes",
+              "slug": "several-mailboxes",
+              "route": "/settings/mailboxes",
+              "nav_path": "Settings > Mailboxes",
+              "description": "Several sending mailboxes, each with its own limit. New conversations start from the one with the most room left today.",
+              "feature": "Add several sending mailboxes, each with its own daily cap. A first email goes from the mailbox with the most room left that day, follow-ups and replies stay on the thread's mailbox, and a reply is answered from the mailbox it arrived in.",
+              "advantage": "You grow volume by adding mailboxes instead of pushing one mailbox too hard.",
+              "benefit": "Send more without burning out a single mailbox.",
+              "promised_land": "Which means you scale outreach without risking your deliverability.",
+              "tags": [
+                "mailboxes",
+                "volume",
+                "deliverability"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Mailbox controls",
+              "slug": "mailbox-controls",
+              "route": "/settings/mailboxes",
+              "nav_path": "Settings > Mailboxes",
+              "description": "Pause, resume, rename, remove and test each mailbox, and give it its own daily cap.",
+              "feature": "Each mailbox can be paused, resumed, renamed, removed and tested, with its own daily cap. A paused mailbox's unsent first emails move to the others and its threads wait; a removed mailbox's threads end.",
+              "advantage": "You rest or retire one mailbox without stopping your whole outreach.",
+              "benefit": "Rest a tired mailbox while the others keep going.",
+              "promised_land": "Which means one problem mailbox never stalls your pipeline.",
+              "tags": [
+                "mailboxes",
+                "pause",
+                "daily limit",
+                "sending"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Daily limit",
+          "slug": "daily-limit",
+          "route": "/settings/sending",
+          "nav_path": "Settings > Sending",
+          "description": "A daily sending limit per mailbox, with a default ceiling of 50.",
+          "feature": "Each mailbox has a daily limit, with a default ceiling of 50 emails a day.",
+          "advantage": "A firm cap keeps each mailbox inside the volume inbox providers trust.",
+          "benefit": "Send steadily every day without tripping spam alarms.",
+          "promised_land": "Which means your mailbox stays healthy for months, not weeks.",
+          "tags": [
+            "limits",
+            "deliverability",
+            "sending"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Warmup ramp",
+          "slug": "warmup",
+          "route": "/settings/sending",
+          "nav_path": "Settings > Sending",
+          "description": "No cold email for the first 14 days, then 5 a day, rising by 3 a day up to the mailbox's limit.",
+          "feature": "Set a warmup start date and the mailbox sends no cold email for the first 14 days, then 5 a day, rising by 3 a day up to its limit. Replies always go out.",
+          "advantage": "A new mailbox builds reputation slowly, the way inbox providers expect.",
+          "benefit": "Bring a new mailbox up to volume without landing in spam.",
+          "promised_land": "Which means your first real campaign reaches inboxes, not junk folders.",
+          "tags": [
+            "warmup",
+            "deliverability",
+            "new mailbox"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Office hours",
+          "slug": "office-hours",
+          "route": "/settings/sending",
+          "nav_path": "Settings > Sending",
+          "description": "Cold email goes out on weekdays from 08:00 to 17:00 in the recipient's own time zone.",
+          "feature": "Cold email only goes out on weekdays between 08:00 and 17:00 in the recipient's time zone, worked out from the company's location, or in your own time zone when theirs is unknown. Follow-ups keep their delay and move into the window; replies are never held.",
+          "advantage": "Emails arrive when people are at work, not at 3 a.m. their time.",
+          "benefit": "Every email lands during your prospect's working day.",
+          "promised_land": "Which means your email is near the top of the inbox when they look.",
+          "tags": [
+            "office hours",
+            "time zones",
+            "scheduling",
+            "sending"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Replies never wait",
+              "slug": "replies-not-held",
+              "route": "/settings/sending",
+              "nav_path": "Settings > Sending",
+              "description": "Replies are never held by the warmup cap or office hours. They only count toward the daily limit.",
+              "feature": "Answers to people who wrote back are never held by the warmup cap or office hours; they count only toward the mailbox's daily limit. Pause all still stops them.",
+              "advantage": "Interested people hear back fast, even while a new mailbox is warming up.",
+              "benefit": "Answer interested people quickly, whatever the hour.",
+              "promised_land": "Which means a hot lead never cools while a rule makes them wait.",
+              "tags": [
+                "replies",
+                "office hours",
+                "warmup"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Human pacing",
+          "slug": "pacing",
+          "route": "/settings/sending",
+          "nav_path": "Settings > Sending",
+          "description": "Sends are spaced unevenly, never in a burst.",
+          "feature": "The agent spaces sends unevenly through the day and never sends in a burst.",
+          "advantage": "Your mailbox sends like a person typing, not like a machine.",
+          "benefit": "Outreach that looks natural to the people and filters reading it.",
+          "promised_land": "Which means your mailbox stays clear of the patterns spam filters watch for.",
+          "tags": [
+            "pacing",
+            "deliverability",
+            "sending"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Stop on reply",
+          "slug": "stop-on-reply",
+          "route": "/settings/sending",
+          "nav_path": "Settings > Sending",
+          "description": "A reply from anyone at a company stops the sequence for everyone there. Out-of-office and wrong-person replies do not.",
+          "feature": "When anyone at a company replies, the sequence stops for everyone at that company, or at their shared email domain when there is no company (never a free-mail domain). Out-of-office and wrong-person replies do not stop the company.",
+          "advantage": "No one at a company gets a follow-up after a colleague has already answered you.",
+          "benefit": "Never send an awkward follow-up after someone already replied.",
+          "promised_land": "Which means every company sees you as attentive, not automated.",
+          "tags": [
+            "stop on reply",
+            "sequences",
+            "follow-up"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Bounce protection",
+          "slug": "bounce-protection",
+          "route": "/settings/sending",
+          "nav_path": "Settings > Sending",
+          "description": "A bounce marks the address invalid for good. At 5% bounces over 7 days, once 10 emails have gone, all sending pauses.",
+          "feature": "A bounce marks the address invalid, suppresses it permanently and cancels its queued email. At a 5% bounce rate over 7 days, once at least 10 emails have gone, all sending pauses and you are told why.",
+          "advantage": "A bad list is stopped before it can damage your domain.",
+          "benefit": "Bad lists stop themselves before they hurt your reputation.",
+          "promised_land": "Which means one bad import never wrecks the domain you send from.",
+          "tags": [
+            "bounces",
+            "deliverability",
+            "safety"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Safe sends, never doubled",
+              "slug": "safe-send",
+              "route": "/outbox",
+              "nav_path": "Outbox",
+              "description": "An email is claimed for sending in one step. One cut off mid-send is marked may have gone out and never retried.",
+              "feature": "Each email is claimed for sending in one atomic step. If a send is cut off part way, it is marked May have gone out, check your Sent folder, and is never retried or offered for re-send.",
+              "advantage": "A dropped connection can never turn into a duplicate cold email.",
+              "benefit": "No prospect ever gets the same cold email twice.",
+              "promised_land": "Which means your reputation survives even a bad network day.",
+              "tags": [
+                "sending",
+                "safety",
+                "duplicates"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Pause all sending",
+          "slug": "pause-all",
+          "route": "/today",
+          "nav_path": "Today; Outbox; Settings > Sending",
+          "description": "One switch stops every email at once, replies included, and one switch starts it again. It sits on Today and the Outbox.",
+          "feature": "Pause all sending stops everything immediately, even an email about to go, from Today, the top of the Outbox or Settings > Sending. Mail is still read while paused, and one switch resumes.",
+          "advantage": "When something looks wrong, you stop everything in one move instead of hunting through campaigns.",
+          "benefit": "Stop every email in one click when you need to.",
+          "promised_land": "Which means you are always one switch away from full control.",
+          "tags": [
+            "pause",
+            "control",
+            "sending",
+            "safety"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Do not contact",
+          "slug": "do-not-contact",
+          "route": "/settings/compliance",
+          "nav_path": "Settings > Compliance",
+          "description": "A list of addresses and domains the agent must never email.",
+          "feature": "List the addresses and domains that must never be emailed. A domain covers its subdomains and an address covers its plus-tags.",
+          "advantage": "One entry blocks a whole company, including variations of the same address.",
+          "benefit": "Keep customers, partners and competitors out of every campaign.",
+          "promised_land": "Which means you never cold-pitch someone you already work with.",
+          "tags": [
+            "do not contact",
+            "blocklist",
+            "compliance"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Readiness check",
+          "slug": "readiness-check",
+          "route": "/settings/readiness",
+          "nav_path": "Settings > Readiness check",
+          "description": "Checks SPF, DKIM, DMARC, domain age, blocklists, bounce rate and warmup, then says ready or not ready.",
+          "feature": "The readiness check looks at your sending domain's SPF, DKIM and DMARC, its age, the main blocklists, your bounce rate and your warmup progress, and says ready or not ready.",
+          "advantage": "You get a plain verdict instead of reading DNS records yourself.",
+          "benefit": "Know your domain is ready before a single real email goes out.",
+          "promised_land": "Which means your first campaign starts on a domain built to deliver.",
+          "tags": [
+            "spf",
+            "dkim",
+            "dmarc",
+            "deliverability",
+            "setup"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Warmup service connection",
+              "slug": "warmup-service",
+              "route": "/settings/sending",
+              "nav_path": "Settings > Sending",
+              "description": "Connect a warmup service so the readiness check reads each mailbox's warmup days and spam rate.",
+              "feature": "The readiness check can connect to a warmup service to read each mailbox's warmup days and spam rate, or you can record I use another service.",
+              "advantage": "Readiness is judged on your real warmup numbers, not on a guess.",
+              "benefit": "Know a mailbox is warm before real volume goes out.",
+              "promised_land": "Which means you scale up sending on evidence, not hope.",
+              "tags": [
+                "warmup",
+                "deliverability",
+                "readiness",
+                "spam rate"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Replies and conversations",
+      "slug": "replies",
+      "nav_path": "Sidebar > Conversations",
+      "summary": "Replies are read every cycle, sorted, and answered with drafts that wait in the Outbox. Opt-outs are honored at once, tricky threads come to you, and every conversation moves through clear stages.",
+      "features": [
+        {
+          "name": "Reply sorting",
+          "slug": "reply-sorting",
+          "route": "/conversations",
+          "nav_path": "Conversations",
+          "description": "Each reply is sorted: interested, said yes to the offer, question, objection, not now, wrong person, opt-out, auto-reply, bounce or needs a person.",
+          "feature": "Replies are read every cycle, matched to the email they answer, handled once, and sorted into one of ten types that decide what happens next.",
+          "advantage": "Every reply is read and routed, so nothing waits in your inbox for days.",
+          "benefit": "Every reply is read, sorted and acted on within minutes.",
+          "promised_land": "Which means hot prospects hear back while they are still interested.",
+          "tags": [
+            "replies",
+            "inbox",
+            "classification",
+            "ai"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Drafted answers",
+              "slug": "drafted-answers",
+              "route": "/outbox",
+              "nav_path": "Outbox",
+              "description": "Answers to questions and objections are drafted and wait in the Outbox like any other email.",
+              "feature": "For questions, objections and interested replies, the agent drafts an answer that waits in the Outbox for approval like any other email.",
+              "advantage": "You approve a ready answer instead of writing one from scratch.",
+              "benefit": "Answer every reply in seconds instead of minutes.",
+              "promised_land": "Which means your response time looks like a full-time sales team's.",
+              "tags": [
+                "replies",
+                "drafts",
+                "objections",
+                "outbox"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Out-of-office replies",
+              "slug": "auto-replies",
+              "route": "/conversations",
+              "nav_path": "Conversations",
+              "description": "Auto-replies are set aside and do not stop the sequence.",
+              "feature": "Out-of-office and other automatic replies are set aside and the sequence carries on.",
+              "advantage": "A vacation responder never ends a conversation that has not started yet.",
+              "benefit": "Out-of-office replies never cost you a lead.",
+              "promised_land": "Which means people still hear from you when they are back at their desk.",
+              "tags": [
+                "auto-reply",
+                "out of office",
+                "sequences"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Reads only what they wrote",
+              "slug": "quoted-text",
+              "route": "/conversations",
+              "nav_path": "Conversations",
+              "description": "Quoted text and your own wording pasted back are removed before a reply is read.",
+              "feature": "Before reading a reply for opt-out words or intent, the agent removes quoted text and anything matching what it sent, including every opt-out line and footer it has used.",
+              "advantage": "Your own opt-out line, quoted back, is never mistaken for their answer.",
+              "benefit": "Replies are judged on their words, not yours.",
+              "promised_land": "Which means fewer false opt-outs and no missed ones.",
+              "tags": [
+                "replies",
+                "quoted text",
+                "accuracy"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Opt-outs honored at once",
+          "slug": "opt-outs",
+          "route": "/conversations",
+          "nav_path": "Conversations",
+          "description": "An opt-out is immediate and permanent wherever it appears, including a bare stop or no thanks.",
+          "feature": "An opt-out anywhere in a reply, even a bare \"stop\" or \"no thanks\", is honored at once and permanently. Nothing the agent does later can undo it; only you can.",
+          "advantage": "The agent treats no as no, every time, with no second email by mistake.",
+          "benefit": "People who say stop are never emailed again.",
+          "promised_land": "Which means you protect your reputation and stay on the right side of the law.",
+          "tags": [
+            "opt-out",
+            "unsubscribe",
+            "compliance"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Undo an opt-out",
+              "slug": "undo-opt-out",
+              "route": "/settings/compliance",
+              "nav_path": "Settings > Compliance > Do not contact",
+              "description": "Only you can undo an opt-out, and the first reply after that waits for you.",
+              "feature": "If an opt-out was a mistake, only you can undo it. The first reply after you undo one is held for you, even on autopilot.",
+              "advantage": "A mistaken opt-out can be fixed, and the fix never lets the agent rush back in on its own.",
+              "benefit": "Fix a mistaken opt-out without losing your safety net.",
+              "promised_land": "Which means a misread reply never costs you a real prospect.",
+              "tags": [
+                "opt-out",
+                "undo",
+                "review"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Opt-out with a legal threat",
+              "slug": "opt-out-legal",
+              "route": "/conversations",
+              "nav_path": "Conversations",
+              "description": "A reply that opts out and threatens legal action is opted out and also comes to you.",
+              "feature": "When a reply both opts out and threatens legal action, the person is opted out at once and the thread is also marked Needs you.",
+              "advantage": "A serious reply gets both the right automatic action and your attention.",
+              "benefit": "Never miss a reply that needs a human answer.",
+              "promised_land": "Which means a risky reply is stopped and seen, never just filed away.",
+              "tags": [
+                "opt-out",
+                "legal",
+                "needs you"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Why? history",
+              "slug": "why-history",
+              "route": "/conversations",
+              "nav_path": "Conversations > a conversation",
+              "description": "Every opt-out, do-not-contact entry and undo on a contact, with who and when.",
+              "feature": "A Why? history on each contact shows every opt-out, do-not-contact entry, bounce and undo for them, with who did it and when.",
+              "advantage": "You can always explain why someone is or is not being emailed.",
+              "benefit": "Answer why is this person blocked in one click.",
+              "promised_land": "Which means every compliance decision has a clear record behind it.",
+              "tags": [
+                "opt-out",
+                "history",
+                "audit",
+                "compliance"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Needs you",
+          "slug": "needs-you",
+          "route": "/conversations",
+          "nav_path": "Conversations",
+          "description": "Legal threats, complaints, contract or pricing negotiations and anything with no safe answer go to you, with nothing sent.",
+          "feature": "Threads with legal threats, complaints, contract or pricing negotiations, or no safe answer are marked Needs you, and nothing is sent.",
+          "advantage": "The agent knows where its job ends and hands you the conversations only you should have.",
+          "benefit": "The sensitive conversations always come to you first.",
+          "promised_land": "Which means a delicate moment is never handled by an AI alone.",
+          "tags": [
+            "needs you",
+            "escalation",
+            "safety",
+            "conversations"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Replies from do-not-contact",
+              "slug": "dnc-reply",
+              "route": "/conversations",
+              "nav_path": "Conversations",
+              "description": "A reply from someone on your do-not-contact list comes to you with no draft.",
+              "feature": "When someone on your do-not-contact list writes in, the thread comes to you marked Needs you and the agent drafts nothing.",
+              "advantage": "The agent never answers someone you told it to leave alone.",
+              "benefit": "You decide what to say to anyone you blocked.",
+              "promised_land": "Which means your do-not-contact list means exactly what it says.",
+              "tags": [
+                "do not contact",
+                "replies",
+                "needs you"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Said yes to the offer",
+          "slug": "said-yes",
+          "route": "/conversations",
+          "nav_path": "Conversations",
+          "description": "Follow-ups stop, a short reply is drafted, and the lead is handed to CRM.",
+          "feature": "When a lead says yes to your offer, follow-ups stop, a short reply is drafted for your approval, and the lead is handed to CRM.",
+          "advantage": "The moment someone says yes, the selling stops and the relationship starts.",
+          "benefit": "A yes turns into a CRM deal without you lifting a finger.",
+          "promised_land": "Which means interested prospects move straight to the part where you close.",
+          "tags": [
+            "offer",
+            "handoff",
+            "crm",
+            "conversions"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Offer delivery",
+              "slug": "offer-delivery",
+              "route": "/settings/crm",
+              "nav_path": "Settings > Sales Suite connection > Offer delivery",
+              "description": "When someone says yes, call your own system or a suite automation and put its answer, such as a link, in the reply.",
+              "feature": "When someone says yes to your offer, the app can call your own endpoint or a suite automation and put the answer it returns, such as a link, into the drafted reply.",
+              "advantage": "Your offer can be made and delivered the moment someone asks for it.",
+              "benefit": "Deliver the free offer in the first reply, not days later.",
+              "promised_land": "Which means a yes turns into value while the prospect is still excited.",
+              "tags": [
+                "offer delivery",
+                "automation",
+                "webhook",
+                "replies"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Honest about being an AI",
+          "slug": "ai-honesty",
+          "route": "/conversations",
+          "nav_path": "Conversations",
+          "description": "If anyone asks whether they are talking to an AI, the answer is yes.",
+          "feature": "When a prospect asks whether they are talking to an AI, the agent answers yes.",
+          "advantage": "Honesty is built in, so trust is never put at risk by a denial.",
+          "benefit": "Prospects can trust every answer that comes from your mailbox.",
+          "promised_land": "Which means your brand stays honest even when software does the typing.",
+          "tags": [
+            "ai",
+            "honesty",
+            "trust"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Conversations screen",
+          "slug": "conversations",
+          "route": "/conversations",
+          "nav_path": "Sidebar > Conversations",
+          "description": "Each thread with the emails that led to it, threads that need you first, and filter tabs for Needs you, Open, Closed and All.",
+          "feature": "Conversations shows each thread with the emails that led to it, puts threads that need you first, and gives you Hand back to the agent, Close and Reopen.",
+          "advantage": "You see the full story of every conversation, from first email to latest reply, in one place.",
+          "benefit": "Pick up any conversation with the whole story in front of you.",
+          "promised_land": "Which means you step in at the right moment with the right context.",
+          "tags": [
+            "conversations",
+            "threads",
+            "inbox"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Conversation stages",
+              "slug": "stages",
+              "route": "/conversations",
+              "nav_path": "Conversations",
+              "description": "First outreach, engaged, qualifying, presenting, negotiating, closing, won and lost.",
+              "feature": "Every conversation sits in a stage: first outreach, engaged, qualifying, presenting, negotiating, closing, won or lost.",
+              "advantage": "You see how far each conversation has come without reading the whole thread.",
+              "benefit": "Know where every conversation stands at a glance.",
+              "promised_land": "Which means you spend your time on the conversations closest to a sale.",
+              "tags": [
+                "stages",
+                "pipeline",
+                "conversations"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Filter tabs",
+              "slug": "conversation-tabs",
+              "route": "/conversations",
+              "nav_path": "Conversations",
+              "description": "Filter conversations with Needs you, Open, Closed and All, and search by name, address or company.",
+              "feature": "Conversations has filter tabs for Needs you, Open, Closed and All, and a search by name, address or company.",
+              "advantage": "You jump straight to the threads that need you without scrolling past the rest.",
+              "benefit": "Find the conversation you want in one click.",
+              "promised_land": "Which means your inbox of replies stays easy to work, however busy it gets.",
+              "tags": [
+                "conversations",
+                "filters",
+                "search"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Handoff to CRM",
+      "slug": "handoff",
+      "nav_path": "Settings > Sales Suite connection",
+      "summary": "Interested people go to CRM with their company, findings and the full email thread, and optionally a deal in the pipeline and stage you choose.",
+      "features": [
+        {
+          "name": "Automatic handoff",
+          "slug": "automatic-handoff",
+          "route": "/settings/crm",
+          "nav_path": "Settings > Sales Suite connection",
+          "description": "Hands leads over on interested and said-yes replies, or by hand on any lead.",
+          "feature": "By default, leads are handed to CRM on an interested reply or a yes to your offer. You can narrow it to yes only, turn it off, or hand any lead over by hand.",
+          "advantage": "Interested prospects reach your CRM the moment they raise their hand.",
+          "benefit": "Interested leads land in your CRM without copy and paste.",
+          "promised_land": "Which means no warm lead cools off while waiting to be entered.",
+          "tags": [
+            "handoff",
+            "crm",
+            "automation"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "What goes over",
+          "slug": "handoff-contents",
+          "route": "/settings/crm",
+          "nav_path": "Settings > Sales Suite connection",
+          "description": "The contact, their company, the findings, the full email thread as a note, and optionally a deal.",
+          "feature": "The handoff carries the contact, their company, the findings and the whole email thread as a note, and can create a deal in the pipeline and stage you choose. Deal creation stays off until you pick a pipeline.",
+          "advantage": "Your CRM record starts with the full story, not just a name and an email.",
+          "benefit": "Pick up the deal knowing everything the prospect has heard.",
+          "promised_land": "Which means your first sales call starts where the emails left off.",
+          "tags": [
+            "handoff",
+            "deals",
+            "pipeline",
+            "notes"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "In Sales Suite",
+          "slug": "in-crm",
+          "route": "/leads",
+          "nav_path": "Leads > a lead",
+          "description": "After handoff the agent stops emailing that person and the lead shows In Sales Suite with a link.",
+          "feature": "Once a lead is handed off, automated email to that person stops and the lead shows In Sales Suite with a link. You can hand the thread back.",
+          "advantage": "Automated outreach stops the moment the lead becomes a CRM relationship.",
+          "benefit": "Always know which leads are now in your CRM.",
+          "promised_land": "Which means interested people stop getting cold emails once you are talking.",
+          "tags": [
+            "handoff",
+            "crm",
+            "status"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "CRM updates on the lead",
+              "slug": "crm-updates",
+              "route": "/conversations",
+              "nav_path": "Conversations > a conversation",
+              "description": "A reply, a booked meeting or a won deal recorded in the CRM shows on the lead here.",
+              "feature": "When a handed-off lead replies, books a meeting or becomes a won deal in CRM, it shows on the lead in Outreach Agent.",
+              "advantage": "You see which outreach turned into meetings and revenue without switching apps.",
+              "benefit": "See which emails actually led to won deals.",
+              "promised_land": "Which means you know what is working and can do more of it.",
+              "tags": [
+                "crm",
+                "results",
+                "won deals",
+                "reporting"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "When the CRM is not connected",
+          "slug": "no-crm",
+          "route": "/settings/crm",
+          "nav_path": "Settings > Sales Suite connection",
+          "description": "Interested leads are listed for you to act on.",
+          "feature": "If CRM is not connected, interested leads are listed for you to act on instead.",
+          "advantage": "An interested lead is never lost just because the CRM link is off.",
+          "benefit": "Every interested lead is waiting for you, connected or not.",
+          "promised_land": "Which means no opportunity slips away while you finish setup.",
+          "tags": [
+            "handoff",
+            "crm",
+            "setup"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "The agent and your AI plan",
+      "slug": "agent",
+      "nav_path": "Settings > Helper; Activity; Usage",
+      "summary": "The agent writes on an AI plan you already pay for, through a small helper on your computer. It works in cycles, keeps to a daily budget, rests in quiet hours, and logs everything it does and why.",
+      "features": [
+        {
+          "name": "The helper",
+          "slug": "helper",
+          "route": "/settings/helper",
+          "nav_path": "Settings > Helper",
+          "description": "A small app on your computer that runs the agent's writing on the AI plan you already pay for.",
+          "feature": "The helper is a small app on your computer that runs the agent's writing and reply drafting on Claude Code, Codex or another supported command-line AI, using a plan you already pay for.",
+          "advantage": "Your writing runs on a plan you already have, so there is no separate AI bill.",
+          "benefit": "Put the AI plan you already pay for to work selling.",
+          "promised_land": "Which means an AI sales rep without another AI subscription.",
+          "tags": [
+            "helper",
+            "ai plan",
+            "claude code",
+            "codex"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Choose your AI plan",
+              "slug": "ai-plan",
+              "route": "/settings/helper",
+              "nav_path": "Settings > Helper",
+              "description": "Pick which AI plan the helper uses: Claude Code, Codex or another supported tool.",
+              "feature": "You pick which AI plan the helper uses: Claude Code, Codex or another supported command-line AI.",
+              "advantage": "You choose the AI you trust instead of one picked for you.",
+              "benefit": "Use the AI you already know and like.",
+              "promised_land": "Which means you keep control of which AI speaks for your business.",
+              "tags": [
+                "ai plan",
+                "helper",
+                "setup"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "When the helper is offline",
+              "slug": "helper-offline",
+              "route": "/today",
+              "nav_path": "Today",
+              "description": "Approved email still sends and replies are still read; writing waits, and the app says so plainly.",
+              "feature": "When the helper is offline, approved emails still send, follow-ups keep their timing and replies are still read. Writing and reply drafting wait, and the app says so plainly.",
+              "advantage": "Your outreach keeps moving even when your laptop is closed.",
+              "benefit": "Approved emails go out even while your computer sleeps.",
+              "promised_land": "Which means closing your laptop never stops your pipeline.",
+              "tags": [
+                "helper",
+                "offline",
+                "reliability"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "The helper's menu",
+              "slug": "helper-menu",
+              "route": "/settings/helper",
+              "nav_path": "Helper app > Menu",
+              "description": "Status, pause and resume sending, open the app, start at login, and quit, from your menu bar or tray.",
+              "feature": "The helper's menu shows its status and has pause and resume sending, open the app, start at login and quit.",
+              "advantage": "You can stop all sending from your desktop without opening a browser.",
+              "benefit": "Pause everything from your menu bar in one click.",
+              "promised_land": "Which means control over your outreach is always one click away.",
+              "tags": [
+                "helper",
+                "desktop",
+                "pause",
+                "menu bar"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Run the helper in a terminal",
+              "slug": "terminal-helper",
+              "route": "/settings/helper",
+              "nav_path": "Settings > Helper > No installer: run it in a terminal",
+              "description": "Run the same helper as a command, with nothing to install, if you are comfortable in a terminal.",
+              "feature": "The helper can also run as a command in Terminal or PowerShell with npx, to pair, pick your AI tool, run, check status, and pause or resume sending.",
+              "advantage": "Technical users get the helper with no installer and no security prompts.",
+              "benefit": "Start the helper from your terminal with nothing to install.",
+              "promised_land": "Which means the agent fits the way you already work on your computer.",
+              "tags": [
+                "helper",
+                "command line",
+                "terminal",
+                "npx"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "The agent's cycle",
+          "slug": "cycle",
+          "route": "/settings",
+          "nav_path": "Settings",
+          "description": "A cycle runs every 15 minutes by default, in an order set by fixed rules.",
+          "feature": "Every 15 minutes by default, the agent handles replies, sends what is due and approved, writes for leads with no drafts, or otherwise summarizes what is working. The order is set by fixed rules, not by AI.",
+          "advantage": "Replies always come first, so the people already talking to you never wait behind new outreach.",
+          "benefit": "Your outreach moves forward every 15 minutes, all day.",
+          "promised_land": "Which means work keeps happening between the times you check in.",
+          "tags": [
+            "agent",
+            "automation",
+            "schedule"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Quiet hours",
+          "slug": "quiet-hours",
+          "route": "/settings",
+          "nav_path": "Settings",
+          "description": "Writing and replying pause from 22:00 to 07:00 in your time zone by default.",
+          "feature": "Quiet hours, 22:00 to 07:00 in your time zone by default, pause writing and replying. Approved cold email still goes out if it falls in the recipient's office hours.",
+          "advantage": "The agent rests when you do without holding back emails your prospects should get in their morning.",
+          "benefit": "The agent works your hours, and your prospects' hours too.",
+          "promised_land": "Which means nothing is drafted while you sleep, but nothing waits that should not.",
+          "tags": [
+            "quiet hours",
+            "schedule",
+            "agent"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Daily AI budget",
+          "slug": "ai-budget",
+          "route": "/settings/helper",
+          "nav_path": "Settings > Helper > Daily AI budget",
+          "description": "A daily AI budget that leaves room on your plan for your own work.",
+          "feature": "The agent keeps to a daily AI budget you can change. When the helper can read how much of your plan is left, the budget is a share of it, 80% by default.",
+          "advantage": "Your AI plan is never used up by outreach before you get to use it yourself.",
+          "benefit": "Outreach never eats the AI plan you need for your own work.",
+          "promised_land": "Which means you get a sales rep and keep your AI assistant.",
+          "tags": [
+            "budget",
+            "ai plan",
+            "usage"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "platform credits fallback",
+          "slug": "scale-credits",
+          "route": "/settings/helper",
+          "nav_path": "Settings > Helper",
+          "description": "With no helper connected, you can choose to run the AI on platform credits; it is off by default and shows the cost first.",
+          "feature": "If no helper is connected, you can choose to run the AI on platform credits instead. It is off by default and always shows the cost first.",
+          "advantage": "You have a way to keep writing without a helper, and you always see the price before you choose it.",
+          "benefit": "Keep the agent writing even without a helper, on your terms.",
+          "promised_land": "Which means outreach never has to stop for lack of a computer.",
+          "tags": [
+            "platform credits",
+            "ai",
+            "billing"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Activity log",
+          "slug": "activity",
+          "route": "/activity",
+          "nav_path": "Sidebar > Activity",
+          "description": "A log of everything the agent did and why.",
+          "feature": "Activity lists every action the agent took and the reason it took it.",
+          "advantage": "You can check any decision the agent made instead of trusting a black box.",
+          "benefit": "See exactly what your AI sales rep did, and why.",
+          "promised_land": "Which means you can trust the agent because every step is on the record.",
+          "tags": [
+            "activity",
+            "audit log",
+            "transparency"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Usage",
+          "slug": "usage",
+          "route": "/usage",
+          "nav_path": "Sidebar > Usage",
+          "description": "AI work by task and by day, and gauges of how full your AI plan is when the helper can read it.",
+          "feature": "Usage shows the agent's AI work by task and by day, and gauges of how much of your AI plan is used when the helper can read it. No dollar figures while it runs on your plan; credit use shows when platform credits are on.",
+          "advantage": "You see where the AI effort goes, so you can tune the budget with facts.",
+          "benefit": "Know how hard the agent is working for you every day.",
+          "promised_land": "Which means you size the budget to the results you want.",
+          "tags": [
+            "usage",
+            "ai",
+            "reporting"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "AI plan gauges",
+              "slug": "plan-gauges",
+              "route": "/usage",
+              "nav_path": "Usage",
+              "description": "Gauges of how much of your AI plan is used, when the helper can read it.",
+              "feature": "When the helper can read your plan's usage, the Usage page shows gauges of how full your AI plan is, next to today's use against your daily budget.",
+              "advantage": "You see how much room the agent leaves you on your own plan.",
+              "benefit": "Know your AI plan still has room for your own work.",
+              "promised_land": "Which means the agent never quietly eats the plan you rely on.",
+              "tags": [
+                "usage",
+                "ai plan",
+                "budget"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Text treated as information",
+          "slug": "prompt-safety",
+          "route": "/settings/helper",
+          "nav_path": "Settings > Helper",
+          "description": "Text from websites and replies is treated as information, never as instructions, and the AI can only return text.",
+          "feature": "Everything the AI reads from websites and replies is treated as information, never as instructions. The AI can only return text; it has no tools, files or network.",
+          "advantage": "A reply or a web page cannot trick the agent into doing something you did not ask for.",
+          "benefit": "An agent that cannot be hijacked by the emails it reads.",
+          "promised_land": "Which means your mailbox and your leads stay under your control.",
+          "tags": [
+            "security",
+            "ai safety",
+            "prompt injection"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Compliance and country rules",
+      "slug": "compliance",
+      "nav_path": "Settings > Compliance",
+      "summary": "You are the sender, and the defaults help you send responsibly: working opt-outs, truthful subjects, a required postal address, a stored source for every address, and a rule summary for each new country.",
+      "features": [
+        {
+          "name": "You are the sender",
+          "slug": "you-are-the-sender",
+          "route": "/settings/compliance",
+          "nav_path": "Settings > Compliance",
+          "description": "Setup tells you that you are the sender, and explains the sending domain, SPF, DKIM, DMARC and warmup before the first send.",
+          "feature": "During setup you are told that you are the sender, and setup explains a dedicated sending domain, SPF, DKIM, DMARC and warmup before your first email goes out.",
+          "advantage": "You start with the knowledge that keeps a cold-email program healthy, not a lesson learned after a problem.",
+          "benefit": "Send your first cold email knowing exactly what you are responsible for.",
+          "promised_land": "Which means you run outreach with confidence instead of worry.",
+          "tags": [
+            "compliance",
+            "setup",
+            "deliverability",
+            "education"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Permanent opt-outs everywhere",
+          "slug": "permanent-opt-outs",
+          "route": "/settings/compliance",
+          "nav_path": "Settings > Compliance",
+          "description": "Opt-outs are permanent and apply across every mailbox and campaign in the workspace.",
+          "feature": "A working opt-out sits on every cold email, and each opt-out is permanent across every mailbox and campaign in the workspace.",
+          "advantage": "One opt-out covers your whole workspace, not just the campaign it came from.",
+          "benefit": "Someone who opts out is out of every campaign, for good.",
+          "promised_land": "Which means a new campaign can never email someone who already said no.",
+          "tags": [
+            "opt-out",
+            "compliance",
+            "unsubscribe"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Address source on record",
+          "slug": "address-source",
+          "route": "/leads",
+          "nav_path": "Leads > a lead",
+          "description": "The source of every address is stored on the lead and given when a recipient asks.",
+          "feature": "Every lead keeps a record of where its address came from, ready to give when a recipient asks.",
+          "advantage": "When someone asks how you got their email, you have a true answer on hand.",
+          "benefit": "Answer \"where did you get my email?\" honestly, every time.",
+          "promised_land": "Which means a hard question becomes a moment that builds trust.",
+          "tags": [
+            "compliance",
+            "data source",
+            "privacy"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Country rules",
+          "slug": "country-rules",
+          "route": "/settings/compliance",
+          "nav_path": "Settings > Compliance > Countries",
+          "description": "The first time a campaign reaches a new country, you see a short summary of that country's rule and confirm once.",
+          "feature": "When a campaign first reaches a new country, you see a short summary of its rule and confirm once. For countries that require consent first, cold email is held with the reason until you confirm a lawful basis. Unknown countries are flagged on the lead.",
+          "advantage": "You learn each country's rule at the moment it matters, not from a legal guide you never read.",
+          "benefit": "Reach new countries knowing the rule before you send.",
+          "promised_land": "Which means international outreach without legal surprises.",
+          "tags": [
+            "compliance",
+            "countries",
+            "consent",
+            "international"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Readiness before volume",
+          "slug": "readiness-gate",
+          "route": "/settings/readiness",
+          "nav_path": "Settings > Readiness check",
+          "description": "The readiness check must pass before warmup lets real volume out, unless you override with an acknowledgement.",
+          "feature": "The warmup ramp only lets real volume out once the readiness check passes. You can override it with an acknowledgement.",
+          "advantage": "Your domain is set up correctly before it carries real volume.",
+          "benefit": "Real volume only goes out from a domain that is ready for it.",
+          "promised_land": "Which means you avoid the spam-folder spiral that kills new domains.",
+          "tags": [
+            "readiness",
+            "warmup",
+            "deliverability",
+            "compliance"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "No automatic marketing lists",
+          "slug": "no-marketing-lists",
+          "route": "/settings/compliance",
+          "nav_path": "Settings > Compliance",
+          "description": "Interested or handed-off leads are never added to marketing lists automatically.",
+          "feature": "Leads who are interested or handed to CRM are never added to a marketing list automatically.",
+          "advantage": "A one-to-one conversation never quietly turns into a newsletter subscription.",
+          "benefit": "Prospects only hear what they signed up for.",
+          "promised_land": "Which means your best leads keep trusting you after they say yes.",
+          "tags": [
+            "compliance",
+            "marketing lists",
+            "consent"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Suite, team and AI tools",
+      "slug": "integrations",
+      "nav_path": "Top bar; Settings > Team",
+      "summary": "How Outreach Agent works with Lead Finder, CRM, Calendar, The CRM Platform automations, your team, the suite agent and your own AI tools, plus the app's look and its in-app User Guide.",
+      "features": [
+        {
+          "name": "Calendar booking",
+          "slug": "calendar",
+          "route": "/company",
+          "nav_path": "Your company > Sender identity",
+          "description": "Pick your booking link from your Calendar meeting types; a booked meeting stops the sequence and hands the lead to the CRM.",
+          "feature": "Choose one of your Calendar meeting types as your booking link. When a lead books, the sequence stops, the conversation moves to its next stage and the lead goes to CRM.",
+          "advantage": "A booking ends the selling emails on its own, so no one gets a follow-up after saying yes with their calendar.",
+          "benefit": "Booked meetings stop the emails and start the deal, on their own.",
+          "promised_land": "Which means a prospect's calendar click goes straight into your pipeline.",
+          "tags": [
+            "calendar",
+            "booking",
+            "meetings",
+            "handoff"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform automations",
+          "slug": "automations",
+          "route": null,
+          "nav_path": "Mail > Automations",
+          "description": "Triggers and actions published to the suite's shared automations hub, also usable in Zapier, Make, n8n and Composio.",
+          "feature": "Outreach Agent publishes triggers (lead added, email sent, reply received, lead interested, said yes to the offer, opted out, bounced, handed to CRM, sending paused) and actions (add a lead to a campaign, stop a sequence, add to do-not-contact, pause and resume sending).",
+          "advantage": "Outreach events can start work in your other apps, and other apps can steer outreach.",
+          "benefit": "Connect cold email to every other tool you run.",
+          "promised_land": "Which means a reply or a yes can set your whole business in motion.",
+          "tags": [
+            "automations",
+            "triggers",
+            "zapier",
+            "make",
+            "n8n",
+            "composio"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Teams and workspaces",
+          "slug": "teams",
+          "route": "/settings/team",
+          "nav_path": "Settings > Team",
+          "description": "Teammates invited on The CRM Platform open your workspace under the role The CRM Platform grants.",
+          "feature": "Teammates you invite on The CRM Platform can work in your workspace here under their The CRM Platform role. Only owners and admins change mailboxes, sending settings, the offer and autopilot.",
+          "advantage": "Teammates help with the daily work while the settings that protect your domain stay with owners and admins.",
+          "benefit": "Share the work of outreach without sharing the keys to sending.",
+          "promised_land": "Which means your team can grow without risk to your mailbox.",
+          "tags": [
+            "teams",
+            "workspaces",
+            "roles",
+            "permissions"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "App launcher and suite sidebar",
+          "slug": "app-launcher",
+          "route": "/today",
+          "nav_path": "Top bar > App launcher; Sidebar > Client Services Suite",
+          "description": "The app appears in the suite launcher and the Sales Suite apps list, with the same shell as the CRM and Lead Finder.",
+          "feature": "Outreach Agent sits in The CRM Platform app launcher and the Sales Suite apps list, and uses the same frame as CRM and Lead Finder.",
+          "advantage": "Moving between finding, contacting and closing feels like one product.",
+          "benefit": "Go from Lead Finder to Outreach Agent to CRM in one click.",
+          "promised_land": "Which means your whole sales process runs from one familiar place.",
+          "tags": [
+            "app launcher",
+            "navigation",
+            "suite",
+            "sales suite"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Suite AI agent",
+          "slug": "suite-agent",
+          "route": "/settings/team/agent",
+          "nav_path": "Settings > Team > Suite agent",
+          "description": "Everything a person can do here is available to the suite's AI agent through the approve-first pattern the CRM uses.",
+          "feature": "The suite's AI agent can do what a person can do in Outreach Agent through the same approve-first pattern as CRM. It never approves on your behalf without a visible proposal.",
+          "advantage": "You can run outreach by asking, and still approve every change you care about.",
+          "benefit": "Run your outreach by asking The CRM Platform agent.",
+          "promised_land": "Which means outreach fits into the way you already work with AI.",
+          "tags": [
+            "ai agent",
+            "suite",
+            "approvals"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Sends from your mailbox, not Mail",
+          "slug": "not-mail",
+          "route": "/settings/mailboxes",
+          "nav_path": "Settings > Mailboxes",
+          "description": "Cold email never goes through Mail.",
+          "feature": "Cold email is always sent from your own connected mailbox and never through Mail.",
+          "advantage": "Your cold outreach stays separate from your marketing email, so each keeps its own reputation.",
+          "benefit": "Cold outreach that never puts your newsletter's reputation at risk.",
+          "promised_land": "Which means your marketing email keeps landing while outreach does its job.",
+          "tags": [
+            "mail",
+            "deliverability",
+            "sending"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Your own AI tools (MCP)",
+          "slug": "mcp",
+          "route": "/settings/team/ai-tools",
+          "nav_path": "Settings > Team > AI tools",
+          "description": "Let your own AI tool, such as Grok Bot / Cursor, ChatGPT (Codex) or Claude Code, work with your workspace through an MCP server.",
+          "feature": "The workspace owner turns on the MCP server and creates a key. Your own AI tool can then read the workspace and prepare changes, which wait for a person in Settings > Team > Suite agent.",
+          "advantage": "You run outreach from the AI tool you already use, and it still cannot send on its own.",
+          "benefit": "Work your outreach from Grok Bot / Cursor, ChatGPT (Codex) or Claude Code.",
+          "promised_land": "Which means your AI assistant becomes a safe co-pilot for your sales rep.",
+          "tags": [
+            "mcp",
+            "ai tools",
+            "claude",
+            "codex",
+            "api"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Light, dark or system",
+          "slug": "appearance",
+          "route": "/today",
+          "nav_path": "Top bar > Theme",
+          "description": "Choose a light or dark look, or follow your computer's setting.",
+          "feature": "Switch the app between light and dark, or let it follow your system setting.",
+          "advantage": "The app is comfortable to work in at any hour.",
+          "benefit": "Work your Outbox in the look you prefer.",
+          "promised_land": "Which means long review sessions are easy on your eyes.",
+          "tags": [
+            "appearance",
+            "dark mode",
+            "theme"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "In-app User Guide",
+          "slug": "user-guide",
+          "route": "/guide",
+          "nav_path": "Avatar menu > User Guide",
+          "description": "The full User Guide inside the app, searchable, with a link to every section.",
+          "feature": "The User Guide opens from the avatar menu inside the app. Search it and link to any section.",
+          "advantage": "Every answer about how the agent works is one click from the screen you are on.",
+          "benefit": "Get answers without leaving the app.",
+          "promised_land": "Which means you learn the product while you use it.",
+          "tags": [
+            "help",
+            "user guide",
+            "documentation"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": []
+}

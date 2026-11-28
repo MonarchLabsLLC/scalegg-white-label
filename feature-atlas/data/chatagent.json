@@ -1,0 +1,1530 @@
+{
+  "app": "ChatAgent",
+  "slug": "chatagent",
+  "site_page": "/chatagent/",
+  "tagline": "The AI agent builder grounded in your approved knowledge.",
+  "elevator_pitch": "ChatAgent builds AI chat agents that answer from your files, website, notes, and approved answers. Put them on your site as a chat bubble, share a link, give them a voice, or combine several into a branded Help Center. Every chat is logged, measured, and can capture a lead, and no AI key is needed.",
+  "in_app_guide_route": "/user-guide",
+  "areas": [
+    {
+      "name": "Chat Agents",
+      "slug": "chat-agents",
+      "nav_path": "Sidebar > Chat Agents",
+      "summary": "Home base. One card per agent. Create, open, copy, and delete agents.",
+      "features": [
+        {
+          "name": "Chat Agents Dashboard",
+          "slug": "agents-dashboard",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Chat Agents",
+          "description": "A card for every agent you own, with quick actions.",
+          "feature": "A grid of agent cards. Each card opens the agent, its settings, a copy, or delete.",
+          "advantage": "Every bot you run sits on one screen. No digging through menus.",
+          "benefit": "You see your whole support team of bots at a glance.",
+          "promised_land": "Which means you walk in on Monday, look at one screen, and know exactly which bot handles what.",
+          "tags": [
+            "dashboard",
+            "agents",
+            "cards",
+            "home"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Card grid of named agents reads instantly as 'many bots, one place'.",
+            "data_needed": "4-6 agents with real names (Billing Help, Product Assistant, Course Concierge) and descriptions.",
+            "url_hint": "/dashboard"
+          },
+          "children": [
+            {
+              "name": "Empty-State Welcome",
+              "slug": "agents-empty-state",
+              "route": "/dashboard",
+              "nav_path": "Sidebar > Chat Agents",
+              "description": "First-run screen that shows what ChatAgent does and a Create Your First Agent button.",
+              "feature": "New account shows a guided start, not a blank page.",
+              "advantage": "No guessing where to begin.",
+              "benefit": "You get to your first working bot fast.",
+              "promised_land": "Which means your first login ends with a bot, not a to-do list.",
+              "tags": [
+                "onboarding",
+                "empty state"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Duplicate Agent",
+              "slug": "duplicate-agent",
+              "route": "/dashboard",
+              "nav_path": "Sidebar > Chat Agents > Agent card > Duplicate Agent",
+              "description": "Copy an agent with one click.",
+              "feature": "Clone a working agent, then change the copy.",
+              "advantage": "Try new instructions without risking the live bot.",
+              "benefit": "You test bold changes safely.",
+              "promised_land": "Which means you can experiment on Friday afternoon and still sleep fine that night.",
+              "tags": [
+                "duplicate",
+                "clone",
+                "copy"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Delete Agent",
+              "slug": "delete-agent",
+              "route": "/dashboard",
+              "nav_path": "Sidebar > Chat Agents > Agent card > Delete Agent",
+              "description": "Remove an agent and all its data after typing 'delete agent'.",
+              "feature": "Typed confirmation stops accidental deletes.",
+              "advantage": "Old bots go away cleanly, with a guard rail.",
+              "benefit": "Your workspace stays tidy.",
+              "promised_land": "Which means you never lose a live bot to a stray click.",
+              "tags": [
+                "delete",
+                "cleanup"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Create Chat Agent",
+          "slug": "create-agent",
+          "route": "/agents/create",
+          "nav_path": "Sidebar > Chat Agents > New Chat Agent",
+          "description": "Name the agent, describe its job, and optionally import a Brands document.",
+          "feature": "A short form: name, description, optional Brands knowledge document.",
+          "advantage": "Starts every bot with one clear job. Brand knowledge can come in on day one.",
+          "benefit": "A new agent in under a minute, already knowing your brand if you use Brands.",
+          "promised_land": "Which means the bot talks like your business from its first answer, not like a stranger reading a manual.",
+          "tags": [
+            "create",
+            "new agent",
+            "brands",
+            "import"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Simple form; best shown with the Brands import dropdown open.",
+            "data_needed": "Agent name 'Customer Support', a description, and a Brands document selected.",
+            "url_hint": "/agents/create"
+          },
+          "children": [
+            {
+              "name": "Brands Knowledge Import",
+              "slug": "brands-import",
+              "route": "/agents/create",
+              "nav_path": "Sidebar > Chat Agents > New Chat Agent > Brands Knowledge Document",
+              "description": "Pick a Brands knowledge document and it becomes a text source.",
+              "feature": "Pulls brand knowledge you already wrote straight into the bot.",
+              "advantage": "No copy-paste. No retyping your story.",
+              "benefit": "Your bot knows your brand from the start.",
+              "promised_land": "Which means you write your brand story once and every The CRM Platform app, including this bot, already knows it.",
+              "tags": [
+                "brands",
+                "import",
+                "knowledge",
+                "integration"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Playground",
+      "slug": "playground",
+      "nav_path": "Agent > Playground",
+      "summary": "Private test chat that looks exactly like the live widget.",
+      "features": [
+        {
+          "name": "Playground Test Chat",
+          "slug": "playground",
+          "route": "/agents/:agentId/playground",
+          "nav_path": "Agent > Playground > Chat Interface",
+          "description": "Chat with your agent privately, exactly as visitors will see it.",
+          "feature": "Uses your real widget look and settings. Works even while the agent is private.",
+          "advantage": "Catch wrong answers before a customer does.",
+          "benefit": "You ship a bot you have already tested.",
+          "promised_land": "Which means you turn it on with confidence, not crossed fingers.",
+          "tags": [
+            "playground",
+            "test",
+            "preview",
+            "chat"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The live chat widget with a real multi-turn answer is the product's core visual.",
+            "data_needed": "A 3-4 turn conversation with a grounded, specific answer (hours, refund policy), suggested messages, branded header.",
+            "url_hint": "/agents/:agentId/playground"
+          },
+          "children": [
+            {
+              "name": "Chat Menu",
+              "slug": "chat-menu",
+              "route": "/agents/:agentId/playground",
+              "nav_path": "Agent > Playground > three-dot menu",
+              "description": "Start a new chat, view recent chats, end chat, minimize, pop out.",
+              "feature": "One menu for every chat control visitors also get.",
+              "advantage": "You test the whole visitor experience, not just answers.",
+              "benefit": "No surprises once the bot is live.",
+              "promised_land": "Which means what you tested is exactly what your customers get.",
+              "tags": [
+                "menu",
+                "recent chats",
+                "new chat",
+                "pop out"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Pop-Out Chat Window",
+              "slug": "pop-out-chat",
+              "route": "/agents/:agentId/playground",
+              "nav_path": "Agent > Playground > three-dot menu > Pop out chat",
+              "description": "Open an embedded chat in its own resizable window.",
+              "feature": "Visitors get a bigger chat without leaving your site.",
+              "advantage": "Long answers are easy to read.",
+              "benefit": "Visitors stay and read instead of squinting.",
+              "promised_land": "Which means a customer can keep your answer open beside the checkout page while they buy.",
+              "tags": [
+                "pop out",
+                "resizable",
+                "window"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Message Actions",
+              "slug": "message-actions",
+              "route": "/agents/:agentId/playground",
+              "nav_path": "Agent > Playground > under each message",
+              "description": "Copy, play aloud, thumbs up or down, regenerate, show full response.",
+              "feature": "Every answer has its own tools right under it.",
+              "advantage": "Visitors copy what they need and tell you what worked.",
+              "benefit": "You get feedback without asking for it.",
+              "promised_land": "Which means your customers quietly point out every weak answer for you.",
+              "tags": [
+                "copy",
+                "feedback",
+                "regenerate",
+                "thumbs",
+                "play"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Activity",
+      "slug": "activity",
+      "nav_path": "Agent > Activity",
+      "summary": "Every conversation, with visitor details, export, and delete.",
+      "features": [
+        {
+          "name": "Chat Logs",
+          "slug": "chat-logs",
+          "route": "/agents/:agentId/activity/chat-logs",
+          "nav_path": "Agent > Activity > Chat Logs",
+          "description": "Read every conversation your agent had, filtered by date.",
+          "feature": "Full transcripts plus a Details tab with country, source, timing, and captured contact info.",
+          "advantage": "See the real questions customers ask, word for word.",
+          "benefit": "You know exactly where the bot is strong and where it is weak.",
+          "promised_land": "Which means you fix what customers actually struggle with, instead of guessing in a meeting.",
+          "tags": [
+            "chat logs",
+            "transcripts",
+            "conversations",
+            "history"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Split view of conversation list and transcript reads as 'nothing is hidden'.",
+            "data_needed": "15+ conversations over 30 days, one open with a full exchange and filled Details tab (country, messages, contact).",
+            "url_hint": "/agents/:agentId/activity/chat-logs"
+          },
+          "children": [
+            {
+              "name": "Date Range Presets",
+              "slug": "chat-logs-date-range",
+              "route": "/agents/:agentId/activity/chat-logs",
+              "nav_path": "Agent > Activity > Chat Logs > Quick presets",
+              "description": "Today, Yesterday, Last 7 or 30 days, This or Last month, or custom From/To.",
+              "feature": "One click narrows the list to the week you care about.",
+              "advantage": "Find a conversation fast.",
+              "benefit": "Less scrolling, more fixing.",
+              "promised_land": "Which means the 'what did the bot tell that customer?' question takes seconds, not an afternoon.",
+              "tags": [
+                "date filter",
+                "presets"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Conversation Details",
+              "slug": "conversation-details",
+              "route": "/agents/:agentId/activity/chat-logs",
+              "nav_path": "Agent > Activity > Chat Logs > Details tab",
+              "description": "Message count, status, source, country, start time, last activity, visitor contact.",
+              "feature": "Context for every chat sits next to the transcript.",
+              "advantage": "You know who asked and how they got there.",
+              "benefit": "You follow up with the right person.",
+              "promised_land": "Which means a hot lead never gets lost inside a transcript.",
+              "tags": [
+                "details",
+                "visitor",
+                "country",
+                "contact"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Export Conversations",
+              "slug": "export-conversations",
+              "route": "/agents/:agentId/activity/chat-logs",
+              "nav_path": "Agent > Activity > Chat Logs > Export",
+              "description": "Download conversations as JSON, PDF, or CSV.",
+              "feature": "Three formats for spreadsheets, records, or other tools.",
+              "advantage": "Your chat data is yours to take anywhere.",
+              "benefit": "Share proof with your team or client.",
+              "promised_land": "Which means you can hand a client a PDF of real customer questions and look like the most prepared person in the room.",
+              "tags": [
+                "export",
+                "csv",
+                "pdf",
+                "json"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Delete Conversation",
+              "slug": "delete-conversation",
+              "route": "/agents/:agentId/activity/chat-logs",
+              "nav_path": "Agent > Activity > Chat Logs > Delete Conversation",
+              "description": "Remove one conversation and its messages.",
+              "feature": "Delete a single chat without touching the rest.",
+              "advantage": "Clean out test chats or sensitive talks.",
+              "benefit": "Your logs stay useful.",
+              "promised_land": "Which means the record you keep is the record you want.",
+              "tags": [
+                "delete",
+                "privacy"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Analytics",
+      "slug": "analytics",
+      "nav_path": "Agent > Analytics",
+      "summary": "Chat volume, ratings, contact capture, country, and channel.",
+      "features": [
+        {
+          "name": "Chat Analytics",
+          "slug": "chat-analytics",
+          "route": "/agents/:agentId/analytics/chats",
+          "nav_path": "Agent > Analytics > Chats",
+          "description": "Totals, ratings, contact capture, chats over time, by country, and by channel.",
+          "feature": "Answer quality and lead capture on one page, not scattered across tools.",
+          "advantage": "See if the bot is helping and how many leads it brings in.",
+          "benefit": "You can prove the bot is worth it.",
+          "promised_land": "Which means when someone asks 'is the chatbot doing anything?', you open one page and the chart answers for you.",
+          "tags": [
+            "analytics",
+            "charts",
+            "metrics",
+            "reporting"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Charts and stat tiles are the most visual proof of value.",
+            "data_needed": "30 days of conversations with an upward trend, thumbs up/down counts, 5+ countries, capture rate above zero.",
+            "url_hint": "/agents/:agentId/analytics/chats"
+          },
+          "children": [
+            {
+              "name": "Contact Capture Metrics",
+              "slug": "contact-capture-metrics",
+              "route": "/agents/:agentId/analytics/chats",
+              "nav_path": "Agent > Analytics > Chats > Contact Capture Metrics",
+              "description": "Total captured, email, phone, both, and capture rate.",
+              "feature": "Lead numbers sit right next to chat numbers.",
+              "advantage": "Know how many chats turn into contacts.",
+              "benefit": "You see the bot as a lead source, not a cost.",
+              "promised_land": "Which means your chatbot shows up in the sales report, not just the support report.",
+              "tags": [
+                "leads",
+                "capture rate"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Chats by Country",
+              "slug": "chats-by-country",
+              "route": "/agents/:agentId/analytics/chats",
+              "nav_path": "Agent > Analytics > Chats > Chats by country",
+              "description": "Where visitors chatted from, with View All.",
+              "feature": "Shows your real audience map.",
+              "advantage": "Know which markets ask the most.",
+              "benefit": "Plan hours, language, and offers with real data.",
+              "promised_land": "Which means you stop guessing where your customers live.",
+              "tags": [
+                "geography",
+                "country"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Chats by Channel",
+              "slug": "chats-by-channel",
+              "route": "/agents/:agentId/analytics/chats",
+              "nav_path": "Agent > Analytics > Chats > Chats by channel",
+              "description": "Widget versus iframe traffic.",
+              "feature": "Shows which install gets used.",
+              "advantage": "Know where to put the bot next.",
+              "benefit": "Your placement gets smarter.",
+              "promised_land": "Which means the bot ends up where people actually look for help.",
+              "tags": [
+                "channel",
+                "widget",
+                "iframe"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Answer Ratings",
+              "slug": "answer-ratings",
+              "route": "/agents/:agentId/analytics/chats",
+              "nav_path": "Agent > Analytics > Chats > Thumbs up / down",
+              "description": "Counts of thumbs up and thumbs down answers.",
+              "feature": "Visitors grade the bot for you.",
+              "advantage": "Find weak answers fast.",
+              "benefit": "The bot gets better every week.",
+              "promised_land": "Which means your worst answer from last month becomes your best answer this month.",
+              "tags": [
+                "ratings",
+                "feedback",
+                "quality"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sources & Training",
+      "slug": "sources",
+      "nav_path": "Agent > Sources",
+      "summary": "Teach the agent with files, text, website pages, and Q&A, then train it.",
+      "features": [
+        {
+          "name": "Train / Retrain Chatbot",
+          "slug": "train-chatbot",
+          "route": "/agents/:agentId/sources/files",
+          "nav_path": "Agent > Sources > Train Chatbot",
+          "description": "Build the agent's searchable knowledge from your sources, up to 10 MB per agent.",
+          "feature": "Old training keeps answering until the new one finishes. A size meter shows what you have used.",
+          "advantage": "Update knowledge with no downtime.",
+          "benefit": "Your bot always answers from your latest facts.",
+          "promised_land": "Which means when your prices change on Tuesday, your bot says the new price on Tuesday.",
+          "tags": [
+            "training",
+            "retrain",
+            "knowledge",
+            "10 MB"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Sources panel with per-type counts and a size meter shows the 'knowledge' concept.",
+            "data_needed": "Several files, text snippets, 20+ crawled pages, Q&A pairs; status Trained.",
+            "url_hint": "/agents/:agentId/sources/files"
+          },
+          "children": [
+            {
+              "name": "Training Status",
+              "slug": "training-status",
+              "route": "/agents/:agentId/sources/files",
+              "nav_path": "Agent > Sources > Files > Training Status card",
+              "description": "Shows Trained or Needs Training.",
+              "feature": "You always know if changes are live.",
+              "advantage": "No stale answers by mistake.",
+              "benefit": "Confidence that the bot knows what you know.",
+              "promised_land": "Which means you never find out from a customer that the bot missed your update.",
+              "tags": [
+                "status",
+                "trained"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Sources Size Meter",
+              "slug": "sources-size-meter",
+              "route": "/agents/:agentId/sources",
+              "nav_path": "Agent > Sources > Sources panel",
+              "description": "Totals by type and total size out of 10 MB.",
+              "feature": "See your knowledge budget at a glance.",
+              "advantage": "Plan what to add or trim.",
+              "benefit": "Focused agents that stay sharp.",
+              "promised_land": "Which means you keep each bot lean and on-topic instead of stuffed and confused.",
+              "tags": [
+                "storage",
+                "limit"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "File Sources",
+          "slug": "sources-files",
+          "route": "/agents/:agentId/sources/files",
+          "nav_path": "Agent > Sources > Files",
+          "description": "Upload PDF, DOC, DOCX, TXT, CSV, and MD files.",
+          "feature": "Drag and drop the documents you already have.",
+          "advantage": "Your manuals become answers.",
+          "benefit": "Customers get answers from the docs nobody reads.",
+          "promised_land": "Which means the 40-page PDF finally earns its keep, one answer at a time.",
+          "tags": [
+            "upload",
+            "pdf",
+            "docx",
+            "files"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Drag-and-drop list of real documents is familiar but clear.",
+            "data_needed": "6-10 named files (Pricing.pdf, Returns-Policy.docx) with sizes and dates.",
+            "url_hint": "/agents/:agentId/sources/files"
+          },
+          "children": [
+            {
+              "name": "Manage Files",
+              "slug": "manage-files",
+              "route": "/agents/:agentId/sources/files",
+              "nav_path": "Agent > Sources > Files > file menu",
+              "description": "Search, sort, view details, delete, or bulk delete files.",
+              "feature": "Handle many files without clutter.",
+              "advantage": "Old docs go out fast.",
+              "benefit": "Knowledge stays current.",
+              "promised_land": "Which means last year's price sheet never sneaks into this year's answers.",
+              "tags": [
+                "search",
+                "sort",
+                "bulk delete"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Text Sources",
+          "slug": "sources-text",
+          "route": "/agents/:agentId/sources/text",
+          "nav_path": "Agent > Sources > Text",
+          "description": "Titled text snippets you paste or type, plus edit and delete.",
+          "feature": "Add a fact in seconds without making a file.",
+          "advantage": "Quick fixes to what the bot knows.",
+          "benefit": "Gaps close the same day you find them.",
+          "promised_land": "Which means the question that stumped the bot this morning is answered by lunch.",
+          "tags": [
+            "text",
+            "snippets",
+            "notes"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "HelpDesk Managed Knowledge",
+              "slug": "helpdesk-managed-knowledge",
+              "route": "/agents/:agentId/sources/text",
+              "nav_path": "Agent > Sources > Text > Managed by HelpDesk",
+              "description": "Text sources published from HelpDesk, marked Managed by HelpDesk.",
+              "feature": "Your support team's good replies flow into the bot, screened in HelpDesk.",
+              "advantage": "The bot learns from real support work.",
+              "benefit": "Your best agent's answers become everyone's answers.",
+              "promised_land": "Which means the reply your top support rep wrote once keeps helping customers at 2 a.m.",
+              "tags": [
+                "helpdesk",
+                "integration",
+                "support team"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Website Sources",
+          "slug": "sources-website",
+          "route": "/agents/:agentId/sources/website",
+          "nav_path": "Agent > Sources > Website",
+          "description": "Pull pages from your site by crawling links, reading a sitemap, or adding single URLs.",
+          "feature": "Crawls run in the background. Sitemaps import in batches of 10 with live progress.",
+          "advantage": "Your whole website becomes knowledge without copy-paste.",
+          "benefit": "The bot knows every page you have published.",
+          "promised_land": "Which means the answer buried on page 47 of your site finally reaches the customer who needs it.",
+          "tags": [
+            "crawl",
+            "sitemap",
+            "website",
+            "urls"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Live crawl progress and pages grouped by site make training feel real.",
+            "data_needed": "A crawl in progress or finished with 30+ pages grouped under one domain, some ticked.",
+            "url_hint": "/agents/:agentId/sources/website"
+          },
+          "children": [
+            {
+              "name": "Crawl Links",
+              "slug": "crawl-links",
+              "route": "/agents/:agentId/sources/website",
+              "nav_path": "Agent > Sources > Website > Crawl links",
+              "description": "Enter a URL, include or exclude paths, fetch links.",
+              "feature": "Aim the crawl at the parts that matter.",
+              "advantage": "Skip junk pages.",
+              "benefit": "Cleaner knowledge.",
+              "promised_land": "Which means your bot quotes your help docs, not your cookie banner.",
+              "tags": [
+                "crawl",
+                "include paths",
+                "exclude paths"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Sitemap Import",
+              "slug": "sitemap-import",
+              "route": "/agents/:agentId/sources/website",
+              "nav_path": "Agent > Sources > Website > Sitemap",
+              "description": "Load a whole XML sitemap and import in batches of 10.",
+              "feature": "Big sites import without timeouts; you can leave the page.",
+              "advantage": "Large sites done in one go.",
+              "benefit": "Your full catalog is covered.",
+              "promised_land": "Which means a thousand-page store gets taught in one sitting, not one weekend.",
+              "tags": [
+                "sitemap",
+                "batch import"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Individual Links",
+              "slug": "individual-links",
+              "route": "/agents/:agentId/sources/website",
+              "nav_path": "Agent > Sources > Website > Individual link",
+              "description": "Add specific page URLs one by one.",
+              "feature": "Pick exactly the pages you want.",
+              "advantage": "Total control.",
+              "benefit": "No surprises in the answers.",
+              "promised_land": "Which means only your approved pages ever speak for you.",
+              "tags": [
+                "urls",
+                "pages"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Preview and Train Selected Pages",
+              "slug": "preview-train-selected",
+              "route": "/agents/:agentId/sources/website",
+              "nav_path": "Agent > Sources > Website > Preview Selected / Train Selected",
+              "description": "Tick pages, preview their text, train only those.",
+              "feature": "Check before it becomes knowledge.",
+              "advantage": "Bad pages never get in.",
+              "benefit": "Answers stay accurate.",
+              "promised_land": "Which means you see exactly what the bot will learn before it learns it.",
+              "tags": [
+                "preview",
+                "train selected",
+                "delete pages"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Q&A Sources",
+          "slug": "sources-qa",
+          "route": "/agents/:agentId/sources/qa",
+          "nav_path": "Agent > Sources > Q&A",
+          "description": "Write a question and the exact answer you want.",
+          "feature": "Locks in precise answers for prices, hours, and policies.",
+          "advantage": "The important questions get the same answer every time.",
+          "benefit": "No wrong prices, no made-up policies.",
+          "promised_land": "Which means you never have to honor a refund promise your bot invented.",
+          "tags": [
+            "q&a",
+            "faq",
+            "exact answers"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "List of question and answer pairs is clear, if plain.",
+            "data_needed": "6+ Q&A pairs with realistic business questions.",
+            "url_hint": "/agents/:agentId/sources/qa"
+          },
+          "children": []
+        },
+        {
+          "name": "Training Sources Guide",
+          "slug": "sources-guide",
+          "route": "/sources-guide",
+          "nav_path": "Agent > Sources > Learn more",
+          "description": "In-app best-practice guide for each source type.",
+          "feature": "Help sits one click from where you work.",
+          "advantage": "Better sources on the first try.",
+          "benefit": "Better answers sooner.",
+          "promised_land": "Which means you set it up right once instead of fixing it five times.",
+          "tags": [
+            "help",
+            "best practices"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Deploy",
+      "slug": "deploy",
+      "nav_path": "Agent > Deploy",
+      "summary": "Put the agent on your site as a bubble or iframe, or share a direct link.",
+      "features": [
+        {
+          "name": "Size and Preview",
+          "slug": "deploy-size-preview",
+          "route": "/agents/:agentId/deploy",
+          "nav_path": "Agent > Deploy > Size and Preview",
+          "description": "Pick Standard, Compact, Large, or Custom size and preview on desktop and mobile.",
+          "feature": "See the exact size on both screens before you paste code.",
+          "advantage": "The chat fits your site the first time.",
+          "benefit": "It looks built-in, not bolted on.",
+          "promised_land": "Which means visitors see a polished helper, not a clunky box covering your Buy button.",
+          "tags": [
+            "size",
+            "preview",
+            "mobile",
+            "desktop"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Side-by-side widget preview with size presets is highly visual.",
+            "data_needed": "A styled agent with brand colors and avatar, mobile preview on.",
+            "url_hint": "/agents/:agentId/deploy"
+          },
+          "children": []
+        },
+        {
+          "name": "Embed Code",
+          "slug": "embed-code",
+          "route": "/agents/:agentId/deploy",
+          "nav_path": "Agent > Deploy > Embed Code",
+          "description": "Copy a Chat Bubble or Inline iFrame snippet.",
+          "feature": "One paste. Voice-ready code already asks for the microphone.",
+          "advantage": "Live on your site in minutes, no developer.",
+          "benefit": "Your site answers questions around the clock.",
+          "promised_land": "Which means an after-hours visitor gets an answer before they close the tab.",
+          "tags": [
+            "embed",
+            "widget",
+            "iframe",
+            "chat bubble"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Code snippet with Copy button; good for a tight crop.",
+            "data_needed": "Chat Bubble snippet visible.",
+            "url_hint": "/agents/:agentId/deploy"
+          },
+          "children": []
+        },
+        {
+          "name": "Standalone Chat Link",
+          "slug": "standalone-chat-link",
+          "route": "/chat/:agentId",
+          "nav_path": "Agent > Deploy > Link",
+          "description": "A shareable page with just your agent. Copy or Visit.",
+          "feature": "No website needed to use the bot.",
+          "advantage": "Share it in email, text, or social posts.",
+          "benefit": "Help goes wherever your customers already are.",
+          "promised_land": "Which means you can drop one link in a group chat and let the bot answer the same question for the hundredth time, not you.",
+          "tags": [
+            "share link",
+            "public chat",
+            "standalone"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Developers (API)",
+      "slug": "developers",
+      "nav_path": "Agent > Developers",
+      "summary": "An API endpoint for every agent and Help Center, with keys and code samples.",
+      "features": [
+        {
+          "name": "Developer API Endpoint",
+          "slug": "developer-api",
+          "route": "/agents/:agentId/developers",
+          "nav_path": "Agent > Developers",
+          "description": "A ready endpoint with cURL, JavaScript, and Python samples, OpenAPI spec, and agent-ready docs.",
+          "feature": "Ready by default. Copy Markdown for Agents hands a coding assistant everything it needs.",
+          "advantage": "Plug your bot's knowledge into phone lines, automations, and your own apps.",
+          "benefit": "One brain answers everywhere.",
+          "promised_land": "Which means the same trusted answer shows up on your site, your phone line, and your app, and you only maintain it once.",
+          "tags": [
+            "api",
+            "developers",
+            "openapi",
+            "integration",
+            "curl"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Code tabs look technical and credible for developer audiences.",
+            "data_needed": "Endpoint filled, JavaScript tab open, one active key listed with call count.",
+            "url_hint": "/agents/:agentId/developers"
+          },
+          "children": [
+            {
+              "name": "Secret Keys",
+              "slug": "api-secret-keys",
+              "route": "/agents/:agentId/developers",
+              "nav_path": "Agent > Developers > Create key",
+              "description": "Create named keys, shown once, and revoke any time.",
+              "feature": "One key per system; kill one without breaking the rest.",
+              "advantage": "Safe, controlled access.",
+              "benefit": "You stay in charge of who talks to your bot.",
+              "promised_land": "Which means if one integration goes wrong, you shut it off in one click and everything else keeps running.",
+              "tags": [
+                "api keys",
+                "revoke",
+                "security"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Knowledge-Only Answers",
+              "slug": "knowledge-only-api",
+              "route": "/agents/:agentId/developers",
+              "nav_path": "Agent > Developers > knowledgeOnly",
+              "description": "Send knowledgeOnly: true so answers use only your trained content.",
+              "feature": "Forces the bot to stick to your facts.",
+              "advantage": "No off-topic or invented replies.",
+              "benefit": "Answers you can stand behind.",
+              "promised_land": "Which means your automated phone line never goes off-script in front of a customer.",
+              "tags": [
+                "knowledge only",
+                "grounded"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Copy Markdown for Agents",
+              "slug": "copy-markdown-for-agents",
+              "route": "/agents/:agentId/developers",
+              "nav_path": "Agent > Developers > Copy Markdown for Agents",
+              "description": "Copies setup instructions an AI coding assistant can follow.",
+              "feature": "Hand the whole setup to an AI helper.",
+              "advantage": "Integrations get built without a developer meeting.",
+              "benefit": "Faster launches.",
+              "promised_land": "Which means the integration you put off for a month gets done in an afternoon.",
+              "tags": [
+                "ai coding",
+                "markdown",
+                "docs"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Agent Settings",
+      "slug": "agent-settings",
+      "nav_path": "Agent > Agent Settings",
+      "summary": "Name, AI behavior, chat look and voice, auto-open, contact capture, security, and deletion.",
+      "features": [
+        {
+          "name": "General Settings",
+          "slug": "settings-general",
+          "route": "/agents/:agentId/settings/general",
+          "nav_path": "Agent > Agent Settings > General",
+          "description": "Agent ID with copy, knowledge size, name, and description.",
+          "feature": "Basics in one place.",
+          "advantage": "Easy to rename and find IDs.",
+          "benefit": "Less fiddling.",
+          "promised_land": "Which means small changes take seconds, not a support ticket.",
+          "tags": [
+            "general",
+            "agent id",
+            "name"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "AI Behavior",
+          "slug": "settings-ai",
+          "route": "/agents/:agentId/settings/ai",
+          "nav_path": "Agent > Agent Settings > AI",
+          "description": "Pick AI, Support, or Sales Agent type and edit the instructions.",
+          "feature": "Ready-made instructions tell the bot to use your sources first and admit when it does not know.",
+          "advantage": "A bot with the right tone and limits from minute one.",
+          "benefit": "It sounds like your team, not a generic robot.",
+          "promised_land": "Which means customers feel helped by your business, not handed off to a machine.",
+          "tags": [
+            "instructions",
+            "prompt",
+            "agent type",
+            "tone"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Agent type picker plus instructions editor shows control.",
+            "data_needed": "Support Agent selected with edited instructions.",
+            "url_hint": "/agents/:agentId/settings/ai"
+          },
+          "children": [
+            {
+              "name": "Custom Agent Types",
+              "slug": "custom-agent-types",
+              "route": "/agents/:agentId/settings/ai",
+              "nav_path": "Agent > Agent Settings > AI > Create New Custom Type",
+              "description": "Save your own reusable instruction sets, or load a template.",
+              "feature": "Reuse what works across agents.",
+              "advantage": "Consistent voice across every bot.",
+              "benefit": "Set it once, use it everywhere.",
+              "promised_land": "Which means your fifth bot is as good as your best bot on day one.",
+              "tags": [
+                "templates",
+                "custom types",
+                "reuse"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Ecommerce Page Metadata",
+              "slug": "ecommerce-metadata",
+              "route": "/agents/:agentId/settings/ai",
+              "nav_path": "Agent > Agent Settings > AI > Include ecommerce page metadata",
+              "description": "Optional switch so answers can include product links, prices, availability, and images from crawled pages.",
+              "feature": "The bot can show the product, not just talk about it.",
+              "advantage": "Shoppers get a link and a picture in the answer.",
+              "benefit": "Questions turn into clicks to buy.",
+              "promised_land": "Which means 'do you have this in stock?' ends with the product page, not a dead end.",
+              "tags": [
+                "ecommerce",
+                "products",
+                "prices",
+                "shopping"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Customer File Uploads",
+          "slug": "customer-file-uploads",
+          "route": "/agents/:agentId/settings/ai",
+          "nav_path": "Agent > Agent Settings > AI > Allow customer file uploads",
+          "description": "An optional switch, off by default, that lets customers attach an image or document in the chat. The agent reads it to answer that message.",
+          "feature": "Customers can send up to 3 files per message: pictures, PDFs, text, spreadsheets saved as CSV, or Word files, up to 10 MB each.",
+          "advantage": "The agent sees the screenshot or order form instead of guessing from a description.",
+          "benefit": "Hard questions get answered in one reply.",
+          "promised_land": "Which means a customer shows you the problem and gets the fix without waiting for a human.",
+          "tags": [
+            "uploads",
+            "attachments",
+            "files",
+            "images"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Chat Interface Designer",
+          "slug": "settings-chat-interface",
+          "route": "/agents/:agentId/settings/chat-interface",
+          "nav_path": "Agent > Agent Settings > Chat Interface",
+          "description": "Change what the chat says and how it looks, with a Live Preview.",
+          "feature": "Every word, color, and icon updates in the preview as you type.",
+          "advantage": "A chat that matches your brand without code.",
+          "benefit": "Visitors trust it because it looks like you.",
+          "promised_land": "Which means your chat looks like it came with your website, not like a stranger moved in.",
+          "tags": [
+            "branding",
+            "design",
+            "colors",
+            "live preview",
+            "customize"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Settings form next to a live-updating widget preview is the best 'make it yours' shot.",
+            "data_needed": "Brand colors, custom avatar, display name, 2-3 initial messages, 4 suggested messages.",
+            "url_hint": "/agents/:agentId/settings/chat-interface"
+          },
+          "children": [
+            {
+              "name": "Content Tab",
+              "slug": "chat-interface-content",
+              "route": "/agents/:agentId/settings/chat-interface",
+              "nav_path": "Agent > Agent Settings > Chat Interface > Content",
+              "description": "Display name, initial and suggested messages, placeholder, notice, footer, auto-show, response speed, feedback, regenerate, Markdown.",
+              "feature": "Script the first seconds of every chat.",
+              "advantage": "Visitors know what to ask right away.",
+              "benefit": "More chats get started.",
+              "promised_land": "Which means a shy visitor taps a suggested question instead of leaving.",
+              "tags": [
+                "initial messages",
+                "suggested messages",
+                "response speed",
+                "footer"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Style Tab",
+              "slug": "chat-interface-style",
+              "route": "/agents/:agentId/settings/chat-interface",
+              "nav_path": "Agent > Agent Settings > Chat Interface > Style",
+              "description": "Light or dark, profile picture, chat icon, colors, bubble color, icon, size, and position.",
+              "feature": "Full visual control of widget and bubble.",
+              "advantage": "Matches any site.",
+              "benefit": "A branded, professional look.",
+              "promised_land": "Which means your smallest page looks as polished as a big brand's.",
+              "tags": [
+                "colors",
+                "bubble",
+                "avatar",
+                "dark mode"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Voice Tab",
+              "slug": "chat-interface-voice",
+              "route": "/agents/:agentId/settings/chat-interface",
+              "nav_path": "Agent > Agent Settings > Chat Interface > Voice",
+              "description": "Chat only, Voice only, or Chat + voice; built-in voices; speed 0.75x to 1.50x; spoken greeting and guidance.",
+              "feature": "Visitors can talk to the bot and hear the answer, with a clear AI-voice notice.",
+              "advantage": "Help people who would rather speak than type.",
+              "benefit": "Your site can hold a real conversation.",
+              "promised_land": "Which means a customer driving, cooking, or just tired of typing can still get their answer.",
+              "tags": [
+                "voice",
+                "speech",
+                "tts",
+                "microphone"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Voice picker with preview and mode choice shows a standout capability.",
+                "data_needed": "Chat + voice mode selected, a recommended voice highlighted.",
+                "url_hint": "/agents/:agentId/settings/chat-interface"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Widget Behavior",
+          "slug": "settings-widget-behavior",
+          "route": "/agents/:agentId/settings/widget-behavior",
+          "nav_path": "Agent > Agent Settings > Widget Behavior",
+          "description": "Auto-open on delay, exit intent, or scroll; desktop or mobile; script load and loading indicator.",
+          "feature": "The chat opens itself at the right moment.",
+          "advantage": "Catch visitors before they leave.",
+          "benefit": "More questions answered, more sales saved.",
+          "promised_land": "Which means the visitor about to close the tab gets one last friendly 'can I help?' instead of silence.",
+          "tags": [
+            "auto open",
+            "exit intent",
+            "scroll trigger",
+            "performance"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Contact Capture",
+          "slug": "settings-contact-capture",
+          "route": "/agents/:agentId/settings/contact-capture",
+          "nav_path": "Agent > Agent Settings > Contact Capture",
+          "description": "Ask for name, email, or phone at the moment you choose, with custom labels and preview.",
+          "feature": "Five timing options and five requirement rules.",
+          "advantage": "Turn chats into leads.",
+          "benefit": "Your bot fills your pipeline while it helps.",
+          "promised_land": "Which means you wake up to a list of people who already asked about you, with their contact details.",
+          "tags": [
+            "lead capture",
+            "email",
+            "phone",
+            "form"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Capture form preview inside the chat shows leads being collected.",
+            "data_needed": "Capture enabled, 'after first answer' timing, email + name fields, preview visible.",
+            "url_hint": "/agents/:agentId/settings/contact-capture"
+          },
+          "children": []
+        },
+        {
+          "name": "Security",
+          "slug": "settings-security",
+          "route": "/agents/:agentId/settings/security",
+          "nav_path": "Agent > Agent Settings > Security",
+          "description": "Public or Private visibility and an allowed-domains list.",
+          "feature": "Lock embeds to your own domains.",
+          "advantage": "Nobody can copy your bot to their site.",
+          "benefit": "Your credits and knowledge stay yours.",
+          "promised_land": "Which means you never pay for a stranger's traffic on a site you have never seen.",
+          "tags": [
+            "visibility",
+            "domains",
+            "security"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Danger Zone",
+          "slug": "settings-danger-zone",
+          "route": "/agents/:agentId/settings/danger-zone",
+          "nav_path": "Agent > Agent Settings > Danger Zone",
+          "description": "Delete all conversations or delete the agent, with confirmation.",
+          "feature": "Permanent cleanup behind a clear warning.",
+          "advantage": "Full control of your data.",
+          "benefit": "Nothing lingers you do not want.",
+          "promised_land": "Which means when a project ends, it ends cleanly.",
+          "tags": [
+            "delete",
+            "reset",
+            "data"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Help Centers",
+      "slug": "help-centers",
+      "nav_path": "Sidebar > Help Centers",
+      "summary": "Branded, full-page support portals that search several agents at once.",
+      "features": [
+        {
+          "name": "Help Centers List",
+          "slug": "help-centers-list",
+          "route": "/desks",
+          "nav_path": "Sidebar > Help Centers",
+          "description": "Cards for each Help Center with Manage Agents, Edit Settings, Developers, and Delete.",
+          "feature": "All portals and their agents in one view.",
+          "advantage": "Run several brands or products from one account.",
+          "benefit": "Every audience gets its own help desk.",
+          "promised_land": "Which means each of your brands gets its own front desk without hiring a single receptionist.",
+          "tags": [
+            "help center",
+            "desks",
+            "portal"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Create Help Center",
+          "slug": "create-help-center",
+          "route": "/desks/create",
+          "nav_path": "Sidebar > Help Centers > New Help Center",
+          "description": "Name, logos, welcome message, accent color, theme, sidebar buttons, quick actions, and security, with preview.",
+          "feature": "A full branded portal from one form, no designer.",
+          "advantage": "A professional support site in minutes.",
+          "benefit": "Customers see a real help center with your logo.",
+          "promised_land": "Which means a small team looks like it has a full support department.",
+          "tags": [
+            "create",
+            "branding",
+            "logo",
+            "accent color"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Form with live portal preview shows branding power.",
+            "data_needed": "Logo uploaded, accent color set, 2 quick actions on.",
+            "url_hint": "/desks/create"
+          },
+          "children": [
+            {
+              "name": "Quick Actions",
+              "slug": "help-center-quick-actions",
+              "route": "/desks/create",
+              "nav_path": "Sidebar > Help Centers > New Help Center > Quick Actions",
+              "description": "Billing, Phone Number, Submit a Ticket, and Talk to a Human buttons with your labels and links.",
+              "feature": "A clear path to a person when the bot is not enough.",
+              "advantage": "Customers never feel trapped with a bot.",
+              "benefit": "Trust goes up.",
+              "promised_land": "Which means an upset customer finds a human in one tap instead of rage-typing 'agent' ten times.",
+              "tags": [
+                "quick actions",
+                "talk to human",
+                "ticket",
+                "billing"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Email Verification",
+              "slug": "help-center-email-verification",
+              "route": "/desks/create",
+              "nav_path": "Sidebar > Help Centers > New Help Center > Security",
+              "description": "Optional 6-digit email code, with allowed email domains.",
+              "feature": "Visitors see their chat history on any device. You can limit access to your customers.",
+              "advantage": "Private portals for members or staff.",
+              "benefit": "The right people get in.",
+              "promised_land": "Which means your members-only help desk stays members-only.",
+              "tags": [
+                "otp",
+                "email verification",
+                "private"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Manage Help Center Agents",
+          "slug": "help-center-agents",
+          "route": "/desks/:deskId/agents",
+          "nav_path": "Sidebar > Help Centers > Manage Agents",
+          "description": "Link agents, see Trained or Not trained, remove agents.",
+          "feature": "One question searches every linked agent and returns one combined answer.",
+          "advantage": "Split knowledge into focused agents without splitting the customer experience.",
+          "benefit": "Customers ask once and get the full answer.",
+          "promised_land": "Which means billing, shipping, and product questions all get answered in one place, without the customer knowing three bots were involved.",
+          "tags": [
+            "agents",
+            "combined answers",
+            "multi-agent"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Help Center Settings",
+          "slug": "help-center-settings",
+          "route": "/desks/:deskId/settings",
+          "nav_path": "Sidebar > Help Centers > Edit Settings",
+          "description": "Everything from create, plus status, public access, placeholder, voice, and a copyable Help Center URL.",
+          "feature": "Turn a portal off with a message, or give it a voice, from one page.",
+          "advantage": "Change the portal any time.",
+          "benefit": "It grows with your business.",
+          "promised_land": "Which means your help desk keeps up with your business instead of falling behind it.",
+          "tags": [
+            "settings",
+            "status",
+            "voice",
+            "url"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Help Center Instructions",
+          "slug": "help-center-instructions",
+          "route": "/desks/:deskId/settings",
+          "nav_path": "Sidebar > Help Centers > Edit Settings > Help Center Instructions",
+          "description": "One set of rules for every agent in a Help Center, on top of each agent's own instructions. If they conflict, these win. Help Centers also have their own customer file upload switch.",
+          "feature": "Tell all your agents how to work as one team, like \"Offer the ticket link when you cannot answer.\"",
+          "advantage": "Change how the whole Help Center behaves in one place.",
+          "benefit": "Every answer follows the same house rules.",
+          "promised_land": "Which means customers get one clear support voice, no matter which agent answers.",
+          "tags": [
+            "instructions",
+            "rules",
+            "help center",
+            "team"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Help Center Developers",
+          "slug": "help-center-developers",
+          "route": "/desks/:deskId/developers",
+          "nav_path": "Sidebar > Help Centers > Developers",
+          "description": "The same API page, for the whole Help Center.",
+          "feature": "Every linked agent's knowledge through one endpoint.",
+          "advantage": "Connect a phone line or app to all your knowledge at once.",
+          "benefit": "One source of truth everywhere.",
+          "promised_land": "Which means every channel you run answers from the same complete playbook.",
+          "tags": [
+            "api",
+            "help center api"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Public Help Center Portal",
+          "slug": "help-center-portal",
+          "route": "/desk/:deskId",
+          "nav_path": "Public > app.example.com/desk/:deskId",
+          "description": "A full-page, AI chat-style portal with welcome screen, recent chats, search, quick actions, and voice.",
+          "feature": "Visitors get a clean, dedicated place to ask anything.",
+          "advantage": "Customers help themselves at any hour.",
+          "benefit": "Fewer tickets, happier customers.",
+          "promised_land": "Which means your inbox on Monday morning is shorter than it was on Friday night.",
+          "tags": [
+            "public portal",
+            "help desk",
+            "self service"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Full-page branded portal with a combined answer is the showpiece view.",
+            "data_needed": "Brand logo and accent color, recent chats in the sidebar, one answered question, quick action buttons visible.",
+            "url_hint": "/desk/:deskId"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Leads",
+      "slug": "leads",
+      "nav_path": "Sidebar > Leads",
+      "summary": "Every visitor who shared contact details, across all agents.",
+      "features": [
+        {
+          "name": "Leads List",
+          "slug": "leads-list",
+          "route": "/leads",
+          "nav_path": "Sidebar > Leads",
+          "description": "Contact info, agent, date and time, and message count for each lead, with View Chat.",
+          "feature": "Leads from every bot in one list, linked to the chat they came from.",
+          "advantage": "Follow up knowing exactly what each person asked.",
+          "benefit": "Warmer follow-ups that close.",
+          "promised_land": "Which means your first sales call starts with 'I saw you asked about X', not 'so, what are you looking for?'",
+          "tags": [
+            "leads",
+            "contacts",
+            "crm",
+            "follow up"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A table of real captured leads shows direct business value.",
+            "data_needed": "10+ leads with names, emails, agents, and message counts.",
+            "url_hint": "/leads"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Account & Credits",
+      "slug": "account",
+      "nav_path": "Top bar > profile picture",
+      "summary": "Profile, AI credits, User Guide, and switching The CRM Platform apps.",
+      "features": [
+        {
+          "name": "Edit Profile",
+          "slug": "edit-profile",
+          "route": "/profile/edit",
+          "nav_path": "Top bar > profile picture > Edit Profile",
+          "description": "Update first and last name; first sign-in asks for them.",
+          "feature": "One The CRM Platform login, one profile.",
+          "advantage": "No new password to remember.",
+          "benefit": "Less account hassle.",
+          "promised_land": "Which means you spend your time building bots, not managing logins.",
+          "tags": [
+            "profile",
+            "account",
+            "single sign-on"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "AI Credits",
+          "slug": "ai-credits",
+          "route": "https://app.example.com",
+          "nav_path": "Top bar > profile picture > Credits",
+          "description": "Balance in the menu, top up in The CRM Platform credits portal, low-balance alert.",
+          "feature": "No outside AI account or API key needed.",
+          "advantage": "Start without technical setup.",
+          "benefit": "One bill for AI across The CRM Platform.",
+          "promised_land": "Which means you never have to explain API keys to anyone, including yourself.",
+          "tags": [
+            "credits",
+            "billing",
+            "no api key"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform App Launcher",
+          "slug": "app-launcher",
+          "route": "/dashboard",
+          "nav_path": "Top bar > app launcher",
+          "description": "Jump to any other The CRM Platform app.",
+          "feature": "One click between tools, same login.",
+          "advantage": "Your whole marketing stack feels like one product.",
+          "benefit": "Less tab juggling.",
+          "promised_land": "Which means your bot, your emails, and your pages feel like one team working together.",
+          "tags": [
+            "the crm platform",
+            "app switcher"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "In-App User Guide",
+          "slug": "user-guide",
+          "route": "/user-guide",
+          "nav_path": "Top bar > User Guide",
+          "description": "Searchable guide for every part of ChatAgent, also at /help.",
+          "feature": "Answers sit inside the product.",
+          "advantage": "Solve problems without waiting on support.",
+          "benefit": "You stay moving.",
+          "promised_land": "Which means a question at 11 p.m. gets answered at 11 p.m.",
+          "tags": [
+            "help",
+            "guide",
+            "documentation"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Collapsible Sidebar",
+          "slug": "collapsible-sidebar",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > collapse arrow",
+          "description": "Collapse the sidebar to icons; opens from the menu button on phones.",
+          "feature": "More room when you need it.",
+          "advantage": "Works well on laptops and phones.",
+          "benefit": "Manage bots from anywhere.",
+          "promised_land": "Which means you can check last night's chats from your phone in the coffee line.",
+          "tags": [
+            "mobile",
+            "sidebar",
+            "navigation"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "playground",
+    "chat-analytics",
+    "settings-chat-interface",
+    "help-center-portal",
+    "sources-website",
+    "chat-logs",
+    "leads-list"
+  ],
+  "motion_moments": [
+    {
+      "slug": "playground",
+      "title": "Ask a question, get a grounded answer",
+      "steps": [
+        "Open the Playground",
+        "Click a suggested message",
+        "Watch the answer type out at Natural speed",
+        "Click thumbs up"
+      ],
+      "duration_s": 6,
+      "route": "/agents/:agentId/playground"
+    },
+    {
+      "slug": "settings-chat-interface",
+      "title": "Brand the chat live",
+      "steps": [
+        "Open Agent Settings > Chat Interface > Style",
+        "Change header color",
+        "Upload profile picture",
+        "Watch the Live Preview update"
+      ],
+      "duration_s": 5,
+      "route": "/agents/:agentId/settings/chat-interface"
+    },
+    {
+      "slug": "sources-website",
+      "title": "Teach the bot your whole site",
+      "steps": [
+        "Open Sources > Website > Sitemap",
+        "Paste sitemap URL and click Load sitemap",
+        "Watch batches of 10 import with live progress",
+        "Click Retrain Chatbot"
+      ],
+      "duration_s": 7,
+      "route": "/agents/:agentId/sources/website"
+    },
+    {
+      "slug": "help-center-portal",
+      "title": "One question, every agent answers",
+      "steps": [
+        "Open the public Help Center",
+        "Type a question in the welcome screen",
+        "Combined answer streams in",
+        "Hover the Talk to a Human quick action"
+      ],
+      "duration_s": 6,
+      "route": "/desk/:deskId"
+    }
+  ],
+  "notes": {
+    "excluded": "Hidden or internal routes left out on purpose: /admin (staff-only), /brand-kits (routed but not linked in any navigation), and the 'coming soon' placeholders for Actions, Custom domains, Webhooks, and Notifications in the unused AgentLayout.",
+    "marketing_page_drift": "The live /chatagent/ page FAQ still says public links, widgets, and iframes are 'in development'. The app and User Guide show Deploy (Chat Bubble, Inline iFrame, Standalone Link) is live. The page copy should be updated."
+  }
+}

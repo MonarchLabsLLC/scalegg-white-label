@@ -1,0 +1,2857 @@
+{
+  "app": "Courses",
+  "slug": "courses",
+  "site_page": "/courses/",
+  "tagline": "An AI course builder with the classroom, community, and live room built in.",
+  "elevator_pitch": "Courses turns your URLs, YouTube transcripts, notes, and topics into an editable course, then gives it a home: a community feed, classroom, calendar, live room, quizzes, and certificates in one place. Sell plans and courses with Stripe or PayPal, reward members with points and affiliate commissions, and run it all on your own domain with Courses.",
+  "in_app_guide_route": "/help",
+  "areas": [
+    {
+      "name": "Account and Sign-in",
+      "slug": "account-sign-in",
+      "nav_path": "Homepage > Create community / Sign in",
+      "summary": "Sign-up with one The CRM Platform account, single sign-on, password reset, and invite links.",
+      "features": [
+        {
+          "name": "The CRM Platform Sign-up",
+          "slug": "account-signup",
+          "route": "/signup",
+          "nav_path": "Homepage > Create community",
+          "description": "One The CRM Platform account that signs you straight into Courses.",
+          "feature": "Name, email, password. That creates your The CRM Platform account and drops you inside Courses.",
+          "advantage": "The same login also opens Store, Invoices, and the Pay marketplace.",
+          "benefit": "You start building your first community in minutes.",
+          "promised_land": "Which means the idea you had this morning can have a home tonight, before doubt talks you out of it.",
+          "tags": [
+            "signup",
+            "register",
+            "account",
+            "the crm platform"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Single Sign-on and Password Reset",
+          "slug": "sso-password-reset",
+          "route": "/login",
+          "nav_path": "Homepage > Sign in",
+          "description": "Sign in with your The CRM Platform account, or email and password; reset by email.",
+          "feature": "One The CRM Platform sign-in, with email and password as a fallback and a forgot-password link.",
+          "advantage": "One password covers the whole The CRM Platform family.",
+          "benefit": "You stop juggling logins across tools.",
+          "promised_land": "Which means you never lose an evening locked out of your own school.",
+          "tags": [
+            "login",
+            "sso",
+            "forgot password",
+            "reset"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Branded Custom-domain Sign-in",
+              "slug": "branded-signin",
+              "route": "/custom-domain/auth/redeem",
+              "nav_path": "Your domain > Sign in",
+              "description": "Members sign in, sign up, and reset passwords on your own domain.",
+              "feature": "Sign-in, sign-up, and reset pages carry your domain, heading, colors, and icon.",
+              "advantage": "Members never see another brand at the door.",
+              "benefit": "Your school feels like yours from the first click.",
+              "promised_land": "Which means members trust you as the brand, not the platform behind you.",
+              "tags": [
+                "custom domain",
+                "white label",
+                "login page"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Invite Links",
+          "slug": "invite-links",
+          "route": "/invite/[token]",
+          "nav_path": "Invite link",
+          "description": "Open a creator's invite link to join a community or get course access.",
+          "feature": "One link grants the exact community, plan, or course the creator chose.",
+          "advantage": "No checkout, no manual approval for invited people.",
+          "benefit": "Guests, partners, and VIPs get in with one click.",
+          "promised_land": "Which means your best people walk in the door feeling expected, not processed.",
+          "tags": [
+            "invite",
+            "access link",
+            "join"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Dashboard and Navigation",
+      "slug": "dashboard-navigation",
+      "nav_path": "Sidebar > Dashboard",
+      "summary": "Two sidebar modes, Student and Creator, plus a top bar with Discover, chats, notifications, and the avatar menu.",
+      "features": [
+        {
+          "name": "Student and Creator Modes",
+          "slug": "student-creator-modes",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Mode switch",
+          "description": "One switch flips the sidebar between learning tools and building tools.",
+          "feature": "Student mode shows courses, communities, chats, favorites, and calendar. Creator mode shows library, sales, members, and coupons.",
+          "advantage": "Each mode shows only the tools for the job in front of you. The app remembers your choice.",
+          "benefit": "You learn without creator clutter and build without student clutter.",
+          "promised_land": "Which means your head stays on one job at a time.",
+          "tags": [
+            "sidebar",
+            "student mode",
+            "creator mode",
+            "navigation"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Shows the two-mode sidebar side by side.",
+            "data_needed": "A creator account with communities, courses in progress, and revenue.",
+            "url_hint": "/dashboard"
+          },
+          "children": [
+            {
+              "name": "Become a Creator Prompt",
+              "slug": "become-creator",
+              "route": "/dashboard",
+              "nav_path": "Sidebar > Creator mode",
+              "description": "Switching to Creator mode before activation shows a Become a Creator prompt.",
+              "feature": "Creator tools unlock from the same account you learn in.",
+              "advantage": "No second account to build your own school.",
+              "benefit": "Any student can become a teacher on the spot.",
+              "promised_land": "Which means the day you are ready to teach, nothing stands in the way.",
+              "tags": [
+                "creator",
+                "upgrade",
+                "activate"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Student Dashboard",
+          "slug": "student-dashboard",
+          "route": "/dashboard",
+          "nav_path": "Sidebar (Student) > Dashboard",
+          "description": "Your communities, courses in progress, pending join requests, and activity.",
+          "feature": "Everything you are working on sits on one screen with a Continue path.",
+          "advantage": "You pick up where you left off in one click.",
+          "benefit": "Less hunting, more learning.",
+          "promised_land": "Which means you actually finish the courses you paid for.",
+          "tags": [
+            "dashboard",
+            "progress",
+            "pending requests"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Creator Dashboard",
+          "slug": "creator-dashboard",
+          "route": "/dashboard",
+          "nav_path": "Sidebar (Creator) > Dashboard",
+          "description": "Creator overview with revenue and member stats.",
+          "feature": "Revenue and member numbers across every community in one view.",
+          "advantage": "You see how the business is doing without opening five reports.",
+          "benefit": "You spot growth or trouble early.",
+          "promised_land": "Which means you run your school like a business, not a hobby you hope works out.",
+          "tags": [
+            "dashboard",
+            "revenue",
+            "stats",
+            "creator"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Stat cards and charts of revenue and members.",
+            "data_needed": "Several communities with paying members and a few months of sales.",
+            "url_hint": "/dashboard"
+          },
+          "children": []
+        },
+        {
+          "name": "Top Bar and Avatar Menu",
+          "slug": "top-bar-avatar-menu",
+          "route": "/dashboard",
+          "nav_path": "Top bar",
+          "description": "Discover, chats, notifications, and an avatar menu with Profile, Credits, dark mode, Settings, Help Center, and Sign out.",
+          "feature": "Every account tool sits in one menu at the top right.",
+          "advantage": "Credits, help, and theme are one click from any screen.",
+          "benefit": "You never get lost looking for a setting.",
+          "promised_land": "Which means small chores take seconds, not your afternoon.",
+          "tags": [
+            "top bar",
+            "avatar menu",
+            "credits",
+            "dark mode",
+            "help center"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Notification Bell",
+              "slug": "notification-bell",
+              "route": "/dashboard",
+              "nav_path": "Top bar > Bell",
+              "description": "In-app notifications for replies, mentions, likes, events, and more.",
+              "feature": "Activity from every community lands in one bell.",
+              "advantage": "You see what needs you without checking each community.",
+              "benefit": "You answer members while the question is fresh.",
+              "promised_land": "Which means members feel heard, and they stay.",
+              "tags": [
+                "notifications",
+                "alerts",
+                "bell"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Light and Dark Mode",
+              "slug": "dark-mode",
+              "route": "/dashboard",
+              "nav_path": "Avatar menu > Light/Dark Mode",
+              "description": "Switch the whole app between light and dark themes.",
+              "feature": "One toggle, remembered on your device.",
+              "advantage": "Comfortable reading at any hour.",
+              "benefit": "Late-night study sessions are easy on the eyes.",
+              "promised_land": "Which means you keep learning after the kids are in bed.",
+              "tags": [
+                "theme",
+                "dark mode"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Credits Portal Link",
+              "slug": "credits-portal",
+              "route": "/dashboard",
+              "nav_path": "Avatar menu > Credits",
+              "description": "Opens your The CRM Platform credits portal.",
+              "feature": "AI and live credits live in one shared The CRM Platform wallet.",
+              "advantage": "You check and top up credits without leaving your flow.",
+              "benefit": "No surprise stalls in the middle of a build.",
+              "promised_land": "Which means a big launch never stops because a meter ran dry.",
+              "tags": [
+                "credits",
+                "billing",
+                "ai credits"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Discover and Join",
+      "slug": "discover-join",
+      "nav_path": "Top bar > Discover",
+      "summary": "A public community directory, landing pages, checkout, membership questions, and join approval.",
+      "features": [
+        {
+          "name": "Community Directory",
+          "slug": "community-directory",
+          "route": "/community",
+          "nav_path": "Top bar > Discover",
+          "description": "Browse featured rails, search, and filter communities by category and language.",
+          "feature": "Featured rails plus search, category, language, and sort (popular, newest, largest).",
+          "advantage": "Buyers can find your community, not only people you already know.",
+          "benefit": "New members arrive from the marketplace.",
+          "promised_land": "Which means growth does not depend on you posting every day to be found.",
+          "tags": [
+            "discover",
+            "directory",
+            "marketplace",
+            "search",
+            "categories"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A grid of colorful community cards and rails.",
+            "data_needed": "Twenty or more public communities with banners and icons across categories.",
+            "url_hint": "/community"
+          },
+          "children": []
+        },
+        {
+          "name": "Community Landing Page",
+          "slug": "community-landing-page",
+          "route": "/community/[slug]",
+          "nav_path": "Discover > Community card",
+          "description": "The public page: description, creator, price, plans, and a Join button.",
+          "feature": "A ready sales page for every community, with banner, video, and plans.",
+          "advantage": "Visitors see the offer and join without you building a separate page.",
+          "benefit": "More visitors turn into members.",
+          "promised_land": "Which means you spend your time teaching, not fighting a page builder.",
+          "tags": [
+            "landing page",
+            "sales page",
+            "join"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Hero banner, video, and plan cards.",
+            "data_needed": "A community with banner, intro video, three plans, and member avatars.",
+            "url_hint": "/community/[slug]"
+          },
+          "children": [
+            {
+              "name": "Paid Checkout",
+              "slug": "paid-checkout",
+              "route": "/community/[slug]",
+              "nav_path": "Landing page > Join",
+              "description": "Paid communities open checkout by card (Stripe) or PayPal, with coupons.",
+              "feature": "Access starts as soon as payment succeeds, with a confirmation email.",
+              "advantage": "Buyers pay and get in within one flow.",
+              "benefit": "No lost buyers waiting for access.",
+              "promised_land": "Which means the money and the member arrive in the same moment.",
+              "tags": [
+                "checkout",
+                "stripe",
+                "paypal",
+                "coupon"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Membership Questions and Rules Acceptance",
+              "slug": "join-questions-rules",
+              "route": "/community/[slug]",
+              "nav_path": "Landing page > Join",
+              "description": "Applicants answer your questions and accept rules before joining.",
+              "feature": "Screening happens at the door, before anyone posts.",
+              "advantage": "You know who each member is and they know the rules.",
+              "benefit": "A cleaner, safer community.",
+              "promised_land": "Which means you build a room of the right people, not a crowd of strangers.",
+              "tags": [
+                "questions",
+                "rules",
+                "screening",
+                "apply"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Pending Requests",
+              "slug": "pending-requests",
+              "route": "/my-communities",
+              "nav_path": "Dashboard / My Communities",
+              "description": "Requests waiting for approval show on your Dashboard and My Communities.",
+              "feature": "Applicants can see their status instead of guessing.",
+              "advantage": "Approval comes with an email and the creator's welcome message.",
+              "benefit": "Members know exactly where they stand.",
+              "promised_land": "Which means nobody wonders if their application vanished into a void.",
+              "tags": [
+                "pending",
+                "approval",
+                "join request"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Community",
+      "slug": "community",
+      "nav_path": "Community tab bar",
+      "summary": "Feed, classroom, calendar, members, leaderboard, member map, affiliates, about, plans, and live sessions inside each community.",
+      "features": [
+        {
+          "name": "Community Feed",
+          "slug": "community-feed",
+          "route": "/community/[slug]/feed",
+          "nav_path": "Community > Community",
+          "description": "The discussion feed, filtered by category and sorted your way.",
+          "feature": "Posts, replies, likes, mentions, emoji, GIFs, and polls in one feed next to the courses.",
+          "advantage": "Members talk where they learn, not in a separate Facebook group.",
+          "benefit": "Questions get answered and wins get celebrated.",
+          "promised_land": "Which means your students feel part of something, and people who feel part of something stay.",
+          "tags": [
+            "feed",
+            "posts",
+            "discussion",
+            "community"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The social heart of the product.",
+            "data_needed": "An active feed with posts, images, GIF replies, likes, and a pinned post.",
+            "url_hint": "/community/[slug]/feed"
+          },
+          "children": [
+            {
+              "name": "Create Post",
+              "slug": "create-post",
+              "route": "/community/[slug]/feed",
+              "nav_path": "Community > Post box",
+              "description": "Write a post, pick a category, add @mentions, emoji, GIFs, and polls.",
+              "feature": "Rich posts keep paragraphs and links, and can target plans with Visible to.",
+              "advantage": "Members share more than plain text.",
+              "benefit": "Livelier conversations.",
+              "promised_land": "Which means your feed feels like a room full of friends, not an empty forum.",
+              "tags": [
+                "post",
+                "mention",
+                "emoji",
+                "gif",
+                "poll"
+              ],
+              "screenshot": null,
+              "children": [
+                {
+                  "name": "Polls",
+                  "slug": "polls",
+                  "route": "/community/[slug]/feed",
+                  "nav_path": "Post box > Poll",
+                  "description": "Add a poll to a post.",
+                  "feature": "Members vote in one tap, inside the feed.",
+                  "advantage": "You hear what members want without a survey tool.",
+                  "benefit": "Decisions backed by your own members.",
+                  "promised_land": "Which means your next course is the one people already asked for.",
+                  "tags": [
+                    "poll",
+                    "vote",
+                    "survey"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "GIF and Emoji Picker",
+                  "slug": "gif-emoji-picker",
+                  "route": "/community/[slug]/feed",
+                  "nav_path": "Post box > GIF / Emoji",
+                  "description": "Search GIPHY or paste a GIF link; pick emoji in posts and replies.",
+                  "feature": "Fun reactions built into the post box.",
+                  "advantage": "Members express themselves fast.",
+                  "benefit": "More warmth, more replies.",
+                  "promised_land": "Which means the community feels human, not corporate.",
+                  "tags": [
+                    "gif",
+                    "giphy",
+                    "emoji"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Likes, Replies, and Who Liked",
+              "slug": "likes-replies",
+              "route": "/community/[slug]/post/[postId]",
+              "nav_path": "Post > Like / Reply",
+              "description": "Like, reply two levels deep, and see who liked a post or reply.",
+              "feature": "Threaded replies and a list of likers on every count.",
+              "advantage": "Conversations stay organized and credit is visible.",
+              "benefit": "Members see real people noticing them.",
+              "promised_land": "Which means a shy member posts again because someone they respect clicked like.",
+              "tags": [
+                "like",
+                "reply",
+                "thread",
+                "likers"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Pinned Posts",
+              "slug": "pinned-posts",
+              "route": "/community/[slug]/feed",
+              "nav_path": "Post menu > Pin",
+              "description": "Pin a post to the top of its category.",
+              "feature": "The important post stays on top no matter what comes after.",
+              "advantage": "New members see the must-read first.",
+              "benefit": "Fewer repeat questions.",
+              "promised_land": "Which means you answer 'where do I start?' once, not fifty times.",
+              "tags": [
+                "pin",
+                "announcement"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Drafts and Scheduled Posts",
+              "slug": "drafts-scheduled-posts",
+              "route": "/community/[slug]/feed",
+              "nav_path": "Community > Drafts & Scheduled",
+              "description": "Save post drafts and schedule posts for a date and time.",
+              "feature": "Write when you have time, publish when members are online.",
+              "advantage": "Your community stays active even on days you are not.",
+              "benefit": "Consistent posting without being chained to the app.",
+              "promised_land": "Which means you can take a weekend off and the community still hums.",
+              "tags": [
+                "draft",
+                "schedule",
+                "post scheduling"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Post Menu and Reporting",
+              "slug": "post-menu-report",
+              "route": "/community/[slug]/feed",
+              "nav_path": "Post > Menu",
+              "description": "Edit, delete, save, or report a post.",
+              "feature": "Every post has owner and member actions in one menu.",
+              "advantage": "Members can flag problems; you stay in control.",
+              "benefit": "A safer feed.",
+              "promised_land": "Which means one bad actor never gets to spoil the room.",
+              "tags": [
+                "report",
+                "save",
+                "edit",
+                "moderation"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Upcoming Event Notice",
+              "slug": "upcoming-event-notice",
+              "route": "/community/[slug]/feed",
+              "nav_path": "Community > Feed top",
+              "description": "The next event in the coming two weeks shows at the top of the feed.",
+              "feature": "Events surface where members already look.",
+              "advantage": "More people show up.",
+              "benefit": "Fuller live calls.",
+              "promised_land": "Which means you teach to a full room instead of three loyal faces.",
+              "tags": [
+                "events",
+                "reminder"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Weekly Summary Banner",
+              "slug": "weekly-summary",
+              "route": "/community/[slug]/feed",
+              "nav_path": "Community > Feed",
+              "description": "A summary banner of recent community activity.",
+              "feature": "Members catch up on the week at a glance.",
+              "advantage": "Nobody feels left behind after a busy week.",
+              "benefit": "Returning members jump back in.",
+              "promised_land": "Which means a member who drifted away finds a reason to come back.",
+              "tags": [
+                "summary",
+                "digest",
+                "catch up"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Classroom",
+          "slug": "classroom",
+          "route": "/community/[slug]/classroom",
+          "nav_path": "Community > Classroom",
+          "description": "The community's courses, with plan tags and Upgrade to unlock on locked ones.",
+          "feature": "Courses live inside the community, not on a separate site.",
+          "advantage": "Members learn and discuss in the same place.",
+          "benefit": "Locked courses sell the next plan for you.",
+          "promised_land": "Which means your upsell happens every time a member opens the classroom.",
+          "tags": [
+            "classroom",
+            "courses",
+            "upgrade",
+            "plan tags"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Grid of course cards with progress bars and lock badges.",
+            "data_needed": "Five courses with thumbnails, progress, and one locked course.",
+            "url_hint": "/community/[slug]/classroom"
+          },
+          "children": []
+        },
+        {
+          "name": "Community Calendar",
+          "slug": "community-calendar",
+          "route": "/community/[slug]/calendar",
+          "nav_path": "Community > Calendar",
+          "description": "Month or week view of events with host, link, and registration.",
+          "feature": "Events come with quick templates, repeat rules, plan visibility, and add-to-calendar.",
+          "advantage": "Members know when to show up and put it on their own calendar.",
+          "benefit": "Better attendance.",
+          "promised_land": "Which means your live calls feel alive, not like talking to an empty room.",
+          "tags": [
+            "calendar",
+            "events",
+            "schedule",
+            "recurring"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A month grid filled with events.",
+            "data_needed": "A month with weekly calls and a few workshops.",
+            "url_hint": "/community/[slug]/calendar"
+          },
+          "children": [
+            {
+              "name": "Create Event",
+              "slug": "create-event",
+              "route": "/community/[slug]/calendar",
+              "nav_path": "Calendar > Create event",
+              "description": "Name, date, time, link, description, quick templates, repeat, and Visible to.",
+              "feature": "Recurring events and plan-only events in one dialog.",
+              "advantage": "You set the weekly call once.",
+              "benefit": "Less admin every week.",
+              "promised_land": "Which means your schedule runs itself while you prepare to teach.",
+              "tags": [
+                "event",
+                "recurring",
+                "template"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Add to Calendar",
+              "slug": "add-to-calendar",
+              "route": "/community/[slug]/calendar",
+              "nav_path": "Event > Add to calendar",
+              "description": "Members add an event to their own calendar.",
+              "feature": "One click puts your event in the member's day.",
+              "advantage": "Fewer no-shows.",
+              "benefit": "Members plan around your sessions.",
+              "promised_land": "Which means your call is in their week, not buried in their inbox.",
+              "tags": [
+                "google calendar",
+                "ics",
+                "reminder"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Member Directory",
+          "slug": "member-directory",
+          "route": "/community/[slug]/members",
+          "nav_path": "Community > Members",
+          "description": "Browse members with profiles; creators can hide it, members can hide themselves.",
+          "feature": "Profiles show bio, recent activity, and communities they own, with a Message button.",
+          "advantage": "Members find each other and connect.",
+          "benefit": "Relationships form beyond you.",
+          "promised_land": "Which means your community keeps value even when you are not in the room.",
+          "tags": [
+            "members",
+            "directory",
+            "profiles"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Member Profiles",
+              "slug": "member-profiles",
+              "route": "/community/[slug]/members/[userId]",
+              "nav_path": "Members > Member",
+              "description": "Bio, recent activity, communities owned, and Message.",
+              "feature": "Every name and avatar opens a profile.",
+              "advantage": "Context before you reach out.",
+              "benefit": "Better conversations.",
+              "promised_land": "Which means members make friends, and friends do not cancel.",
+              "tags": [
+                "profile",
+                "message",
+                "bio"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Leaderboard",
+          "slug": "leaderboard",
+          "route": "/community/[slug]/leaderboard",
+          "nav_path": "Community > Leaderboard",
+          "description": "Weekly and all-time points rankings.",
+          "feature": "Points and levels reward posting, replying, likes, and completing lessons.",
+          "advantage": "Members get a reason to show up and help.",
+          "benefit": "More engagement without you pushing.",
+          "promised_land": "Which means members cheer each other on, and you stop being the only one answering.",
+          "tags": [
+            "leaderboard",
+            "points",
+            "gamification",
+            "levels"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Ranked list with avatars, levels, and points.",
+            "data_needed": "Twenty members with varied points and levels.",
+            "url_hint": "/community/[slug]/leaderboard"
+          },
+          "children": []
+        },
+        {
+          "name": "Member Map",
+          "slug": "member-map",
+          "route": "/community/[slug]/map",
+          "nav_path": "Community > Member Map",
+          "description": "Opt-in map showing broad areas where members live.",
+          "feature": "Members see they have neighbors, with privacy kept broad.",
+          "advantage": "Local meetups become possible.",
+          "benefit": "A global community feels close.",
+          "promised_land": "Which means a member in a small town realizes she is not alone in this.",
+          "tags": [
+            "map",
+            "location",
+            "members"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A world map dotted with members.",
+            "data_needed": "Members opted in across several countries.",
+            "url_hint": "/community/[slug]/map"
+          },
+          "children": []
+        },
+        {
+          "name": "About Page",
+          "slug": "about-page",
+          "route": "/community/[slug]/about",
+          "nav_path": "Community > About",
+          "description": "Introduction, cover, video, links, owner, and admins; owners edit it in place.",
+          "feature": "Owners edit name, text, cover, video, and up to eight links right on the page.",
+          "advantage": "What you see is what members see.",
+          "benefit": "No back-office forms to guess at.",
+          "promised_land": "Which means your community looks right the first time you show it to someone.",
+          "tags": [
+            "about",
+            "inline editing",
+            "links"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Community Plans Page",
+          "slug": "community-plans-page",
+          "route": "/community/[slug]/plans",
+          "nav_path": "Community > Plans / Upgrade membership",
+          "description": "Compare a community's plans and check out.",
+          "feature": "Your current plan decides which courses, categories, and events you see.",
+          "advantage": "Members upgrade on their own when they want more.",
+          "benefit": "Revenue grows with member interest.",
+          "promised_land": "Which means your best members can buy more of you without an awkward sales call.",
+          "tags": [
+            "plans",
+            "pricing",
+            "upgrade"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Side-by-side plan cards.",
+            "data_needed": "Three plans with prices, benefits, and a highlighted tier.",
+            "url_hint": "/community/[slug]/plans"
+          },
+          "children": [
+            {
+              "name": "Plan Promotional Page",
+              "slug": "plan-promo-page",
+              "route": "/community/[slug]/plans/[planSlug]",
+              "nav_path": "Plans > Plan",
+              "description": "A shareable page per plan with banner, video, headline, benefits, and checkout.",
+              "feature": "Each plan gets its own sales page and SEO details.",
+              "advantage": "Share one link that sells one offer.",
+              "benefit": "Targeted promotions per plan.",
+              "promised_land": "Which means your premium tier gets a page that sells it as well as you would.",
+              "tags": [
+                "promo page",
+                "plan page",
+                "sales page"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "A full-bleed plan sales page.",
+                "data_needed": "A plan with banner, video, headline, and benefits list.",
+                "url_hint": "/community/[slug]/plans/[planSlug]"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Shareable Rules Link",
+          "slug": "rules-link",
+          "route": "/community/[slug]/rules/[shareCode]",
+          "nav_path": "Settings > Rules > Share link",
+          "description": "A public link to the community rules.",
+          "feature": "Rules can be shared before people join.",
+          "advantage": "Expectations are set early.",
+          "benefit": "Fewer moderation headaches.",
+          "promised_land": "Which means the people who join already agree how to behave.",
+          "tags": [
+            "rules",
+            "share",
+            "guidelines"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "View as Member",
+          "slug": "view-as-member",
+          "route": "/community/[slug]",
+          "nav_path": "Community header > View as Member",
+          "description": "Preview the community as a visitor or as a member on any plan.",
+          "feature": "Includes hidden and draft plans, with an amber banner until you exit.",
+          "advantage": "You check exactly what each plan sees.",
+          "benefit": "No embarrassing leaks or empty pages.",
+          "promised_land": "Which means you launch knowing every member gets what they paid for.",
+          "tags": [
+            "preview",
+            "view as",
+            "plans"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Go Live and Recordings",
+      "slug": "go-live",
+      "nav_path": "Community header > Go Live",
+      "summary": "Live video rooms inside the community, in Call or Webinar mode, with recording and a recordings library.",
+      "features": [
+        {
+          "name": "Go Live Room",
+          "slug": "go-live-room",
+          "route": "/community/[slug]/live/[roomId]",
+          "nav_path": "Community header > Go Live",
+          "description": "Start a live session in Call or Webinar mode, right inside the community.",
+          "feature": "Camera, mic, screen share, chat, participants, and recording in one room. No Zoom link.",
+          "advantage": "Members join from the community with one red Join Live button.",
+          "benefit": "Live teaching without another subscription.",
+          "promised_land": "Which means you answer the question while it is still burning, face to face.",
+          "tags": [
+            "live",
+            "video",
+            "webinar",
+            "call",
+            "zoom alternative"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A live video room with participants and chat.",
+            "data_needed": "A host on camera, several participants, and active chat.",
+            "url_hint": "/community/[slug]/live/[roomId]"
+          },
+          "children": [
+            {
+              "name": "Call Mode",
+              "slug": "call-mode",
+              "route": "/community/[slug]/live/[roomId]",
+              "nav_path": "Go Live > Call",
+              "description": "Everyone can talk and share video.",
+              "feature": "Built for coaching, group sessions, and hangouts.",
+              "advantage": "Real conversation, not a lecture.",
+              "benefit": "Members feel seen.",
+              "promised_land": "Which means your group feels like a table of peers, not an audience.",
+              "tags": [
+                "call",
+                "coaching",
+                "mastermind"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Webinar Mode",
+              "slug": "webinar-mode",
+              "route": "/community/[slug]/live/[roomId]",
+              "nav_path": "Go Live > Webinar",
+              "description": "Hosts broadcast; attendees watch and chat.",
+              "feature": "The stage stays yours while the audience still talks.",
+              "advantage": "Clean workshops and demos.",
+              "benefit": "No one talks over the teaching.",
+              "promised_land": "Which means your workshop runs like a show, not a chaotic group call.",
+              "tags": [
+                "webinar",
+                "broadcast",
+                "workshop"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Pre-join Device Check",
+              "slug": "prejoin-check",
+              "route": "/community/[slug]/live/[roomId]",
+              "nav_path": "Go Live > Join Room",
+              "description": "Check camera and microphone before joining.",
+              "feature": "Problems show up before you go on air.",
+              "advantage": "No fumbling live.",
+              "benefit": "A confident start.",
+              "promised_land": "Which means the first thing your members hear is you, not 'can you hear me?'",
+              "tags": [
+                "camera",
+                "microphone",
+                "setup"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Live Credits and Top-ups",
+              "slug": "live-credits",
+              "route": "/community/[slug]/live/[roomId]",
+              "nav_path": "Go Live > Credits",
+              "description": "See your live credit balance and buy top-up packs. 1 credit = 1 person x 1 minute.",
+              "feature": "Simple usage math shown before and during sessions.",
+              "advantage": "You know what a session costs.",
+              "benefit": "No bill shock.",
+              "promised_land": "Which means you can say yes to one more live call without worrying about the bill.",
+              "tags": [
+                "credits",
+                "top up",
+                "usage"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Recordings Library",
+          "slug": "recordings",
+          "route": "/community/[slug]/recordings",
+          "nav_path": "Community > Recordings",
+          "description": "Recorded sessions with a built-in player.",
+          "feature": "Past calls become content members can replay.",
+          "advantage": "Members who missed it still get it.",
+          "benefit": "Every live session keeps paying off.",
+          "promised_land": "Which means one great call becomes a lesson that teaches for years.",
+          "tags": [
+            "recordings",
+            "replay",
+            "video library"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Learning",
+      "slug": "learning",
+      "nav_path": "Sidebar (Student) > My Courses",
+      "summary": "The course player, lesson content, lesson chat, quizzes, progress, and certificates.",
+      "features": [
+        {
+          "name": "My Courses",
+          "slug": "my-courses",
+          "route": "/my-courses",
+          "nav_path": "Sidebar (Student) > My Courses",
+          "description": "Your enrolled courses with Enrolled, In progress, and Completed filters.",
+          "feature": "Every course you own in one list with progress.",
+          "advantage": "You always know what is next.",
+          "benefit": "Fewer half-finished courses.",
+          "promised_land": "Which means the course you bought actually changes something.",
+          "tags": [
+            "my courses",
+            "progress",
+            "enrolled"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Course Page",
+          "slug": "course-page",
+          "route": "/courses/[courseId]",
+          "nav_path": "My Courses > Course",
+          "description": "Course overview with curriculum, instructor, FAQ, awards, and favorites.",
+          "feature": "Buyers see what they get before enrolling.",
+          "advantage": "Clear expectations.",
+          "benefit": "More confident enrollments.",
+          "promised_land": "Which means students start the course already believing it will work.",
+          "tags": [
+            "course page",
+            "curriculum",
+            "faq"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Course Player",
+          "slug": "course-player",
+          "route": "/courses/[courseId]/learn",
+          "nav_path": "Course > Continue",
+          "description": "Lesson outline with search on the left, lesson and progress on the right.",
+          "feature": "Continue, Jump to module, and lesson search make long courses easy to move through.",
+          "advantage": "Students never get lost in a big course.",
+          "benefit": "Higher completion.",
+          "promised_land": "Which means your students finish, and finished students buy the next thing.",
+          "tags": [
+            "player",
+            "lesson",
+            "learn",
+            "continue"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The main learning screen.",
+            "data_needed": "A course with modules, a video lesson, and partial progress.",
+            "url_hint": "/courses/[courseId]/learn"
+          },
+          "children": [
+            {
+              "name": "Lesson Content Types",
+              "slug": "lesson-content",
+              "route": "/courses/[courseId]/learn",
+              "nav_path": "Course > Lesson",
+              "description": "Video (YouTube, Vimeo incl. private, Loom, and legacy video-host links), text, PDFs, audio, downloads, checklists, accordions, images, Spotify, quizzes.",
+              "feature": "Many formats play right inside the lesson.",
+              "advantage": "Students never bounce to another site.",
+              "benefit": "A focused learning experience.",
+              "promised_land": "Which means attention stays on your teaching, not on a dozen browser tabs.",
+              "tags": [
+                "video",
+                "pdf",
+                "audio",
+                "spotify",
+                "checklist"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Chat with This Lesson",
+              "slug": "lesson-chat",
+              "route": "/courses/[courseId]/learn",
+              "nav_path": "Lesson > Chat with this lesson",
+              "description": "Ask questions about the current lesson; answers come from the course text.",
+              "feature": "An AI tutor grounded in your own content, with copy buttons.",
+              "advantage": "Students get answers at 2 a.m. without emailing you.",
+              "benefit": "Fewer support questions.",
+              "promised_land": "Which means students stay unstuck and you stay off your inbox.",
+              "tags": [
+                "ai chat",
+                "tutor",
+                "lesson chat",
+                "questions"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Chat panel beside a lesson.",
+                "data_needed": "A lesson with summary text and a few Q and A turns.",
+                "url_hint": "/courses/[courseId]/learn"
+              },
+              "children": []
+            },
+            {
+              "name": "Quiz Player",
+              "slug": "quiz-player",
+              "route": "/courses/[courseId]/learn",
+              "nav_path": "Lesson > Quiz",
+              "description": "Take quizzes and see your score after submitting.",
+              "feature": "Instant scores and correct answers, with retakes if allowed.",
+              "advantage": "Students know if they got it.",
+              "benefit": "Real understanding, not just clicks.",
+              "promised_land": "Which means students leave knowing they learned, not hoping they did.",
+              "tags": [
+                "quiz",
+                "score",
+                "assessment"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Progress Tracking",
+              "slug": "progress-tracking",
+              "route": "/courses/[courseId]/learn",
+              "nav_path": "Lesson > Mark complete",
+              "description": "Mark lessons complete; the progress bar updates everywhere.",
+              "feature": "Progress shows in the course and in My Courses.",
+              "advantage": "Students see how far they have come.",
+              "benefit": "Momentum.",
+              "promised_land": "Which means every checkmark pulls them toward the finish line.",
+              "tags": [
+                "progress",
+                "completion",
+                "checkmark"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Certificates",
+          "slug": "certificates",
+          "route": "/courses/[courseId]/certificate",
+          "nav_path": "Course > View certificate",
+          "description": "Download or share a completion certificate.",
+          "feature": "Certificates carry an ID anyone can check.",
+          "advantage": "Proof of the work, ready to share.",
+          "benefit": "Students show off your course.",
+          "promised_land": "Which means their LinkedIn post becomes your best advertisement.",
+          "tags": [
+            "certificate",
+            "completion",
+            "credential"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A designed certificate.",
+            "data_needed": "A completed course with a student name and certificate ID.",
+            "url_hint": "/courses/[courseId]/certificate"
+          },
+          "children": [
+            {
+              "name": "Certificate Verification",
+              "slug": "certificate-verification",
+              "route": "/verify/[code]",
+              "nav_path": "Certificate > Verification link",
+              "description": "Public page that confirms a certificate is real.",
+              "feature": "Anyone can check a certificate with its link.",
+              "advantage": "Credentials carry weight.",
+              "benefit": "Employers and clients trust it.",
+              "promised_land": "Which means your certificate means something in the real world.",
+              "tags": [
+                "verify",
+                "credential",
+                "authenticity"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Favorites and Saved Items",
+          "slug": "favorites",
+          "route": "/favorites",
+          "nav_path": "Sidebar > Favorites / Saved Items",
+          "description": "Saved courses, communities, and posts.",
+          "feature": "Bookmark anything and find it later.",
+          "advantage": "Good content never gets lost.",
+          "benefit": "A personal library.",
+          "promised_land": "Which means that post that changed your mind is still there next month.",
+          "tags": [
+            "favorites",
+            "saved",
+            "bookmarks"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "My Purchases",
+          "slug": "purchases",
+          "route": "/purchases",
+          "nav_path": "Avatar menu > Purchases",
+          "description": "Your purchase history as a buyer: total spent, communities, and courses.",
+          "feature": "Every purchase in one place.",
+          "advantage": "Easy receipts and records.",
+          "benefit": "No digging through email.",
+          "promised_land": "Which means tax time is a two-minute job.",
+          "tags": [
+            "purchases",
+            "receipts",
+            "history"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Chats and Calendar",
+      "slug": "chats-calendar",
+      "nav_path": "Sidebar > My Chats / Calendar",
+      "summary": "Direct messages and a combined calendar across all your communities.",
+      "features": [
+        {
+          "name": "My Chats",
+          "slug": "my-chats",
+          "route": "/chat",
+          "nav_path": "Sidebar > My Chats",
+          "description": "One-to-one direct messages with unread counts and read status.",
+          "feature": "Messages update live, drafts expand, failed sends stay ready to retry.",
+          "advantage": "Private conversations without leaving the platform.",
+          "benefit": "Closer relationships with members.",
+          "promised_land": "Which means the member who DMs you with a win becomes a customer for life.",
+          "tags": [
+            "chat",
+            "dm",
+            "direct messages",
+            "inbox"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A two-pane chat view.",
+            "data_needed": "A few conversations with recent messages.",
+            "url_hint": "/chat"
+          },
+          "children": []
+        },
+        {
+          "name": "Global Calendar",
+          "slug": "global-calendar",
+          "route": "/calendar",
+          "nav_path": "Sidebar > Calendar",
+          "description": "Events from every community in your profile timezone.",
+          "feature": "One calendar across all communities you belong to.",
+          "advantage": "No missed sessions.",
+          "benefit": "Your week in one view.",
+          "promised_land": "Which means you show up to the calls that matter.",
+          "tags": [
+            "calendar",
+            "events",
+            "timezone"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Community Builder and Settings",
+      "slug": "community-settings",
+      "nav_path": "Community > Settings (gear)",
+      "summary": "Create a community, edit it in place, and run it from a settings panel where each tab does one job.",
+      "features": [
+        {
+          "name": "Create Community",
+          "slug": "create-community",
+          "route": "/community/create",
+          "nav_path": "Dashboard / My Communities > Create Community",
+          "description": "Name it and create a draft community only you can see.",
+          "feature": "Ten free community slots; paid communities do not use them.",
+          "advantage": "Start private and polish before launch.",
+          "benefit": "No pressure to be perfect on day one.",
+          "promised_land": "Which means you launch when it is ready, not when you panic.",
+          "tags": [
+            "create community",
+            "draft",
+            "new"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "My Communities",
+          "slug": "my-communities",
+          "route": "/my-communities",
+          "nav_path": "Sidebar > My Communities",
+          "description": "Communities you joined or own and manage.",
+          "feature": "Owned and joined communities side by side.",
+          "advantage": "Jump into any community fast.",
+          "benefit": "Easy to run several.",
+          "promised_land": "Which means a second or third community is a click away, not a new platform.",
+          "tags": [
+            "my communities",
+            "manage"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "General Settings",
+          "slug": "settings-general",
+          "route": "/community/[slug]/settings",
+          "nav_path": "Settings > General",
+          "description": "Name, sidebar summary, landing and card copy, icon, banner, post categories, weekly summary schedule.",
+          "feature": "All the words and images that sell the community in one tab.",
+          "advantage": "Your community looks right in the directory and on its page.",
+          "benefit": "A professional first impression.",
+          "promised_land": "Which means strangers take you seriously the first time they see you.",
+          "tags": [
+            "general",
+            "branding",
+            "categories",
+            "icon",
+            "banner"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Post Categories",
+              "slug": "post-categories",
+              "route": "/community/[slug]/settings",
+              "nav_path": "Settings > General > Categories",
+              "description": "Create post categories, minimize them, and restrict them to plans.",
+              "feature": "Topics keep the feed tidy; plan-only categories reward upgrades.",
+              "advantage": "Members find the right conversation.",
+              "benefit": "A clean feed.",
+              "promised_land": "Which means members stop scrolling past noise to find what they came for.",
+              "tags": [
+                "categories",
+                "topics",
+                "visible to"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "SEO and Social",
+          "slug": "settings-seo",
+          "route": "/community/[slug]/settings",
+          "nav_path": "Settings > SEO & Social",
+          "description": "Search title, description, social title, and preview image with live previews.",
+          "feature": "See exactly how links look on Google and social feeds before sharing.",
+          "advantage": "Better clicks from search and shares.",
+          "benefit": "More visitors.",
+          "promised_land": "Which means your shared link looks as good as the community behind it.",
+          "tags": [
+            "seo",
+            "social",
+            "open graph",
+            "preview"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Live Google and social previews.",
+            "data_needed": "A community with custom SEO title and preview image.",
+            "url_hint": "/community/[slug]/settings"
+          },
+          "children": []
+        },
+        {
+          "name": "Custom Domains",
+          "slug": "custom-domains",
+          "route": "/community/[slug]/settings",
+          "nav_path": "Settings > Custom Domains",
+          "description": "Connect your own domain and brand the sign-in page (owner only).",
+          "feature": "Your domain, your sign-in heading, header, footer, and accent color.",
+          "advantage": "A fully branded school.",
+          "benefit": "Members see your brand only.",
+          "promised_land": "Which means you build equity in your name, not someone else's.",
+          "tags": [
+            "custom domain",
+            "white label",
+            "branding"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Membership Plans",
+          "slug": "settings-plans",
+          "route": "/community/[slug]/settings",
+          "nav_path": "Settings > Plans",
+          "description": "Up to five plans with monthly, yearly, or one-time prices, courses, benefits, trials, and visibility, edited in a wide side panel. A This plan is free switch makes a plan free.",
+          "feature": "Draft, Published, Unlisted, or Hidden plans, free trials, grandfathered prices, and default new-member access.",
+          "advantage": "Tiered offers without a second tool.",
+          "benefit": "More ways to get paid.",
+          "promised_land": "Which means your ladder of offers is live today, not on next quarter's to-do list.",
+          "tags": [
+            "plans",
+            "tiers",
+            "pricing",
+            "trial",
+            "unlisted"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Plan builder with prices and courses.",
+            "data_needed": "Three plans with prices, courses, and trial settings.",
+            "url_hint": "/community/[slug]/settings"
+          },
+          "children": [
+            {
+              "name": "Free Trials",
+              "slug": "free-trials",
+              "route": "/community/[slug]/settings",
+              "nav_path": "Plans > Plan > Trial",
+              "description": "Add a free trial to each price, with an optional redemption limit.",
+              "feature": "Let people try before they pay.",
+              "advantage": "Lower risk for buyers.",
+              "benefit": "More sign-ups.",
+              "promised_land": "Which means a curious visitor becomes a paying member after seeing the inside.",
+              "tags": [
+                "trial",
+                "free trial"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Grandfathered Pricing",
+              "slug": "grandfather-pricing",
+              "route": "/community/[slug]/settings",
+              "nav_path": "Plans > Plan > Grandfather",
+              "description": "Keep current subscribers on their old price when you raise it.",
+              "feature": "Raise prices without punishing early members.",
+              "advantage": "Loyalty is rewarded.",
+              "benefit": "Early members stay.",
+              "promised_land": "Which means you can charge what you are worth without betraying the people who believed first.",
+              "tags": [
+                "grandfather",
+                "price change",
+                "loyalty"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Plan Visibility",
+              "slug": "plan-visibility",
+              "route": "/community/[slug]/settings",
+              "nav_path": "Plans > Plan > Visibility",
+              "description": "Draft, Published, Unlisted (link-only), or Hidden.",
+              "feature": "Run secret offers with a link that is off the public list.",
+              "advantage": "Private deals without a new plan page.",
+              "benefit": "Flexible promotions.",
+              "promised_land": "Which means your premium offer reaches only the people you choose.",
+              "tags": [
+                "unlisted",
+                "hidden",
+                "draft",
+                "visibility"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Promotional Page Editor",
+              "slug": "promo-page-editor",
+              "route": "/community/[slug]/settings",
+              "nav_path": "Plans > Plan > Promotional page",
+              "description": "Build the plan's shareable page: banner, video, headline, benefits, checkout button, SEO.",
+              "feature": "A sales page per plan without a page builder.",
+              "advantage": "Share-ready offers.",
+              "benefit": "Faster launches.",
+              "promised_land": "Which means the offer goes live the same day you dream it up.",
+              "tags": [
+                "promo page",
+                "sales page"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "External Checkout",
+              "slug": "external-checkout",
+              "route": "/community/[slug]/settings",
+              "nav_path": "Plans > Plan > External Checkout; Course > Sell this course",
+              "description": "Sell a plan or standalone course through a checkout you already use. Tiles show each price's setup status, with a step-by-step webhook guide and a ready prompt for your AI assistant.",
+              "feature": "Your own checkout, connected to Courses access.",
+              "advantage": "Buyers get in the moment they pay, wherever they paid.",
+              "benefit": "You keep the checkout you trust and still deliver access on autopilot.",
+              "promised_land": "Which means no buyer ever waits for you to add them by hand.",
+              "tags": [
+                "external checkout",
+                "webhook",
+                "plans",
+                "access"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Grant Access",
+          "slug": "grant-access",
+          "route": "/community/[slug]/settings",
+          "nav_path": "Settings > Grant Access",
+          "description": "Grant access: one member, a CSV/XLSX/TSV upload, or invite links with scope, duration, limits, and expiry.",
+          "feature": "Comp access in bulk with expiry and use limits.",
+          "advantage": "Move a whole list in at once.",
+          "benefit": "Easy migrations and bonuses.",
+          "promised_land": "Which means moving your members off the old platform takes an afternoon, not a month.",
+          "tags": [
+            "comp access",
+            "import",
+            "csv",
+            "invite link",
+            "grant"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Onboarding",
+          "slug": "settings-onboarding",
+          "route": "/community/[slug]/settings",
+          "nav_path": "Settings > Onboarding",
+          "description": "Join approval mode, auto-approve keywords, and a formatted welcome message.",
+          "feature": "Approvals and welcomes run on rules you set once.",
+          "advantage": "Every new member gets a warm welcome.",
+          "benefit": "Consistent first days.",
+          "promised_land": "Which means each member's first minute feels personal, even at scale.",
+          "tags": [
+            "onboarding",
+            "welcome",
+            "approval",
+            "auto approve"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Membership Questions",
+          "slug": "settings-questions",
+          "route": "/community/[slug]/settings",
+          "nav_path": "Settings > Questions",
+          "description": "Questions asked when people request to join, with Preview as Member.",
+          "feature": "Screen applicants before they enter.",
+          "advantage": "The right people get in.",
+          "benefit": "A stronger community.",
+          "promised_land": "Which means you spend energy on members who fit.",
+          "tags": [
+            "questions",
+            "screening",
+            "application"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Rules",
+          "slug": "settings-rules",
+          "route": "/community/[slug]/settings",
+          "nav_path": "Settings > Rules",
+          "description": "Write and order community rules, with a shareable link and preview.",
+          "feature": "Clear rules members can read before joining.",
+          "advantage": "Expectations set upfront.",
+          "benefit": "Less moderation.",
+          "promised_land": "Which means your community stays kind without you playing referee.",
+          "tags": [
+            "rules",
+            "guidelines"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Governance",
+          "slug": "settings-governance",
+          "route": "/community/[slug]/settings",
+          "nav_path": "Settings > Governance",
+          "description": "Publish, visibility, rules acceptance, tab visibility, and ownership transfer.",
+          "feature": "Turn tabs on or off (Classroom, Calendar, Members, Leaderboard, Member Map).",
+          "advantage": "The community shows only what fits your model.",
+          "benefit": "A cleaner member experience.",
+          "promised_land": "Which means members see a focused space, not a pile of empty tabs.",
+          "tags": [
+            "governance",
+            "publish",
+            "visibility",
+            "tabs"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Ownership Transfer",
+              "slug": "ownership-transfer",
+              "route": "/community/[slug]/settings",
+              "nav_path": "Governance > Transfer ownership",
+              "description": "Hand the community to an admin or moderator with password confirmation.",
+              "feature": "Both owners get a confirmation email; you stay an admin.",
+              "advantage": "Safe handoffs.",
+              "benefit": "Business continuity.",
+              "promised_land": "Which means you can sell or delegate your community without starting over.",
+              "tags": [
+                "transfer",
+                "owner",
+                "handoff"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Moderation Reports",
+          "slug": "settings-reports",
+          "route": "/community/[slug]/settings",
+          "nav_path": "Settings > Reports",
+          "description": "Review reported content, then mark resolved or dismiss.",
+          "feature": "Review the conversation in context before acting.",
+          "advantage": "Fair, informed moderation.",
+          "benefit": "A safe space.",
+          "promised_land": "Which means you protect members without overreacting.",
+          "tags": [
+            "reports",
+            "moderation",
+            "safety"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Join Requests",
+          "slug": "settings-requests",
+          "route": "/community/[slug]/settings",
+          "nav_path": "Settings > Requests",
+          "description": "Approve or decline pending join requests with an optional reason.",
+          "feature": "Approval activates membership, sends the welcome, and emails the member.",
+          "advantage": "One click does the whole onboarding.",
+          "benefit": "Fast approvals.",
+          "promised_land": "Which means eager applicants get in while they are still excited.",
+          "tags": [
+            "requests",
+            "approve",
+            "decline"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Gamification Settings",
+          "slug": "settings-gamification",
+          "route": "/community/[slug]/settings",
+          "nav_path": "Settings > Gamification",
+          "description": "Configure points and level-based access to chat, posting, and commenting.",
+          "feature": "Levels gate features, so new accounts earn trust first.",
+          "advantage": "Spam drops; engagement rises.",
+          "benefit": "A healthier feed.",
+          "promised_land": "Which means your best members earn the spotlight, and spammers never get it.",
+          "tags": [
+            "points",
+            "levels",
+            "gamification",
+            "access"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Community Notifications",
+          "slug": "settings-community-notifications",
+          "route": "/community/[slug]/settings",
+          "nav_path": "Settings > Notifications",
+          "description": "Community-level notification defaults.",
+          "feature": "Set sensible defaults for every new member.",
+          "advantage": "Members hear about the right things.",
+          "benefit": "Less noise, more returns.",
+          "promised_land": "Which means your emails bring people back instead of getting muted.",
+          "tags": [
+            "notifications",
+            "defaults"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Course Library and Builder",
+      "slug": "course-builder",
+      "nav_path": "Sidebar (Creator) > Course Library",
+      "summary": "Create, edit, and deliver courses: the Course Curriculum Builder, content blocks, AI helpers, drip, quizzes, certification, standalone courses, and learner access.",
+      "features": [
+        {
+          "name": "Course Library",
+          "slug": "course-library",
+          "route": "/courses/library",
+          "nav_path": "Sidebar (Creator) > Course Library",
+          "description": "Every course you created or imported, with plan tags and AI curriculums.",
+          "feature": "Edit, preview, duplicate, restore, unlink, and manage learners from one menu.",
+          "advantage": "One library feeds every community.",
+          "benefit": "Reuse courses across communities.",
+          "promised_land": "Which means you build a course once and sell it in many places.",
+          "tags": [
+            "library",
+            "courses",
+            "duplicate",
+            "reuse"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Grid of course cards with plan tags.",
+            "data_needed": "Eight courses with thumbnails, legacy-import badges, and plan tags.",
+            "url_hint": "/courses/library"
+          },
+          "children": []
+        },
+        {
+          "name": "Create Course",
+          "slug": "create-course",
+          "route": "/courses/create",
+          "nav_path": "Course Library > Create Course",
+          "description": "Pick AI Builder or the Manual Wizard; set title, category, level, price, and visibility.",
+          "feature": "Two ways to start: AI draft or step-by-step.",
+          "advantage": "Start however you work best.",
+          "benefit": "No blank page.",
+          "promised_land": "Which means the course you have put off for years has a first draft by lunch.",
+          "tags": [
+            "create course",
+            "wizard",
+            "public",
+            "unlisted",
+            "private"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Course Curriculum Builder",
+          "slug": "curriculum-builder",
+          "route": "/courses/[courseId]/edit",
+          "nav_path": "Course Library > Edit",
+          "description": "Modules, chapters, and lessons with drag and drop, search, move, clone, and autosave.",
+          "feature": "Drag lessons between chapters, clone anything, and every edit autosaves.",
+          "advantage": "Reshape a course in minutes.",
+          "benefit": "No lost work.",
+          "promised_land": "Which means you can restructure a course the night before launch without fear.",
+          "tags": [
+            "curriculum",
+            "drag and drop",
+            "modules",
+            "chapters",
+            "lessons"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The core builder canvas.",
+            "data_needed": "A course with three modules, several chapters, and mixed lesson blocks.",
+            "url_hint": "/courses/[courseId]/edit"
+          },
+          "children": [
+            {
+              "name": "Find Lesson",
+              "slug": "find-lesson",
+              "route": "/courses/[courseId]/edit",
+              "nav_path": "Builder > Find lesson",
+              "description": "Search module, chapter, and lesson titles.",
+              "feature": "Jump straight to any lesson in a big course.",
+              "advantage": "No scrolling through 80 lessons.",
+              "benefit": "Faster edits.",
+              "promised_land": "Which means fixing a typo takes seconds.",
+              "tags": [
+                "search",
+                "find"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Move and Clone Lesson",
+              "slug": "move-clone-lesson",
+              "route": "/courses/[courseId]/edit",
+              "nav_path": "Lesson menu > Move / Clone",
+              "description": "Move a lesson to any chapter and position, or clone it.",
+              "feature": "Precise moves and instant copies.",
+              "advantage": "Reuse lesson layouts.",
+              "benefit": "Consistent structure.",
+              "promised_land": "Which means your fifth lesson is as polished as your first.",
+              "tags": [
+                "move",
+                "clone",
+                "duplicate"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Drip Availability",
+              "slug": "drip-availability",
+              "route": "/courses/[courseId]/edit",
+              "nav_path": "Builder > Availability",
+              "description": "Open content immediately, after a delay, or on a fixed date; show it locked, hidden, or as an upgrade offer.",
+              "feature": "Drip schedules per module, chapter, or lesson from each member's start date.",
+              "advantage": "Members get content at a pace they can handle.",
+              "benefit": "Better completion and a built-in upsell.",
+              "promised_land": "Which means students do not binge and quit; they move step by step to the result.",
+              "tags": [
+                "drip",
+                "schedule",
+                "release",
+                "locked content"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "The availability sheet with timing options.",
+                "data_needed": "A lesson with a 7-day delay rule.",
+                "url_hint": "/courses/[courseId]/edit"
+              },
+              "children": []
+            },
+            {
+              "name": "Course Publish and Draft",
+              "slug": "course-publish",
+              "route": "/courses/[courseId]/edit",
+              "nav_path": "Builder > Publish / Move to Draft",
+              "description": "Publish a course or move it back to draft; lessons that need content are flagged.",
+              "feature": "Readiness checks catch empty lessons.",
+              "advantage": "No broken lessons go live.",
+              "benefit": "A clean launch.",
+              "promised_land": "Which means your first students see a finished product.",
+              "tags": [
+                "publish",
+                "draft",
+                "readiness"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Lesson Content Blocks",
+          "slug": "content-blocks",
+          "route": "/courses/[courseId]/edit",
+          "nav_path": "Lesson > Add content",
+          "description": "Video, Content, HTML, Quiz, PDF, Audio, Download, AI Content, AI Quiz, Lesson Summary, YouTube Transcript, Checklist, Accordion, Image, Spotify, Custom Embed, Line Break.",
+          "feature": "Seventeen block types, each editable and reorderable.",
+          "advantage": "Build rich lessons without code.",
+          "benefit": "Lessons that hold attention.",
+          "promised_land": "Which means your lessons feel premium, and premium lessons earn premium prices.",
+          "tags": [
+            "blocks",
+            "video",
+            "pdf",
+            "checklist",
+            "embed"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The add-block menu shows the breadth.",
+            "data_needed": "A lesson with video, text, checklist, and PDF blocks.",
+            "url_hint": "/courses/[courseId]/edit"
+          },
+          "children": [
+            {
+              "name": "Protected Files",
+              "slug": "protected-files",
+              "route": "/courses/[courseId]/edit",
+              "nav_path": "PDF / Audio / Download block",
+              "description": "Hide Download and Open PDF so members read or play files inside the lesson.",
+              "feature": "Files stay in the lesson, not in someone's downloads folder.",
+              "advantage": "Less content sharing.",
+              "benefit": "Your work stays protected.",
+              "promised_land": "Which means your paid material is not passed around for free.",
+              "tags": [
+                "protect",
+                "no download",
+                "pdf"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Lesson Summary and Transcript",
+              "slug": "summary-transcript",
+              "route": "/courses/[courseId]/edit",
+              "nav_path": "Add content > Lesson Summary / YouTube Transcript",
+              "description": "Guided summary and YouTube transcript blocks with timestamps.",
+              "feature": "Feeds lesson chat so its answers are grounded.",
+              "advantage": "Better AI answers for students.",
+              "benefit": "Accessible lessons.",
+              "promised_land": "Which means students who learn by reading get as much as those who watch.",
+              "tags": [
+                "transcript",
+                "summary",
+                "youtube",
+                "accessibility"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "AI Content and AI Quiz",
+              "slug": "ai-content-quiz",
+              "route": "/courses/[courseId]/edit",
+              "nav_path": "Add content > AI Content / AI Quiz",
+              "description": "Draft lesson text or quizzes from your sources, audience, language, and depth.",
+              "feature": "AI drafts inside the lesson; you review before inserting.",
+              "advantage": "Fill gaps fast.",
+              "benefit": "More time teaching, less time typing.",
+              "promised_land": "Which means the lesson you dread writing is drafted in a minute.",
+              "tags": [
+                "ai",
+                "ai content",
+                "ai quiz",
+                "generate"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Generate Module with AI",
+              "slug": "generate-module-ai",
+              "route": "/courses/[courseId]/edit",
+              "nav_path": "Builder > Generate Module with AI",
+              "description": "Add a full AI-drafted module with a chosen number of lessons and depth.",
+              "feature": "Expand a course one module at a time.",
+              "advantage": "Grow a course without starting over.",
+              "benefit": "Easy updates.",
+              "promised_land": "Which means your course keeps up with your field without a rewrite.",
+              "tags": [
+                "ai module",
+                "generate",
+                "expand"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Clean YouTube lessons",
+              "slug": "youtube-lessons",
+              "route": "/courses/[courseId]/edit",
+              "nav_path": "Video block > YouTube",
+              "description": "YouTube lessons play without YouTube's bar, title, or link, with a Quality choice in the Courses player. Turn on Show YouTube controls and link for one video when you want them.",
+              "feature": "YouTube videos that look like part of your course.",
+              "advantage": "Students stay in your lesson instead of wandering off to YouTube.",
+              "benefit": "Your course feels like your own product.",
+              "promised_land": "Which means students finish the lesson instead of watching someone else's video next.",
+              "tags": [
+                "youtube",
+                "video",
+                "player",
+                "quality"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Quiz Builder",
+          "slug": "quiz-builder",
+          "route": "/courses/[courseId]/manage/quiz/[topicId]",
+          "nav_path": "Lesson > Quiz block",
+          "description": "Multiple-choice and true/false questions with explanations, passing score, and retakes.",
+          "feature": "Explanations teach even when the answer is wrong.",
+          "advantage": "Students check understanding.",
+          "benefit": "Real learning.",
+          "promised_land": "Which means your students can prove they know it.",
+          "tags": [
+            "quiz",
+            "questions",
+            "passing score",
+            "retakes"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Import quiz questions",
+              "slug": "quiz-import",
+              "route": "/courses/[courseId]/manage/quiz/[topicId]",
+              "nav_path": "Quiz block > Import questions",
+              "description": "Bring in questions from a file, a shared document link, or pasted text. AI reads them, and you review every question before it is saved. It never guesses an answer.",
+              "feature": "Your existing quizzes turned into course quizzes in minutes.",
+              "advantage": "No retyping questions you already wrote.",
+              "benefit": "Quizzes are ready the same day you build the course.",
+              "promised_land": "Which means your students get tested on day one, not after a week of copy and paste.",
+              "tags": [
+                "quiz",
+                "import",
+                "questions",
+                "ai"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Certification Program",
+          "slug": "certification-program",
+          "route": "/courses/[courseId]/manage/certification",
+          "nav_path": "Course > Manage > Certification",
+          "description": "Build a credential: assessments, AI coverage recommendation, question bank, passing score, attempts, revoke and reinstate.",
+          "feature": "AI recommends balanced assessment coverage and drafts candidate questions.",
+          "advantage": "A certificate that means something.",
+          "benefit": "More valuable courses.",
+          "promised_land": "Which means your certification becomes a credential people pay to earn.",
+          "tags": [
+            "certification",
+            "credential",
+            "exam",
+            "question bank"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Workbench with coverage and question bank.",
+            "data_needed": "A course with a published program and AI-generated questions.",
+            "url_hint": "/courses/[courseId]/manage/certification"
+          },
+          "children": []
+        },
+        {
+          "name": "Learner Management",
+          "slug": "learner-management",
+          "route": "/courses/[courseId]/learners",
+          "nav_path": "Course Library > Manage learners",
+          "description": "See who has access, when, and from which source; add or remove direct access.",
+          "feature": "Every access source shown per learner.",
+          "advantage": "Support questions answered in seconds.",
+          "benefit": "Clean records.",
+          "promised_land": "Which means 'why can't I get in?' has an answer before the customer finishes asking.",
+          "tags": [
+            "learners",
+            "access",
+            "enrollment",
+            "roster"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Standalone courses",
+              "slug": "standalone-courses",
+              "route": "/courses/[courseId]/edit",
+              "nav_path": "Create Course > Attach to Community > standalone link; Course > Sell this course",
+              "description": "Sell a course on its own, with no community and one one-time price. Attach it to a community later and buyers keep their access.",
+              "feature": "A single course you can sell without building a community first.",
+              "advantage": "Launch one product fast, and grow into a community when you are ready.",
+              "benefit": "You start selling sooner.",
+              "promised_land": "Which means your first course earns money this week, not after you set up everything else.",
+              "tags": [
+                "standalone",
+                "one-time",
+                "course",
+                "sell"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Add Learners",
+              "slug": "add-learners",
+              "route": "/courses/[courseId]/edit",
+              "nav_path": "Edit course > Learners",
+              "description": "Self-enrollment link, add one learner, upload CSV or Excel, or connect a product from your legacy checkout.",
+              "feature": "Many ways in, one roster.",
+              "advantage": "Easy bulk enrollment.",
+              "benefit": "Fast migrations.",
+              "promised_land": "Which means your old customer list is inside the new course today.",
+              "tags": [
+                "enroll",
+                "csv",
+                "import",
+                "checkout"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Course Access Webhook",
+              "slug": "course-access-webhook",
+              "route": "/courses/[courseId]/edit",
+              "nav_path": "Edit course > Course access webhook",
+              "description": "A secure URL per course that accepts grant_access and revoke_access events.",
+              "feature": "Sell on any checkout and grant access automatically.",
+              "advantage": "Works with the tools you already use.",
+              "benefit": "No manual enrollments.",
+              "promised_land": "Which means a sale at any hour becomes an enrolled student without you stepping in.",
+              "tags": [
+                "webhook",
+                "external checkout",
+                "automation"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "File Library",
+          "slug": "file-library",
+          "route": "/courses/files",
+          "nav_path": "Sidebar (Creator) > File Library",
+          "description": "Upload images, documents, audio, and archives once; reuse in any lesson.",
+          "feature": "One upload, many lessons; large images resize in the browser first.",
+          "advantage": "No re-uploading the same file.",
+          "benefit": "An organized asset home.",
+          "promised_land": "Which means updating a worksheet once fixes it everywhere.",
+          "tags": [
+            "files",
+            "uploads",
+            "assets",
+            "library"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "AI Course Curriculum Builder",
+      "slug": "ai-curriculum-builder",
+      "nav_path": "Sidebar (Creator) > AI Course Curriculum Builder",
+      "summary": "Turn URLs, YouTube transcripts, text, files, or a topic into an editable course outline.",
+      "features": [
+        {
+          "name": "AI Course Curriculum Builder",
+          "slug": "ai-builder",
+          "route": "/courses/ai-builder",
+          "nav_path": "Sidebar (Creator) > AI Course Curriculum Builder",
+          "description": "A step flow: details, sources, configure, video, generate, review.",
+          "feature": "Your own material becomes modules, chapters, and lessons you can edit.",
+          "advantage": "The outline builds itself.",
+          "benefit": "A course draft in one sitting.",
+          "promised_land": "Which means the knowledge stuck in your old videos finally becomes something you can sell.",
+          "tags": [
+            "ai",
+            "course builder",
+            "curriculum",
+            "outline"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The headline AI feature.",
+            "data_needed": "Two ready sources and a generated outline with three modules.",
+            "url_hint": "/courses/ai-builder"
+          },
+          "children": [
+            {
+              "name": "Source Input",
+              "slug": "ai-sources",
+              "route": "/courses/ai-builder",
+              "nav_path": "AI Builder > Sources",
+              "description": "Add a URL, YouTube link, pasted text, TXT/Markdown file, or topic search, with a budget meter.",
+              "feature": "Five source paths, one meter showing how much you added.",
+              "advantage": "Use what you already have.",
+              "benefit": "Grounded, accurate courses.",
+              "promised_land": "Which means the course sounds like you, because it is built from you.",
+              "tags": [
+                "sources",
+                "youtube",
+                "url",
+                "topic"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Generation Settings",
+              "slug": "ai-config",
+              "route": "/courses/ai-builder",
+              "nav_path": "AI Builder > Configure",
+              "description": "Depth, audience experience, comprehension level, language, and extra instructions.",
+              "feature": "Tune the course to the exact student.",
+              "advantage": "The right level for the right buyer.",
+              "benefit": "Fewer rewrites.",
+              "promised_land": "Which means beginners are not lost and experts are not bored.",
+              "tags": [
+                "depth",
+                "audience",
+                "language"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Video Assistance (NotebookLM)",
+              "slug": "video-assistance",
+              "route": "/courses/ai-builder",
+              "nav_path": "AI Builder > Video",
+              "description": "Generate NotebookLM prompts in Cinematic, Explainer, or Brief style; download all.",
+              "feature": "Copy-ready video prompts for every section.",
+              "advantage": "Video lessons without a studio.",
+              "benefit": "Faster production.",
+              "promised_land": "Which means camera-shy creators can still teach with video.",
+              "tags": [
+                "notebooklm",
+                "video",
+                "prompts"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Review and Save",
+              "slug": "ai-review-save",
+              "route": "/courses/ai-builder",
+              "nav_path": "AI Builder > Review",
+              "description": "Review the outline and save it as a course; everything stays editable.",
+              "feature": "You approve the draft before it becomes a course.",
+              "advantage": "Full control.",
+              "benefit": "No AI surprises.",
+              "promised_land": "Which means you get the speed of AI with your name still on the quality.",
+              "tags": [
+                "review",
+                "save",
+                "preview"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Members, Sales, and Money",
+      "slug": "business",
+      "nav_path": "Sidebar (Creator) > Members / Sales / Coupons",
+      "summary": "Member management, broadcasts, sales and partner reporting, coupons, earnings, and how you get paid.",
+      "features": [
+        {
+          "name": "Members Manager",
+          "slug": "members-manager",
+          "route": "/members",
+          "nav_path": "Sidebar (Creator) > Members",
+          "description": "Search and filter members across communities, see roles, invite, import, and change plans in bulk.",
+          "feature": "All members from all communities in one list.",
+          "advantage": "Manage people without switching communities.",
+          "benefit": "Less admin.",
+          "promised_land": "Which means you know your members by name, even as you grow.",
+          "tags": [
+            "members",
+            "crm",
+            "roles",
+            "bulk actions"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A member table with roles and plans.",
+            "data_needed": "Fifty members across two communities with mixed plans.",
+            "url_hint": "/members"
+          },
+          "children": [
+            {
+              "name": "Broadcast Email",
+              "slug": "broadcast-email",
+              "route": "/members",
+              "nav_path": "Members > Broadcast Email",
+              "description": "Email everyone, active members, or one plan, now or scheduled.",
+              "feature": "Email your members without a separate email tool.",
+              "advantage": "Announcements reach the inbox.",
+              "benefit": "More people show up.",
+              "promised_land": "Which means your launch email lands with the people who already trust you.",
+              "tags": [
+                "broadcast",
+                "email",
+                "announcement",
+                "schedule"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Composer with audience picker.",
+                "data_needed": "A drafted broadcast and recent broadcasts list.",
+                "url_hint": "/members"
+              },
+              "children": []
+            },
+            {
+              "name": "Email Members",
+              "slug": "email-members",
+              "route": "/community/[slug]/members",
+              "nav_path": "Community > Members > Email Members",
+              "description": "Filter members by plan, tick Select all matching members, and email the page, your selection, everyone, or your current filter from a full email editor. Each plan includes a monthly number of sends.",
+              "feature": "Targeted email to exactly the members you pick.",
+              "advantage": "Reach one plan or one group without exporting a list.",
+              "benefit": "Your announcements land with the right people.",
+              "promised_land": "Which means the right members hear about your next live call or offer, and the rest are not bothered.",
+              "tags": [
+                "email",
+                "members",
+                "broadcast",
+                "plan filter"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Bulk Change Plan",
+              "slug": "bulk-change-plan",
+              "route": "/members",
+              "nav_path": "Members > Bulk Actions > Change plan",
+              "description": "Move selected members to another plan at once.",
+              "feature": "One action for many members.",
+              "advantage": "Fast restructures.",
+              "benefit": "Clean plans.",
+              "promised_land": "Which means reorganizing your tiers does not eat a weekend.",
+              "tags": [
+                "bulk",
+                "change plan"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Make Moderator",
+              "slug": "make-moderator",
+              "route": "/community/[slug]/members",
+              "nav_path": "Community > Members > Make Moderator",
+              "description": "Promote a trusted member to moderator straight from the Members page.",
+              "feature": "One click to give a member moderator powers.",
+              "advantage": "Share the work of running the community.",
+              "benefit": "You are not the only one keeping the community healthy.",
+              "promised_land": "Which means your community stays friendly even on the days you are offline.",
+              "tags": [
+                "moderator",
+                "roles",
+                "members"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Sales Dashboard",
+          "slug": "sales-dashboard",
+          "route": "/sales",
+          "nav_path": "Sidebar (Creator) > Sales",
+          "description": "Revenue by period, recent transactions, a Partners view for affiliate sales, and export.",
+          "feature": "Direct and partner sales side by side.",
+          "advantage": "Know where money comes from.",
+          "benefit": "Better decisions.",
+          "promised_land": "Which means you double down on what works instead of guessing.",
+          "tags": [
+            "sales",
+            "revenue",
+            "partners",
+            "export"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Revenue cards and transactions.",
+            "data_needed": "Several months of sales plus partner commissions.",
+            "url_hint": "/sales"
+          },
+          "children": []
+        },
+        {
+          "name": "Coupons",
+          "slug": "coupons",
+          "route": "/coupons",
+          "nav_path": "Sidebar (Creator) > Coupons",
+          "description": "Percentage or fixed discounts with usage limits and expiry.",
+          "feature": "Codes built into checkout.",
+          "advantage": "Run promotions any time.",
+          "benefit": "More conversions.",
+          "promised_land": "Which means your flash sale is live in a minute.",
+          "tags": [
+            "coupons",
+            "discount",
+            "promo code"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Earnings",
+          "slug": "earnings",
+          "route": "/earnings",
+          "nav_path": "Sidebar > Earnings",
+          "description": "Totals, revenue by course and community, transactions, and payout status.",
+          "feature": "One page for money in and money coming.",
+          "advantage": "Know your income.",
+          "benefit": "Peace of mind.",
+          "promised_land": "Which means you can plan your month around real numbers.",
+          "tags": [
+            "earnings",
+            "payouts",
+            "income"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Payment Settings",
+          "slug": "payment-settings",
+          "route": "/settings",
+          "nav_path": "Settings > Payments",
+          "description": "Choose how buyers pay you: Courses checkout, or your own Stripe or PayPal (no platform fee).",
+          "feature": "Own-account payments with no platform fee.",
+          "advantage": "Keep more of every sale.",
+          "benefit": "Money in your account directly.",
+          "promised_land": "Which means your growth pays you, not your platform.",
+          "tags": [
+            "stripe",
+            "paypal",
+            "payments",
+            "platform fee"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Affiliate Program",
+      "slug": "affiliates",
+      "nav_path": "Community > Affiliates",
+      "summary": "Members promote your community for commission; creators set the rate.",
+      "features": [
+        {
+          "name": "Member Affiliate Dashboard",
+          "slug": "affiliate-dashboard",
+          "route": "/community/[slug]/affiliates",
+          "nav_path": "Community > Affiliates",
+          "description": "Become an affiliate, copy your link, track clicks, conversions, and earnings, request payouts.",
+          "feature": "Commissions move Pending to Approved to Paid, with a payout method.",
+          "advantage": "Members earn by sharing what they love.",
+          "benefit": "Word of mouth with a reward.",
+          "promised_land": "Which means your happiest members become your sales team.",
+          "tags": [
+            "affiliate",
+            "referral",
+            "commission",
+            "payout"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Affiliate stats and link.",
+            "data_needed": "An affiliate with clicks, conversions, and pending commission.",
+            "url_hint": "/community/[slug]/affiliates"
+          },
+          "children": []
+        },
+        {
+          "name": "Affiliate Settings",
+          "slug": "affiliate-settings",
+          "route": "/community/[slug]/settings",
+          "nav_path": "Settings > Affiliates",
+          "description": "Turn the program on and set a 10% to 50% commission.",
+          "feature": "One switch launches a referral program.",
+          "advantage": "Growth without ad spend.",
+          "benefit": "Easy setup.",
+          "promised_land": "Which means new members arrive because a friend vouched for you.",
+          "tags": [
+            "affiliate settings",
+            "commission rate"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Integrations",
+      "slug": "integrations",
+      "nav_path": "Community > Settings > Integrations",
+      "summary": "Webhooks, automation tools, legacy platform import, an integration health dashboard, and SuperPowers AI.",
+      "features": [
+        {
+          "name": "Integration Dashboard",
+          "slug": "integration-dashboard",
+          "route": "/community/[slug]/settings",
+          "nav_path": "Settings > Integrations",
+          "description": "Webhook success rates, 24-hour deliveries, active Zaps, and recent failures.",
+          "feature": "Health of every connection on one screen.",
+          "advantage": "Catch broken automations fast.",
+          "benefit": "Fewer silent failures.",
+          "promised_land": "Which means a broken Zap never costs you a week of lost signups.",
+          "tags": [
+            "integrations",
+            "health",
+            "monitoring"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Health metrics.",
+            "data_needed": "Several webhooks with deliveries and one failure.",
+            "url_hint": "/community/[slug]/settings"
+          },
+          "children": []
+        },
+        {
+          "name": "Webhooks",
+          "slug": "webhooks",
+          "route": "/community/[slug]/settings",
+          "nav_path": "Settings > Webhooks",
+          "description": "Access Webhooks take purchases in; Event Webhooks send activity out, signed and retryable.",
+          "feature": "Per-plan URLs in; signed event deliveries out with test and logs.",
+          "advantage": "Connect any checkout or app.",
+          "benefit": "Automated access and follow-up.",
+          "promised_land": "Which means your tools keep each other up to date without manual exports.",
+          "tags": [
+            "webhooks",
+            "api",
+            "hmac",
+            "automation"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Automation tools",
+          "slug": "zapier",
+          "route": "/community/[slug]/settings",
+          "nav_path": "Settings > Automation tools",
+          "description": "Generate an API key; use member and course triggers and grant/revoke actions.",
+          "feature": "Thousands of apps through an automation tool.",
+          "advantage": "Plug into your stack.",
+          "benefit": "No custom code.",
+          "promised_land": "Which means your CRM knows the second someone joins.",
+          "tags": [
+            "zapier",
+            "api key",
+            "automation"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Legacy Platform Import",
+          "slug": "legacy-import",
+          "route": "/community/[slug]/settings",
+          "nav_path": "Settings > Legacy platform",
+          "description": "Connect your legacy platform account, import its membership courses, map its checkout products to courses, and repair imports.",
+          "feature": "Bring legacy courses and their buyers over, with access granted automatically.",
+          "advantage": "A guided migration instead of a rebuild.",
+          "benefit": "Nothing rebuilt by hand.",
+          "promised_land": "Which means courses you already made are open to students again.",
+          "tags": [
+            "import",
+            "migration",
+            "legacy courses"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "SuperPowers AI",
+          "slug": "superpowers",
+          "route": "/superpowers/review/[id]",
+          "nav_path": "Your AI assistant > SuperPowers",
+          "description": "Work on Courses from your own AI assistant; consequential changes wait on a review page.",
+          "feature": "An AI agent drafts courses and posts; you approve before anything applies.",
+          "advantage": "Delegate busywork safely.",
+          "benefit": "Speed with control.",
+          "promised_land": "Which means an assistant does the grunt work and you keep the final say.",
+          "tags": [
+            "superpowers",
+            "ai agent",
+            "codex",
+            "review"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Gamification and Achievements",
+      "slug": "gamification",
+      "nav_path": "Avatar menu > Achievements",
+      "summary": "Points, seven levels, leaderboards, and badges.",
+      "features": [
+        {
+          "name": "Points and Levels",
+          "slug": "points-levels",
+          "route": "/community/[slug]/leaderboard",
+          "nav_path": "Community > Leaderboard",
+          "description": "Points for posts, replies, likes, and lessons raise members through seven levels.",
+          "feature": "Newcomer to Legend, with level-gated features.",
+          "advantage": "Progress is visible and rewarded.",
+          "benefit": "More participation.",
+          "promised_land": "Which means members come back to see themselves climb.",
+          "tags": [
+            "points",
+            "levels",
+            "legend"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Achievements",
+          "slug": "achievements",
+          "route": "/badges",
+          "nav_path": "Avatar menu > Achievements",
+          "description": "Badges earned, in progress, and available, with badge points.",
+          "feature": "Goals to chase beyond the course.",
+          "advantage": "Motivation that lasts.",
+          "benefit": "Streaks and wins.",
+          "promised_land": "Which means learning feels like a game members want to keep playing.",
+          "tags": [
+            "badges",
+            "achievements"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A badge wall.",
+            "data_needed": "A member with several earned and in-progress badges.",
+            "url_hint": "/badges"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Account Settings",
+      "slug": "account-settings",
+      "nav_path": "Sidebar > Settings",
+      "summary": "Profile, payments, integrations, certificate templates, language, notifications, and account controls.",
+      "features": [
+        {
+          "name": "Profile Settings",
+          "slug": "profile-settings",
+          "route": "/settings",
+          "nav_path": "Settings > Profile",
+          "description": "Photo, name, bio, social links, location, and per-community directory privacy.",
+          "feature": "One profile across every community, with privacy per community.",
+          "advantage": "Look like yourself everywhere.",
+          "benefit": "Control who sees you.",
+          "promised_land": "Which means you can be public in one room and private in another.",
+          "tags": [
+            "profile",
+            "privacy",
+            "bio"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Certificate Templates",
+          "slug": "certificate-templates",
+          "route": "/settings",
+          "nav_path": "Settings > Certificates",
+          "description": "Design certificate templates for your courses.",
+          "feature": "Branded certificates without a designer.",
+          "advantage": "Certificates that look official.",
+          "benefit": "Proud students.",
+          "promised_land": "Which means students frame it, post it, and point others to you.",
+          "tags": [
+            "certificate",
+            "template",
+            "design"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Interface Language",
+          "slug": "language",
+          "route": "/settings",
+          "nav_path": "Settings > General / Sidebar > Interface language",
+          "description": "Twelve languages for community pages, student dashboard, sign-in, and system emails.",
+          "feature": "Members learn in their own language.",
+          "advantage": "Serve global audiences.",
+          "benefit": "Bigger market.",
+          "promised_land": "Which means a student in Sao Paulo feels at home in your school.",
+          "tags": [
+            "language",
+            "i18n",
+            "translation"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Notification Preferences",
+          "slug": "notification-preferences",
+          "route": "/settings/notifications",
+          "nav_path": "Settings > Notifications",
+          "description": "Email and in-app options per event type, globally or per community, plus timezone and weekly summaries.",
+          "feature": "Fine control over every alert.",
+          "advantage": "Only the alerts you want.",
+          "benefit": "A calm inbox.",
+          "promised_land": "Which means you keep notifications on instead of muting everything.",
+          "tags": [
+            "notifications",
+            "email",
+            "timezone",
+            "digest"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Danger Zone",
+          "slug": "danger-zone",
+          "route": "/settings",
+          "nav_path": "Settings > General > Danger Zone",
+          "description": "Irreversible account actions, kept apart.",
+          "feature": "Risky actions sit behind a clear wall.",
+          "advantage": "No accidents.",
+          "benefit": "Safety.",
+          "promised_land": "Which means one misclick never wipes out your work.",
+          "tags": [
+            "delete account",
+            "danger zone"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Help and Public Site",
+      "slug": "help-public",
+      "nav_path": "Avatar menu > Help Center / Website header",
+      "summary": "In-product user guide, What's New, bug fixes, pricing, Skool comparison, and support.",
+      "features": [
+        {
+          "name": "Help Center and User Guide",
+          "slug": "help-center",
+          "route": "/help",
+          "nav_path": "Avatar menu > Help Center",
+          "description": "The full user guide in the product, also at /user-guide.",
+          "feature": "Help matches the app's own navigation.",
+          "advantage": "Answers without a ticket.",
+          "benefit": "Self-serve success.",
+          "promised_land": "Which means you solve it now instead of waiting on support.",
+          "tags": [
+            "help",
+            "user guide",
+            "docs"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "What's New and Bug Fixes",
+              "slug": "whats-new",
+              "route": "/help/features",
+              "nav_path": "Help Center > What's New",
+              "description": "A dated list of features and fixes.",
+              "feature": "See what changed and when.",
+              "advantage": "Know about new tools.",
+              "benefit": "Trust in steady progress.",
+              "promised_land": "Which means you use new features the week they ship.",
+              "tags": [
+                "changelog",
+                "whats new",
+                "bug fixes"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Pricing Page",
+          "slug": "pricing",
+          "route": "/pricing",
+          "nav_path": "Website header > Pricing",
+          "description": "Every plan side by side on one clear page.",
+          "feature": "Clear plans, side by side.",
+          "advantage": "Pick the plan that fits today and move up as you grow.",
+          "benefit": "Low risk.",
+          "promised_land": "Which means you pay more only when your school pays you more.",
+          "tags": [
+            "pricing",
+            "plans"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Compare with Skool",
+          "slug": "compare-skool",
+          "route": "/compare/skool",
+          "nav_path": "Website > Compare",
+          "description": "Side-by-side comparison with Skool.",
+          "feature": "Honest comparison before switching.",
+          "advantage": "Informed decisions.",
+          "benefit": "Confidence.",
+          "promised_land": "Which means you switch knowing what you gain.",
+          "tags": [
+            "skool",
+            "compare",
+            "alternative"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Support",
+          "slug": "support",
+          "route": "/support",
+          "nav_path": "Help Center > Support",
+          "description": "Contact support.",
+          "feature": "A human path when docs are not enough.",
+          "advantage": "Help when stuck.",
+          "benefit": "Less frustration.",
+          "promised_land": "Which means one stuck setting never stops a launch.",
+          "tags": [
+            "support",
+            "contact"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "ai-builder",
+    "curriculum-builder",
+    "content-blocks",
+    "course-player",
+    "lesson-chat",
+    "community-feed",
+    "classroom",
+    "go-live-room",
+    "community-directory",
+    "community-landing-page",
+    "settings-plans",
+    "sales-dashboard",
+    "broadcast-email",
+    "creator-dashboard"
+  ],
+  "motion_moments": [
+    {
+      "slug": "ai-builder",
+      "title": "Source in, curriculum out",
+      "steps": [
+        "Paste a YouTube link in Sources",
+        "Pick depth and audience",
+        "Click Generate Course",
+        "Outline of modules and lessons appears"
+      ],
+      "duration_s": 7,
+      "route": "/courses/ai-builder"
+    },
+    {
+      "slug": "curriculum-builder",
+      "title": "Drag a lesson into place",
+      "steps": [
+        "Grab a lesson by its handle",
+        "Drag it into another chapter",
+        "Drop it on 'Drop lesson here'",
+        "Autosave toast confirms"
+      ],
+      "duration_s": 5,
+      "route": "/courses/[courseId]/edit"
+    },
+    {
+      "slug": "lesson-chat",
+      "title": "Ask the lesson",
+      "steps": [
+        "Open a lesson",
+        "Click Chat with this lesson",
+        "Type a question",
+        "Grounded answer streams in"
+      ],
+      "duration_s": 6,
+      "route": "/courses/[courseId]/learn"
+    },
+    {
+      "slug": "go-live-room",
+      "title": "One button to go live",
+      "steps": [
+        "Click Go Live in the community header",
+        "Choose Webinar",
+        "Click Join Room",
+        "Members see Join Live"
+      ],
+      "duration_s": 6,
+      "route": "/community/[slug]"
+    }
+  ]
+}

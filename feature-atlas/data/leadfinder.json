@@ -1,0 +1,1442 @@
+{
+  "app": "LeadFinder",
+  "slug": "leadfinder",
+  "site_page": "/leadfinder/",
+  "tagline": "Find the right prospects, know why they fit, and move them forward.",
+  "elevator_pitch": "LeadFinder is an AI prospecting workspace. Describe who you want, and it searches people, local businesses, companies, domains or creators, then enriches, scores and labels the leads. You approve every paid step and send the best leads to CRM or Mail in one click.",
+  "in_app_guide_route": "/resources/tutorials (also /user-guide)",
+  "areas": [
+    {
+      "name": "App Frame & Navigation",
+      "slug": "app-frame",
+      "nav_path": "Sidebar + Header",
+      "summary": "The shared Sales Suite frame: collapsible sidebar with the Client Services Suite, header search, app launcher, Agent button, theme toggle and account menus.",
+      "features": [
+        {
+          "name": "Client Services Suite switcher",
+          "slug": "client-services-suite",
+          "route": "/",
+          "nav_path": "Sidebar > Client Services Suite",
+          "description": "All six suite apps in one fixed order at the top of the sidebar.",
+          "feature": "The sidebar lists CRM, Lead Finder, Projects, Calendar, Invoices and Documents in one order, and opens each in the same tab.",
+          "advantage": "Every Sales Suite app uses the same frame, so switching apps feels like moving between rooms, not logging into new tools.",
+          "benefit": "You go from finding a lead to working the deal, booking the call and sending the invoice without hunting for tabs.",
+          "promised_land": "Which means your whole client pipeline feels like one business system you run, not six logins you babysit.",
+          "tags": [
+            "suite",
+            "navigation",
+            "sidebar",
+            "app switcher",
+            "crm",
+            "projects"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Fold the suite section",
+              "slug": "fold-suite-section",
+              "route": "/",
+              "nav_path": "Sidebar > Client Services Suite band",
+              "description": "Click the dark band to fold the section; the choice is remembered.",
+              "feature": "One click folds the suite apps away and the app remembers it.",
+              "advantage": "You keep the sidebar as short or as full as you like.",
+              "benefit": "Less clutter while you work a list.",
+              "promised_land": "Which means the screen shows only what you are doing right now.",
+              "tags": [
+                "sidebar",
+                "collapse",
+                "preferences"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Lead Search menu",
+          "slug": "lead-search-menu",
+          "route": "/lead-search/new-search",
+          "nav_path": "Sidebar > Lead Search",
+          "description": "New Search, Saved Lists, Custom Labels and the AI Tools submenu.",
+          "feature": "One sidebar group holds search, lists, labels and the AI tools.",
+          "advantage": "The whole prospecting loop sits in one menu, not across separate products.",
+          "benefit": "You always know where your next step lives.",
+          "promised_land": "Which means you spend the hour prospecting, not clicking around.",
+          "tags": [
+            "navigation",
+            "lead search",
+            "ai tools"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Header page search (Cmd+K)",
+          "slug": "header-search",
+          "route": "/",
+          "nav_path": "Header > Search",
+          "description": "Press Cmd+K or Ctrl+K and type a page or Sales Suite app name to jump there.",
+          "feature": "A command palette that finds any Lead Finder page or suite app by name.",
+          "advantage": "Keyboard jump instead of menu digging.",
+          "benefit": "You reach any screen in two keystrokes.",
+          "promised_land": "Which means the app keeps up with how fast you think.",
+          "tags": [
+            "search",
+            "command palette",
+            "keyboard",
+            "shortcut"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Breadcrumb",
+          "slug": "breadcrumb",
+          "route": "/",
+          "nav_path": "Header",
+          "description": "Shows where you are, e.g. Lead Search > Saved Lists.",
+          "feature": "The header names your section and page.",
+          "advantage": "You never lose your place inside a deep list.",
+          "benefit": "Fewer wrong turns.",
+          "promised_land": "Which means you always know how to get back.",
+          "tags": [
+            "breadcrumb",
+            "navigation"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform Apps launcher",
+          "slug": "platform-app-launcher",
+          "route": "/",
+          "nav_path": "Header > Apps",
+          "description": "Opens any app in your The CRM Platform account.",
+          "feature": "A launcher grid of your The CRM Platform apps in the header.",
+          "advantage": "One sign-in reaches the whole family.",
+          "benefit": "You jump to email, pages or courses without a new login.",
+          "promised_land": "Which means your marketing stack behaves like one product you own.",
+          "tags": [
+            "launcher",
+            "the crm platform",
+            "sso",
+            "apps"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Light and dark theme",
+          "slug": "theme-toggle",
+          "route": "/",
+          "nav_path": "Header > Theme toggle; Account menu > Theme",
+          "description": "Light, Dark or System, remembered in this browser.",
+          "feature": "The Sales Suite theme in light and dark, following your device until you choose.",
+          "advantage": "Same look as CRM and Projects.",
+          "benefit": "Comfortable reading day or night.",
+          "promised_land": "Which means late-night list work does not burn your eyes.",
+          "tags": [
+            "theme",
+            "dark mode",
+            "display"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Account row with live credits",
+          "slug": "account-row-credits",
+          "route": "/",
+          "nav_path": "Sidebar > Account row",
+          "description": "Your avatar, name and live credit balance, always in view.",
+          "feature": "The balance refreshes every 30 seconds, every 5 while a job runs, and turns amber when low and red when out.",
+          "advantage": "You see your fuel gauge before you spend, not after a failed search.",
+          "benefit": "No surprise blocks mid-campaign.",
+          "promised_land": "Which means you prospect with confidence instead of guessing what is left in the tank.",
+          "tags": [
+            "credits",
+            "balance",
+            "billing",
+            "low balance"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Color-coded balance chip under the avatar",
+            "data_needed": "A healthy balance, then a low (amber) state",
+            "url_hint": "/lead-search/new-search"
+          },
+          "children": [
+            {
+              "name": "Account menu: Usage and What things cost",
+              "slug": "account-menu-usage",
+              "route": "/",
+              "nav_path": "Sidebar > Account row > Usage / What things cost",
+              "description": "Credits remaining, credits used and the price per result for each search type.",
+              "feature": "Usage and a price list in one menu.",
+              "advantage": "Prices sit next to your balance.",
+              "benefit": "You can plan a search before running it.",
+              "promised_land": "Which means your budget never gets away from you.",
+              "tags": [
+                "usage",
+                "pricing",
+                "credits"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Open Credit Wallet",
+              "slug": "open-credit-wallet",
+              "route": "/",
+              "nav_path": "Sidebar > Account row > Open Credit Wallet",
+              "description": "Opens the credits page to top up; balance updates automatically.",
+              "feature": "One click to the credits page.",
+              "advantage": "Top up without leaving your workflow for long.",
+              "benefit": "You get back to searching in minutes.",
+              "promised_land": "Which means a low balance is a small errand, not a stopped campaign.",
+              "tags": [
+                "credits",
+                "top up",
+                "wallet",
+                "billing"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Mobile credit chip",
+              "slug": "mobile-credit-chip",
+              "route": "/",
+              "nav_path": "Header (phone)",
+              "description": "On a phone the balance shows as a header chip that opens the drawer.",
+              "feature": "Balance stays visible on small screens.",
+              "advantage": "Same fuel gauge on the phone.",
+              "benefit": "Check credits between meetings.",
+              "promised_land": "Which means you can plan tomorrow's prospecting from the parking lot.",
+              "tags": [
+                "mobile",
+                "credits"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Avatar menu",
+          "slug": "avatar-menu",
+          "route": "/",
+          "nav_path": "Header > Avatar",
+          "description": "User Guide & Tutorials, Integrations, Support and Log out.",
+          "feature": "A short menu for help and account links.",
+          "advantage": "Help is one click from any page.",
+          "benefit": "You get unstuck fast.",
+          "promised_land": "Which means you never stall on a question.",
+          "tags": [
+            "help",
+            "account",
+            "logout"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Lead Finder Agent",
+      "slug": "lead-finder-agent",
+      "nav_path": "Sidebar > Lead Search > New Search; Header > Agent",
+      "summary": "A conversational agent that turns plain words into approved searches, enrichment, scoring and handoffs, with an approval card before anything costs credits.",
+      "features": [
+        {
+          "name": "\"Who do you want to find?\" front door",
+          "slug": "agent-front-door",
+          "route": "/lead-search/new-search",
+          "nav_path": "Lead Search > New Search",
+          "description": "A big prompt box with quick-start chips, suggested prompts and recent conversations.",
+          "feature": "Type who you want in your own words, or tap Find people, local businesses, companies or creators.",
+          "advantage": "No filter forms to learn first; the agent picks the search.",
+          "benefit": "You go from idea to lead search in one sentence.",
+          "promised_land": "Which means prospecting feels like telling an assistant who you need, not wrestling a database.",
+          "tags": [
+            "agent",
+            "ai",
+            "natural language",
+            "agent",
+            "conversation"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Hero prompt box with chips and suggestions",
+            "data_needed": "Suggested prompts and 3-5 recent conversations listed below",
+            "url_hint": "/lead-search/new-search"
+          },
+          "children": [
+            {
+              "name": "Quick questions with tap-to-answer buttons",
+              "slug": "agent-choice-questions",
+              "route": "/lead-search/new-search",
+              "nav_path": "Agent conversation",
+              "description": "When a detail is missing the agent asks one short question with answer buttons, or Something else.",
+              "feature": "It asks only what is missing, never what you already said, and only a few times.",
+              "advantage": "No long intake form.",
+              "benefit": "Your search is complete without the busywork.",
+              "promised_land": "Which means you feel understood, not interrogated.",
+              "tags": [
+                "agent",
+                "questions",
+                "clarify"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Approval cards",
+              "slug": "agent-approval-cards",
+              "route": "/lead-search/new-search",
+              "nav_path": "Agent conversation",
+              "description": "Before any cost or change: search type, criteria, the most it can cost and the target list, with Approve & run, Edit or Reject.",
+              "feature": "Every paid step shows its worst-case cost first; cards expire after 15 minutes and refresh if prices change.",
+              "advantage": "The AI never spends or changes data behind your back.",
+              "benefit": "You stay in charge of every credit.",
+              "promised_land": "Which means you can hand work to an AI and still sleep at night.",
+              "tags": [
+                "approval",
+                "credits",
+                "safety",
+                "human in the loop"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "The card shows cost, criteria and list in one glance",
+                "data_needed": "A People search card with 'Up to' cost and a New list badge",
+                "url_hint": "/lead-search/new-search"
+              },
+              "children": []
+            },
+            {
+              "name": "Results card with one-tap follow-ups",
+              "slug": "agent-results-card",
+              "route": "/lead-search/new-search",
+              "nav_path": "Agent conversation",
+              "description": "Shows leads found, how many have email or phone, examples, and Open list, Export CSV, Enrich, Score, Send to CRM.",
+              "feature": "The next step is one tap away, each with its own approval card.",
+              "advantage": "No switching screens to keep momentum.",
+              "benefit": "A search turns into a scored, enriched, CRM-ready list in a few taps.",
+              "promised_land": "Which means your list is ready to work before your coffee cools.",
+              "tags": [
+                "results",
+                "enrich",
+                "score",
+                "crm",
+                "export"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Summary counts and sample leads with action buttons",
+                "data_needed": "A finished search with 20+ leads, mixed email/phone coverage",
+                "url_hint": "/lead-search/new-search"
+              },
+              "children": []
+            },
+            {
+              "name": "Schedule a search as an AI Agent",
+              "slug": "agent-schedule-search",
+              "route": "/lead-search/new-search",
+              "nav_path": "Agent conversation",
+              "description": "Ask the agent to save a search as a daily, weekly or monthly AI Agent.",
+              "feature": "Turns a good search into a recurring one after one approval.",
+              "advantage": "No setup screens.",
+              "benefit": "Fresh leads keep arriving on their own.",
+              "promised_land": "Which means your pipeline fills while you work on something else.",
+              "tags": [
+                "schedule",
+                "automation",
+                "ai agent"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Guided search without the agent",
+              "slug": "agent-upsell-card",
+              "route": "/lead-search/new-search",
+              "nav_path": "Lead Search > New Search",
+              "description": "When the agent is off, Describe who you want still works and a small card explains the agent.",
+              "feature": "Clear line between guided search and what the agent adds.",
+              "advantage": "No broken screens or dead ends.",
+              "benefit": "You know exactly what the agent adds.",
+              "promised_land": "Which means you choose how to search with eyes open.",
+              "tags": [
+                "agent",
+                "agent",
+                "agent"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Agent panel on any page",
+          "slug": "agent-panel",
+          "route": "/lead-search/new-search",
+          "nav_path": "Header > Agent",
+          "description": "The same conversation docked on the right; on wide screens it pushes the page over.",
+          "feature": "The agent follows you to lists, labels and settings.",
+          "advantage": "You work with the list and the agent side by side.",
+          "benefit": "Ask for enrichment while looking at the leads it will touch.",
+          "promised_land": "Which means the AI works next to you, like a researcher at your elbow.",
+          "tags": [
+            "agent",
+            "panel",
+            "side panel"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Split view of a saved list and the agent",
+            "data_needed": "A saved list open with a conversation in the dock",
+            "url_hint": "/lead-search/saved-lists"
+          },
+          "children": [
+            {
+              "name": "Context picker: one list and exact leads",
+              "slug": "agent-context-picker",
+              "route": "/",
+              "nav_path": "Agent panel > Context",
+              "description": "Pick one saved list and exact leads for enrichment or scoring.",
+              "feature": "Scopes the agent to the list and leads you chose.",
+              "advantage": "No accidental work on the wrong list.",
+              "benefit": "Precise, cheap AI actions.",
+              "promised_land": "Which means you spend credits only where they count.",
+              "tags": [
+                "context",
+                "selection",
+                "enrichment",
+                "scoring"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Conversation history and new chat",
+              "slug": "agent-history",
+              "route": "/",
+              "nav_path": "Agent panel > History / +",
+              "description": "Reopen earlier conversations or start a new one.",
+              "feature": "Past conversations are saved and reopenable.",
+              "advantage": "Pick up a prospecting thread days later.",
+              "benefit": "Nothing is lost between sessions.",
+              "promised_land": "Which means your research builds up instead of starting from zero.",
+              "tags": [
+                "history",
+                "conversations"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Long-job progress",
+              "slug": "agent-job-progress",
+              "route": "/",
+              "nav_path": "Agent panel",
+              "description": "Long jobs show progress; close the panel and come back. Failed paid jobs never auto-repeat.",
+              "feature": "Background jobs with visible progress and no silent re-charges.",
+              "advantage": "You can leave while it works.",
+              "benefit": "No double charges.",
+              "promised_land": "Which means you trust the meter.",
+              "tags": [
+                "jobs",
+                "progress",
+                "background"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Send selected leads to CRM (reviewed transfer)",
+              "slug": "agent-crm-handoff",
+              "route": "/",
+              "nav_path": "Agent panel > Send selected leads to CRM",
+              "description": "Choose a CRM workspace, pipeline and stage; review fields, duplicates and skips; approve in the CRM.",
+              "feature": "An exact preview of what gets created, what is skipped and what is a duplicate, approved in the CRM itself.",
+              "advantage": "Existing matches are skipped, not overwritten.",
+              "benefit": "A clean CRM with no duplicate mess.",
+              "promised_land": "Which means your sales team trusts the data they call from.",
+              "tags": [
+                "crm",
+                "handoff",
+                "sales suite",
+                "approval",
+                "duplicates"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Transfer preview with counts",
+                "data_needed": "10+ selected leads with a few duplicates and skips",
+                "url_hint": "/lead-search/saved-lists"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Connect to Superpowers (your AI assistant)",
+          "slug": "superpowers-connect",
+          "route": "/",
+          "nav_path": "Agent panel > Context > Connect to Superpowers",
+          "description": "Use Lead Finder from your own AI assistant through your Campaigns sign-in; no API key.",
+          "feature": "Your AI assistant can search, read lists, check credits and prepare enrichment, scoring, labels, handoffs and agents as previews you approve.",
+          "advantage": "Work from the AI tool you already use.",
+          "benefit": "Prospecting joins the rest of your AI workflow.",
+          "promised_land": "Which means one assistant can run your research and your follow-up without copy-paste.",
+          "tags": [
+            "superpowers",
+            "codex",
+            "cursor",
+            "mcp",
+            "integrations"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "New Search",
+      "slug": "new-search",
+      "nav_path": "Sidebar > Lead Search > New Search",
+      "summary": "Five search types, a plain-language search builder, examples, cost estimates, auto-named lists and recent searches.",
+      "features": [
+        {
+          "name": "Describe who you want",
+          "slug": "describe-search",
+          "route": "/lead-search/new-search",
+          "nav_path": "Lead Search > New Search > Describe who you want",
+          "description": "Type a plain description; Set up my search picks the right search and pre-fills its form.",
+          "feature": "It explains its choice in one line and fills only what you described; nothing runs until you click Continue.",
+          "advantage": "No guessing which search type fits.",
+          "benefit": "A ready form in seconds.",
+          "promised_land": "Which means anyone on the team can run a good search on day one.",
+          "tags": [
+            "ai",
+            "natural language",
+            "search builder"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Prompt turns into a pre-filled form",
+            "data_needed": "A description like 'dentists in Tampa, FL' and its filled Local form",
+            "url_hint": "/lead-search/new-search"
+          },
+          "children": []
+        },
+        {
+          "name": "Search type cards with examples",
+          "slug": "search-type-cards",
+          "route": "/lead-search/new-search",
+          "nav_path": "Lead Search > New Search",
+          "description": "Five cards showing what each finds, who it fits, what you get and the live price, with Try examples.",
+          "feature": "Each card shows live per-result price and one-click example searches.",
+          "advantage": "You learn by clicking a real example.",
+          "benefit": "You pick the right search the first time.",
+          "promised_land": "Which means your first search already looks like an expert's.",
+          "tags": [
+            "search types",
+            "examples",
+            "pricing"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Five illustrated cards with prices",
+            "data_needed": "Live pricing loaded",
+            "url_hint": "/lead-search/new-search"
+          },
+          "children": [
+            {
+              "name": "People Search",
+              "slug": "people-search",
+              "route": "/lead-search/new-search",
+              "nav_path": "New Search > People Search",
+              "description": "Find individuals by description, location and results limit, plus 15+ advanced filters.",
+              "feature": "Filters for job title, department, management level, skills, experience, company, industry, education and more.",
+              "advantage": "Target the exact decision maker, not a whole company.",
+              "benefit": "You reach the person who can say yes.",
+              "promised_land": "Which means fewer dead-end emails and more real conversations.",
+              "tags": [
+                "people",
+                "b2b",
+                "filters",
+                "job title"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Rich filter form",
+                "data_needed": "Advanced filters expanded with a title and location",
+                "url_hint": "/lead-search/new-search"
+              },
+              "children": []
+            },
+            {
+              "name": "Local Search",
+              "slug": "local-search",
+              "route": "/lead-search/new-search",
+              "nav_path": "New Search > Local Search",
+              "description": "Find local businesses by type and area.",
+              "feature": "The simplest search: business type plus location; no charge when no email comes back.",
+              "advantage": "Built for agencies selling to Main Street.",
+              "benefit": "A list of local prospects in minutes.",
+              "promised_land": "Which means you can walk into your town's market with a full call sheet.",
+              "tags": [
+                "local",
+                "smb",
+                "business type",
+                "location"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Company Search",
+              "slug": "company-search",
+              "route": "/lead-search/new-search",
+              "nav_path": "New Search > Company Search",
+              "description": "Find companies by description, location, radius, industry, domain, technologies, keywords, employees and revenue.",
+              "feature": "Technology and size filters find companies that match your offer.",
+              "advantage": "Skip companies too small or on the wrong stack.",
+              "benefit": "You only chase accounts that fit.",
+              "promised_land": "Which means your pipeline is full of buyers, not browsers.",
+              "tags": [
+                "company",
+                "account based",
+                "technologies",
+                "revenue"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Domain Search",
+              "slug": "domain-search",
+              "route": "/lead-search/new-search",
+              "nav_path": "New Search > Domain Search",
+              "description": "Enter a company name or website to find contacts with public emails there.",
+              "feature": "One domain returns the team with public emails.",
+              "advantage": "Map a target account in one step.",
+              "benefit": "Several ways into the same account.",
+              "promised_land": "Which means one closed door never ends the deal.",
+              "tags": [
+                "domain",
+                "account",
+                "contacts",
+                "email"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Influencer Search",
+              "slug": "influencer-search",
+              "route": "/lead-search/new-search",
+              "nav_path": "New Search > Influencer Search",
+              "description": "Search Instagram, TikTok or YouTube creators by hashtags, followers, engagement, audience and more, or by username.",
+              "feature": "Creator filters like engagement rate, verified, sponsored posts and audience demographics.",
+              "advantage": "Find creators by fit, not by follower count alone.",
+              "benefit": "A shortlist of creators who match your brand.",
+              "promised_land": "Which means your next partnership reaches the right audience.",
+              "tags": [
+                "influencer",
+                "creators",
+                "instagram",
+                "tiktok",
+                "youtube"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Platform tabs and creator filters",
+                "data_needed": "Instagram tab with filters set",
+                "url_hint": "/lead-search/new-search"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Location autocomplete",
+          "slug": "location-autocomplete",
+          "route": "/lead-search/new-search",
+          "nav_path": "New Search > search forms",
+          "description": "Type 3+ characters to see location suggestions.",
+          "feature": "Suggestions as you type.",
+          "advantage": "No misspelled cities that return zero results.",
+          "benefit": "Clean searches.",
+          "promised_land": "Which means you get results the first time.",
+          "tags": [
+            "location",
+            "autocomplete"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Save results to: auto-named list",
+          "slug": "auto-named-list",
+          "route": "/lead-search/new-search",
+          "nav_path": "New Search > Save results to",
+          "description": "New list (auto-named), an existing list of the same type, or your own name.",
+          "feature": "Lists are named from criteria and date, and empty lists are removed if a search fails.",
+          "advantage": "No list-naming chores or junk lists.",
+          "benefit": "An organized library by default.",
+          "promised_land": "Which means you can find last month's dentists in Tampa in seconds.",
+          "tags": [
+            "lists",
+            "organization",
+            "auto-name"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Cost estimate before you run",
+          "slug": "search-cost-estimate",
+          "route": "/lead-search/new-search",
+          "nav_path": "New Search > under Continue",
+          "description": "Shows the most a search can cost and links to the Credit Wallet if it exceeds your balance.",
+          "feature": "Worst-case cost updates as you change the results limit; you pay only for results found.",
+          "advantage": "No surprise bills.",
+          "benefit": "You set spend before you press go.",
+          "promised_land": "Which means you prospect on a budget you chose.",
+          "tags": [
+            "credits",
+            "cost",
+            "estimate",
+            "pricing"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Recent searches",
+          "slug": "recent-searches",
+          "route": "/lead-search/new-search",
+          "nav_path": "New Search > Recent searches",
+          "description": "Your last six searches with Open list and Run again.",
+          "feature": "Plain-English summaries with result counts and times.",
+          "advantage": "Repeat winners in one click.",
+          "benefit": "Weekly routines take seconds.",
+          "promised_land": "Which means what worked last week works again today.",
+          "tags": [
+            "recent",
+            "history",
+            "rerun"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Saved Lists",
+      "slug": "saved-lists",
+      "nav_path": "Sidebar > Lead Search > Saved Lists",
+      "summary": "Your library of lead lists and the results table where leads are enriched, scored, labeled, messaged with AI, exported and sent on.",
+      "features": [
+        {
+          "name": "List library",
+          "slug": "list-index",
+          "route": "/lead-search/saved-lists",
+          "nav_path": "Lead Search > Saved Lists",
+          "description": "All lists with type filter tabs and counts, name search, Active/Archive, grid or list view and Create New.",
+          "feature": "Each card shows type, record count, emails found and date, with Rename, Archive/Restore and Delete.",
+          "advantage": "See list quality at a glance.",
+          "benefit": "Pick the best list to work first.",
+          "promised_land": "Which means your prospecting starts where the money is.",
+          "tags": [
+            "lists",
+            "library",
+            "archive",
+            "grid"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Card grid of lists with counts",
+            "data_needed": "8+ lists across several types",
+            "url_hint": "/lead-search/saved-lists"
+          },
+          "children": []
+        },
+        {
+          "name": "Results table",
+          "slug": "results-table",
+          "route": "/lead-search/saved-lists/[listId]",
+          "nav_path": "Saved Lists > [List]",
+          "description": "Every lead with name, AI menu, score, contact info, company, Send to, labels and created time.",
+          "feature": "Research, contact data, AI and next steps sit in one row per lead.",
+          "advantage": "No spreadsheet-and-tabs juggling.",
+          "benefit": "You work each lead from one place.",
+          "promised_land": "Which means an hour of prospecting produces real outreach, not busywork.",
+          "tags": [
+            "table",
+            "leads",
+            "contacts"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Dense, colorful lead rows",
+            "data_needed": "A list of 25+ people with avatars, badges, scores and labels",
+            "url_hint": "/lead-search/saved-lists/[listId]"
+          },
+          "children": [
+            {
+              "name": "Edit lead and manual entry",
+              "slug": "edit-lead",
+              "route": "/lead-search/saved-lists/[listId]",
+              "nav_path": "Results table > Name / Contact Info",
+              "description": "Edit lead data, Add Phone Number or Add Email by hand.",
+              "feature": "Fix or add what you know.",
+              "advantage": "Your list stays accurate.",
+              "benefit": "Better data on every call.",
+              "promised_land": "Which means you never dial a stale number twice.",
+              "tags": [
+                "edit",
+                "manual",
+                "contact info"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Email status badges",
+              "slug": "email-badges",
+              "route": "/lead-search/saved-lists/[listId]",
+              "nav_path": "Results table > Contact Info",
+              "description": "Email found, Possible email or No email, explained on hover.",
+              "feature": "Plain-language badges; nothing claims verification.",
+              "advantage": "You know how much to trust each address.",
+              "benefit": "Smarter sending choices.",
+              "promised_land": "Which means you protect your sender reputation.",
+              "tags": [
+                "email",
+                "status",
+                "badges"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Lead Score column",
+              "slug": "lead-score-column",
+              "route": "/lead-search/saved-lists/[listId]",
+              "nav_path": "Results table > Lead Score",
+              "description": "A 0-100 fit score; open it for fit label, reasons, opener and next action.",
+              "feature": "The score comes with a reason and a suggested opener.",
+              "advantage": "Know why a lead fits and what to say.",
+              "benefit": "You call the best fits first with a line ready.",
+              "promised_land": "Which means your best hour goes to your best leads.",
+              "tags": [
+                "score",
+                "fit",
+                "ai"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Score popover with opener and next step",
+                "data_needed": "A scored list sorted high to low",
+                "url_hint": "/lead-search/saved-lists/[listId]"
+              },
+              "children": []
+            },
+            {
+              "name": "History side sheet",
+              "slug": "list-history",
+              "route": "/lead-search/saved-lists/[listId]",
+              "nav_path": "List > Action bar > History",
+              "description": "The last 50 searches run into this list, with Run again and Weekly.",
+              "feature": "Parameters, status and results of each search are kept, and Weekly turns one into an AI Agent.",
+              "advantage": "Reuse what worked.",
+              "benefit": "Your best searches become routines.",
+              "promised_land": "Which means your list keeps growing without you rebuilding it.",
+              "tags": [
+                "history",
+                "rerun",
+                "weekly",
+                "automation"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Filter tabs",
+              "slug": "list-filter-tabs",
+              "route": "/lead-search/saved-lists/[listId]",
+              "nav_path": "List > Action bar",
+              "description": "All, Email found, Email not found, Potential.",
+              "feature": "One click narrows the table by email status.",
+              "advantage": "Focus on sendable leads, or the ones that need enrichment.",
+              "benefit": "Faster triage.",
+              "promised_land": "Which means you act on the right slice now.",
+              "tags": [
+                "filter",
+                "email status"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Export CSV",
+              "slug": "export-csv",
+              "route": "/lead-search/saved-lists/[listId]",
+              "nav_path": "List > Action bar > Export CSV",
+              "description": "Download the list as CSV with 22 columns, no credits used.",
+              "feature": "Exports use no credits and include labels and statuses.",
+              "advantage": "Your data is portable.",
+              "benefit": "Use it in any tool.",
+              "promised_land": "Which means you are never locked in.",
+              "tags": [
+                "export",
+                "csv",
+                "no credits"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "The AI menu per lead",
+          "slug": "lead-ai-menu",
+          "route": "/lead-search/saved-lists/[listId]",
+          "nav_path": "Results table > AI Assistant column > AI",
+          "description": "Similar People, Direct Message, Summary, Subject Lines, Email Intro, Custom Prompt, Prompt Library.",
+          "feature": "Each action uses the lead's data and your Knowledge Base; results open in a side panel to copy.",
+          "advantage": "Personal outreach without writing from scratch.",
+          "benefit": "A tailored DM or intro in seconds.",
+          "promised_land": "Which means every prospect gets a message that sounds like you did your homework.",
+          "tags": [
+            "ai",
+            "personalization",
+            "dm",
+            "subject lines",
+            "summary"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Keyboard menu and generated message panel",
+            "data_needed": "A lead with a generated Direct Message in the side panel",
+            "url_hint": "/lead-search/saved-lists/[listId]"
+          },
+          "children": []
+        },
+        {
+          "name": "Data Enrichment (whole list)",
+          "slug": "bulk-enrichment",
+          "route": "/lead-search/saved-lists/[listId]",
+          "nav_path": "List > Action bar > Data Enrichment",
+          "description": "Look up emails for every lead missing one; charged only when found.",
+          "feature": "One click enriches the list; no charge on misses.",
+          "advantage": "Fill gaps without row-by-row clicks.",
+          "benefit": "More reachable leads per list.",
+          "promised_land": "Which means a thin list becomes a working one.",
+          "tags": [
+            "enrichment",
+            "email",
+            "bulk"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Per-lead email and phone lookup",
+              "slug": "per-lead-enrichment",
+              "route": "/lead-search/saved-lists/[listId]",
+              "nav_path": "Results table > Contact Info",
+              "description": "Add Email or Get Phone Numbers for one lead; updates in place.",
+              "feature": "Look up just the lead you care about.",
+              "advantage": "Spend only on the leads you will call.",
+              "benefit": "Tight credit use.",
+              "promised_land": "Which means every credit buys a real conversation.",
+              "tags": [
+                "enrichment",
+                "phone",
+                "email"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Score Leads",
+          "slug": "score-leads",
+          "route": "/lead-search/saved-lists/[listId]",
+          "nav_path": "List > Action bar > Score Leads",
+          "description": "Ranks the list 0-100 against your Knowledge Base.",
+          "feature": "Scores use your business profile and sources, then sort the list high to low.",
+          "advantage": "Your offer decides who ranks, not a generic rule.",
+          "benefit": "A ranked call order.",
+          "promised_land": "Which means you stop guessing who to call first.",
+          "tags": [
+            "scoring",
+            "ai",
+            "knowledge base"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Bulk actions bar",
+          "slug": "bulk-actions",
+          "route": "/lead-search/saved-lists/[listId]",
+          "nav_path": "List > select leads",
+          "description": "Email, Phone, Score, Apply label, Copy/Move, Remove, ScaleMail CSV, Webhook send, Sales Suite, Mail, Clear.",
+          "feature": "One bar acts on any selection; large jobs run in the background with a progress banner.",
+          "advantage": "Hundreds of leads handled in one move.",
+          "benefit": "Lists stay clean and moving.",
+          "promised_land": "Which means list upkeep takes minutes, not an afternoon.",
+          "tags": [
+            "bulk",
+            "selection",
+            "copy",
+            "move",
+            "labels",
+            "webhook"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Selection bar with many actions",
+            "data_needed": "10+ leads ticked",
+            "url_hint": "/lead-search/saved-lists/[listId]"
+          },
+          "children": [
+            {
+              "name": "Copy or move leads between lists",
+              "slug": "copy-move-leads",
+              "route": "/lead-search/saved-lists/[listId]",
+              "nav_path": "Bulk actions > Destination list",
+              "description": "Copy leads to another list or move them there.",
+              "feature": "Reorganize without re-searching.",
+              "advantage": "No paying twice for the same lead.",
+              "benefit": "Lists sorted by campaign.",
+              "promised_land": "Which means each campaign gets its own clean audience.",
+              "tags": [
+                "copy",
+                "move",
+                "lists"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "ScaleMail CSV",
+              "slug": "scalemail-csv",
+              "route": "/lead-search/saved-lists/[listId]",
+              "nav_path": "Bulk actions > ScaleMail CSV",
+              "description": "Download the selection laid out for ScaleMail.",
+              "feature": "The CSV is pre-formatted for ScaleMail.",
+              "advantage": "No column mapping.",
+              "benefit": "Straight into a mail tool.",
+              "promised_land": "Which means outreach starts the same day.",
+              "tags": [
+                "platformmail",
+                "csv",
+                "export"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Job progress banner",
+              "slug": "job-progress-banner",
+              "route": "/lead-search/saved-lists/[listId]",
+              "nav_path": "List page",
+              "description": "Shows progress while queued jobs run.",
+              "feature": "Visible background progress.",
+              "advantage": "You keep working.",
+              "benefit": "No staring at spinners.",
+              "promised_land": "Which means big jobs never block your day.",
+              "tags": [
+                "jobs",
+                "progress"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Send to Sales Suite and Mail",
+          "slug": "send-to-crm-mail",
+          "route": "/lead-search/saved-lists/[listId]",
+          "nav_path": "Results table > Send to; Bulk actions",
+          "description": "One-click add to your CRM (with optional deal, pipeline, stage and tags) or to Mail lists and tags.",
+          "feature": "Remembers your choices; updates existing CRM contacts instead of duplicating; Mail adds prospects, not subscribers.",
+          "advantage": "No export-import dance.",
+          "benefit": "Found leads land where you work them.",
+          "promised_land": "Which means a lead goes from found to followed up in the same minute.",
+          "tags": [
+            "crm",
+            "mail",
+            "handoff",
+            "sales suite",
+            "email"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Split buttons in each row",
+            "data_needed": "A connected account with Send to column visible",
+            "url_hint": "/lead-search/saved-lists/[listId]"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Custom Labels",
+      "slug": "custom-labels",
+      "nav_path": "Sidebar > Lead Search > Custom Labels",
+      "summary": "Create outreach-status labels and tag leads with them.",
+      "features": [
+        {
+          "name": "Label manager",
+          "slug": "label-manager",
+          "route": "/lead-search/custom-labels",
+          "nav_path": "Lead Search > Custom Labels",
+          "description": "Add a label, see Your labels, delete with x; defaults Called, Messaged, Emailed, Exported to CSV.",
+          "feature": "Your own status words, applied per list entry.",
+          "advantage": "Track outreach without a CRM.",
+          "benefit": "You see who you already touched.",
+          "promised_land": "Which means no prospect gets called twice or forgotten.",
+          "tags": [
+            "labels",
+            "tags",
+            "status"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Apply and remove labels on leads",
+              "slug": "apply-labels",
+              "route": "/lead-search/saved-lists/[listId]",
+              "nav_path": "Results table > Custom Labels > Add",
+              "description": "Add labels to a lead or remove them with x.",
+              "feature": "Tags show right in the table.",
+              "advantage": "Status at a glance.",
+              "benefit": "Clear next steps.",
+              "promised_land": "Which means your follow-up is organized without a spreadsheet.",
+              "tags": [
+                "labels",
+                "tags"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI Tools",
+      "slug": "ai-tools",
+      "nav_path": "Sidebar > Lead Search > AI Tools",
+      "summary": "Knowledge Base, AI Assistant prompt templates and scheduled AI Agents.",
+      "features": [
+        {
+          "name": "Knowledge Base (Business Profile)",
+          "slug": "knowledge-base",
+          "route": "/ai/knowledge-base",
+          "nav_path": "AI Tools > Knowledge Base",
+          "description": "Business name, website, what you sell, who it helps, what it does, contact person and personality.",
+          "feature": "One profile powers every AI message and every lead score.",
+          "advantage": "Write your pitch once; the AI reuses it.",
+          "benefit": "Messages and scores that fit your offer.",
+          "promised_land": "Which means the AI sounds like your business, not a template.",
+          "tags": [
+            "knowledge base",
+            "business profile",
+            "ai context"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Profile form",
+            "data_needed": "A filled profile for a real-looking business",
+            "url_hint": "/ai/knowledge-base"
+          },
+          "children": [
+            {
+              "name": "Data sources",
+              "slug": "kb-data-sources",
+              "route": "/ai/knowledge-base",
+              "nav_path": "Knowledge Base > Data Sources",
+              "description": "Crawl your website or one page, paste text, add Q&A pairs, upload PDFs.",
+              "feature": "The AI learns from your own site and documents.",
+              "advantage": "No retyping your sales material.",
+              "benefit": "Sharper scores and messages.",
+              "promised_land": "Which means the AI knows your offer as well as your best rep.",
+              "tags": [
+                "crawl",
+                "pdf",
+                "q&a",
+                "text",
+                "sources"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "AI Assistant prompt templates",
+          "slug": "ai-assistant-templates",
+          "route": "/ai/ai-assistant",
+          "nav_path": "AI Tools > AI Assistant",
+          "description": "Create reusable prompts with {name}, {company} and {title}.",
+          "feature": "Templates adapt to each lead and run from the Prompt Library in the AI menu.",
+          "advantage": "Your best prompt becomes a one-click tool.",
+          "benefit": "Consistent outreach across the team.",
+          "promised_land": "Which means your winning message scales without losing the personal touch.",
+          "tags": [
+            "prompts",
+            "templates",
+            "personalization"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "AI Agents",
+          "slug": "ai-agents",
+          "route": "/ai/ai-agent",
+          "nav_path": "AI Tools > AI Agent",
+          "description": "Automated prospecting pipelines with Draft, Active and Paused status and a status filter.",
+          "feature": "Search, enrich and act on a schedule.",
+          "advantage": "Prospecting runs without you.",
+          "benefit": "New leads arrive ready.",
+          "promised_land": "Which means Monday starts with fresh prospects already waiting.",
+          "tags": [
+            "automation",
+            "agents",
+            "schedule"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Agent cards with statuses",
+            "data_needed": "3+ agents in mixed states",
+            "url_hint": "/ai/ai-agent"
+          },
+          "children": [
+            {
+              "name": "New AI Agent",
+              "slug": "new-ai-agent",
+              "route": "/ai/ai-agent",
+              "nav_path": "AI Agent > New AI Agent",
+              "description": "Name, description and auto-save setting.",
+              "feature": "Create an agent in one dialog.",
+              "advantage": "Quick start.",
+              "benefit": "You automate in a minute.",
+              "promised_land": "Which means your best search keeps working after you log off.",
+              "tags": [
+                "agent",
+                "create"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Agent builder: Search, Actions, Connections, Schedule",
+              "slug": "agent-builder",
+              "route": "/ai/ai-agent/[agentId]",
+              "nav_path": "AI Agent > [Agent]",
+              "description": "Four steps: search type and criteria; email, phone, AI summary or AI DM actions; webhooks; Manual, Daily, Weekly or Monthly.",
+              "feature": "One page defines what it finds, what it does and where results go.",
+              "advantage": "A full pipeline without code.",
+              "benefit": "Hands-off lead flow into your tools.",
+              "promised_land": "Which means your pipeline has a night shift.",
+              "tags": [
+                "builder",
+                "webhook",
+                "schedule",
+                "enrichment"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Four-step builder",
+                "data_needed": "A configured agent with actions and weekly schedule",
+                "url_hint": "/ai/ai-agent/[agentId]"
+              },
+              "children": []
+            },
+            {
+              "name": "Run now and Active",
+              "slug": "agent-run",
+              "route": "/ai/ai-agent/[agentId]",
+              "nav_path": "AI Agent > [Agent] > Run",
+              "description": "Run immediately, or set Active for scheduled runs; pause anytime.",
+              "feature": "Test now, then switch it on.",
+              "advantage": "Control over when it spends.",
+              "benefit": "No runaway jobs.",
+              "promised_land": "Which means automation you trust.",
+              "tags": [
+                "run",
+                "pause",
+                "active"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resources",
+      "slug": "resources",
+      "nav_path": "Sidebar > Resources",
+      "summary": "Webhook integrations, support and the in-app user guide.",
+      "features": [
+        {
+          "name": "Webhook integrations",
+          "slug": "webhook-integrations",
+          "route": "/resources/integrations",
+          "nav_path": "Resources > Integrations",
+          "description": "Connect a named HTTPS webhook with a signing secret; send selected leads to it.",
+          "feature": "Signed requests to your automation tool or your server.",
+          "advantage": "Leads reach any tool you use.",
+          "benefit": "No manual copy between apps.",
+          "promised_land": "Which means Lead Finder fits your stack instead of forcing a new one.",
+          "tags": [
+            "webhook",
+            "zapier",
+            "make",
+            "integrations"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Support page",
+          "slug": "support",
+          "route": "/resources/support",
+          "nav_path": "Resources > Support",
+          "description": "Open Support Center, knowledge base links and quick FAQ answers.",
+          "feature": "Answers and support in one page.",
+          "advantage": "Quick fixes for common questions.",
+          "benefit": "Less downtime.",
+          "promised_land": "Which means a snag costs minutes, not a day.",
+          "tags": [
+            "support",
+            "faq",
+            "help"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "User Guide & Tutorials",
+          "slug": "user-guide",
+          "route": "/resources/tutorials",
+          "nav_path": "Resources > Tutorials; /user-guide",
+          "description": "Searchable in-app guide with What's New.",
+          "feature": "A search box jumps to any topic.",
+          "advantage": "Learn inside the app.",
+          "benefit": "Get to your first win faster.",
+          "promised_land": "Which means the whole team learns the tool without a training call.",
+          "tags": [
+            "guide",
+            "tutorials",
+            "whats new"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Saved-Lead Automations",
+      "slug": "saved-lead-automations",
+      "nav_path": "The CRM Platform workflows (when enabled)",
+      "summary": "The CRM Platform workflows that trigger when a prospect joins a list or gets a label, and can apply labels.",
+      "features": [
+        {
+          "name": "List and label triggers",
+          "slug": "saved-lead-triggers",
+          "route": "/",
+          "nav_path": "The CRM Platform workflow builder > Lead Finder source",
+          "description": "Start a workflow when a prospect is added to an active list or labeled; apply an existing label as an action.",
+          "feature": "Lead Finder events feed The CRM Platform workflows safely: no searches, credits or messages.",
+          "advantage": "Your prospecting status drives other automations.",
+          "benefit": "Less manual follow-up coordination.",
+          "promised_land": "Which means your tools stay in sync without you playing messenger.",
+          "tags": [
+            "automation",
+            "workflow",
+            "triggers",
+            "labels"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "agent-front-door",
+    "agent-approval-cards",
+    "agent-results-card",
+    "results-table",
+    "lead-score-column",
+    "lead-ai-menu",
+    "people-search",
+    "agent-builder",
+    "search-type-cards",
+    "bulk-actions"
+  ],
+  "motion_moments": [
+    {
+      "slug": "describe-to-search",
+      "title": "Say it, get a search",
+      "steps": [
+        "Type 'dentists in Tampa, FL, I need emails' in the agent box",
+        "Tap an answer to the quick question",
+        "Approval card appears with max cost",
+        "Click Approve & run"
+      ],
+      "duration_s": 6,
+      "route": "/lead-search/new-search"
+    },
+    {
+      "slug": "score-and-open",
+      "title": "Score a list and see why",
+      "steps": [
+        "Open a saved list",
+        "Click Score Leads",
+        "Rows re-sort by score",
+        "Click the top score to reveal opener and next action"
+      ],
+      "duration_s": 6,
+      "route": "/lead-search/saved-lists/[listId]"
+    },
+    {
+      "slug": "ai-dm-in-seconds",
+      "title": "Personal DM in one click",
+      "steps": [
+        "Open a lead's AI menu",
+        "Choose Direct Message",
+        "Side panel fills with a tailored message",
+        "Click copy"
+      ],
+      "duration_s": 5,
+      "route": "/lead-search/saved-lists/[listId]"
+    },
+    {
+      "slug": "bulk-send-to-crm",
+      "title": "Select and send to CRM",
+      "steps": [
+        "Tick the header checkbox",
+        "Bulk bar appears",
+        "Click Sales Suite",
+        "Toast shows new / updated / skipped with Open link"
+      ],
+      "duration_s": 5,
+      "route": "/lead-search/saved-lists/[listId]"
+    }
+  ]
+}

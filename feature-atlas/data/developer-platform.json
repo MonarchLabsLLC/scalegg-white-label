@@ -1,0 +1,374 @@
+{
+  "app": "Developer Platform",
+  "slug": "developer-platform",
+  "site_page": "/plugins/developers/",
+  "tagline": "In preview: build plugins for 16 The CRM Platform apps with the platform SDK. Developer access is by invitation for now.",
+  "elevator_pitch": "The Developer Platform is how developers, agencies and software companies build plugins for The CRM Platform apps. A plugin runs on the developer's own servers and works through one platform API across 16 apps, with 253 actions and 106 events. The platform is in preview and developer access is by invitation for now.",
+  "areas": [
+    {
+      "name": "platform API",
+      "slug": "scale-api",
+      "nav_path": "Developer docs > platform API",
+      "summary": "What a plugin can reach: one platform API across 16 apps, with actions, signed events and a screen inside the app.",
+      "features": [
+        {
+          "name": "One platform API across 16 apps",
+          "slug": "one-api",
+          "nav_path": "Developer docs > platform API",
+          "description": "One platform API that reaches 16 apps: Mail, Pay, Campaigns, Sales Suite, HelpDesk, Courses, Blog, Store, Testing, LeadFinder, ChatAgent, Webinar, Pages, Calendar, Documents and Brands.",
+          "feature": "Plugins work through one platform API across 16 apps: Mail, Pay, Campaigns, Sales Suite, HelpDesk, Courses, Blog, Store, Testing, LeadFinder, ChatAgent, Webinar, Pages, Calendar, Documents and Brands.",
+          "advantage": "You learn one API and one way of signing in, not sixteen.",
+          "benefit": "You build once and reach 16 apps.",
+          "promised_land": "Which means your plugin can follow a customer from one app to the next.",
+          "tags": [
+            "platform api",
+            "api",
+            "16 apps",
+            "integration"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "253 actions",
+          "slug": "actions",
+          "nav_path": "Developer docs > Apps and actions",
+          "description": "The 253 actions a plugin can use across the 16 apps.",
+          "feature": "Across the 16 apps there are 253 actions a plugin can use.",
+          "advantage": "Each action is documented with the permission it needs.",
+          "benefit": "You have 253 ready-made things your plugin can do.",
+          "promised_land": "Which means you spend your time on your idea, not on plumbing.",
+          "tags": [
+            "actions",
+            "platform api",
+            "reference"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "106 signed events",
+          "slug": "events",
+          "nav_path": "Developer docs > Events",
+          "description": "The 106 events a plugin can receive, each one signed.",
+          "feature": "Across the 16 apps there are 106 events. A plugin receives signed events when things happen.",
+          "advantage": "Your plugin is told when something happens, and can check the event is real.",
+          "benefit": "Your plugin hears about things as they happen.",
+          "promised_land": "Which means your plugin reacts on its own, without checking again and again.",
+          "tags": [
+            "events",
+            "webhooks",
+            "signed events",
+            "platform api"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "In-app frame",
+          "slug": "in-app-frame",
+          "nav_path": "Developer docs > In-app frame",
+          "description": "A plugin's own screen, shown inside an app.",
+          "feature": "A plugin can show its own screen inside an app.",
+          "advantage": "Members use your plugin where they already work.",
+          "benefit": "Your plugin lives inside the app, not in another tab.",
+          "promised_land": "Which means members actually use what you built.",
+          "tags": [
+            "in-app frame",
+            "embed",
+            "ui",
+            "plugin screen"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Permission levels",
+          "slug": "permission-levels",
+          "nav_path": "Developer docs > Permissions",
+          "description": "The four permission levels a plugin can ask for: read, write, act, and act without asking.",
+          "feature": "A plugin asks for permissions at four levels: read, write, act (a person approves each time, inside the app), and act without asking (called out with a warning at install).",
+          "advantage": "You ask for only what you need, and the owner reads it as plain sentences.",
+          "benefit": "Owners can say yes because they can see what they are agreeing to.",
+          "promised_land": "Which means more workspaces install your plugin.",
+          "tags": [
+            "permissions",
+            "scopes",
+            "read",
+            "write",
+            "act"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Tools",
+      "slug": "tools",
+      "nav_path": "Developer docs",
+      "summary": "What you build with: the platform SDK, a starter plugin, the developer docs, agent prompts and the developer console.",
+      "features": [
+        {
+          "name": "platform SDK",
+          "slug": "scale-sdk",
+          "nav_path": "Developer docs > platform SDK",
+          "description": "The platform SDK, a TypeScript toolkit for building plugins.",
+          "feature": "The platform SDK is a TypeScript toolkit for building plugins.",
+          "advantage": "The parts every plugin needs are already written.",
+          "benefit": "You skip the boilerplate and start on your plugin.",
+          "promised_land": "Which means your first working version comes sooner.",
+          "tags": [
+            "platform sdk",
+            "sdk",
+            "typescript",
+            "toolkit"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Starter plugin",
+          "slug": "starter-plugin",
+          "nav_path": "Developer docs > Quick start",
+          "description": "A starter plugin to run and change into your own.",
+          "feature": "A starter plugin gives you a working example to begin from.",
+          "advantage": "You change something that works, not a blank file.",
+          "benefit": "You start from a plugin that already runs.",
+          "promised_land": "Which means you learn the platform by using it.",
+          "tags": [
+            "starter plugin",
+            "example",
+            "template",
+            "quick start"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Developer docs",
+          "slug": "developer-docs",
+          "nav_path": "Developer docs",
+          "description": "The developer docs, open to read now.",
+          "feature": "Developer docs cover how to build a plugin, with a quick start. The docs are open to read now.",
+          "advantage": "You can read how it all works before you have developer access.",
+          "benefit": "You can judge the platform before you commit to it.",
+          "promised_land": "Which means you know what you are building before you write a line.",
+          "tags": [
+            "developer docs",
+            "documentation",
+            "quick start",
+            "reference"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Copy-ready prompts for coding agents",
+          "slug": "agent-prompts",
+          "nav_path": "Developer docs",
+          "description": "Copy-ready prompts in the developer docs for building with a coding agent.",
+          "feature": "The developer docs include copy-ready prompts for coding agents.",
+          "advantage": "You paste a prompt and your agent has the right instructions.",
+          "benefit": "Your coding agent can do the first pass for you.",
+          "promised_land": "Which means you ship a plugin with less typing.",
+          "tags": [
+            "coding agents",
+            "prompts",
+            "ai",
+            "developer docs"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Agent instructions file in the starter",
+          "slug": "agent-instructions",
+          "nav_path": "Developer docs > Quick start",
+          "description": "An agent instructions file included in the starter plugin.",
+          "feature": "The starter plugin includes an agent instructions file.",
+          "advantage": "Your agent reads the rules of the platform before it writes code.",
+          "benefit": "Your coding agent starts with the right context.",
+          "promised_land": "Which means you correct it less and build more.",
+          "tags": [
+            "agent instructions",
+            "coding agents",
+            "starter plugin"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Developer console",
+          "slug": "developer-console",
+          "nav_path": "Developer console",
+          "description": "The developer console, where a developer manages their plugins.",
+          "feature": "The developer console is where you register and manage your plugins.",
+          "advantage": "Your plugins, their listings and their review status are in one place.",
+          "benefit": "You manage every plugin from one screen.",
+          "promised_land": "Which means nothing about your plugin is out of reach.",
+          "tags": [
+            "developer console",
+            "register",
+            "manage plugins"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Publishing and review",
+      "slug": "publishing-and-review",
+      "nav_path": "Developer console > Plugin",
+      "summary": "Private or public, how review works, and what a listing needs.",
+      "features": [
+        {
+          "name": "Private plugins",
+          "slug": "private-plugins",
+          "nav_path": "Developer console > Plugin",
+          "description": "Private plugins for your own team, their clients, or invite-only. Not reviewed.",
+          "feature": "A private plugin is for your own team, your clients, or people you invite. Private plugins are not reviewed.",
+          "advantage": "You can use a plugin without publishing it to the store.",
+          "benefit": "You can build for your own clients and skip review.",
+          "promised_land": "Which means your team gets its own tools.",
+          "tags": [
+            "private plugins",
+            "clients",
+            "invite-only",
+            "visibility"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Public plugins and review",
+          "slug": "review",
+          "nav_path": "Developer console > Plugin > Review",
+          "description": "Public plugins are reviewed by the platform team before they are listed.",
+          "feature": "Public plugins are reviewed by the platform team before listing in the Plugin Store.",
+          "advantage": "Members browse a store that has been looked over, so a listed plugin starts with trust.",
+          "benefit": "Your plugin is listed in a store members can trust.",
+          "promised_land": "Which means owners are readier to install it.",
+          "tags": [
+            "review",
+            "submit",
+            "public plugins",
+            "listing"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Store listing",
+          "slug": "store-listing",
+          "nav_path": "Developer console > Plugin > Listing",
+          "description": "The listing a developer writes for the store: screenshots, description, version history and a developer profile.",
+          "feature": "Your plugin gets a listing with screenshots, version history, a developer profile, ratings and reviews, and questions and answers.",
+          "advantage": "The store gives you the page. You bring the plugin.",
+          "benefit": "You get a storefront without building one.",
+          "promised_land": "Which means you can be found by category and by app.",
+          "tags": [
+            "listing",
+            "screenshots",
+            "developer profile",
+            "store"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Business terms",
+      "slug": "business-terms",
+      "nav_path": "Developer docs > Terms",
+      "summary": "What it costs to list, how paid plugins are sold, and who is paid.",
+      "features": [
+        {
+          "name": "Free plugins are free to list",
+          "slug": "free-to-list",
+          "nav_path": "Developer docs > Terms",
+          "description": "Free plugins are free to list.",
+          "feature": "Free plugins are free to list.",
+          "advantage": "There is no charge to list a free plugin.",
+          "benefit": "You can publish a free plugin at no cost.",
+          "promised_land": "Which means you can start with nothing but the plugin.",
+          "tags": [
+            "free",
+            "pricing",
+            "terms"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Paid plugins and the 30% platform fee",
+          "slug": "platform-fee",
+          "nav_path": "Developer docs > Terms",
+          "description": "The CRM Platform takes a 30% platform fee from each sale of a paid plugin.",
+          "feature": "Plugins can be paid. The CRM Platform takes a 30% platform fee from each sale.",
+          "advantage": "The fee is one number, stated up front.",
+          "benefit": "You know your share of every sale before you set a price.",
+          "promised_land": "Which means you can plan a business around your plugin.",
+          "tags": [
+            "paid plugins",
+            "platform fee",
+            "30%",
+            "revenue"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Seller of record through your own Stripe account",
+          "slug": "seller-of-record",
+          "nav_path": "Developer console > Payments",
+          "description": "For paid plugins the developer is the seller of record, paid through their own Stripe account.",
+          "feature": "For a paid plugin you are the seller of record, and you are paid through your own Stripe account.",
+          "advantage": "The customer relationship is yours.",
+          "benefit": "Sales are paid through your own Stripe account.",
+          "promised_land": "Which means your plugin is your business, not a line in someone else's report.",
+          "tags": [
+            "stripe",
+            "seller of record",
+            "payments",
+            "payouts"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Access",
+      "slug": "access",
+      "nav_path": "Build on The CRM Platform",
+      "summary": "Where the platform stands today.",
+      "features": [
+        {
+          "name": "Developer access by invitation",
+          "slug": "invitation",
+          "nav_path": "Build on The CRM Platform",
+          "description": "The platform is in preview and developer access is by invitation for now.",
+          "feature": "The platform is built and in preview. Developer access is by invitation for now, and the developer docs are open to read.",
+          "advantage": "You can read everything today and be ready when you have access.",
+          "benefit": "You can learn the platform before you have access.",
+          "promised_land": "Which means you are ready to build on day one.",
+          "tags": [
+            "in preview",
+            "invitation",
+            "developer access",
+            "status"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "one-api"
+  ],
+  "motion_moments": []
+}

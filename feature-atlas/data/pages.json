@@ -1,0 +1,2885 @@
+{
+  "app": "Pages",
+  "slug": "pages",
+  "site_page": "/pages/",
+  "tagline": "Build one page or a whole website with AI, and keep the files.",
+  "elevator_pitch": "Pages builds pages, funnels, and whole websites from your brand facts and plain-English chat. Describe a full site and the AI builds every page, or start from a complete design system and build page by page. Import the sites you already have, edit by chat, by clicking, or in real code, then publish to your own address or export the files.",
+  "in_app_guide_route": "/user-guide",
+  "scope_note": "Mapped from docs/User-Guide.md and the client code (Dashboard, Editor, Analytics, Superpowers batch review, Guide). 'Clone Project' appears in the in-app guide text but has no Dashboard menu item in code, so it is omitted.",
+  "areas": [
+    {
+      "name": "Dashboard & Projects",
+      "slug": "dashboard",
+      "nav_path": "Dashboard (My Projects)",
+      "summary": "Home screen after sign-in. Every project as a live thumbnail card, with folders, search, credits, and The CRM Platform app launcher.",
+      "features": [
+        {
+          "name": "My Projects grid",
+          "slug": "my-projects-grid",
+          "route": "/",
+          "nav_path": "Dashboard > My Projects",
+          "description": "Every project as a card with a live screenshot of its home page, views, unique visitors, and last update.",
+          "feature": "One screen that shows every site you are building, each with a real picture of its home page.",
+          "advantage": "Thumbnails refresh when you save the home page, and each card shows its own traffic numbers.",
+          "benefit": "You spot the right project, and how it is doing, without opening anything.",
+          "promised_land": "Which means your client sites, funnels, and side projects feel like one tidy studio, not a pile of tabs.",
+          "tags": [
+            "dashboard",
+            "projects",
+            "thumbnails",
+            "views",
+            "visitors"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A grid of real page thumbnails with view counts shows range at a glance.",
+            "data_needed": "8-12 projects with finished, distinct home pages, a few folders, non-zero view counts",
+            "url_hint": "/"
+          },
+          "children": [
+            {
+              "name": "Search and sort projects",
+              "slug": "project-search-sort",
+              "route": "/",
+              "nav_path": "Dashboard > Search projects",
+              "description": "Filter by name; sort by Last Modified, Date Created, or Name.",
+              "feature": "A search box and a sort menu on the project grid.",
+              "advantage": "Type a few letters and the grid narrows instantly.",
+              "benefit": "You find the project in seconds, even with dozens of them.",
+              "promised_land": "Which means a client calls and you have their site open before they finish saying hello.",
+              "tags": [
+                "search",
+                "sort",
+                "filter"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Project folders",
+              "slug": "project-folders",
+              "route": "/",
+              "nav_path": "Dashboard > New Folder",
+              "description": "Group projects into folders; folder tabs filter the grid; rename or delete folders safely.",
+              "feature": "Folders for projects, shown as tabs above the grid.",
+              "advantage": "Deleting a folder moves its projects to Unfiled. No project is ever lost.",
+              "benefit": "You keep clients, funnels, and personal sites apart.",
+              "promised_land": "Which means the dashboard still makes sense on project fifty.",
+              "tags": [
+                "folders",
+                "organize",
+                "unfiled",
+                "client sites"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Project menu",
+              "slug": "project-menu",
+              "route": "/",
+              "nav_path": "Dashboard > Project card > •••",
+              "description": "Edit, Move to folder, Update Screenshot, Analytics, Rename, and Delete from one menu.",
+              "feature": "Every project action in one three-dot menu.",
+              "advantage": "No hunting through settings to file, rename, or check a project.",
+              "benefit": "Housekeeping takes one click.",
+              "promised_land": "Which means you spend your time building, not managing.",
+              "tags": [
+                "rename",
+                "delete",
+                "move to folder",
+                "update screenshot"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "New Project",
+          "slug": "new-project",
+          "route": "/",
+          "nav_path": "Dashboard > New Project",
+          "description": "Name, optional description, and a Site URL that becomes a live hosted address. Choose a page project, or a whole site that the AI builds for you.",
+          "feature": "A new site from a name and a web address.",
+          "advantage": "You get a live address the moment you create it, and the editor opens on page one.",
+          "benefit": "You go from idea to a real URL right away.",
+          "promised_land": "Which means the idea you had in the shower is online before the coffee is cold.",
+          "tags": [
+            "create",
+            "new site",
+            "subdomain",
+            "hosting"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Templates from the Dashboard",
+          "slug": "dashboard-templates",
+          "route": "/",
+          "nav_path": "Dashboard > Templates",
+          "description": "Open the template and block libraries before choosing a project; Pages asks where to put the result.",
+          "feature": "Browse designs first, pick the project second.",
+          "advantage": "You can shop for a look before you commit to a project.",
+          "benefit": "You start from the design you want, not the project you happened to open.",
+          "promised_land": "Which means inspiration leads, and the admin follows.",
+          "tags": [
+            "templates",
+            "library",
+            "start"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Analytics quick list",
+          "slug": "dashboard-analytics-list",
+          "route": "/",
+          "nav_path": "Dashboard > Analytics",
+          "description": "Your eight most recently updated projects with view counts; click one to open its analytics.",
+          "feature": "A short list of your active projects and their traffic.",
+          "advantage": "Traffic is one click from the home screen.",
+          "benefit": "You check what is working without digging.",
+          "promised_land": "Which means you know which page to push today.",
+          "tags": [
+            "analytics",
+            "traffic",
+            "views"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "AI credits balance",
+          "slug": "credits",
+          "route": "/",
+          "nav_path": "Dashboard > Credits (next to avatar)",
+          "description": "Live AI credit balance; an Add Credits button appears when the balance runs low.",
+          "feature": "Your AI credit balance, always in view.",
+          "advantage": "Stock photo search costs no credits; only AI work spends credits, and topping up is one click.",
+          "benefit": "No surprise stops halfway through a build.",
+          "promised_land": "Which means you finish the page you started tonight.",
+          "tags": [
+            "credits",
+            "billing",
+            "add credits",
+            "low balance"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform app launcher",
+          "slug": "app-launcher",
+          "route": "/",
+          "nav_path": "Dashboard > App launcher (next to logo)",
+          "description": "Switch between The CRM Platform apps and workspaces from the header.",
+          "feature": "One launcher for every The CRM Platform app you own.",
+          "advantage": "Same sign-in everywhere; no new passwords.",
+          "benefit": "You move from page to email to webinar in one click.",
+          "promised_land": "Which means your whole marketing stack feels like one tool.",
+          "tags": [
+            "the crm platform",
+            "launcher",
+            "workspaces",
+            "sso"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Avatar menu",
+          "slug": "avatar-menu",
+          "route": "/",
+          "nav_path": "Dashboard > Avatar",
+          "description": "User Guide, Change Log, Integrations, Superpowers links, and Sign Out.",
+          "feature": "Help, updates, and integrations in the corner menu.",
+          "advantage": "Everything that is not building lives in one place.",
+          "benefit": "The main screen stays clean.",
+          "promised_land": "Which means you only see what you need right now.",
+          "tags": [
+            "account",
+            "help",
+            "change log",
+            "sign out"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Integrations: AI screen designer key",
+              "slug": "stitch-integration",
+              "route": "/",
+              "nav_path": "Dashboard > Avatar > Integrations",
+              "description": "Add or remove your own AI screen designer key; stored encrypted and shown masked.",
+              "feature": "Bring your own AI screen designer key, set once for every project.",
+              "advantage": "The key is encrypted and never shown in full again.",
+              "benefit": "You unlock AI screen generation inside the editor.",
+              "promised_land": "Which means you get Google's screen designer without leaving your builder.",
+              "tags": [
+                "stitch",
+                "google",
+                "api key",
+                "integrations"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Set up screen designer nudge",
+              "slug": "stitch-nudge",
+              "route": "/",
+              "nav_path": "Dashboard > Set up screen designer banner",
+              "description": "A dismissable banner that walks you through connecting the screen designer.",
+              "feature": "A friendly reminder that the AI screen designer is available.",
+              "advantage": "Setup steps are right there; dismiss it if you do not want it.",
+              "benefit": "You do not miss a tool you already have access to.",
+              "promised_land": "Which means you use what you pay for.",
+              "tags": [
+                "stitch",
+                "onboarding"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Editor Workspace",
+      "slug": "editor-workspace",
+      "nav_path": "Editor",
+      "summary": "The builder itself: a Tool Rail, a lean top bar, a live browser-style canvas, pages, and layers.",
+      "features": [
+        {
+          "name": "Tool Rail",
+          "slug": "tool-rail",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Tool Rail",
+          "description": "Icon bar for Chat, Templates & Blocks, Elements, Style Editor, Context, Design, DOM Tree, Images, Tools, Preferences, and Settings.",
+          "feature": "Every builder tool on one slim vertical rail.",
+          "advantage": "One click opens a focused panel; you can collapse it or move it to the left or right side.",
+          "benefit": "The page gets the screen, not the menus.",
+          "promised_land": "Which means you work in a calm room instead of a cockpit.",
+          "tags": [
+            "tool rail",
+            "sidebar",
+            "panels",
+            "layout"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "AI Guidance group",
+              "slug": "ai-guidance-group",
+              "route": "/editor/:id",
+              "nav_path": "Editor > Tool Rail > bottom",
+              "description": "Status dots for Context and Design plus the three-way Copy Style control.",
+              "feature": "Green dots show which guidance the AI is using right now.",
+              "advantage": "Click an icon to manage it; click its dot to switch it on or off.",
+              "benefit": "You always know what the AI knows.",
+              "promised_land": "Which means no more guessing why the AI wrote something off-brand.",
+              "tags": [
+                "context",
+                "design",
+                "copy style",
+                "status"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Rail position and collapse",
+              "slug": "rail-position",
+              "route": "/editor/:id",
+              "nav_path": "Editor > Tool Rail > bottom",
+              "description": "Collapse the panel or move the whole rail to the left or right.",
+              "feature": "The sidebar goes where your hands want it.",
+              "advantage": "Left-handed habits, big monitors, and small laptops all fit.",
+              "benefit": "The editor feels like yours.",
+              "promised_land": "Which means you stop fighting the layout and just build.",
+              "tags": [
+                "sidebar position",
+                "collapse",
+                "layout"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Top bar",
+          "slug": "top-bar",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Top bar",
+          "description": "Back, project/page breadcrumb with the page menu, Code/Preview, viewport, fullscreen, undo/redo, save, refresh, export, publish. In a narrow window it keeps as many controls on the bar as fit, and Superpowers always stays there.",
+          "feature": "A lean header with only the controls you use every minute.",
+          "advantage": "The Save button pulses red when you have unsaved work.",
+          "benefit": "You never lose edits and never hunt for Publish.",
+          "promised_land": "Which means you close the laptop sure that your work is safe.",
+          "tags": [
+            "top bar",
+            "undo",
+            "redo",
+            "save",
+            "breadcrumb"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Page menu",
+              "slug": "page-plus-menu",
+              "route": "/editor/:id",
+              "nav_path": "Editor > Top bar > page name",
+              "description": "Click the page name to open the page menu: your pages on the right, and New Page, New Popup, cloning, imports, Manage Pages, and Site Popups on the left.",
+              "feature": "One page menu for switching pages and for everything new.",
+              "advantage": "Pages, popups, clones, and imports all start from the same spot, next to the list of your pages.",
+              "benefit": "You add what you need without leaving the canvas.",
+              "promised_land": "Which means the next page of your funnel is one click away.",
+              "tags": [
+                "page menu",
+                "new page",
+                "new popup",
+                "clone",
+                "pages"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Viewport switcher",
+              "slug": "viewport-switcher",
+              "route": "/editor/:id",
+              "nav_path": "Editor > Top bar > Desktop / Tablet / Mobile",
+              "description": "Preview the page at desktop, tablet, and phone widths, plus fullscreen.",
+              "feature": "Three device sizes, one click each.",
+              "advantage": "You see the phone layout before your visitors do.",
+              "benefit": "No surprise broken pages on mobile.",
+              "promised_land": "Which means you share the link without holding your breath.",
+              "tags": [
+                "responsive",
+                "mobile",
+                "tablet",
+                "preview"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Preview in New Tab",
+              "slug": "preview-new-tab",
+              "route": "/editor/:id",
+              "nav_path": "Editor > Top bar > Preview in New Tab",
+              "description": "Open the rendered page outside the editor; page tabs also have an eye icon.",
+              "feature": "The page on its own, with no editor chrome.",
+              "advantage": "You see exactly what a visitor sees.",
+              "benefit": "Honest review before anything goes live.",
+              "promised_land": "Which means you catch the typo, not your customer.",
+              "tags": [
+                "preview",
+                "new tab"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Save, undo, and redo",
+              "slug": "save-undo",
+              "route": "/editor/:id",
+              "nav_path": "Editor > Top bar",
+              "description": "Pulsing Save, Ctrl/Cmd+S, undo and redo; pending edits save before you switch pages.",
+              "feature": "Save that nags you, and undo that has your back.",
+              "advantage": "A failed save keeps you on the page instead of silently dropping work.",
+              "benefit": "You experiment without fear.",
+              "promised_land": "Which means you try the bold idea, because one click brings the old one back.",
+              "tags": [
+                "save",
+                "undo",
+                "redo",
+                "shortcuts"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Live canvas with browser chrome",
+          "slug": "live-canvas",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Preview",
+          "description": "A browser-style frame around the page with publish status, a stale-preview refresh, preview options, and View Latest Published.",
+          "feature": "Your page inside a real-looking browser window.",
+          "advantage": "It flags when the preview drifts out of sync and fixes it with one click.",
+          "benefit": "What you see is what will ship.",
+          "promised_land": "Which means you judge the design the way your visitors will feel it.",
+          "tags": [
+            "canvas",
+            "preview",
+            "browser chrome",
+            "publish status"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "The whole editor with a finished page in the browser frame is the hero shot.",
+            "data_needed": "A polished home page, chat panel open with a short finished conversation, Design dots green",
+            "url_hint": "/editor/:id"
+          },
+          "children": []
+        },
+        {
+          "name": "Empty canvas start",
+          "slug": "empty-canvas",
+          "route": "/editor/:id",
+          "nav_path": "Editor > blank page",
+          "description": "A welcome hero on a blank page with buttons to open the block library or ask the AI.",
+          "feature": "A blank page that tells you what to do next.",
+          "advantage": "Two clear starts: pick a block or brief the AI.",
+          "benefit": "No staring at white space.",
+          "promised_land": "Which means the hardest part, starting, takes one click.",
+          "tags": [
+            "onboarding",
+            "blank page",
+            "start"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Pages panel",
+          "slug": "pages-panel",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Page menu > Manage Pages",
+          "description": "Pages grouped by Main Site, folders, and funnels, with green Live and gray Draft dots, plus New Page and Duplicate.",
+          "feature": "Every page of the site, grouped the way you think about it.",
+          "advantage": "Funnel folders keep opt-in, sales, and thank-you pages together; status dots show what is live.",
+          "benefit": "You see the whole site map at a glance.",
+          "promised_land": "Which means a ten-step funnel stays as easy to run as a single page.",
+          "tags": [
+            "pages",
+            "funnels",
+            "folders",
+            "draft",
+            "live"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "New Page",
+              "slug": "new-page",
+              "route": "/editor/:id",
+              "nav_path": "Editor > Page menu > New Page",
+              "description": "Name a page; the URL slug fills itself in; pick its location.",
+              "feature": "A new page in two fields.",
+              "advantage": "The slug writes itself unless you change it.",
+              "benefit": "Clean URLs without thinking.",
+              "promised_land": "Which means your links look professional from day one.",
+              "tags": [
+                "new page",
+                "slug"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Duplicate Page",
+              "slug": "duplicate-page",
+              "route": "/editor/:id",
+              "nav_path": "Editor > Pages > Duplicate",
+              "description": "Copy a page, including its visual-guide lock, with a new name and slug.",
+              "feature": "One-click copies of a page that already works.",
+              "advantage": "The copy keeps its design lock, so the look stays intact.",
+              "benefit": "Version B of a sales page takes seconds.",
+              "promised_land": "Which means you test a new headline tonight instead of rebuilding for a week.",
+              "tags": [
+                "duplicate",
+                "clone page",
+                "variants"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Import destination picker",
+              "slug": "import-destination",
+              "route": "/editor/:id",
+              "nav_path": "Editor > Templates > Add",
+              "description": "Send imported pages to Main Site, an existing folder, a New Folder, or a New Funnel.",
+              "feature": "You choose where imported pages land.",
+              "advantage": "Imports arrive already organized.",
+              "benefit": "No cleanup after a big import.",
+              "promised_land": "Which means the site stays tidy even as it grows fast.",
+              "tags": [
+                "import",
+                "folders",
+                "funnels"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "DOM Tree (Layers)",
+          "slug": "layers-panel",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Tool Rail > DOM Tree",
+          "description": "A searchable tree of every element on the page; expand, collapse, refresh, and delete with a shortcut.",
+          "feature": "The full structure of the page as a tree you can click.",
+          "advantage": "Reach elements that are hard to click on the canvas; breadcrumbs above a selection jump into it.",
+          "benefit": "Nothing on the page is out of reach.",
+          "promised_land": "Which means the tiny, buried element stops eating your afternoon.",
+          "tags": [
+            "layers",
+            "dom tree",
+            "structure",
+            "breadcrumbs"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Whole-Site Projects",
+      "slug": "whole-site",
+      "nav_path": "Dashboard > New Project > Whole Site",
+      "summary": "Describe a full website in chat and the AI builds every page with one shared header and footer. Import the sites you already have, fine-tune by clicking, and publish to your own address.",
+      "features": [
+        {
+          "name": "Build a whole site from chat",
+          "slug": "whole-site-from-chat",
+          "route": "/editor/:id",
+          "nav_path": "New Project > Whole Site > Chat",
+          "description": "Choose the whole-site option when you create a project, then tell the assistant what the business needs. It plans the pages, builds them together, and keeps them consistent.",
+          "feature": "A full website from one conversation.",
+          "advantage": "The assistant works on the whole site at once instead of one page at a time.",
+          "benefit": "You review a finished site instead of assembling one.",
+          "promised_land": "Which means the website you kept putting off is done this afternoon.",
+          "tags": [
+            "whole site",
+            "ai agent",
+            "chat",
+            "multi-page",
+            "website"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Blank start panel",
+              "slug": "whole-site-blank-start",
+              "route": "/editor/:id",
+              "nav_path": "Whole-site editor > Canvas (empty page)",
+              "description": "A new site starts with a truly empty home page. While a page is empty, the canvas says Your page is blank and offers Build a landing page, Clone a website, or Start from a template.",
+              "feature": "A clean, empty first page with three ways to begin.",
+              "advantage": "Nothing on the page is decided for you, and the next step is always on screen.",
+              "benefit": "You start building your own site instead of editing a demo.",
+              "promised_land": "Which means your homepage looks like your business from the very first page.",
+              "tags": [
+                "blank page",
+                "new site",
+                "starters",
+                "empty state"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Many pages from one request",
+              "slug": "many-pages-one-request",
+              "route": "/editor/:id",
+              "nav_path": "Whole-site editor > Chat",
+              "description": "Ask for a home page, services, pricing, about, and contact in a single message. The pages are built together and linked to each other.",
+              "feature": "Several pages built in one go.",
+              "advantage": "The pages share one plan, so they read and look like one site.",
+              "benefit": "You skip the page-by-page slog.",
+              "promised_land": "Which means launch day stops depending on how many pages you have left.",
+              "tags": [
+                "multi-page",
+                "pages",
+                "chat"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "One shared header and footer",
+              "slug": "shared-header-footer",
+              "route": "/editor/:id",
+              "nav_path": "Whole-site editor > Chat",
+              "description": "The menu and footer live in one place. The assistant keeps them the same on every page, and a change shows everywhere.",
+              "feature": "One header and one footer for the whole site.",
+              "advantage": "You change the menu once instead of on every page.",
+              "benefit": "Your navigation never drifts out of step.",
+              "promised_land": "Which means adding a page never breaks the rest of the site.",
+              "tags": [
+                "header",
+                "footer",
+                "navigation",
+                "menu"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Add, rename, and remove pages",
+              "slug": "whole-site-pages",
+              "route": "/editor/:id",
+              "nav_path": "Whole-site editor > Page menu",
+              "description": "Use the page menu to add a page, duplicate one, rename it, or delete it. The assistant updates the links for you.",
+              "feature": "Page management for a whole site.",
+              "advantage": "The site's links follow the change.",
+              "benefit": "You reshape the site without hunting for broken links.",
+              "promised_land": "Which means the site can change as fast as the business does.",
+              "tags": [
+                "pages",
+                "page menu",
+                "duplicate",
+                "rename"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Click-to-edit canvas",
+          "slug": "whole-site-canvas",
+          "route": "/editor/:id",
+          "nav_path": "Whole-site editor > Canvas",
+          "description": "Click any element on the page to change its text, style, or image. Double-click text to rewrite it in place. The Style Editor, Layers, and Elements panels work the same as on a single page.",
+          "feature": "Direct editing on a site the AI built.",
+          "advantage": "You fix the small thing yourself instead of describing it.",
+          "benefit": "You keep hands-on control of every detail.",
+          "promised_land": "Which means the AI does the heavy lifting and you still get the last word.",
+          "tags": [
+            "canvas",
+            "visual editing",
+            "click to edit",
+            "style editor"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Drag to move",
+              "slug": "whole-site-drag",
+              "route": "/editor/:id",
+              "nav_path": "Whole-site editor > Canvas > Grip",
+              "description": "Drag an element by its grip, or press and drag it. A copy sits in the page where it will land, so the layout makes room before you let go.",
+              "feature": "Move anything by dragging it.",
+              "advantage": "You see the result before you drop.",
+              "benefit": "Layout changes take seconds.",
+              "promised_land": "Which means rearranging a page feels like moving sticky notes.",
+              "tags": [
+                "drag and drop",
+                "move",
+                "layout"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Section toolbar",
+              "slug": "whole-site-section-toolbar",
+              "route": "/editor/:id",
+              "nav_path": "Whole-site editor > Canvas > Section",
+              "description": "Hover a section to clone it, move it up or down, delete it, add a block above it, or send it for an AI rewrite, an SEO pass, or a mobile pass.",
+              "feature": "Whole-section actions in one bar.",
+              "advantage": "One click handles what would take several edits.",
+              "benefit": "You restructure a page without touching code.",
+              "promised_land": "Which means big changes stop feeling risky.",
+              "tags": [
+                "sections",
+                "blocks",
+                "seo pass",
+                "mobile pass"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Undo and redo across every change",
+              "slug": "whole-site-history",
+              "route": "/editor/:id",
+              "nav_path": "Whole-site editor > Top bar > Undo / Redo",
+              "description": "Every saved change, by you or by the assistant, is kept as a step you can undo or redo. If a change stops the preview from starting, the error screen names that change and offers Undo last change.",
+              "feature": "A history of the whole site.",
+              "advantage": "Nothing the AI does is permanent until you are happy.",
+              "benefit": "You experiment without fear.",
+              "promised_land": "Which means you can say yes to bold ideas and take them back.",
+              "tags": [
+                "undo",
+                "redo",
+                "history"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Blocks, forms, and popups on any page",
+              "slug": "whole-site-inserts",
+              "route": "/editor/:id",
+              "nav_path": "Whole-site editor > Elements and page menu",
+              "description": "Drop in ready-made blocks and elements, Mail forms, quizzes, webinar sign-ups, and Pay checkouts. Add popups that appear on the pages you choose.",
+              "feature": "Your libraries and connected apps inside a whole-site project.",
+              "advantage": "Nothing has to be pasted in as code.",
+              "benefit": "Lead capture and checkout fit straight into the site.",
+              "promised_land": "Which means the site starts earning the day it goes live.",
+              "tags": [
+                "blocks",
+                "elements",
+                "forms",
+                "popups",
+                "checkout"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Import your sites",
+          "slug": "import-your-sites",
+          "route": "/editor/:id",
+          "nav_path": "Dashboard > New Project > Whole Site > Import",
+          "description": "Bring in sites and pages you already have instead of starting over. Choose a source, pick the pages, and choose where they go: a new site, an existing site's main pages, or a folder.",
+          "feature": "One place to bring existing work into a whole-site project.",
+          "advantage": "You choose exactly which pages come across.",
+          "benefit": "Years of pages come with you.",
+          "promised_land": "Which means moving never costs you the work you already did.",
+          "tags": [
+            "import",
+            "migrate",
+            "existing site"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Import from your legacy page builder",
+              "slug": "import-legacy-site",
+              "route": "/",
+              "nav_path": "New Project > Whole Site > Import",
+              "description": "Your legacy page-builder sites appear as cards with a picture, name, status, and address. Search and sort them, pick a site, then check whole funnel or webinar folders or single pages. Pages arrive looking the same without the old drag-and-drop builder's extra code, images are copied over, and no credits are used. One import takes up to 40 pages.",
+              "feature": "Your legacy sites, moved over in a few clicks.",
+              "advantage": "The pages come across lighter than they were, with their folders intact.",
+              "benefit": "You keep your pages and lose the baggage.",
+              "promised_land": "Which means your whole back catalog has a future.",
+              "tags": [
+                "import",
+                "legacy site",
+                "funnels",
+                "migrate"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Import from Campaigns",
+              "slug": "import-campaigns",
+              "route": "/",
+              "nav_path": "New Project > Whole Site > Import",
+              "description": "Bring the finished pages of a Campaigns campaign, funnel, brand website, or Ads campaign into a new site or a folder of one you already have. Ads can also send its landing pages straight to a site as drafts. The campaign's brand kit becomes the site's style guide.",
+              "feature": "Campaign pages turned into a site.",
+              "advantage": "No publish-then-copy step in between.",
+              "benefit": "A campaign becomes a real website in one move.",
+              "promised_land": "Which means what you built to sell keeps working as your site.",
+              "tags": [
+                "campaigns",
+                "import",
+                "campaign",
+                "click ads"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Convert a page project",
+              "slug": "convert-page-project",
+              "route": "/",
+              "nav_path": "Dashboard > New Project > Whole Site > Import",
+              "description": "Pick one of your page projects to make a whole-site version of it. The original stays as it is, both sit on one tile, and you choose which one is live at the address.",
+              "feature": "A page project grown into a full site.",
+              "advantage": "The address and domain do not change.",
+              "benefit": "You upgrade without a relaunch.",
+              "promised_land": "Which means a site can grow up without moving house.",
+              "tags": [
+                "convert",
+                "upgrade",
+                "page project"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Clone a page from its address",
+              "slug": "whole-site-clone-page",
+              "route": "/editor/:id",
+              "nav_path": "Whole-site editor > Page menu > Clone a Page",
+              "description": "Paste a link and the page is copied into the site, either over the current page or as a new page, with its own fonts and styles. A progress screen shows while it copies, and Pages checks the copy against the original. Its colors and fonts can become the project's theme.",
+              "feature": "Any web page as a starting point.",
+              "advantage": "You start from something that already works.",
+              "benefit": "A reference page becomes your draft.",
+              "promised_land": "Which means inspiration turns into a page in minutes.",
+              "tags": [
+                "clone",
+                "url",
+                "theme"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Add template pages",
+              "slug": "whole-site-templates",
+              "route": "/editor/:id",
+              "nav_path": "Whole-site editor > Templates",
+              "description": "Add pages from Premium Templates, Website Templates, Funnels, or Pages. One page goes in by its own name; several go into a folder named after the template.",
+              "feature": "The template libraries, inside a whole-site project.",
+              "advantage": "Existing pages are never replaced.",
+              "benefit": "You fill a gap with a designed page.",
+              "promised_land": "Which means the missing page is never the reason you wait.",
+              "tags": [
+                "templates",
+                "premium templates",
+                "funnels"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Publish to your own address",
+          "slug": "whole-site-publishing",
+          "route": "/editor/:id",
+          "nav_path": "Whole-site editor > Publish",
+          "description": "Publishing builds the site first and then puts it live at its hosted address, or a domain you connect, in under a minute. The Publish window shows your connected domain and a button to set one up. If a publish fails, the version visitors see stays as it was.",
+          "feature": "A live website at your own address.",
+          "advantage": "The live site only changes when the new version is ready.",
+          "benefit": "You publish without holding your breath.",
+          "promised_land": "Which means going live is a button, not an event.",
+          "tags": [
+            "publish",
+            "hosting",
+            "domain",
+            "go live"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Sitemap, redirect, and cookie notice",
+              "slug": "whole-site-site-settings",
+              "route": "/editor/:id",
+              "nav_path": "Whole-site editor > Settings > Site",
+              "description": "A sitemap and robots file are made for you. Turn on a site redirect or a cookie notice in Settings, and it applies without publishing again.",
+              "feature": "Site-wide settings that take effect on their own.",
+              "advantage": "No republish for a settings change.",
+              "benefit": "Search engines and visitors see the right thing.",
+              "promised_land": "Which means the housekeeping takes care of itself.",
+              "tags": [
+                "sitemap",
+                "seo",
+                "redirect",
+                "cookie notice"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Tracking scripts and page views",
+              "slug": "whole-site-tracking",
+              "route": "/editor/:id",
+              "nav_path": "Whole-site editor > Settings > Scripts",
+              "description": "Add tracking scripts such as analytics or ad pixels, and review page views in Analytics. Scripts reach the live site without a new publish.",
+              "feature": "Measurement for the whole site.",
+              "advantage": "You change tracking without touching the pages.",
+              "benefit": "You see what the site is doing.",
+              "promised_land": "Which means your next decision comes from numbers, not guesses.",
+              "tags": [
+                "tracking",
+                "analytics",
+                "scripts",
+                "pixels"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Revert last publish",
+              "slug": "whole-site-revert-publish",
+              "route": "/editor/:id",
+              "nav_path": "Whole-site editor > Publish > Revert last publish",
+              "description": "One click puts back the version that was live before your last publish. Your saved draft stays as it is.",
+              "feature": "A one-click way back to the last live version.",
+              "advantage": "A bad publish is never stuck on your site.",
+              "benefit": "You fix a mistake on the live site in seconds, without losing your work.",
+              "promised_land": "Which means you can publish with confidence, knowing there is always a way back.",
+              "tags": [
+                "publish",
+                "revert",
+                "rollback",
+                "undo"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Two-way code sync",
+              "slug": "whole-site-code-sync",
+              "route": "/editor/:id",
+              "nav_path": "Whole-site editor > Top bar > Export > Sync",
+              "description": "Keep a copy of the site's code in your own code repository. Changes you save go there a few seconds later, and changes made there come back into the editor as one step you can undo. If both sides change the same file, you choose which version to keep.",
+              "feature": "Your site's code, kept in step in both directions.",
+              "advantage": "You or a developer can work on the code outside Pages, and nothing gets out of step.",
+              "benefit": "You own a real, current copy of your site's code.",
+              "promised_land": "Which means your site is never locked inside one tool.",
+              "tags": [
+                "export",
+                "code",
+                "sync",
+                "developer",
+                "backup"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "A back end for your site",
+          "slug": "whole-site-back-end",
+          "route": "/editor/:id",
+          "nav_path": "Whole-site editor > Chat",
+          "description": "The assistant can give your site the part that runs behind the pages: logins for your visitors, a database, your own admin area, a blog or course area, and split testing built into the site. It publishes at the same address.",
+          "feature": "A website that does work behind the scenes.",
+          "advantage": "You describe it in chat the same way you build the pages.",
+          "benefit": "Your site can remember people and store information.",
+          "promised_land": "Which means your website can become the product, not just the brochure.",
+          "tags": [
+            "everything plan",
+            "back end",
+            "logins",
+            "database",
+            "members area"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Editing: Block, Visual, and Code",
+      "slug": "editing-modes",
+      "nav_path": "Editor > Canvas",
+      "summary": "Three ways to change a page: whole sections in Block Mode, single elements in Visual Edit, and raw files in a full code editor.",
+      "features": [
+        {
+          "name": "Block Mode",
+          "slug": "block-mode",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Canvas > click a block",
+          "description": "Click a section to get a green toolbar and an insertion zone above it.",
+          "feature": "Whole sections you can move, copy, rewrite, and export in one click each.",
+          "advantage": "The AI also knows which block you selected, so 'make this taller' just works.",
+          "benefit": "You shape the page like stacking bricks.",
+          "promised_land": "Which means rearranging a sales page takes minutes, not a developer.",
+          "tags": [
+            "block mode",
+            "sections",
+            "toolbar"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "The green toolbar on a selected hero shows section-level control.",
+            "data_needed": "A hero block selected with toolbar visible and the insertion zone above",
+            "url_hint": "/editor/:id"
+          },
+          "children": [
+            {
+              "name": "Block toolbar",
+              "slug": "block-toolbar",
+              "route": "/editor/:id",
+              "nav_path": "Block Mode > toolbar",
+              "description": "Rename, theme toggle, Sparkle, SEO Pass, Mobile Pass, Export, Move Up/Down, Clone, Delete.",
+              "feature": "Ten section actions in one small bar.",
+              "advantage": "It fades after five seconds and comes back with a click.",
+              "benefit": "Power without clutter.",
+              "promised_land": "Which means you get pro controls with a beginner's calm.",
+              "tags": [
+                "toolbar",
+                "clone",
+                "move",
+                "delete",
+                "rename"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Insert block above (+)",
+              "slug": "insert-block-above",
+              "route": "/editor/:id",
+              "nav_path": "Block Mode > insertion zone > +",
+              "description": "Open the block library to add a new section right above the selected one.",
+              "feature": "Add a section exactly where you are looking.",
+              "advantage": "No dragging from a far-off menu.",
+              "benefit": "The page grows in the right order.",
+              "promised_land": "Which means building feels like writing, top to bottom.",
+              "tags": [
+                "insert",
+                "blocks"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "AI Block (wand)",
+              "slug": "ai-block",
+              "route": "/editor/:id",
+              "nav_path": "Block Mode > insertion zone > wand",
+              "description": "Describe a section and the AI builds it in place.",
+              "feature": "A new section from one sentence.",
+              "advantage": "It follows your active visual guide and copy style.",
+              "benefit": "Custom sections without a template that almost fits.",
+              "promised_land": "Which means the section in your head shows up on the page.",
+              "tags": [
+                "ai",
+                "generate",
+                "section"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Block theme toggle",
+              "slug": "block-theme-toggle",
+              "route": "/editor/:id",
+              "nav_path": "Block Mode > palette",
+              "description": "Flip a section between its original styling and your project theme; click again to go back.",
+              "feature": "One click reskins a section to your brand.",
+              "advantage": "The original styles are kept, so the switch is reversible.",
+              "benefit": "Borrowed sections match the rest of the site.",
+              "promised_land": "Which means your page looks like one brand, not a patchwork.",
+              "tags": [
+                "theme",
+                "tokens",
+                "reskin"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Sparkle block rewrite",
+              "slug": "sparkle-block",
+              "route": "/editor/:id",
+              "nav_path": "Block Mode > Sparkle",
+              "description": "Rewrite just this section's copy with AI, with an undo toast.",
+              "feature": "AI rewrite scoped to one section.",
+              "advantage": "The rest of the page stays untouched.",
+              "benefit": "Fix the weak section without risking the strong ones.",
+              "promised_land": "Which means you polish the headline and leave the proof alone.",
+              "tags": [
+                "sparkle",
+                "rewrite",
+                "copy",
+                "ai"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Block SEO and Mobile Pass",
+              "slug": "block-passes",
+              "route": "/editor/:id",
+              "nav_path": "Block Mode > SEO / Mobile",
+              "description": "Optimize one section for search or small screens without changing its look.",
+              "feature": "Targeted fixes, one section at a time.",
+              "advantage": "The design stays put; only the code gets smarter.",
+              "benefit": "Better rankings and phone layouts with no redesign.",
+              "promised_land": "Which means the page you love also works for Google and phones.",
+              "tags": [
+                "seo",
+                "mobile",
+                "responsive"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Block export",
+              "slug": "block-export",
+              "route": "/editor/:id",
+              "nav_path": "Block Mode > Export",
+              "description": "Copy one section's CSS and HTML+JS for other page builders, or download it as a ZIP.",
+              "feature": "Take one section anywhere.",
+              "advantage": "Paste-ready code blocks with copy buttons.",
+              "benefit": "Reuse your best hero or pricing table in any builder.",
+              "promised_land": "Which means great work is never trapped in one tool.",
+              "tags": [
+                "export",
+                "ghl",
+                "clickfunnels",
+                "zip"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Visual Edit Mode",
+          "slug": "visual-edit",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Visual Edit: ON",
+          "description": "Hover and click any element to select it, with purple outlines.",
+          "feature": "Point at the thing and change it.",
+          "advantage": "The AI and the Style Editor both know which element you picked.",
+          "benefit": "Small tweaks take seconds, no code.",
+          "promised_land": "Which means you fix it yourself instead of waiting on someone else.",
+          "tags": [
+            "visual edit",
+            "wysiwyg",
+            "select"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Inline text editing",
+              "slug": "inline-text-edit",
+              "route": "/editor/:id",
+              "nav_path": "Visual Edit > double-click text",
+              "description": "Double-click headings, paragraphs, or buttons to type right on the page.",
+              "feature": "Edit words where they live.",
+              "advantage": "Enter saves, Escape cancels.",
+              "benefit": "Copy changes feel like editing a doc.",
+              "promised_land": "Which means the typo gets fixed the second you see it.",
+              "tags": [
+                "text",
+                "inline edit",
+                "copy"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Hold-to-delete",
+              "slug": "hold-to-delete",
+              "route": "/editor/:id",
+              "nav_path": "Visual Edit > trash button",
+              "description": "Press and hold the trash button about one second to delete; releasing early cancels.",
+              "feature": "Deleting takes a deliberate hold, not a pop-up.",
+              "advantage": "Accidental deletes stop; global nav and footer are protected.",
+              "benefit": "You clean up fast without fear.",
+              "promised_land": "Which means one slip of the mouse never wrecks a page.",
+              "tags": [
+                "delete",
+                "safety"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Link destinations",
+              "slug": "link-destinations",
+              "route": "/editor/:id",
+              "nav_path": "Visual Edit > Style Editor > link",
+              "description": "Point a button or link at a page, a section, a URL, a site popup, or a button popup.",
+              "feature": "Buttons that go exactly where you want.",
+              "advantage": "Popups and page sections are choices in a list, not code.",
+              "benefit": "Your calls to action actually work.",
+              "promised_land": "Which means every click moves a visitor one step closer to buying.",
+              "tags": [
+                "links",
+                "buttons",
+                "cta",
+                "popup"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "AI Style Fix",
+              "slug": "ai-style-fix",
+              "route": "/editor/:id",
+              "nav_path": "Visual Edit > lightning bolt",
+              "description": "Make a stray element match its block or the whole page.",
+              "feature": "AI that tidies one element to fit in.",
+              "advantage": "Choose Match Block Style or Match Page Style; undo from the toast.",
+              "benefit": "Pasted or added pieces stop looking out of place.",
+              "promised_land": "Which means the page looks designed, not assembled.",
+              "tags": [
+                "ai",
+                "style fix",
+                "consistency"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Style Editor",
+          "slug": "style-editor",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Tool Rail > Style Editor",
+          "description": "Tabs for Text, Background, Image, Border, Spacing, and Animation, each with a reset.",
+          "feature": "Point-and-click styling for any element.",
+          "advantage": "Type a number and the unit is added for you; reset any tab to theme defaults.",
+          "benefit": "Pro-level control without learning CSS.",
+          "promised_land": "Which means your page looks the way you pictured it, down to the pixel.",
+          "tags": [
+            "style",
+            "css",
+            "fonts",
+            "spacing",
+            "animation"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "The styling panel beside a selected element shows no-code depth.",
+            "data_needed": "A button selected with the Text tab open and a custom color",
+            "url_hint": "/editor/:id"
+          },
+          "children": [
+            {
+              "name": "Text tab",
+              "slug": "style-text",
+              "route": "/editor/:id",
+              "nav_path": "Style Editor > Text",
+              "description": "Font, weight, size, color, alignment, decoration.",
+              "feature": "Typography controls in one tab.",
+              "advantage": "Theme fonts are one choice away.",
+              "benefit": "Headlines that read the way you mean them.",
+              "promised_land": "Which means your most important words get noticed.",
+              "tags": [
+                "font",
+                "typography",
+                "color"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Background tab",
+              "slug": "style-background",
+              "route": "/editor/:id",
+              "nav_path": "Style Editor > Background",
+              "description": "Background color or a stock photo, with reset.",
+              "feature": "Color or photo behind any element.",
+              "advantage": "Stock photos are searched right in the panel.",
+              "benefit": "Richer sections without a designer.",
+              "promised_land": "Which means plain boxes become scenes people remember.",
+              "tags": [
+                "background",
+                "pexels",
+                "image"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Image tab",
+              "slug": "style-image",
+              "route": "/editor/:id",
+              "nav_path": "Style Editor > Image",
+              "description": "Object fit, position, opacity, and filters like grayscale and blur.",
+              "feature": "Photo adjustments inside the builder.",
+              "advantage": "No round trip to an image editor.",
+              "benefit": "Images that fit and match.",
+              "promised_land": "Which means your photos look intentional on every screen.",
+              "tags": [
+                "image",
+                "filters",
+                "object-fit"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Border and Spacing tabs",
+              "slug": "style-border-spacing",
+              "route": "/editor/:id",
+              "nav_path": "Style Editor > Border / Spacing",
+              "description": "Border width, radius, color, style; margin and padding per side.",
+              "feature": "Exact spacing and corners.",
+              "advantage": "Per-side values with units handled for you.",
+              "benefit": "Balanced, breathable layouts.",
+              "promised_land": "Which means the page feels expensive.",
+              "tags": [
+                "border",
+                "radius",
+                "margin",
+                "padding"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Animation tab",
+              "slug": "style-animation",
+              "route": "/editor/:id",
+              "nav_path": "Style Editor > Animation",
+              "description": "Fade, slide, zoom, bounce, pulse, with delay and repeat.",
+              "feature": "Entrance motion without code.",
+              "advantage": "Delay and repeat are two fields.",
+              "benefit": "Pages that feel alive.",
+              "promised_land": "Which means the eye goes where you want it.",
+              "tags": [
+                "animation",
+                "motion"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Code editor",
+          "slug": "code-editor",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Code",
+          "description": "A full code editor for HTML, CSS, and JS with a file explorer and live preview.",
+          "feature": "Real code, real files, inside the builder.",
+          "advantage": "Autocomplete, error hints, multi-cursor, find and replace; create, rename, and delete files.",
+          "benefit": "You own the last ten percent.",
+          "promised_land": "Which means you never hit a wall the builder will not let you past.",
+          "tags": [
+            "code",
+            "monaco",
+            "html",
+            "css",
+            "javascript",
+            "files"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Code beside a live page proves you get real files.",
+            "data_needed": "index.html open with clean markup and the file tree showing several pages",
+            "url_hint": "/editor/:id"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "AI Assistant",
+      "slug": "ai-assistant",
+      "nav_path": "Editor > Tool Rail > Chat",
+      "summary": "A page-aware chat that reads your files, knows your selection and brand, writes the code, and shows every step it takes.",
+      "features": [
+        {
+          "name": "AI chat builder",
+          "slug": "ai-chat",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Tool Rail > Chat",
+          "description": "Describe a change; the AI reads your files and writes HTML, CSS, and JS straight into the page.",
+          "feature": "A builder you talk to.",
+          "advantage": "It knows the active page, the selected block or element, your brand context, and the page's visual guide.",
+          "benefit": "Pages change as fast as you can describe them.",
+          "promised_land": "Which means you spend your evening on the offer, not on padding and breakpoints.",
+          "tags": [
+            "ai",
+            "chat",
+            "assistant",
+            "build"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Chat on the left, page updating on the right is the core promise.",
+            "data_needed": "A 3-4 turn conversation that built a hero and pricing section, preview showing the result",
+            "url_hint": "/editor/:id"
+          },
+          "children": [
+            {
+              "name": "Agent Activity stream",
+              "slug": "agent-activity",
+              "route": "/editor/:id",
+              "nav_path": "Chat > Agent Activity",
+              "description": "Live status and collapsible cards for every file the AI reads or writes.",
+              "feature": "You watch the AI work, step by step.",
+              "advantage": "No black box; every edit is listed.",
+              "benefit": "You trust what changed and why.",
+              "promised_land": "Which means you stay the boss of your own site.",
+              "tags": [
+                "agent activity",
+                "transparency",
+                "tool calls"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Page-aware AI",
+              "slug": "page-aware-ai",
+              "route": "/editor/:id",
+              "nav_path": "Chat > active page pill",
+              "description": "A pill shows which page the AI will edit; it asks before touching another page or an unclear element.",
+              "feature": "AI that asks instead of guessing.",
+              "advantage": "It will not edit the wrong page or the wrong button.",
+              "benefit": "Changes land exactly where you meant.",
+              "promised_land": "Which means no more 'why did it change that?'",
+              "tags": [
+                "page aware",
+                "safety",
+                "clarify"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Image and moodboard attachments",
+              "slug": "chat-image-attachments",
+              "route": "/editor/:id",
+              "nav_path": "Chat > paperclip / drag and drop",
+              "description": "Drop screenshots or moodboards into chat; the AI reads colors, layout, and copy from them.",
+              "feature": "Show, do not just tell.",
+              "advantage": "Attach several images and say 'match Image 2'.",
+              "benefit": "The AI builds from your reference, not its imagination.",
+              "promised_land": "Which means the page finally looks like the picture in your head.",
+              "tags": [
+                "images",
+                "moodboard",
+                "vision",
+                "attachments"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Document attachments",
+              "slug": "chat-doc-attachments",
+              "route": "/editor/:id",
+              "nav_path": "Chat > +",
+              "description": "Attach TXT, MD, HTML, RTF, PDF, DOC, or DOCX briefs up to 10 MB as context.",
+              "feature": "Hand the AI your brief as a file.",
+              "advantage": "No pasting walls of text; the file chip is enough.",
+              "benefit": "Pages built from your real brief.",
+              "promised_land": "Which means the copy says what your offer actually does.",
+              "tags": [
+                "documents",
+                "pdf",
+                "brief",
+                "attachments"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Chat history and sessions",
+              "slug": "chat-sessions",
+              "route": "/editor/:id",
+              "nav_path": "Chat > History (clock)",
+              "description": "Start, rename, switch, and delete conversation threads per project.",
+              "feature": "Separate conversations for separate jobs.",
+              "advantage": "Old threads stop cluttering new tasks; your place is remembered after refresh.",
+              "benefit": "Cleaner, sharper AI answers.",
+              "promised_land": "Which means the AI stays focused on the job in front of you.",
+              "tags": [
+                "history",
+                "sessions",
+                "conversations"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Sparkle rewrites with backup and diff",
+          "slug": "sparkle-rewrite",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Sparkle",
+          "description": "Rewrite a page or the whole project; a ZIP backup downloads first and a before/after diff opens after.",
+          "feature": "Big AI rewrites with a safety net.",
+          "advantage": "Automatic backup plus a side-by-side diff of every page.",
+          "benefit": "You try bold rewrites and keep what you like.",
+          "promised_land": "Which means you never trade a working page for a gamble.",
+          "tags": [
+            "sparkle",
+            "rewrite",
+            "diff",
+            "backup"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "The before/after diff is proof the AI's work is reviewable.",
+            "data_needed": "A diff dialog with a clear headline and CTA change on a real page",
+            "url_hint": "/editor/:id"
+          },
+          "children": []
+        },
+        {
+          "name": "Tools launcher",
+          "slug": "tools-launcher",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Tool Rail > Tools",
+          "description": "Images, Video, AI Rewrite, SEO Pass, Mobile Pass, and Section Map in one grid.",
+          "feature": "Page-wide utilities in one place.",
+          "advantage": "Each one is a single click on the whole page.",
+          "benefit": "Polish passes without prompting.",
+          "promised_land": "Which means finishing a page takes minutes, not a checklist afternoon.",
+          "tags": [
+            "tools",
+            "utilities"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "AI Rewrite",
+              "slug": "ai-rewrite",
+              "route": "/editor/:id",
+              "nav_path": "Tools > AI Rewrite",
+              "description": "Rewrite all page copy with AI in your copy style and brand context.",
+              "feature": "The whole page, rewritten in your voice.",
+              "advantage": "It uses your Copy Style and brand documents.",
+              "benefit": "A template's placeholder words become your pitch.",
+              "promised_land": "Which means a borrowed layout starts selling your offer.",
+              "tags": [
+                "rewrite",
+                "copy",
+                "ai"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "SEO Pass",
+              "slug": "seo-pass",
+              "route": "/editor/:id",
+              "nav_path": "Tools > SEO Pass",
+              "description": "Adds meta tags, alt text, and semantic structure without changing the look.",
+              "feature": "Search cleanup in one click.",
+              "advantage": "Design stays the same.",
+              "benefit": "Pages that search engines can read.",
+              "promised_land": "Which means strangers can find you, not just people you send the link to.",
+              "tags": [
+                "seo",
+                "meta",
+                "alt text"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Mobile Pass",
+              "slug": "mobile-pass",
+              "route": "/editor/:id",
+              "nav_path": "Tools > Mobile Pass",
+              "description": "Adds responsive code so the page scales on small screens.",
+              "feature": "Phone fixes in one click.",
+              "advantage": "No manual breakpoints.",
+              "benefit": "Pages that work in a thumb's reach.",
+              "promised_land": "Which means your mobile visitors buy instead of bounce.",
+              "tags": [
+                "mobile",
+                "responsive"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Section Map",
+              "slug": "section-map",
+              "route": "/editor/:id",
+              "nav_path": "Tools > Section Map",
+              "description": "Repairs sections of imported HTML so each one can be selected.",
+              "feature": "Makes messy imported pages clickable.",
+              "advantage": "Fixes the structure without changing the design.",
+              "benefit": "Every section becomes editable.",
+              "promised_land": "Which means imported pages stop being read-only museum pieces.",
+              "tags": [
+                "import",
+                "repair",
+                "sections"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Clone a Site",
+          "slug": "clone-a-site",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Page menu > Clone a Site",
+          "description": "Paste a public URL; choose Exact Clone, Clone Design Rewrite Copy, Clone Copy Apply Your Style Guide, or Full Rebrand.",
+          "feature": "Any public page as your starting point.",
+          "advantage": "It captures colors and fonts as a theme, lets you keep, download, or swap images for stock photos, and adds it as a new page or replaces this one.",
+          "benefit": "You start from a page you already admire.",
+          "promised_land": "Which means you skip the blank page and go straight to making it yours.",
+          "tags": [
+            "clone",
+            "import",
+            "url",
+            "firecrawl",
+            "rebrand"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "The clone wizard with its four modes explains the feature instantly.",
+            "data_needed": "Wizard open with a real URL pasted, Clone Design Rewrite Copy selected",
+            "url_hint": "/editor/:id"
+          },
+          "children": []
+        },
+        {
+          "name": "Copy Style",
+          "slug": "copy-style",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Tool Rail > AI Guidance > Copy Style",
+          "description": "Standard, Professional, or Direct Response writing instructions, saved per project.",
+          "feature": "Pick how the AI writes.",
+          "advantage": "One switch changes voice, layout bias, and call-to-action style.",
+          "benefit": "The copy fits the job: brand site or funnel.",
+          "promised_land": "Which means your webinar page sounds like a webinar page, not a brochure.",
+          "tags": [
+            "copy style",
+            "direct response",
+            "professional",
+            "voice"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Templates, Blocks & Elements",
+      "slug": "libraries",
+      "nav_path": "Editor > Tool Rail > Templates & Blocks / Elements",
+      "summary": "Separate libraries for complete premium sites, website templates, funnels, single pages, sections, and small elements.",
+      "features": [
+        {
+          "name": "Library launcher",
+          "slug": "library-launcher",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Tool Rail > Templates & Blocks",
+          "description": "Two clear doors: Templates (Premium, Website, Funnels, Pages) or Blocks.",
+          "feature": "Every starting point, sorted by size.",
+          "advantage": "No junk drawer; each library stays separate.",
+          "benefit": "You reach the right starting point fast.",
+          "promised_land": "Which means you pick a starting line, not a scavenger hunt.",
+          "tags": [
+            "library",
+            "templates",
+            "blocks"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Premium Templates",
+          "slug": "premium-templates",
+          "route": "/editor/:id",
+          "nav_path": "Templates & Blocks > Templates > Premium Templates",
+          "description": "Art-directed website packs built on full DESIGN.md systems, usually five pages each.",
+          "feature": "A complete designed website, not a reskinned wireframe.",
+          "advantage": "Pick pages with chips, preview Light and Dark, desktop to mobile, then import with the design locked to each page.",
+          "benefit": "You launch a site that looks like an agency built it.",
+          "promised_land": "Which means your brand looks as serious as your offer, from the first visit.",
+          "tags": [
+            "premium",
+            "templates",
+            "design.md",
+            "website"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A gallery of art-directed sites is the most visual thing in the app.",
+            "data_needed": "Premium gallery open with one pack selected, page chips showing, desktop preview",
+            "url_hint": "/editor/:id"
+          },
+          "children": [
+            {
+              "name": "Page chips and multi-page import",
+              "slug": "premium-page-select",
+              "route": "/editor/:id",
+              "nav_path": "Premium Templates > preview",
+              "description": "Choose one, several, or all pages of a pack.",
+              "feature": "Import only the pages you need.",
+              "advantage": "Home, Pricing, Contact, and more, each a chip.",
+              "benefit": "No deleting pages you never wanted.",
+              "promised_land": "Which means the site starts at exactly your size.",
+              "tags": [
+                "pages",
+                "import"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Design lock per page",
+              "slug": "premium-design-lock",
+              "route": "/editor/:id",
+              "nav_path": "Page Settings > Visual Guide",
+              "description": "Each imported premium page is locked to its pack's DESIGN.md.",
+              "feature": "The art direction is protected.",
+              "advantage": "Changing the project theme later will not flatten it; you can unlock it any time.",
+              "benefit": "The premium look survives edits.",
+              "promised_land": "Which means the design you fell for is the design you ship.",
+              "tags": [
+                "design lock",
+                "visual guide"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Website Templates, Funnels, and Pages",
+          "slug": "template-libraries",
+          "route": "/editor/:id",
+          "nav_path": "Templates & Blocks > Templates",
+          "description": "Multi-page site layouts, direct-response funnels (webinars, book funnels, checkout, VSL, challenges), and single pages.",
+          "feature": "Starting points built for the job: websites, funnels, or one page.",
+          "advantage": "Filter by category, preview each page, check devices and appearance, then add.",
+          "benefit": "You start with a flow that already converts.",
+          "promised_land": "Which means your launch starts from a complete structure instead of a guess.",
+          "tags": [
+            "templates",
+            "funnels",
+            "landing pages",
+            "webinar",
+            "checkout"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The funnel template gallery shows the breadth of ready flows.",
+            "data_needed": "Funnels library filtered to webinars with a funnel preview open",
+            "url_hint": "/editor/:id"
+          },
+          "children": []
+        },
+        {
+          "name": "Legacy page-builder library",
+          "slug": "legacy-page-library",
+          "route": "/editor/:id",
+          "nav_path": "Templates & Blocks > Legacy library items",
+          "description": "When your account includes the legacy page builder, its site templates, pages, and blocks appear in the libraries, labeled.",
+          "feature": "Your legacy page-builder catalog inside Pages.",
+          "advantage": "Items arrive as they were designed.",
+          "benefit": "Templates you already rely on carry forward.",
+          "promised_land": "Which means nothing you already rely on gets left behind.",
+          "tags": [
+            "legacy templates",
+            "templates",
+            "blocks"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Blocks library",
+          "slug": "blocks-library",
+          "route": "/editor/:id",
+          "nav_path": "Templates & Blocks > Blocks",
+          "description": "Heroes, headers, features, testimonials, CTAs, pricing, opt-in forms, team, contact, footers, alert bars, and more.",
+          "feature": "Ready sections you drop into any page.",
+          "advantage": "Filter Professional or Direct Response, by category, or search; the block previews right on your canvas.",
+          "benefit": "You build a full page from finished pieces.",
+          "promised_land": "Which means a new sales page is an hour of choosing, not a week of building.",
+          "tags": [
+            "blocks",
+            "sections",
+            "hero",
+            "pricing",
+            "testimonials"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The block browser with a live on-canvas preview is highly visual.",
+            "data_needed": "Blocks open on Heroes, Direct Response, one hero previewing on a real page",
+            "url_hint": "/editor/:id"
+          },
+          "children": [
+            {
+              "name": "Preview controls",
+              "slug": "library-preview-controls",
+              "route": "/editor/:id",
+              "nav_path": "Libraries > preview",
+              "description": "Light/Dark, theme palette, gradient on/off, and device width previews.",
+              "feature": "See how a design behaves before you insert it.",
+              "advantage": "Try it in your theme, dark mode, or without gradients.",
+              "benefit": "No insert-then-undo cycles.",
+              "promised_land": "Which means you pick right the first time.",
+              "tags": [
+                "preview",
+                "dark mode",
+                "theme",
+                "gradient"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Elements library",
+          "slug": "elements-library",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Tool Rail > Elements",
+          "description": "145+ smaller pieces: buttons, forms, text, icons, media, layout, navigation, social, interactive, feedback.",
+          "feature": "Small building parts that drop into a selected block.",
+          "advantage": "Themed blocks turn inserted elements on-brand automatically.",
+          "benefit": "You add the missing button or form in seconds.",
+          "promised_land": "Which means small gaps never stall a page.",
+          "tags": [
+            "elements",
+            "buttons",
+            "forms",
+            "icons"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Connected Apps elements",
+              "slug": "connected-apps-elements",
+              "route": "/editor/:id",
+              "nav_path": "Elements > Connected Apps",
+              "description": "Add Mail opt-in or smart forms, Quiz quizzes, and Webinar registration forms or buttons.",
+              "feature": "Your other The CRM Platform apps, as drag-in blocks.",
+              "advantage": "No embed code; pick from a searchable list with a live preview; edits in the source app show up without republishing.",
+              "benefit": "Your forms, quizzes, and webinars wire up in a click.",
+              "promised_land": "Which means your page, list, and webinar finally work as one machine.",
+              "tags": [
+                "mail",
+                "quiz",
+                "webinar",
+                "forms",
+                "integrations"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "The picker with a live form preview shows the suite working together.",
+                "data_needed": "Picker open on a Mail opt-in form with preview and Inline selected",
+                "url_hint": "/editor/:id"
+              },
+              "children": []
+            },
+            {
+              "name": "Custom Embed",
+              "slug": "custom-embed",
+              "route": "/editor/:id",
+              "nav_path": "Elements > Custom Embed",
+              "description": "Paste trusted HTML, iframes, or scripts; preview, place, and edit later.",
+              "feature": "Any widget, anywhere on the page.",
+              "advantage": "Its own layout stays intact; the edit badge never shows on the live page.",
+              "benefit": "Calendars, chat widgets, and forms from any provider fit in.",
+              "promised_land": "Which means you never hear 'your builder does not support that'.",
+              "tags": [
+                "embed",
+                "html",
+                "iframe",
+                "widget"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Video Embed and Video",
+              "slug": "video-embed",
+              "route": "/editor/:id",
+              "nav_path": "Elements > Media > Video Embed",
+              "description": "Paste a YouTube, Vimeo, or Loom URL or code, or pick from your Video library.",
+              "feature": "Video in, no code.",
+              "advantage": "Your Video library is browsable by category with a preview.",
+              "benefit": "Sales videos go on the page in seconds.",
+              "promised_land": "Which means your best pitch plays right where people decide.",
+              "tags": [
+                "video",
+                "youtube",
+                "vimeo",
+                "video"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Images & Media",
+      "slug": "media",
+      "nav_path": "Editor > Tool Rail > Images",
+      "summary": "One image library across all your projects, with uploads, stock, AI images, and images from other The CRM Platform apps.",
+      "features": [
+        {
+          "name": "Image Library (Asset Manager)",
+          "slug": "image-library",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Tool Rail > Images",
+          "description": "All Images or This Project, filename search, 60 at a time, bulk delete, and insert.",
+          "feature": "Every image you have ever uploaded, in one place.",
+          "advantage": "Reuse images across projects; uploads auto-convert to WebP; make OG 1200×630 or 1600px web copies.",
+          "benefit": "Faster pages and no re-uploading.",
+          "promised_land": "Which means your brand photos follow you to every new project.",
+          "tags": [
+            "images",
+            "asset manager",
+            "uploads",
+            "webp",
+            "og image"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "A full image grid shows a real media library.",
+            "data_needed": "40+ varied brand images across several projects",
+            "url_hint": "/editor/:id"
+          },
+          "children": [
+            {
+              "name": "Stock photos",
+              "slug": "stock-photos",
+              "route": "/editor/:id",
+              "nav_path": "Images > Stock",
+              "description": "Search royalty-free stock photos; searching costs no credits.",
+              "feature": "Stock photos inside the builder.",
+              "advantage": "Chosen photos are copied into your own library.",
+              "benefit": "Real photography without a subscription.",
+              "promised_land": "Which means no more blank gray boxes on launch day.",
+              "tags": [
+                "pexels",
+                "stock"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "AI image generation",
+              "slug": "ai-images",
+              "route": "/editor/:id",
+              "nav_path": "Images > AI",
+              "description": "Generate images from a prompt inside Pages.",
+              "feature": "The exact picture you need, made on the spot.",
+              "advantage": "Saved to your library like any upload.",
+              "benefit": "Custom visuals without a photographer.",
+              "promised_land": "Which means your page shows your idea, not a stock cliché.",
+              "tags": [
+                "ai images",
+                "generate"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Images and Studio galleries",
+              "slug": "connected-image-galleries",
+              "route": "/editor/:id",
+              "nav_path": "Images > Images / Studio",
+              "description": "Browse images you made in Images and Studio with the same sign-in.",
+              "feature": "Your other apps' images, one click away.",
+              "advantage": "Read-only at the source; copied into your library when used.",
+              "benefit": "No downloading and re-uploading.",
+              "promised_land": "Which means the thumbnail you made this morning is on your page by lunch.",
+              "tags": [
+                "images",
+                "studio",
+                "integrations"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Design System & Brand Context",
+      "slug": "design-brand",
+      "nav_path": "Editor > Tool Rail > Design / Context",
+      "summary": "Separate controls for how the site looks (visual guide), what the AI knows (brand context), and how it writes (copy style).",
+      "features": [
+        {
+          "name": "Design System panel",
+          "slug": "design-system-panel",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Tool Rail > Design",
+          "description": "Choose the active visual guide for this page or the entire project, with an active card and swatches on the rail.",
+          "feature": "One visual source of truth the AI must follow.",
+          "advantage": "Set a project guide, override single pages, and see which is active at a glance.",
+          "benefit": "Every AI edit comes back on-brand.",
+          "promised_land": "Which means you stop redoing AI output that ignored your colors.",
+          "tags": [
+            "design system",
+            "visual guide",
+            "scope",
+            "page override"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Swatches and the active guide card show design control.",
+            "data_needed": "A DESIGN.md guide active with swatches, Themes tab showing several cards",
+            "url_hint": "/editor/:id"
+          },
+          "children": [
+            {
+              "name": "Themes",
+              "slug": "themes",
+              "route": "/editor/:id",
+              "nav_path": "Design > Themes",
+              "description": "Built-in, custom, and cloned color and font themes; explore the library side by side.",
+              "feature": "A palette and fonts that skin blocks and templates.",
+              "advantage": "Themes from cloned sites land here automatically.",
+              "benefit": "Consistent pages with one pick.",
+              "promised_land": "Which means your whole site matches without matching by hand.",
+              "tags": [
+                "themes",
+                "colors",
+                "fonts"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Theme Editor",
+              "slug": "theme-editor",
+              "route": "/editor/:id",
+              "nav_path": "Design > Themes > edit",
+              "description": "Edit a theme's colors and heading, body, and code fonts with a preview, or clone a theme.",
+              "feature": "Tune a theme to your exact brand.",
+              "advantage": "Clone first to keep the original.",
+              "benefit": "Your exact colors, everywhere.",
+              "promised_land": "Which means the site looks like your business card, not a template.",
+              "tags": [
+                "theme editor",
+                "clone theme",
+                "fonts"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "DESIGN.md library",
+              "slug": "design-md",
+              "route": "/editor/:id",
+              "nav_path": "Design > DESIGN.md",
+              "description": "75 built-in design-system documents with example sites, plus upload your own DESIGN.md or a brand-kit PDF.",
+              "feature": "Deep design rules, not just colors.",
+              "advantage": "Layout, type, spacing, and do's and don'ts guide every AI edit.",
+              "benefit": "AI pages with a real design point of view.",
+              "promised_land": "Which means your site feels crafted, not generated.",
+              "tags": [
+                "design.md",
+                "design system",
+                "canva"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Brands Style Guides",
+              "slug": "brands-style-guides",
+              "route": "/editor/:id",
+              "nav_path": "Design > Brands",
+              "description": "Library, Modify, Custom, From Image, and From URL style-guide builders.",
+              "feature": "Build a style guide from a photo or a website URL.",
+              "advantage": "Pull a direction from what already inspires you.",
+              "benefit": "A brand system in minutes.",
+              "promised_land": "Which means you get a brand look without a brand agency.",
+              "tags": [
+                "brands",
+                "style guide",
+                "from url",
+                "from image"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "AI screen designer",
+              "slug": "google-stitch",
+              "route": "/editor/:id",
+              "nav_path": "Design > Create or Import > AI screen designer",
+              "description": "Generate screens with the AI screen designer from chat, or import a finished screen directly.",
+              "feature": "Google's screen designer inside your builder.",
+              "advantage": "Uses your own key; output lands in your project files.",
+              "benefit": "More design options, one workflow.",
+              "promised_land": "Which means you explore five layouts in the time one used to take.",
+              "tags": [
+                "stitch",
+                "google",
+                "generate",
+                "import"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Brand Context",
+          "slug": "brand-context",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Tool Rail > Context",
+          "description": "Connect Brands or upload brand files so the AI knows your offers, audience, voice, and facts.",
+          "feature": "The AI reads your brand facts with every prompt.",
+          "advantage": "An Active brand knowledge card shows exactly which document is in use, with View and Remove.",
+          "benefit": "Copy that sounds like you and gets the facts right.",
+          "promised_land": "Which means you stop rewriting AI copy that invented your prices.",
+          "tags": [
+            "brand context",
+            "brands",
+            "documents",
+            "voice"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Brand files manager",
+              "slug": "brand-files",
+              "route": "/editor/:id",
+              "nav_path": "Context > Use local brand files > Manage Brand Files",
+              "description": "Upload TXT, MD, HTML, PDF, RTF, DOC, or DOCX up to 10 MB; private to you.",
+              "feature": "Your brand docs, stored with the project.",
+              "advantage": "Drag and drop; preview before use.",
+              "benefit": "The AI works from your real playbook.",
+              "promised_land": "Which means every new page starts already knowing your business.",
+              "tags": [
+                "brand files",
+                "upload"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Brands import",
+              "slug": "brands-import",
+              "route": "/editor/:id",
+              "nav_path": "Context > Use Brands",
+              "description": "Import a full BrandKit or knowledge-only brand context from Brands.",
+              "feature": "Your Brands work flows straight in.",
+              "advantage": "No copy and paste between apps.",
+              "benefit": "One brand, every app.",
+              "promised_land": "Which means you define your brand once and it shows up everywhere.",
+              "tags": [
+                "brands",
+                "brandkit"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Preferences",
+          "slug": "preferences",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Tool Rail > Preferences",
+          "description": "Hybrid or AI-only canvas mode, browser chrome, sidebar position, and which guidance the AI receives.",
+          "feature": "Shape the editor around how you work.",
+          "advantage": "AI Mode hides the design tools for a chat-only flow; context switches turn guidance on or off.",
+          "benefit": "A simpler screen when you want it, full power when you need it.",
+          "promised_land": "Which means beginners and pros both feel at home.",
+          "tags": [
+            "preferences",
+            "ai mode",
+            "hybrid",
+            "settings"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Forms & Popups",
+      "slug": "forms-popups",
+      "nav_path": "Editor > Settings > Forms / + > New Popup",
+      "summary": "Send form signups where they belong and capture visitors with site-wide popups that update without republishing.",
+      "features": [
+        {
+          "name": "Form delivery",
+          "slug": "form-delivery",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Settings > Forms",
+          "description": "Send any page form to Mail, an automation tool, or a webhook, with field mapping and test buttons.",
+          "feature": "Forms that deliver leads, not just collect them.",
+          "advantage": "Submissions are saved first, retried up to five times, and shown with delivery status; keys stay encrypted.",
+          "benefit": "No lost leads when a service hiccups.",
+          "promised_land": "Which means every person who raises a hand actually lands on your list.",
+          "tags": [
+            "forms",
+            "mail",
+            "zapier",
+            "webhook",
+            "leads"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Recent submissions and retry",
+              "slug": "form-submissions",
+              "route": "/editor/:id",
+              "nav_path": "Settings > Forms > Recent submissions",
+              "description": "See received fields and delivery status; retry failed ones.",
+              "feature": "A receipt for every signup.",
+              "advantage": "Failed deliveries have a Retry button.",
+              "benefit": "Proof that forms work.",
+              "promised_land": "Which means you sleep fine the night of a launch.",
+              "tags": [
+                "submissions",
+                "retry",
+                "status"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Site popups",
+          "slug": "site-popups",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Page menu > New Popup",
+          "description": "Project-wide popups from 30 templates, with triggers, frequency, targeting, and a live switch.",
+          "feature": "Popups that work across your whole site.",
+          "advantage": "Changes reach live pages in about five minutes with no republish.",
+          "benefit": "More email signups from traffic you already have.",
+          "promised_land": "Which means visitors who were about to leave become subscribers.",
+          "tags": [
+            "popups",
+            "lead capture",
+            "exit intent",
+            "opt-in"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A gallery of 30 popup templates is instantly visual.",
+            "data_needed": "Template gallery with the free-guide filter and a theme preview applied",
+            "url_hint": "/editor/:id"
+          },
+          "children": [
+            {
+              "name": "Popup template gallery",
+              "slug": "popup-templates",
+              "route": "/editor/:id",
+              "nav_path": "New Popup > gallery",
+              "description": "30 templates filtered by use case (free guide, discount, exit offer, webinar, countdown) and industry, with theme previews.",
+              "feature": "A ready popup for common goals.",
+              "advantage": "Preview every thumbnail in any theme before you choose.",
+              "benefit": "A good-looking popup in one pick.",
+              "promised_land": "Which means your offer shows up polished, not pasted together.",
+              "tags": [
+                "templates",
+                "popup gallery"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Popup design tab",
+              "slug": "popup-design",
+              "route": "/editor/:id",
+              "nav_path": "Popup editor > Design",
+              "description": "Content, one-click themes (Match my site or 15 Mail form themes), background images, placement, overlay, close button, animation, and desktop/mobile preview.",
+              "feature": "Full popup design without code.",
+              "advantage": "Match my site restyles it to your page in one click.",
+              "benefit": "Popups that feel like part of the site.",
+              "promised_land": "Which means visitors trust the offer instead of reaching for the X.",
+              "tags": [
+                "popup design",
+                "theme",
+                "background"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Forms inside popups",
+              "slug": "popup-forms",
+              "route": "/editor/:id",
+              "nav_path": "Popup editor > Design > Form",
+              "description": "Add a Mail form (whole or Fields only), a Quiz quiz, or a Webinar registration.",
+              "feature": "Your real forms inside the popup.",
+              "advantage": "Fields only restyles Mail fields to match the popup.",
+              "benefit": "Signups flow straight into your list or webinar.",
+              "promised_land": "Which means one popup can fill tomorrow's webinar.",
+              "tags": [
+                "mail",
+                "quiz",
+                "webinar",
+                "forms"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Triggers",
+              "slug": "popup-triggers",
+              "route": "/editor/:id",
+              "nav_path": "Popup editor > Triggers",
+              "description": "Exit intent, time on page, scroll depth, and inactivity, with a phone fallback.",
+              "feature": "The popup shows at the right moment.",
+              "advantage": "Phones get their own fallback because they have no mouse.",
+              "benefit": "Fewer annoyed visitors, more signups.",
+              "promised_land": "Which means you ask at the moment people are ready to say yes.",
+              "tags": [
+                "exit intent",
+                "scroll",
+                "timer"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Frequency and Stop after signup",
+              "slug": "popup-frequency",
+              "route": "/editor/:id",
+              "nav_path": "Popup editor > Frequency",
+              "description": "Once per session, every few days, once per visitor, or every view; hide for good after signup.",
+              "feature": "Popups that know when to stop.",
+              "advantage": "Subscribers never see the same ask again.",
+              "benefit": "A site that respects your visitors.",
+              "promised_land": "Which means your fans never feel nagged.",
+              "tags": [
+                "frequency",
+                "stop after signup"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Targeting",
+              "slug": "popup-targeting",
+              "route": "/editor/:id",
+              "nav_path": "Popup editor > Targeting",
+              "description": "All pages, only some, or all except some; all devices, desktop, or mobile.",
+              "feature": "The right popup on the right page.",
+              "advantage": "Pages are grouped by folder and funnel.",
+              "benefit": "Relevant offers only.",
+              "promised_land": "Which means the checkout page stays clean and the blog does the selling.",
+              "tags": [
+                "targeting",
+                "pages",
+                "devices"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Site Popups manager",
+              "slug": "popup-manager",
+              "route": "/editor/:id",
+              "nav_path": "Page menu > Site Popups",
+              "description": "List of popups with live switch, triggers, pages, and frequency; edit, duplicate, delete.",
+              "feature": "Every popup on one screen.",
+              "advantage": "Duplicates start paused, so testing is safe.",
+              "benefit": "Control at a glance.",
+              "promised_land": "Which means running three offers is as easy as running one.",
+              "tags": [
+                "manager",
+                "duplicate"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Button-triggered popups",
+          "slug": "button-popups",
+          "route": "/editor/:id",
+          "nav_path": "Style Editor > link > Popup",
+          "description": "Point a button at a page popup holding any provider's embed code.",
+          "feature": "Click-to-open popups for any form or widget.",
+          "advantage": "Several buttons can share one popup; it runs in its own safe frame.",
+          "benefit": "Two-step opt-ins without extra tools.",
+          "promised_land": "Which means a click becomes a commitment before the visitor thinks twice.",
+          "tags": [
+            "popup",
+            "button",
+            "two-step opt-in",
+            "embed"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Settings, Publishing & Export",
+      "slug": "settings-publishing",
+      "nav_path": "Editor > Settings gear / Publish / Export",
+      "summary": "Page and site settings, global navigation and footer, domains, one-click publishing, and code or ZIP export.",
+      "features": [
+        {
+          "name": "Page Settings",
+          "slug": "page-settings",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Settings > Page",
+          "description": "Name, slug, location, Draft/Live, site index, nav label and order, visual guide, meta, Open Graph, indexing, redirect, exit confirmation, footer, popups, and page scripts.",
+          "feature": "Every page detail in one tab.",
+          "advantage": "SEO, sharing previews, redirects, and per-page footers without code.",
+          "benefit": "Each page is ready for search and social.",
+          "promised_land": "Which means the link you post on Facebook shows the right picture and headline.",
+          "tags": [
+            "page settings",
+            "seo",
+            "open graph",
+            "redirect",
+            "slug"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Page visual guide override",
+              "slug": "page-visual-guide",
+              "route": "/editor/:id",
+              "nav_path": "Page Settings > Visual Guide",
+              "description": "Inherit the project guide or lock this page to any Theme, DESIGN.md, or Brands guide.",
+              "feature": "One page can look different on purpose.",
+              "advantage": "Other pages stay untouched.",
+              "benefit": "Special pages get special design.",
+              "promised_land": "Which means your launch page can shine without redesigning the whole site.",
+              "tags": [
+                "visual guide",
+                "override"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Exit confirmation",
+              "slug": "exit-confirmation",
+              "route": "/editor/:id",
+              "nav_path": "Page Settings > Exit Confirmation",
+              "description": "Ask visitors to confirm before leaving, with your message.",
+              "feature": "A last word before they go.",
+              "advantage": "Your own message.",
+              "benefit": "One more chance to keep a buyer.",
+              "promised_land": "Which means some would-be quitters stay and buy.",
+              "tags": [
+                "exit",
+                "retention"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Page-specific footer",
+              "slug": "page-footer",
+              "route": "/editor/:id",
+              "nav_path": "Page Settings > Footer",
+              "description": "Hide the global footer or use a custom footer for this page.",
+              "feature": "Footers that fit the page.",
+              "advantage": "Sales pages can drop distracting links.",
+              "benefit": "Focused funnel pages.",
+              "promised_land": "Which means nothing leads buyers away from the button.",
+              "tags": [
+                "footer",
+                "funnel"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Site Settings",
+          "slug": "site-settings",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Settings > Site",
+          "description": "Project info, AI settings, favicon, robots and sitemap, preferred www, site-wide Open Graph, site redirect, cookie alert, and Republish All Pages.",
+          "feature": "Site-wide setup in one tab.",
+          "advantage": "Canonical URLs and Twitter Card tags are added automatically.",
+          "benefit": "A professional, search-ready site without an SEO consultant.",
+          "promised_land": "Which means the technical stuff is done and you can focus on selling.",
+          "tags": [
+            "site settings",
+            "favicon",
+            "sitemap",
+            "robots",
+            "cookie"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Scripts and tracking",
+              "slug": "scripts-tracking",
+              "route": "/editor/:id",
+              "nav_path": "Site Settings > Scripts & Tracking",
+              "description": "Add Google Analytics, Meta Pixel, TikTok Pixel, or custom scripts to head, body start, or body end; toggle on and off.",
+              "feature": "Tracking pixels without touching code.",
+              "advantage": "Provider templates prefill the code; just add your ID.",
+              "benefit": "Your ads know who bought.",
+              "promised_land": "Which means your ad money goes to people who actually convert.",
+              "tags": [
+                "tracking",
+                "pixel",
+                "google analytics",
+                "scripts"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Cookie alert",
+              "slug": "cookie-alert",
+              "route": "/editor/:id",
+              "nav_path": "Site Settings > Cookie Alert",
+              "description": "Show a cookie consent banner with your own message.",
+              "feature": "A consent banner in one switch.",
+              "advantage": "Your wording.",
+              "benefit": "Covers the basics for visitors.",
+              "promised_land": "Which means one less legal worry on launch day.",
+              "tags": [
+                "cookie",
+                "consent"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Global navigation and footer",
+          "slug": "global-nav-footer",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Settings > Navigation / Footer",
+          "description": "Pick a template, choose pages and custom links, and edit HTML and CSS with a live preview.",
+          "feature": "One menu and one footer for the whole site.",
+          "advantage": "Change once and every page follows after republishing.",
+          "benefit": "No editing the same menu on twelve pages.",
+          "promised_land": "Which means adding a page to the menu takes a minute, not an afternoon.",
+          "tags": [
+            "navigation",
+            "menu",
+            "footer",
+            "global"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Publish",
+          "slug": "publish",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Top bar > Publish",
+          "description": "Publish every Live page to your hosted address and custom domain; a colored dot shows status.",
+          "feature": "One button puts the site live.",
+          "advantage": "Green, orange, and red status dots; publishing a Draft page makes it Live and offers Make all Live.",
+          "benefit": "Always know what visitors can see.",
+          "promised_land": "Which means launch day is one click, not a checklist panic.",
+          "tags": [
+            "publish",
+            "hosting",
+            "draft",
+            "live",
+            "status"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Draft and Live pages",
+              "slug": "draft-live",
+              "route": "/editor/:id",
+              "nav_path": "Page Settings > Page Status",
+              "description": "Only Live pages appear on your site; Draft keeps a page private.",
+              "feature": "Work in private, publish when ready.",
+              "advantage": "Drafts never leak.",
+              "benefit": "Safe space to build.",
+              "promised_land": "Which means nobody sees the half-finished page.",
+              "tags": [
+                "draft",
+                "live",
+                "privacy"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Republish All Pages",
+              "slug": "republish-all",
+              "route": "/editor/:id",
+              "nav_path": "Site Settings > Publishing",
+              "description": "Push footer, navigation, or site-wide script changes to every page.",
+              "feature": "One click updates the whole site.",
+              "advantage": "Popups and form changes do not even need it.",
+              "benefit": "Site-wide changes, done.",
+              "promised_land": "Which means fixing the footer on fifty pages takes one button.",
+              "tags": [
+                "republish",
+                "global"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Custom domains",
+          "slug": "custom-domains",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Settings > Domains",
+          "description": "Connect your own domain or buy one; DNS records, linking, and checks are handled for you.",
+          "feature": "Your own domain without DNS homework.",
+          "advantage": "The editor's address bar and View Live switch to your domain; the hosted address keeps working.",
+          "benefit": "A real .com for your business.",
+          "promised_land": "Which means customers see a brand, not a subdomain.",
+          "tags": [
+            "domains",
+            "dns",
+            "custom domain",
+            "buy domain"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Export to page builders",
+          "slug": "export",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Top bar > Export",
+          "description": "Copy a page's CSS block and HTML+JS block for other page builders and website platforms, or download page or project ZIPs.",
+          "feature": "Your pages are real files you can take anywhere.",
+          "advantage": "Paste-ready code with copy buttons, plus self-contained ZIPs.",
+          "benefit": "No lock-in.",
+          "promised_land": "Which means you build here and host wherever your client insists.",
+          "tags": [
+            "export",
+            "zip",
+            "ghl",
+            "clickfunnels",
+            "wordpress",
+            "html"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Analytics",
+      "slug": "analytics",
+      "nav_path": "Dashboard > Project ••• > Analytics",
+      "summary": "Built-in traffic analytics for each project: views, visitors, countries, devices, and top pages.",
+      "features": [
+        {
+          "name": "Project analytics dashboard",
+          "slug": "project-analytics",
+          "route": "/analytics/:projectId",
+          "nav_path": "Dashboard > Project ••• > Analytics",
+          "description": "Traffic Over Time chart of page views and unique visitors, with top stats, devices, and top pages.",
+          "feature": "Traffic numbers built in, with no setup.",
+          "advantage": "Ranges from Today to This year, or a custom range.",
+          "benefit": "You see which pages pull their weight.",
+          "promised_land": "Which means you double down on what works instead of guessing.",
+          "tags": [
+            "analytics",
+            "traffic",
+            "visitors",
+            "chart",
+            "devices"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A traffic chart with device breakdown is a strong dashboard shot.",
+            "data_needed": "30 days of real traffic with a visible trend, several top pages, mixed devices",
+            "url_hint": "/analytics/:projectId"
+          },
+          "children": [
+            {
+              "name": "Time ranges",
+              "slug": "analytics-ranges",
+              "route": "/analytics/:projectId",
+              "nav_path": "Analytics > range",
+              "description": "Today, Yesterday, 24 hours, 7, 30, 90 days, 6 or 12 months, this year, last year, or custom.",
+              "feature": "Any window you want.",
+              "advantage": "Custom ranges for campaigns.",
+              "benefit": "Compare launches fairly.",
+              "promised_land": "Which means you know exactly what last week's email did.",
+              "tags": [
+                "date range",
+                "custom range"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Top stats and devices",
+              "slug": "analytics-stats",
+              "route": "/analytics/:projectId",
+              "nav_path": "Analytics > top cards",
+              "description": "Total views, visitors, top country, and top device, plus a device breakdown chart.",
+              "feature": "The headline numbers at a glance.",
+              "advantage": "No spreadsheet needed.",
+              "benefit": "Quick answers.",
+              "promised_land": "Which means you know whether to fix mobile before your coffee cools.",
+              "tags": [
+                "stats",
+                "country",
+                "devices"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Top Pages",
+              "slug": "analytics-top-pages",
+              "route": "/analytics/:projectId",
+              "nav_path": "Analytics > Top Pages",
+              "description": "Your most-visited pages ranked.",
+              "feature": "See which pages get attention.",
+              "advantage": "Ranked for you.",
+              "benefit": "Know where to focus.",
+              "promised_land": "Which means your next hour goes to the page that matters.",
+              "tags": [
+                "top pages"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Superpowers (AI Agent Access)",
+      "slug": "superpowers",
+      "nav_path": "Dashboard > Superpowers panel / Avatar",
+      "summary": "Let your own AI assistant work on your projects, with your approval on every save.",
+      "features": [
+        {
+          "name": "Superpowers setup",
+          "slug": "superpowers-setup",
+          "route": "/",
+          "nav_path": "Dashboard > Avatar > Superpowers Setup / Connection Settings",
+          "description": "A Dashboard panel plus Setup, Guide, and Connection Settings links to connect your agent.",
+          "feature": "Your coding agent can work inside Pages.",
+          "advantage": "Connect once; the agent edits a section you select or whole pages.",
+          "benefit": "Your AI assistant does the busy work across projects.",
+          "promised_land": "Which means you hand off the grunt work and keep the decisions.",
+          "tags": [
+            "superpowers",
+            "mcp",
+            "agent",
+            "codex"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Multi-page change sets",
+          "slug": "multi-page-change-sets",
+          "route": "/god-mode/batches/:id",
+          "nav_path": "Superpowers > review link",
+          "description": "Your agent prepares one change across up to 50 pages; review before and after, then approve one save.",
+          "feature": "Site-wide edits with a single review.",
+          "advantage": "Every page shows a before/after; stale or unsaved pages block the save; the link lasts 24 hours and can be cancelled.",
+          "benefit": "Big changes, fully checked.",
+          "promised_land": "Which means a sitewide SEO fix takes one approval, not fifty edits.",
+          "tags": [
+            "batch",
+            "multi-page",
+            "review",
+            "approval"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "A before/after review across pages shows safe AI automation.",
+            "data_needed": "A change set of 5+ pages with summaries and HTML diffs",
+            "url_hint": "/god-mode/batches/:id"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Help & User Guide",
+      "slug": "help",
+      "nav_path": "Avatar > User Guide",
+      "summary": "A public, searchable in-app guide with dated updates and a link to support.",
+      "features": [
+        {
+          "name": "User Guide",
+          "slug": "user-guide",
+          "route": "/user-guide",
+          "nav_path": "Avatar > User Guide",
+          "description": "A side-menu guide with search, What's New dates, and support links; open to everyone.",
+          "feature": "Answers inside the app.",
+          "advantage": "Searchable, dated, and readable before you even sign up.",
+          "benefit": "You get unstuck on your own, fast.",
+          "promised_land": "Which means most questions get answered right away instead of waiting on support.",
+          "tags": [
+            "help",
+            "guide",
+            "docs",
+            "whats new",
+            "support"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "ai-chat",
+    "premium-templates",
+    "template-libraries",
+    "blocks-library",
+    "site-popups",
+    "project-analytics",
+    "live-canvas",
+    "block-mode",
+    "sparkle-rewrite",
+    "clone-a-site",
+    "connected-apps-elements",
+    "design-system-panel",
+    "my-projects-grid"
+  ],
+  "motion_moments": [
+    {
+      "slug": "chat-builds-section",
+      "title": "Say it, see it",
+      "steps": [
+        "Select the hero block",
+        "Type 'Add a 3-tier pricing section below this' in chat",
+        "Agent Activity cards tick through",
+        "Pricing section appears in the preview"
+      ],
+      "duration_s": 7,
+      "route": "/editor/:id"
+    },
+    {
+      "slug": "premium-import",
+      "title": "A designed site in one pick",
+      "steps": [
+        "Open Templates > Premium Templates",
+        "Click a pack tile",
+        "Toggle Light to Dark and desktop to mobile",
+        "Click Use Premium and watch pages land"
+      ],
+      "duration_s": 6,
+      "route": "/editor/:id"
+    },
+    {
+      "slug": "block-theme-toggle",
+      "title": "One click on-brand",
+      "steps": [
+        "Click a borrowed block",
+        "Press the palette button",
+        "Section reskins to the project theme",
+        "Press again to flip back"
+      ],
+      "duration_s": 4,
+      "route": "/editor/:id"
+    },
+    {
+      "slug": "popup-template-to-live",
+      "title": "Popup in under a minute",
+      "steps": [
+        "Click + > New Popup",
+        "Pick the Free guide template",
+        "Switch Theme to Match my site",
+        "Tick Exit intent and flip Live"
+      ],
+      "duration_s": 6,
+      "route": "/editor/:id"
+    }
+  ]
+}

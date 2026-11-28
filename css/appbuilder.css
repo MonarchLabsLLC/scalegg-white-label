@@ -1,0 +1,47 @@
+/* Apps page (/apps/). The page reuses css/pagebuilder.css for its
+   sections; this file only holds what is specific to Apps. */
+
+/* Two-product note: Pages for pages, Apps for applications. */
+.ab-page .pb-old-way {
+  padding: clamp(56px, 7vw, 96px) 0;
+}
+
+.ab-page .pb-old-way a {
+  text-underline-offset: 4px;
+}
+
+/* The "Going live" feature row sits on the navy publish section, so its copy is light. */
+.ab-page .pb-export .fr .fr-title,
+.ab-page .pb-export .fr .fr-link {
+  color: #fff;
+}
+
+.ab-page .pb-export .fr .fr-text {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.ab-page .pb-export .fr .fr-link:focus-visible {
+  outline-color: #fff;
+}
+
+/* Apps's cards carry a little more text than Pages's. */
+.ab-page .pb-safety-card p {
+  font-size: 14px;
+}
+
+/* A three-card row (the GitHub section). Three across down to tablet, so no
+   card is left alone on a second row; one column on phones. */
+.ab-page .pb-safety-grid--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 760px) {
+  .ab-page .pb-safety-grid--three {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ab-page .pb-catalog-card h3 {
+  max-width: 17ch;
+  font-size: clamp(26px, 3vw, 40px);
+}

@@ -1,0 +1,1503 @@
+{
+  "app": "Images",
+  "slug": "images",
+  "site_page": "/images/",
+  "tagline": "Make it. Fix it. Package it. One image workspace.",
+  "elevator_pitch": "Images is one AI image workspace with 10 tools: generate, edit, blend references, upscale, mock up products, build campaign graphics, clone thumbnails, and make headshots. Every image lands in one searchable gallery with its prompt and model, ready to edit again or send to Studio video.",
+  "in_app_guide_route": "/user-guide",
+  "areas": [
+    {
+      "name": "Dashboard",
+      "slug": "dashboard",
+      "nav_path": "Header > Dashboard",
+      "summary": "The command deck. Every Images tool as a poster card, plus your latest images.",
+      "features": [
+        {
+          "name": "Command Deck",
+          "slug": "command-deck",
+          "route": "/dashboard",
+          "nav_path": "Header > Dashboard",
+          "description": "Hero panel with Start creating and Open library buttons.",
+          "feature": "A home screen with two big buttons: Start creating and Open library.",
+          "advantage": "You go from login to making an image in one click. No hunting through menus.",
+          "benefit": "You start work the moment you sit down.",
+          "promised_land": "Which means the idea in your head hits the screen before it fades.",
+          "tags": [
+            "dashboard",
+            "home",
+            "start",
+            "library"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Dark hero panel with bold headline and four-step strip looks premium.",
+            "data_needed": "Signed-in account; no data needed beyond header avatar and credits.",
+            "url_hint": "/dashboard"
+          },
+          "children": []
+        },
+        {
+          "name": "Recent Generations",
+          "slug": "recent-generations",
+          "route": "/dashboard",
+          "nav_path": "Dashboard > Recent generations",
+          "description": "Your newest images in a strip on the dashboard.",
+          "feature": "Your latest images sit right on the home screen.",
+          "advantage": "You see what you made last time without opening the gallery.",
+          "benefit": "You pick up yesterday's work in seconds.",
+          "promised_land": "Which means you never lose the thread on a campaign you started last night.",
+          "tags": [
+            "recent",
+            "history",
+            "gallery"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A row of real, colorful images proves output quality at a glance.",
+            "data_needed": "8+ recent varied generations: product shots, thumbnails, headshots.",
+            "url_hint": "/dashboard"
+          },
+          "children": []
+        },
+        {
+          "name": "Tool Directory",
+          "slug": "tool-directory",
+          "route": "/dashboard",
+          "nav_path": "Dashboard > Core tools / YouTube tools / Studio suite / Resources",
+          "description": "Poster cards for every tool, grouped Make, Package, Expand, Source.",
+          "feature": "Every tool shows as a picture card grouped by job: Make, Package, Expand, Source.",
+          "advantage": "You pick the tool by the result you want, not by a cryptic menu name.",
+          "benefit": "You find the right tool fast, even on day one.",
+          "promised_land": "Which means you feel like a pro from the first session, not a student reading manuals.",
+          "tags": [
+            "tools",
+            "directory",
+            "catalog",
+            "studio",
+            "stock"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Grid of poster-art tool cards is the single best overview shot of the product.",
+            "data_needed": "Default poster art; nothing user-specific.",
+            "url_hint": "/dashboard"
+          },
+          "children": [
+            {
+              "name": "Studio Suite Launchers",
+              "slug": "studio-launchers",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > 03 / Expand",
+              "description": "Cards that open AI Video, Storyboard, UGC, Thumbnail, Infographic, Mind Map and Process Map studios.",
+              "feature": "Launch cards for the Studio video and visual studios.",
+              "advantage": "Your image work connects straight to video and diagram tools on the same account.",
+              "benefit": "One login covers stills, video, and visuals.",
+              "promised_land": "Which means your campaign grows from one picture to a full content kit without a new signup.",
+              "tags": [
+                "studio",
+                "video",
+                "storyboard",
+                "ugc",
+                "infographic",
+                "mind map"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Resources: My Gallery and Stock",
+              "slug": "dashboard-resources",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > 04 / Source",
+              "description": "Shortcut cards to your gallery and stock photo search.",
+              "feature": "Shortcut cards to your gallery and to stock photo search.",
+              "advantage": "Your own images and real photography are one click away.",
+              "benefit": "You grab the asset you need without leaving the app.",
+              "promised_land": "Which means no more digging through Downloads folders at 11pm.",
+              "tags": [
+                "gallery",
+                "stock",
+                "pexels"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Workspace",
+      "slug": "workspace",
+      "nav_path": "Header > Workspace",
+      "summary": "One screen: tool sidebar on the left, the active tool on top, your gallery below.",
+      "features": [
+        {
+          "name": "Generation Mode Switcher",
+          "slug": "generation-mode-switcher",
+          "route": "/workspace",
+          "nav_path": "Workspace > Sidebar > Generation Mode",
+          "description": "Quick menu grouping the 10 tools into Create & edit, Campaign assets, YouTube & portraits.",
+          "feature": "A dropdown that groups all 10 tools by job.",
+          "advantage": "You switch from editing to mockups to headshots without leaving the page.",
+          "benefit": "Your gallery and context stay put while the tool changes.",
+          "promised_land": "Which means you move through a whole campaign in one sitting, in one tab.",
+          "tags": [
+            "switcher",
+            "modes",
+            "tools",
+            "menu"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Open grouped menu shows breadth of tools.",
+            "data_needed": "Menu opened over a populated gallery.",
+            "url_hint": "/workspace"
+          },
+          "children": [
+            {
+              "name": "Explore All Tools Catalog",
+              "slug": "explore-all-tools",
+              "route": "/workspace",
+              "nav_path": "Workspace > Generation Mode > Explore all tools",
+              "description": "Large searchable catalog titled 'What do you want to make?'.",
+              "feature": "A big visual catalog with a search box for tools, workflows, or outcomes.",
+              "advantage": "Type what you want, like 'thumbnail', and the right tool appears.",
+              "benefit": "You never guess which tool to use.",
+              "promised_land": "Which means you spend your time making, not figuring out the software.",
+              "tags": [
+                "catalog",
+                "search",
+                "explore"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Full-screen poster grid with search looks like a creative app store.",
+                "data_needed": "Default catalog; optionally a search term typed.",
+                "url_hint": "/workspace"
+              },
+              "children": []
+            },
+            {
+              "name": "More Cool Apps Picker",
+              "slug": "more-cool-apps",
+              "route": "/workspace",
+              "nav_path": "Workspace > Generation Mode > More cool apps!",
+              "description": "Opens Studio apps picker and Unified Gallery link.",
+              "feature": "A picker that jumps you to Studio's video and visual studios.",
+              "advantage": "Next-step tools sit inside the same menu you already use.",
+              "benefit": "You go from image to video in one move.",
+              "promised_land": "Which means your still image can become a moving ad the same afternoon.",
+              "tags": [
+                "studio",
+                "unified gallery",
+                "video"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Collapsible Sidebar",
+          "slug": "collapsible-sidebar",
+          "route": "/workspace",
+          "nav_path": "Workspace > Sidebar",
+          "description": "Hide the tool options to give the gallery more room.",
+          "feature": "Collapse the settings panel with one click.",
+          "advantage": "The gallery gets the full screen when you are reviewing.",
+          "benefit": "You judge images big, not squinting at thumbnails.",
+          "promised_land": "Which means you catch the flaw before your customer does.",
+          "tags": [
+            "sidebar",
+            "layout",
+            "collapse"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform App Launcher & Workspace Switcher",
+          "slug": "app-launcher",
+          "route": "/workspace",
+          "nav_path": "Header > App launcher (next to logo)",
+          "description": "Jump to other The CRM Platform apps and switch team workspaces.",
+          "feature": "A launcher beside the logo that opens your other The CRM Platform apps and shows your current team workspace.",
+          "advantage": "You switch apps and teams without new logins.",
+          "benefit": "One account runs your whole marketing stack.",
+          "promised_land": "Which means you stop juggling passwords and tabs and just get the work out.",
+          "tags": [
+            "launcher",
+            "the crm platform",
+            "workspace",
+            "team",
+            "sso"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Images Tools",
+      "slug": "tools",
+      "nav_path": "Workspace > Generation Mode",
+      "summary": "Ten focused tools, each built for one kind of image job.",
+      "features": [
+        {
+          "name": "Text-to-Image",
+          "slug": "text-to-image",
+          "route": "/workspace?mode=text-to-image",
+          "nav_path": "Workspace > Generation Mode > Create & edit > Text-to-Image",
+          "description": "Type a prompt, pick a model, style, ratio and quality, get up to 4 images.",
+          "feature": "Write what you want. Pick a model, style, and shape. Get 1, 2, or 4 images.",
+          "advantage": "Three top models and 34 tested styles sit behind one prompt box.",
+          "benefit": "You get a usable image without hiring a designer or learning Photoshop.",
+          "promised_land": "Which means your post, ad, or page goes live today instead of waiting on someone else.",
+          "tags": [
+            "generate",
+            "prompt",
+            "styles",
+            "aspect ratio",
+            "animated gif"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Prompt box plus a fresh grid of results is the core product shot.",
+            "data_needed": "A vivid prompt and 4 finished high-quality images in the gallery below.",
+            "url_hint": "/workspace?mode=text-to-image"
+          },
+          "children": [
+            {
+              "name": "Model Picker",
+              "slug": "model-picker",
+              "route": "/workspace?mode=text-to-image",
+              "nav_path": "Text-to-Image > Model",
+              "description": "Choose from three image models: one all-round, one fast default, one for extra detail.",
+              "feature": "Pick the AI model per job: fast, detailed, or strong at text.",
+              "advantage": "You match the engine to the image instead of settling for one.",
+              "benefit": "Better results with fewer retries.",
+              "promised_land": "Which means you stop burning credits and hours on 'almost right'.",
+              "tags": [
+                "models",
+                "fast",
+                "detailed"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "One from Each Model Comparison",
+              "slug": "one-from-each",
+              "route": "/workspace?mode=text-to-image",
+              "nav_path": "Text-to-Image > Model > One from Each",
+              "description": "Run one prompt through three models at once and compare.",
+              "feature": "One prompt, three models, three results side by side.",
+              "advantage": "No re-typing the prompt in three tabs. Each result keeps its model name.",
+              "benefit": "You see which model nails your idea, then stick with it.",
+              "promised_land": "Which means you pick the winner with your own eyes, not a guess.",
+              "tags": [
+                "compare",
+                "models",
+                "side by side",
+                "one from each"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Three different-looking results from one prompt is instantly persuasive.",
+                "data_needed": "One prompt run with One from Each showing three distinct strong results labeled by model.",
+                "url_hint": "/workspace?mode=text-to-image"
+              },
+              "children": []
+            },
+            {
+              "name": "Images Style Gallery",
+              "slug": "images-styles",
+              "route": "/workspace?mode=text-to-image",
+              "nav_path": "Text-to-Image > Choose Style",
+              "description": "34 visual styles with previews and favorites.",
+              "feature": "34 tested looks, from photoreal to Pixar to cyberpunk, with preview images.",
+              "advantage": "Click a look instead of writing art-school prompt words.",
+              "benefit": "You get a consistent style every time.",
+              "promised_land": "Which means your brand looks deliberate, not like random AI roulette.",
+              "tags": [
+                "styles",
+                "presets",
+                "favorite styles"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Style preview grid is colorful and self-explanatory.",
+                "data_needed": "Style modal open with preview thumbnails; one style favorited.",
+                "url_hint": "/workspace?mode=text-to-image"
+              },
+              "children": []
+            },
+            {
+              "name": "Enhance Prompt",
+              "slug": "enhance-prompt",
+              "route": "/workspace?mode=text-to-image",
+              "nav_path": "Text-to-Image > Enhance Prompt",
+              "description": "AI rewrites a short prompt into a detailed one before generating.",
+              "feature": "A toggle that turns your five-word idea into a rich, detailed prompt.",
+              "advantage": "AI adds lighting, mood, and composition you did not think to write.",
+              "benefit": "Better images from lazy prompts.",
+              "promised_land": "Which means you never stare at a blank box wondering what words to use.",
+              "tags": [
+                "prompt enhancement",
+                "ai rewrite"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Aspect Ratio Picker",
+              "slug": "aspect-ratio",
+              "route": "/workspace?mode=text-to-image",
+              "nav_path": "Text-to-Image > Aspect Ratio",
+              "description": "The shapes you can pick change with the model you choose.",
+              "feature": "Pick square, portrait, or wide. Only the shapes the model supports show up.",
+              "advantage": "No failed runs from a shape the model cannot make.",
+              "benefit": "Images come out sized for the feed, story, or banner.",
+              "promised_land": "Which means no awkward cropping that cuts off your product or your head.",
+              "tags": [
+                "aspect ratio",
+                "size",
+                "format"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Quality Setting",
+              "slug": "quality-setting",
+              "route": "/workspace?mode=text-to-image",
+              "nav_path": "Text-to-Image > Quality",
+              "description": "Low, Medium, or High quality on the models that support it.",
+              "feature": "Choose Low, Medium, or High quality.",
+              "advantage": "Draft cheap, then spend on the final.",
+              "benefit": "You control cost per image.",
+              "promised_land": "Which means you explore freely and only pay up for the keeper.",
+              "tags": [
+                "quality",
+                "cost",
+                "credits"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Output Count",
+              "slug": "output-count",
+              "route": "/workspace?mode=text-to-image",
+              "nav_path": "Text-to-Image > Number of images",
+              "description": "Generate 1, 2, or 4 images per run.",
+              "feature": "Ask for 1, 2, or 4 images in one click.",
+              "advantage": "More options per try.",
+              "benefit": "You pick the best instead of hoping the first is good.",
+              "promised_land": "Which means you walk away with a keeper, not a compromise.",
+              "tags": [
+                "batch",
+                "quantity"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Animated GIFs",
+              "slug": "animated-gifs",
+              "route": "/workspace?mode=text-to-image",
+              "nav_path": "Text-to-Image or Image-to-Image Edit > Animated GIF",
+              "description": "Make a looping GIF from a prompt, or bring an existing picture to life. Pick 6 to 16 frames and a speed.",
+              "feature": "Flip on Animated GIF, or just type 'make me a gif of...'. Pick the frames and the speed.",
+              "advantage": "No video tool or GIF maker needed. It turns on by itself when you ask for a GIF.",
+              "benefit": "You get moving images for posts, emails, and ads in one step.",
+              "promised_land": "Which means your content moves and grabs the eye while everyone else's sits still.",
+              "tags": [
+                "animated gif",
+                "gif",
+                "animation",
+                "loop"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Text Art",
+          "slug": "text-art-ideogram",
+          "route": "/workspace",
+          "nav_path": "Workspace > Generation Mode > Create & edit > Text Art",
+          "description": "Typography-first images with readable words.",
+          "feature": "A mode built for images with words in them: logos, posters, quote cards.",
+          "advantage": "Put your words in quotes and the model renders them as readable text.",
+          "benefit": "You get text-heavy graphics without a designer.",
+          "promised_land": "Which means your promo poster reads clean, not like garbled AI gibberish.",
+          "tags": [
+            "typography",
+            "logo",
+            "poster",
+            "text art",
+            "text in image"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Crisp readable text in a generated image is a visible wow.",
+            "data_needed": "Several outputs of posters/logos with clearly spelled headline text.",
+            "url_hint": "/workspace?mode=text-art-ideogram"
+          },
+          "children": [
+            {
+              "name": "Text Art Style Gallery",
+              "slug": "ideogram-styles",
+              "route": "/workspace",
+              "nav_path": "Text Art > Choose Text Art Style",
+              "description": "64 built-in text art presets with visual previews.",
+              "feature": "64 built-in text art looks: Bauhaus, Travel Poster, Magazine Editorial, and more.",
+              "advantage": "Styles tuned for the model, not bolted on.",
+              "benefit": "Pro design looks in one click.",
+              "promised_land": "Which means your graphic looks like it came from an agency.",
+              "tags": [
+                "text art",
+                "styles",
+                "presets"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "64-tile preview grid is visually rich.",
+                "data_needed": "Ideogram style modal open, all previews loaded.",
+                "url_hint": "/workspace?mode=text-art-ideogram"
+              },
+              "children": []
+            },
+            {
+              "name": "Images Style in Text Art",
+              "slug": "text-art-images-style",
+              "route": "/workspace",
+              "nav_path": "Text Art > Choose Images Style",
+              "description": "Use the 34 Images styles instead; only one style system is active.",
+              "feature": "Use the 34 shared Images styles in Text Art too. Picking one clears the other.",
+              "advantage": "No mixed signals to the model.",
+              "benefit": "Predictable, clean style results.",
+              "promised_land": "Which means you get the look you asked for, the first time.",
+              "tags": [
+                "styles",
+                "images styles"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Image-to-Image Edit",
+          "slug": "image-to-image-edit",
+          "route": "/workspace?mode=image-to-image-edit",
+          "nav_path": "Workspace > Generation Mode > Create & edit > Image-to-Image Edit",
+          "description": "Upload one image and describe what to change.",
+          "feature": "Upload a photo. Say what to change and what to keep.",
+          "advantage": "Plain-English edits replace masks, layers, and Photoshop skills.",
+          "benefit": "You fix or restyle images in seconds.",
+          "promised_land": "Which means that 'almost perfect' photo finally becomes the one you post.",
+          "tags": [
+            "edit",
+            "photo edit",
+            "background change",
+            "reference"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Before/after edit is the clearest proof of AI editing.",
+            "data_needed": "A real source photo plus an edited result (e.g., background swapped).",
+            "url_hint": "/workspace?mode=image-to-image-edit"
+          },
+          "children": [
+            {
+              "name": "Edit from Gallery",
+              "slug": "edit-from-gallery",
+              "route": "/workspace",
+              "nav_path": "Gallery > Image > Edit",
+              "description": "Load any gallery image straight into the editor.",
+              "feature": "Hit Edit on any gallery image and it loads into the editor.",
+              "advantage": "No download and re-upload.",
+              "benefit": "You iterate on a keeper in one click.",
+              "promised_land": "Which means you keep refining until it is right, without friction killing the momentum.",
+              "tags": [
+                "iterate",
+                "edit",
+                "gallery"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "One from Each Edit Comparison",
+              "slug": "edit-one-from-each",
+              "route": "/workspace?mode=image-to-image-edit",
+              "nav_path": "Image-to-Image Edit > Model > One from Each",
+              "description": "Same edit run through three editing models.",
+              "feature": "Run the same edit on three models at once.",
+              "advantage": "You see which model respects your photo best.",
+              "benefit": "Fewer ruined edits.",
+              "promised_land": "Which means your face, product, and logo stay intact while the rest changes.",
+              "tags": [
+                "compare",
+                "edit models"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Mark Area to Change",
+              "slug": "mark-area-to-change",
+              "route": "/workspace?mode=image-to-image-edit",
+              "nav_path": "Image-to-Image Edit > Mark area to change",
+              "description": "Box, circle, draw, point at, or write a note on the part of the picture you want changed. Move, resize, recolor, or delete any mark.",
+              "feature": "Draw right on your picture to show exactly what should change. Every mark can be moved, resized, or deleted.",
+              "advantage": "You point at the spot instead of trying to describe it in words. Marks never show up in the result.",
+              "benefit": "The edit lands where you want it and leaves the rest alone.",
+              "promised_land": "Which means you fix the one thing that is wrong without wrecking the parts you love.",
+              "tags": [
+                "markup",
+                "mark area",
+                "box",
+                "circle",
+                "arrow",
+                "note",
+                "targeted edit"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Multi-Image Reference Transfer",
+          "slug": "multi-image-reference-transfer",
+          "route": "/workspace?mode=dream-multi",
+          "nav_path": "Workspace > Generation Mode > Create & edit > Multi-Image Ref Transfer",
+          "description": "Combine 2 to 14 reference images into one new image.",
+          "feature": "Upload 2 to 14 images. Say 'person from image 1, outfit from image 2, setting from image 3'.",
+          "advantage": "You direct the AI with pictures, not just words.",
+          "benefit": "You build exact scenes: your product, your model, your location.",
+          "promised_land": "Which means the image in your head finally shows up on screen, not a random cousin of it.",
+          "tags": [
+            "composite",
+            "references",
+            "blend",
+            "style transfer",
+            "pose"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Row of input references feeding one composite result is visually striking.",
+            "data_needed": "3-4 distinct reference images (person, outfit, setting) and the combined output.",
+            "url_hint": "/workspace?mode=dream-multi"
+          },
+          "children": [
+            {
+              "name": "Guided Examples",
+              "slug": "multi-image-examples",
+              "route": "/workspace?mode=dream-multi",
+              "nav_path": "Multi-Image > Example",
+              "description": "10 starter recipes: Object Replace, Light Render, Style Transfer, Pose, Expression, Hair, Font, Pattern, Background, In-context.",
+              "feature": "Ten ready recipes with a sample prompt for common blends.",
+              "advantage": "You start from a working pattern, not a blank page.",
+              "benefit": "Your first composite works.",
+              "promised_land": "Which means you skip the trial-and-error phase entirely.",
+              "tags": [
+                "examples",
+                "recipes",
+                "pose",
+                "hair",
+                "lighting"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Style Preview as Reference",
+              "slug": "style-as-reference",
+              "route": "/workspace?mode=dream-multi",
+              "nav_path": "Multi-Image > Add reference > Style",
+              "description": "Use an Images or text art style preview as a reference image.",
+              "feature": "Drop a style preview in as a reference.",
+              "advantage": "Borrow a look without finding a sample image yourself.",
+              "benefit": "Styled composites fast.",
+              "promised_land": "Which means your product shot gets a signature look in one step.",
+              "tags": [
+                "style",
+                "reference"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Image Upscaler",
+          "slug": "image-upscaler",
+          "route": "/workspace?mode=image-upscaler",
+          "nav_path": "Workspace > Generation Mode > Create & edit > Image Upscaler",
+          "description": "Topaz 2x or 4x upscale with face recovery and before/after slider.",
+          "feature": "Enlarge an image 2x or 4x. Rebuild edges, texture, and faces.",
+          "advantage": "A drag slider shows original versus enhanced before you download.",
+          "benefit": "Small or soft images become print- and banner-ready.",
+          "promised_land": "Which means that old low-res photo can finally go on the big hero banner without looking blurry.",
+          "tags": [
+            "upplatform",
+            "topaz",
+            "resolution",
+            "face recovery",
+            "enhance"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Before/after comparison slider is inherently visual.",
+            "data_needed": "A soft low-res portrait upscaled 4x with slider mid-way.",
+            "url_hint": "/workspace?mode=image-upscaler"
+          },
+          "children": [
+            {
+              "name": "Face Recovery Toggle",
+              "slug": "face-recovery",
+              "route": "/workspace?mode=image-upscaler",
+              "nav_path": "Image Upscaler > Face recovery",
+              "description": "Turn face restoration on for people, off for art.",
+              "feature": "Turn face repair on for people, off for artwork.",
+              "advantage": "Faces stay sharp without over-processing illustrations.",
+              "benefit": "Natural-looking results.",
+              "promised_land": "Which means your team photo looks like your team, not wax figures.",
+              "tags": [
+                "faces",
+                "portrait"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Output Format",
+              "slug": "upscale-format",
+              "route": "/workspace?mode=image-upscaler",
+              "nav_path": "Image Upscaler > JPEG / PNG",
+              "description": "Choose JPEG or PNG output.",
+              "feature": "Export JPEG or PNG.",
+              "advantage": "Get the right file for web or print.",
+              "benefit": "No converting later.",
+              "promised_land": "Which means the file drops straight into your page or print order.",
+              "tags": [
+                "jpeg",
+                "png",
+                "export"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Before/After Slider",
+              "slug": "upscale-compare",
+              "route": "/workspace?mode=image-upscaler",
+              "nav_path": "Image Upscaler > Result",
+              "description": "Drag to compare original and upscaled.",
+              "feature": "Drag a slider across the original and the upscale.",
+              "advantage": "You see the gain before you commit.",
+              "benefit": "Confidence the file is better.",
+              "promised_land": "Which means no surprises when it prints big.",
+              "tags": [
+                "compare",
+                "slider"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Stock Images (Non-AI)",
+          "slug": "stock-images",
+          "route": "/workspace?mode=royalty-free-images",
+          "nav_path": "Workspace > Generation Mode > Campaign assets > Stock Images",
+          "description": "Search stock photos and save them to your gallery.",
+          "feature": "Search real stock photos inside Images.",
+          "advantage": "Real photography sits beside your AI images, with photographer credit kept.",
+          "benefit": "You get authentic photos when AI is the wrong fit.",
+          "promised_land": "Which means you never have to pass off a fake photo when you need a real one.",
+          "tags": [
+            "stock",
+            "pexels",
+            "photos",
+            "royalty free"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Grid of stock photo search results looks rich.",
+            "data_needed": "Search for a popular term (e.g., 'coffee shop') with a full results grid.",
+            "url_hint": "/workspace?mode=royalty-free-images"
+          },
+          "children": []
+        },
+        {
+          "name": "Mockups",
+          "slug": "mockups",
+          "route": "/workspace?mode=mockups",
+          "nav_path": "Workspace > Generation Mode > Campaign assets > Mockups",
+          "description": "Put one flat design on up to 32 device, book, box and bundle templates.",
+          "feature": "Put one cover design onto 32 3D products: devices, books, boxes, bundles.",
+          "advantage": "Pick many templates, run them all in one batch.",
+          "benefit": "Pro product shots for your course, ebook, or software, no designer.",
+          "promised_land": "Which means your offer looks like a real, valuable product the moment someone lands on your page.",
+          "tags": [
+            "mockup",
+            "product",
+            "ebook",
+            "course",
+            "bundle",
+            "3d"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Template grid and finished 3D bundle mockups are high-impact visuals.",
+            "data_needed": "Template grid with several checked; finished mockups of one cover across book, box, devices.",
+            "url_hint": "/workspace?mode=mockups"
+          },
+          "children": [
+            {
+              "name": "Template Picker",
+              "slug": "mockup-template-picker",
+              "route": "/workspace?mode=mockups",
+              "nav_path": "Mockups > Step 1 > Choose Your Mockups",
+              "description": "Checkbox grid of 32 templates with Select All.",
+              "feature": "A checkbox grid of 32 templates by category, with Select All.",
+              "advantage": "Choose one or all in seconds.",
+              "benefit": "A full product kit from one run.",
+              "promised_land": "Which means your sales page, ads, and emails all get matching product images at once.",
+              "tags": [
+                "templates",
+                "devices",
+                "books",
+                "boxes",
+                "bundles"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Visual template grid.",
+                "data_needed": "Grid with 6-8 templates checked.",
+                "url_hint": "/workspace?mode=mockups"
+              },
+              "children": []
+            },
+            {
+              "name": "Flat Creator",
+              "slug": "mockup-flat-creator",
+              "route": "/workspace?mode=mockups",
+              "nav_path": "Mockups > Step 2 > Create Your Flat",
+              "description": "Generate a flat (Box, Report, Bestseller Book, Magazine, All Purpose), upload one, or pick from gallery.",
+              "feature": "Make the cover art three ways: generate it, upload it, or pick from your gallery.",
+              "advantage": "No design file needed to start.",
+              "benefit": "You go from idea to cover to mockup in one flow.",
+              "promised_land": "Which means you can launch an offer that did not exist this morning.",
+              "tags": [
+                "flat",
+                "cover",
+                "book cover",
+                "box"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Mockup Progress Tracker",
+              "slug": "mockup-progress",
+              "route": "/workspace?mode=mockups",
+              "nav_path": "Mockups > Generate > Progress",
+              "description": "Modal tracks each mockup as it finishes.",
+              "feature": "A progress window tracks each mockup.",
+              "advantage": "You see what is done and what is running.",
+              "benefit": "No wondering if it worked.",
+              "promised_land": "Which means you can plan your launch around real finish times.",
+              "tags": [
+                "progress",
+                "batch"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Marketing Presets",
+          "slug": "marketing-presets",
+          "route": "/workspace?mode=marketing-presets",
+          "nav_path": "Workspace > Generation Mode > Campaign assets > Marketing Presets",
+          "description": "25 campaign layouts; describe the brief, get a finished graphic.",
+          "feature": "Pick one of 25 campaign layouts. Type a short brief. Get a finished graphic.",
+          "advantage": "The layout, size, and design rules are built in. You only bring the message.",
+          "benefit": "Ads, email headers, webinar promos, and pins without a blank canvas.",
+          "promised_land": "Which means your campaign ships on schedule, even when the designer is booked.",
+          "tags": [
+            "ads",
+            "social",
+            "email header",
+            "webinar",
+            "campaign",
+            "templates"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Categorized preset gallery plus a finished ad is highly visual.",
+            "data_needed": "Preset gallery open on Paid Ads; one finished Meta Feed Ad with real brand copy.",
+            "url_hint": "/workspace?mode=marketing-presets"
+          },
+          "children": [
+            {
+              "name": "Preset Gallery with Category Filter",
+              "slug": "preset-gallery",
+              "route": "/workspace?mode=marketing-presets",
+              "nav_path": "Marketing Presets > Step 1",
+              "description": "Filter by Paid Ads, Organic Social, Email & Lead Gen, Sales, Launch & Webinar, Content, Video & Podcast, Brand.",
+              "feature": "Filter 25 presets by campaign type.",
+              "advantage": "Find the exact format for the channel.",
+              "benefit": "Right size, right layout, first time.",
+              "promised_land": "Which means no more ads rejected or cropped for the wrong dimensions.",
+              "tags": [
+                "categories",
+                "filter",
+                "presets"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Brief and Brand References",
+              "slug": "preset-describe",
+              "route": "/workspace?mode=marketing-presets",
+              "nav_path": "Marketing Presets > Step 2",
+              "description": "Describe brand, headline, CTA, colors; add up to 5 reference images.",
+              "feature": "Write your headline, offer, and colors. Add up to 5 product or logo images.",
+              "advantage": "The graphic uses your real product and brand, not stock filler.",
+              "benefit": "On-brand assets.",
+              "promised_land": "Which means your ad looks like you, so people remember you.",
+              "tags": [
+                "brief",
+                "brand",
+                "logo",
+                "references"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "YouTube Thumbnail Cloner",
+          "slug": "youtube-thumbnail-cloner",
+          "route": "/workspace?mode=youtube-thumbnail-cloner",
+          "nav_path": "Workspace > Generation Mode > YouTube & portraits > YouTube Thumbnail Cloner",
+          "description": "3-step wizard: pick a thumbnail, swap in your person or face, rewrite the text.",
+          "feature": "Take a thumbnail that works. Swap in you. Rewrite the words.",
+          "advantage": "You reuse a proven layout instead of designing from scratch.",
+          "benefit": "Click-worthy thumbnails in minutes.",
+          "promised_land": "Which means your video gets the clicks it deserves instead of dying in the feed.",
+          "tags": [
+            "youtube",
+            "thumbnail",
+            "face swap",
+            "clone"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Before/after thumbnail with your face swapped in is a showstopper.",
+            "data_needed": "Source thumbnail, replacement photo, and final four variations with new text.",
+            "url_hint": "/workspace?mode=youtube-thumbnail-cloner"
+          },
+          "children": [
+            {
+              "name": "Thumbnail Source",
+              "slug": "thumbnail-source",
+              "route": "/workspace?mode=youtube-thumbnail-cloner",
+              "nav_path": "Thumbnail Cloner > Step 1",
+              "description": "Paste a YouTube URL, pick a curated template, or upload.",
+              "feature": "Start from a YouTube link, a curated template, or your own upload.",
+              "advantage": "Grab any thumbnail you admire in seconds.",
+              "benefit": "A ready starting point.",
+              "promised_land": "Which means you model what already works instead of guessing.",
+              "tags": [
+                "youtube url",
+                "templates",
+                "upload"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Person Swap / Face Swap",
+              "slug": "person-face-swap",
+              "route": "/workspace?mode=youtube-thumbnail-cloner",
+              "nav_path": "Thumbnail Cloner > Step 2",
+              "description": "Replace the whole person or just the face from one photo.",
+              "feature": "Swap the whole person or just the face using one photo of you.",
+              "advantage": "Keeps background, text, and pose in place.",
+              "benefit": "Your face on a winning layout.",
+              "promised_land": "Which means viewers recognize you on every video.",
+              "tags": [
+                "face swap",
+                "person swap"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "AI Text Detect & Rewrite",
+              "slug": "thumbnail-text-rewrite",
+              "route": "/workspace?mode=youtube-thumbnail-cloner",
+              "nav_path": "Thumbnail Cloner > Step 3",
+              "description": "Detect text with AI, type new words, get three model variations.",
+              "feature": "AI finds the words on the thumbnail. You type new ones. Three versions come back.",
+              "advantage": "No manual text boxes or font matching.",
+              "benefit": "Pick the cleanest version.",
+              "promised_land": "Which means your title pops and fits, with no amateur-looking text.",
+              "tags": [
+                "text detection",
+                "variations"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Studio and YouTube Headshots",
+          "slug": "studio-youtube-headshots",
+          "route": "/workspace?mode=professional-youtube-headshots",
+          "nav_path": "Workspace > Generation Mode > YouTube & portraits > Studio and YouTube Headshots",
+          "description": "Three photos become 25 studio portraits and/or 25 YouTube expressions.",
+          "feature": "Upload three photos of yourself. Get 25 studio portraits, 25 YouTube expressions, or both.",
+          "advantage": "No photographer, no studio, no wardrobe. Pick the outfit and color.",
+          "benefit": "A full headshot library in one run.",
+          "promised_land": "Which means you have the right photo of you ready for every bio, podcast, and thumbnail.",
+          "tags": [
+            "headshots",
+            "portraits",
+            "youtube expressions",
+            "attire",
+            "batch"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A grid of 25 polished portraits of one person is jaw-dropping.",
+            "data_needed": "A completed collection of both sets from one consenting demo person.",
+            "url_hint": "/workspace?mode=professional-youtube-headshots"
+          },
+          "children": [
+            {
+              "name": "Reference Photo Slots",
+              "slug": "headshot-photo-slots",
+              "route": "/workspace?mode=professional-youtube-headshots",
+              "nav_path": "Headshots > Upload",
+              "description": "Close-up, medium, and full-body slots.",
+              "feature": "Three slots: close-up, waist-up, full body.",
+              "advantage": "The AI learns your face from three angles.",
+              "benefit": "Headshots that look like you.",
+              "promised_land": "Which means your generated photos actually look like you.",
+              "tags": [
+                "reference photos"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Model & Set Choice",
+              "slug": "headshot-model-set",
+              "route": "/workspace?mode=professional-youtube-headshots",
+              "nav_path": "Headshots > Generation Preferences",
+              "description": "Best quality, or excellent quality for fewer credits; both sets or one.",
+              "feature": "Pick best quality or fewer credits. Pick both sets or one.",
+              "advantage": "Pay only for what you need.",
+              "benefit": "Control over cost and output.",
+              "promised_land": "Which means you get a pro library on a small-business budget.",
+              "tags": [
+                "model",
+                "credits",
+                "set"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Headshot Attire",
+              "slug": "headshot-attire",
+              "route": "/workspace?mode=professional-youtube-headshots",
+              "nav_path": "Headshots > Headshot Attire",
+              "description": "13 clothing types and 13 colors applied to every image.",
+              "feature": "Choose from 13 outfits and 13 colors.",
+              "advantage": "Dress the part without owning the suit.",
+              "benefit": "Consistent, on-brand look across every image.",
+              "promised_land": "Which means you look like the authority in your space, in every photo.",
+              "tags": [
+                "attire",
+                "clothing",
+                "suit",
+                "color"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Batch Progress",
+              "slug": "headshot-progress",
+              "route": "/workspace?mode=professional-youtube-headshots",
+              "nav_path": "Headshots > Generate > Progress",
+              "description": "Server-side batch in groups of 10; close the window and it keeps running.",
+              "feature": "The batch runs on the server. Close the window and it keeps going.",
+              "advantage": "No babysitting a browser tab.",
+              "benefit": "You do other work while it builds.",
+              "promised_land": "Which means you come back to a finished photo shoot you never had to sit for.",
+              "tags": [
+                "progress",
+                "background batch"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Headshot Collections",
+              "slug": "headshot-collections",
+              "route": "/workspace",
+              "nav_path": "Gallery > Category > Headshots",
+              "description": "Named folders under Pro Studio Shots and YouTube Expressions; rename or delete.",
+              "feature": "Each batch lands in a named folder, split into Studio and YouTube tabs.",
+              "advantage": "Your headshots stay organized, not mixed in with everything else.",
+              "benefit": "Find the right shot fast.",
+              "promised_land": "Which means you grab the perfect photo the moment a podcast asks for one.",
+              "tags": [
+                "collections",
+                "folders",
+                "rename"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Folder cards with portrait covers look polished.",
+                "data_needed": "Two named collections with cover images.",
+                "url_hint": "/workspace?filter=headshots"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gallery",
+      "slug": "gallery",
+      "nav_path": "Workspace > Gallery (below canvas)",
+      "summary": "Every image you make, saved with its prompt and model, ready to reuse.",
+      "features": [
+        {
+          "name": "Gallery Controls",
+          "slug": "gallery-controls",
+          "route": "/workspace",
+          "nav_path": "Workspace > Gallery toolbar",
+          "description": "Group by day/month/year, sort, 6 image sizes, grouped or ungrouped view.",
+          "feature": "Group by date, sort, resize thumbnails, and switch views.",
+          "advantage": "You shape the gallery to how you think.",
+          "benefit": "You find any image fast.",
+          "promised_land": "Which means the great image from three weeks ago is never lost.",
+          "tags": [
+            "group",
+            "sort",
+            "size",
+            "view"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A full, date-grouped gallery of varied images is the best 'look how much you can make' shot.",
+            "data_needed": "60+ varied generations grouped by day.",
+            "url_hint": "/workspace"
+          },
+          "children": []
+        },
+        {
+          "name": "Prompt Search",
+          "slug": "gallery-search",
+          "route": "/workspace",
+          "nav_path": "Workspace > Gallery > Search",
+          "description": "Search by prompt text or Studio title.",
+          "feature": "Search images by the words you used to make them.",
+          "advantage": "No tagging. The prompt is the search index.",
+          "benefit": "Find anything in seconds.",
+          "promised_land": "Which means you rebuild on past winners instead of starting over.",
+          "tags": [
+            "search",
+            "prompt"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Gallery Categories",
+          "slug": "gallery-categories",
+          "route": "/workspace",
+          "nav_path": "Workspace > Gallery > Category",
+          "description": "My Creations, Headshots, Studio Gallery.",
+          "feature": "Switch between your creations, headshots, and Studio images.",
+          "advantage": "Every source in one place.",
+          "benefit": "No app-hopping to find assets.",
+          "promised_land": "Which means your whole visual library lives behind one login.",
+          "tags": [
+            "category",
+            "headshots",
+            "studio"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Favorites & Extended Retention",
+          "slug": "favorites",
+          "route": "/workspace",
+          "nav_path": "Workspace > Gallery > Favorite",
+          "description": "Favorite images; favorited generations are kept 1 year instead of 90 days.",
+          "feature": "Heart an image. Favorited generations are kept a year instead of 90 days.",
+          "advantage": "Your keepers are protected. The clutter clears itself.",
+          "benefit": "A clean gallery with your best work safe.",
+          "promised_land": "Which means your best images are still there when the next campaign needs them.",
+          "tags": [
+            "favorites",
+            "retention",
+            "filter"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Lightbox",
+          "slug": "lightbox",
+          "route": "/workspace",
+          "nav_path": "Workspace > Gallery > Open image",
+          "description": "Full view with prompt, model, style, date, days until deletion, and actions.",
+          "feature": "Open any image full size with its prompt, model, style, and expiry date.",
+          "advantage": "You see exactly how the image was made.",
+          "benefit": "You can repeat what worked.",
+          "promised_land": "Which means your best result is a recipe, not a lucky accident.",
+          "tags": [
+            "lightbox",
+            "metadata",
+            "preview"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Large image with metadata panel looks professional.",
+            "data_needed": "A striking image with full metadata and model label.",
+            "url_hint": "/workspace"
+          },
+          "children": [
+            {
+              "name": "Copy / Download / Delete",
+              "slug": "lightbox-actions",
+              "route": "/workspace",
+              "nav_path": "Lightbox > Actions",
+              "description": "Copy prompt, download file, delete image.",
+              "feature": "Copy the prompt, download, or delete in one click.",
+              "advantage": "Everything you need on the image itself.",
+              "benefit": "Fast cleanup and reuse.",
+              "promised_land": "Which means your workflow never stalls on housekeeping.",
+              "tags": [
+                "download",
+                "copy",
+                "delete"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Create Video Handoff",
+              "slug": "create-video",
+              "route": "/workspace",
+              "nav_path": "Lightbox > Create video",
+              "description": "Secure handoff that opens the image in Studio Video Studio.",
+              "feature": "Send any image to Studio Video Studio in one click.",
+              "advantage": "No download and re-upload. A secure short-lived link does it.",
+              "benefit": "Your still becomes the first frame of a video.",
+              "promised_land": "Which means your best image starts moving and working harder for you on social.",
+              "tags": [
+                "video",
+                "studio",
+                "handoff"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Studio Gallery",
+          "slug": "studio-gallery",
+          "route": "/workspace",
+          "nav_path": "Workspace > Gallery > Category > Studio Gallery",
+          "description": "Browse Studio assets, filter by type, and Edit/use in Images.",
+          "feature": "See your Studio images inside Images. Filter by UGC, Thumbnails, Storyboard, Visuals, or Video Studio.",
+          "advantage": "One click loads any of them into Images's editor.",
+          "benefit": "Your assets flow between apps.",
+          "promised_land": "Which means nothing you make is ever stuck in the wrong app.",
+          "tags": [
+            "studio",
+            "shared gallery",
+            "edit"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Gallery Picker",
+          "slug": "gallery-picker",
+          "route": "/workspace",
+          "nav_path": "Any upload slot > Choose from gallery",
+          "description": "Pick a gallery image into any reference or upload slot.",
+          "feature": "Every upload slot can pull from your gallery.",
+          "advantage": "Reuse past work as inputs.",
+          "benefit": "Faster chains of edits.",
+          "promised_land": "Which means each image builds on the last, and your library compounds.",
+          "tags": [
+            "picker",
+            "reuse",
+            "reference"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Account & Settings",
+      "slug": "account",
+      "nav_path": "Header > Avatar menu",
+      "summary": "Credits, profile stats, image provider, and the User Guide.",
+      "features": [
+        {
+          "name": "Credits Balance",
+          "slug": "credits",
+          "route": "/workspace",
+          "nav_path": "Avatar menu > Credits",
+          "description": "Live credits balance with link to top up; low-credit warning.",
+          "feature": "Your live credit balance in the menu, with a warning when it runs low.",
+          "advantage": "No surprise failures mid-campaign.",
+          "benefit": "You always know what you can spend.",
+          "promised_land": "Which means you never get stuck at 'insufficient credits' the night before a launch.",
+          "tags": [
+            "credits",
+            "balance",
+            "billing"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Profile",
+          "slug": "profile",
+          "route": "/profile",
+          "nav_path": "Avatar menu > Profile",
+          "description": "Name, email, join date, generation totals, success stats, recent activity.",
+          "feature": "Your stats: images made, success rate, and last five activities.",
+          "advantage": "See your output at a glance.",
+          "benefit": "Know how much you are producing.",
+          "promised_land": "Which means you can see the creative engine you have built, in numbers.",
+          "tags": [
+            "profile",
+            "stats",
+            "activity"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Settings",
+          "slug": "settings",
+          "route": "/settings",
+          "nav_path": "Avatar menu > Settings",
+          "description": "Image provider plus default image count, gallery view and size.",
+          "feature": "Choose your image provider and a few default preferences.",
+          "advantage": "Set it once.",
+          "benefit": "Less clicking every session.",
+          "promised_land": "Which means the app works the way you do.",
+          "tags": [
+            "settings",
+            "preferences"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Bring Your Own AI Media Key",
+          "slug": "byo-api",
+          "route": "/settings",
+          "nav_path": "Avatar menu > Bring your own API / Settings > Image provider",
+          "description": "Bill generation to your own AI media account with one automatic fallback to built-in credits.",
+          "feature": "Use your own AI media account instead of credits. If it fails on billing, built-in credits try once.",
+          "advantage": "Pay wholesale and keep a safety net.",
+          "benefit": "Lower cost at volume, no stalled jobs.",
+          "promised_land": "Which means heavy users scale output without watching the bill climb.",
+          "tags": [
+            "byok",
+            "ai media account",
+            "api key",
+            "billing"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "User Guide",
+          "slug": "user-guide",
+          "route": "/user-guide",
+          "nav_path": "Avatar menu > User Guide",
+          "description": "Public, searchable guide with tabs and a Support button.",
+          "feature": "A searchable guide inside the app, readable without login.",
+          "advantage": "Answers in seconds, not support tickets.",
+          "benefit": "You unblock yourself.",
+          "promised_land": "Which means you never lose a working session waiting for help.",
+          "tags": [
+            "help",
+            "docs",
+            "support",
+            "guide"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Integrations",
+      "slug": "integrations",
+      "nav_path": "Mail > Integrations",
+      "summary": "Gallery events that trigger workflows in connected The CRM Platform apps.",
+      "features": [
+        {
+          "name": "Gallery Workflow Triggers",
+          "slug": "gallery-workflows",
+          "route": "(Mail)",
+          "nav_path": "Mail > Integrations > Images",
+          "description": "'Image saved to gallery' trigger and 'Set image favorite' action for automations.",
+          "feature": "When an image saves to your gallery, Mail workflows can react.",
+          "advantage": "Your image library plugs into your automations.",
+          "benefit": "Less manual follow-up after creative work.",
+          "promised_land": "Which means your marketing keeps moving while you keep creating.",
+          "tags": [
+            "automation",
+            "mail",
+            "trigger",
+            "workflow"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Admin",
+      "slug": "admin",
+      "nav_path": "Avatar menu > Admin (admins only)",
+      "summary": "Admin-only user and image moderation.",
+      "features": [
+        {
+          "name": "User Management",
+          "slug": "admin-users",
+          "route": "/admin",
+          "nav_path": "Admin > Users",
+          "description": "Per-user usage by tool, first use, and block/unblock.",
+          "feature": "See each user's usage by tool and block or unblock accounts.",
+          "advantage": "Spot abuse fast.",
+          "benefit": "A clean, safe platform.",
+          "promised_land": "Which means you run the service with confidence, not worry.",
+          "tags": [
+            "admin",
+            "users",
+            "block"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Image Moderation",
+          "slug": "admin-images",
+          "route": "/admin",
+          "nav_path": "Admin > Images",
+          "description": "Load all generated images for content moderation.",
+          "feature": "Browse every generated image for moderation.",
+          "advantage": "Catch bad content early.",
+          "benefit": "Protect the brand.",
+          "promised_land": "Which means you sleep fine knowing what is on your platform.",
+          "tags": [
+            "moderation",
+            "images",
+            "admin"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "tool-directory",
+    "text-to-image",
+    "one-from-each",
+    "image-to-image-edit",
+    "multi-image-reference-transfer",
+    "image-upscaler",
+    "mockups",
+    "marketing-presets",
+    "youtube-thumbnail-cloner",
+    "studio-youtube-headshots",
+    "gallery-controls"
+  ],
+  "motion_moments": [
+    {
+      "slug": "upscale-slider",
+      "title": "Drag to reveal 4x detail",
+      "steps": [
+        "Open Image Upscaler with an upscaled portrait loaded",
+        "Drag the comparison slider from left to right",
+        "Hold on the sharpened face"
+      ],
+      "duration_s": 5,
+      "route": "/workspace?mode=image-upscaler"
+    },
+    {
+      "slug": "one-from-each-reveal",
+      "title": "One prompt, three models",
+      "steps": [
+        "Type a prompt in Text-to-Image",
+        "Choose One from Each",
+        "Click Generate",
+        "Three model-labeled results fill the gallery"
+      ],
+      "duration_s": 7,
+      "route": "/workspace?mode=text-to-image"
+    },
+    {
+      "slug": "mockup-batch",
+      "title": "One cover, many products",
+      "steps": [
+        "Click Select All in the Mockups template grid",
+        "Click Next: Create Your Flat",
+        "Pick a flat from gallery",
+        "Click Generate N Mockups and watch progress fill"
+      ],
+      "duration_s": 6,
+      "route": "/workspace?mode=mockups"
+    },
+    {
+      "slug": "explore-tools",
+      "title": "What do you want to make?",
+      "steps": [
+        "Click Explore all tools",
+        "Type 'thumbnail' in search",
+        "Click YouTube Thumbnail Cloner"
+      ],
+      "duration_s": 4,
+      "route": "/workspace"
+    }
+  ]
+}

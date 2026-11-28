@@ -1,0 +1,2635 @@
+{
+  "app": "Quiz",
+  "slug": "quiz",
+  "site_page": "/quiz/",
+  "tagline": "The branching quiz, survey, and lead-capture builder.",
+  "elevator_pitch": "Quiz builds quizzes and surveys that ask, branch, score, and show each person a result made for them. It captures the lead at the moment they want their answer, then sends them to your offer, your CRM, and a personal AI email series. You see exactly where people drop off so every week the funnel gets better.",
+  "in_app_guide_route": "/dashboard/instructions (public: /user-guide)",
+  "areas": [
+    {
+      "name": "Dashboard",
+      "slug": "dashboard",
+      "nav_path": "Sidebar > Dashboard",
+      "summary": "Home screen. Headline numbers, shortcuts, your top quiz, and recent activity.",
+      "features": [
+        {
+          "name": "Dashboard Home",
+          "slug": "dashboard-home",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Dashboard",
+          "description": "Headline numbers, quick actions, top performer, recent quizzes, and activity on one screen.",
+          "feature": "One home screen shows leads, quizzes, completion, and growth.",
+          "advantage": "You see how every quiz is doing before you click anything.",
+          "benefit": "You see at a glance whether your funnels are working.",
+          "promised_land": "Which means your morning check takes one glance, not one hour of digging through reports.",
+          "tags": [
+            "dashboard",
+            "home",
+            "overview",
+            "stats"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Stat cards plus a top performer card read as a live business, not an empty tool.",
+            "data_needed": "4 stat cards with real totals (a few hundred leads, 6-8 quizzes), a named top quiz with completion rate, 5 recent quizzes, filled activity timeline.",
+            "url_hint": "/dashboard"
+          },
+          "children": [
+            {
+              "name": "Stats Cards",
+              "slug": "dashboard-stats-cards",
+              "route": "/dashboard",
+              "nav_path": "Sidebar > Dashboard > Stats",
+              "description": "Total Leads, Total Quizzes, Avg. Completion, and Monthly Growth.",
+              "feature": "Four numbers sum up every quiz you run.",
+              "advantage": "No spreadsheet math to see the big picture.",
+              "benefit": "You know your lead count and trend at a glance.",
+              "promised_land": "Which means you can answer 'how many leads did we get this month?' before the question is finished.",
+              "tags": [
+                "stats",
+                "kpi",
+                "leads",
+                "growth"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Quick Actions",
+              "slug": "dashboard-quick-actions",
+              "route": "/dashboard",
+              "nav_path": "Sidebar > Dashboard > Quick Actions",
+              "description": "Create New Quiz, View Analytics, and Manage Quizzes shortcuts.",
+              "feature": "Three big buttons for the three things you do most.",
+              "advantage": "One click to start building or checking numbers.",
+              "benefit": "You get to work fast.",
+              "promised_land": "Which means the next quiz idea goes from your head to the builder before it fades.",
+              "tags": [
+                "shortcuts",
+                "create quiz"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Top Performer",
+              "slug": "dashboard-top-performer",
+              "route": "/dashboard",
+              "nav_path": "Sidebar > Dashboard > Top Performer",
+              "description": "Your best-converting quiz in the last 30 days with completion rate, leads, and views.",
+              "feature": "The app picks your winner for you.",
+              "advantage": "You see which quiz earns its keep without comparing reports.",
+              "benefit": "You know what to copy and what to push harder.",
+              "promised_land": "Which means you put your ad money behind the quiz that already works, not the one you guess works.",
+              "tags": [
+                "top quiz",
+                "best performer",
+                "conversion"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Recent Quizzes",
+              "slug": "dashboard-recent-quizzes",
+              "route": "/dashboard",
+              "nav_path": "Sidebar > Dashboard > Recent Quizzes",
+              "description": "Your latest quizzes with a View All link.",
+              "feature": "Your newest work sits right on the home screen.",
+              "advantage": "You jump back into what you were building.",
+              "benefit": "Less hunting, more finishing.",
+              "promised_land": "Which means yesterday's half-built quiz gets finished today instead of forgotten.",
+              "tags": [
+                "recent",
+                "quizzes"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Recent Activity",
+              "slug": "dashboard-recent-activity",
+              "route": "/dashboard",
+              "nav_path": "Sidebar > Dashboard > Recent Activity",
+              "description": "A timeline of new submissions and changes.",
+              "feature": "A live feed of who took what.",
+              "advantage": "You see new leads arrive without opening a report.",
+              "benefit": "You feel the funnel moving.",
+              "promised_land": "Which means you see a new lead come in and can follow up while they still remember your quiz.",
+              "tags": [
+                "activity",
+                "timeline",
+                "submissions"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Empty State",
+              "slug": "dashboard-empty-state",
+              "route": "/dashboard",
+              "nav_path": "Sidebar > Dashboard",
+              "description": "'No performance data yet' until your first responses arrive.",
+              "feature": "A clean start instead of broken zeros.",
+              "advantage": "New users know what to do next.",
+              "benefit": "No confusion on day one.",
+              "promised_land": "Which means your first login points you straight at building your first quiz.",
+              "tags": [
+                "empty state",
+                "onboarding"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "My Quizzes",
+      "slug": "my-quizzes",
+      "nav_path": "Sidebar > My Quizzes",
+      "summary": "Every quiz and survey you built. Search, preview, publish, clone, delete, and jump to results, leads, and sharing.",
+      "features": [
+        {
+          "name": "Quiz Library",
+          "slug": "quiz-library",
+          "route": "/dashboard/quizzes",
+          "nav_path": "Sidebar > My Quizzes",
+          "description": "All your quizzes and surveys with title, theme, leads, and conversion rate.",
+          "feature": "Every quiz shows its leads and conversion rate right on its card.",
+          "advantage": "You see which quiz pulls its weight without opening it.",
+          "benefit": "You manage many funnels from one list.",
+          "promised_land": "Which means running ten quizzes feels as simple as running one.",
+          "tags": [
+            "quizzes",
+            "library",
+            "list",
+            "cards"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Card grid with themed quiz tiles and conversion numbers looks like a working funnel portfolio.",
+            "data_needed": "6-8 published quizzes with real titles (Lead Qualifier, Gift Finder, NPS Survey), varied themes, leads and conversion rates filled in.",
+            "url_hint": "/dashboard/quizzes"
+          },
+          "children": [
+            {
+              "name": "Search Quizzes",
+              "slug": "quiz-search",
+              "route": "/dashboard/quizzes",
+              "nav_path": "Sidebar > My Quizzes > Search quizzes...",
+              "description": "Filter quizzes by title.",
+              "feature": "Type a word, find the quiz.",
+              "advantage": "No scrolling through long lists.",
+              "benefit": "You find the right quiz in seconds.",
+              "promised_land": "Which means a client call never stalls while you hunt for their quiz.",
+              "tags": [
+                "search",
+                "filter"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Grid and List View",
+              "slug": "quiz-view-toggle",
+              "route": "/dashboard/quizzes",
+              "nav_path": "Sidebar > My Quizzes > View toggle",
+              "description": "Switch between card view and list view.",
+              "feature": "Pick visual cards or a tight list.",
+              "advantage": "See quizzes the way you like to work.",
+              "benefit": "Comfortable browsing at any size.",
+              "promised_land": "Which means the list works for you whether you run three quizzes or thirty.",
+              "tags": [
+                "grid",
+                "list",
+                "view"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Preview Quiz",
+              "slug": "quiz-preview",
+              "route": "/quiz/:id",
+              "nav_path": "Sidebar > My Quizzes > Quiz card > Preview",
+              "description": "Opens the live quiz in a new tab.",
+              "feature": "See exactly what visitors see.",
+              "advantage": "Catch mistakes before real people do.",
+              "benefit": "You launch with confidence.",
+              "promised_land": "Which means no embarrassing typo greets your first hundred visitors.",
+              "tags": [
+                "preview",
+                "test"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Design Incomplete Badge",
+              "slug": "design-incomplete-badge",
+              "route": "/dashboard/quizzes",
+              "nav_path": "Sidebar > My Quizzes > Quiz card",
+              "description": "A red badge when the results page is not designed yet.",
+              "feature": "The app flags an unfinished quiz for you.",
+              "advantage": "You never publish a quiz with a blank ending.",
+              "benefit": "No broken funnels go live.",
+              "promised_land": "Which means every visitor who finishes gets a real result, not a dead end.",
+              "tags": [
+                "badge",
+                "results page",
+                "warning"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Publish and Unpublish",
+              "slug": "quiz-publish",
+              "route": "/dashboard/quizzes",
+              "nav_path": "Sidebar > My Quizzes > Quiz menu > Publish / Unpublish",
+              "description": "Take a quiz live or offline. Blocked until the results page is designed.",
+              "feature": "One click takes a quiz live or pulls it down. Data stays.",
+              "advantage": "You control exactly when a quiz accepts responses.",
+              "benefit": "Pause a campaign without losing anything.",
+              "promised_land": "Which means you can end a promo and restart it next season with every lead and setting still there.",
+              "tags": [
+                "publish",
+                "unpublish",
+                "go live"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Clone Quiz",
+              "slug": "quiz-clone",
+              "route": "/dashboard/quizzes",
+              "nav_path": "Sidebar > My Quizzes > Quiz menu > Clone",
+              "description": "Copy a quiz with its questions, outcomes, and design. Leads are not copied.",
+              "feature": "Copy a working quiz in one click.",
+              "advantage": "Build version two without rebuilding version one.",
+              "benefit": "You launch new variations fast.",
+              "promised_land": "Which means a winning quiz becomes a template for the next client in minutes.",
+              "tags": [
+                "clone",
+                "duplicate",
+                "copy"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Delete Quiz",
+              "slug": "quiz-delete",
+              "route": "/dashboard/quizzes",
+              "nav_path": "Sidebar > My Quizzes > Quiz menu > Delete",
+              "description": "Confirm, then permanently remove the quiz and its responses.",
+              "feature": "A confirm step guards every delete.",
+              "advantage": "Old tests go away cleanly, not by accident.",
+              "benefit": "Your list stays tidy.",
+              "promised_land": "Which means your library shows only the quizzes that matter.",
+              "tags": [
+                "delete",
+                "remove"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Quiz Card Shortcuts",
+              "slug": "quiz-card-shortcuts",
+              "route": "/dashboard/quizzes",
+              "nav_path": "Sidebar > My Quizzes > Quiz card",
+              "description": "Buttons for Analytics, Leads, Design / Edit Results Page, Share and Embed, and Edit Quiz.",
+              "feature": "Every job for a quiz is one click from its card.",
+              "advantage": "No menus to dig through.",
+              "benefit": "You move from build to share to results fast.",
+              "promised_land": "Which means checking a quiz's leads right after sharing it takes one click, not five.",
+              "tags": [
+                "shortcuts",
+                "analytics",
+                "leads",
+                "share",
+                "edit"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Quiz Builder",
+      "slug": "quiz-builder",
+      "nav_path": "My Quizzes > Create Quiz / Edit Quiz",
+      "summary": "Six-step guided builder: template, basics, theme, lead capture, questions, results. Autosaves as you work.",
+      "features": [
+        {
+          "name": "Guided Six-Step Builder",
+          "slug": "builder-stepper",
+          "route": "/dashboard/quiz-builder/:id",
+          "nav_path": "My Quizzes > Create Quiz",
+          "description": "Steps across the top: Choose Template, Quiz Basics, Theme & Design, Lead Capture, Questions, Results. Autosaves.",
+          "feature": "A step-by-step path instead of one giant form. It saves as you go.",
+          "advantage": "You never wonder what comes next or lose work.",
+          "benefit": "You finish a full quiz in one sitting.",
+          "promised_land": "Which means you close the laptop with a finished funnel, not a half-built one you dread reopening.",
+          "tags": [
+            "builder",
+            "wizard",
+            "steps",
+            "autosave"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "The stepper shows the whole build path at once.",
+            "data_needed": "A quiz mid-build with steps 1-3 checked, 'All changes saved' in the header.",
+            "url_hint": "/dashboard/quiz-builder"
+          },
+          "children": [
+            {
+              "name": "Autosave Status",
+              "slug": "builder-autosave",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Header",
+              "description": "Header shows 'Saving...' then 'All changes saved'.",
+              "feature": "Work saves itself.",
+              "advantage": "No Save button to forget.",
+              "benefit": "No lost edits.",
+              "promised_land": "Which means a closed tab or dead battery never costs you an hour of work.",
+              "tags": [
+                "autosave",
+                "saving"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Edit Mode Navigation",
+              "slug": "builder-edit-mode",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "My Quizzes > Edit Quiz",
+              "description": "When editing, the template step is skipped and every step is clickable, with Save and Continue.",
+              "feature": "Jump straight to the step you need.",
+              "advantage": "Fix one thing without walking all six steps.",
+              "benefit": "Quick edits stay quick.",
+              "promised_land": "Which means changing one answer takes one minute, not a full re-walk of the builder.",
+              "tags": [
+                "edit",
+                "navigation"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Template Gallery",
+          "slug": "template-gallery",
+          "route": "/dashboard/quiz-builder/:id",
+          "nav_path": "Quiz Builder > Step 1: Choose Template",
+          "description": "32 ready templates plus Start from Scratch, filtered by type, category, and search.",
+          "feature": "Start from a ready quiz structure with questions, answers, and outcomes already filled in.",
+          "advantage": "Skip the blank page.",
+          "benefit": "You go live in minutes, not days.",
+          "promised_land": "Which means you can launch a lead quiz this afternoon even if you have never written one before.",
+          "tags": [
+            "templates",
+            "gallery",
+            "start"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A wall of colorful template cards across eight categories is the strongest 'I could use this' shot.",
+            "data_needed": "Full template grid with category chips visible (Lead Capture & Funnels, Viral Social Media, E-commerce, Wellness, B2B) and a search box.",
+            "url_hint": "/dashboard/quiz-builder"
+          },
+          "children": [
+            {
+              "name": "Type Filter",
+              "slug": "template-type-filter",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 1 > Type",
+              "description": "Filter by All, Quiz, or Survey.",
+              "feature": "Narrow to scored quizzes or plain surveys.",
+              "advantage": "See only what fits your goal.",
+              "benefit": "Faster choice.",
+              "promised_land": "Which means you pick the right starting point on the first try.",
+              "tags": [
+                "filter",
+                "quiz",
+                "survey"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Category Filter",
+              "slug": "template-category-filter",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 1 > Category",
+              "description": "Lead Capture & Funnels, Viral Social Media, Support & Onboarding, Feedback & Insights, E-commerce, Education & Assessment, Wellness, B2B.",
+              "feature": "Templates grouped by the job you want done.",
+              "advantage": "Find a quiz made for your kind of business.",
+              "benefit": "The template already speaks your market's language.",
+              "promised_land": "Which means a gym owner finds a Fitness Goal Finder, not a generic form to rewrite.",
+              "tags": [
+                "categories",
+                "ecommerce",
+                "wellness",
+                "b2b",
+                "education"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Template Search",
+              "slug": "template-search",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 1 > Search",
+              "description": "Search templates by name, such as Lead Qualifier Quiz or NPS Survey.",
+              "feature": "Type what you want, get the template.",
+              "advantage": "No browsing required.",
+              "benefit": "You find a fit fast.",
+              "promised_land": "Which means the idea in your head has a starting draft in seconds.",
+              "tags": [
+                "search",
+                "templates"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Start from Scratch",
+              "slug": "template-scratch",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 1 > Start from Scratch",
+              "description": "Build every question and outcome yourself.",
+              "feature": "A clean slate when no template fits.",
+              "advantage": "Full control from the first question.",
+              "benefit": "Your quiz is exactly yours.",
+              "promised_land": "Which means an unusual offer still gets a quiz that fits it perfectly.",
+              "tags": [
+                "blank",
+                "scratch"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Quiz Basics",
+          "slug": "quiz-basics",
+          "route": "/dashboard/quiz-builder/:id",
+          "nav_path": "Quiz Builder > Step 2: Quiz Basics",
+          "description": "Mode, scoring type, public title and description, internal name and notes.",
+          "feature": "Set the purpose before the questions pile up.",
+          "advantage": "Your quiz has a clear job from the start.",
+          "benefit": "Cleaner quizzes that convert.",
+          "promised_land": "Which means every question you write later pulls in the same direction.",
+          "tags": [
+            "basics",
+            "title",
+            "mode"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Quiz or Survey Mode",
+              "slug": "mode-quiz-survey",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 2 > Mode",
+              "description": "Quiz is scored and shows a result. Survey collects answers with no scoring.",
+              "feature": "One tool for both scoring quizzes and plain surveys.",
+              "advantage": "No second app for feedback forms.",
+              "benefit": "Fewer tools to pay for and learn.",
+              "promised_land": "Which means your lead quiz and your customer survey live side by side in one place.",
+              "tags": [
+                "quiz",
+                "survey",
+                "mode"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Scoring Type",
+              "slug": "scoring-type",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 2 > Scoring Type",
+              "description": "Points-Based, Category/Tally, or Rule-Based Logic.",
+              "feature": "Three ways to pick a result: total points, most-picked category, or your own rules.",
+              "advantage": "The result logic fits the question you are asking.",
+              "benefit": "Results that feel right to the person taking the quiz.",
+              "promised_land": "Which means a buyer gets matched to the right offer, not dumped in a generic bucket.",
+              "tags": [
+                "points",
+                "category",
+                "tally",
+                "rules",
+                "scoring"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Public and Internal Names",
+              "slug": "quiz-names",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 2 > Titles",
+              "description": "Public Title and Description for respondents; Internal Name and Notes only you see.",
+              "feature": "A catchy public title and a clear private label.",
+              "advantage": "Visitors see marketing; you see organization.",
+              "benefit": "No mix-ups between client quizzes.",
+              "promised_land": "Which means 'Find Your Perfect Skin Routine' can still be filed as 'Client A - Feb ad test'.",
+              "tags": [
+                "title",
+                "internal notes"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Theme & Design",
+          "slug": "theme-design",
+          "route": "/dashboard/quiz-builder/:id",
+          "nav_path": "Quiz Builder > Step 3: Theme & Design",
+          "description": "Theme library, colors, fonts, corners, shadows, backgrounds, and a live desktop and mobile preview.",
+          "feature": "Brand the quiz with presets or your own colors, fonts, and backgrounds. No code.",
+          "advantage": "Your quiz looks like your brand, not a stock form.",
+          "benefit": "More trust, more finishes.",
+          "promised_land": "Which means a visitor feels they are still on your site, so they keep clicking to the end.",
+          "tags": [
+            "theme",
+            "design",
+            "branding"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Theme library plus live preview is one of the most visual screens in the app.",
+            "data_needed": "A bold system theme selected (The Converter or Luxury), live preview showing a styled question on desktop, color pickers filled.",
+            "url_hint": "/dashboard/quiz-builder/:id"
+          },
+          "children": [
+            {
+              "name": "Theme Library",
+              "slug": "theme-library",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 3 > Theme Library (System / Custom / Favorites)",
+              "description": "14 system presets (The Converter, The Minimalist, The Marketer, Urgency, Clean Pro, Bold Action, Luxury, Tech, and more), your custom themes, and favorites.",
+              "feature": "Click a preset and the whole quiz restyles.",
+              "advantage": "Designer look without a designer.",
+              "benefit": "Beautiful quizzes in one click.",
+              "promised_land": "Which means your quiz looks expensive even when you built it on a lunch break.",
+              "tags": [
+                "themes",
+                "presets",
+                "library"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Save and Favorite Themes",
+              "slug": "theme-save-favorite",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 3 > Save Current / heart",
+              "description": "Save your design as a custom theme and heart the ones you like.",
+              "feature": "Your brand look becomes reusable.",
+              "advantage": "Every new quiz matches the last.",
+              "benefit": "Consistent brand across every funnel.",
+              "promised_land": "Which means quiz number twenty looks as on-brand as quiz number one, with zero rework.",
+              "tags": [
+                "custom theme",
+                "favorites"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Colors and Fonts",
+              "slug": "theme-colors-fonts",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 3 > Colors / Font Family",
+              "description": "Primary, secondary, and question text colors plus 11 fonts.",
+              "feature": "Pick exact brand colors and type.",
+              "advantage": "Match your site precisely.",
+              "benefit": "A polished, on-brand quiz.",
+              "promised_land": "Which means the quiz sits on your sales page like it was always part of it.",
+              "tags": [
+                "colors",
+                "fonts",
+                "typography"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Corners and Shadows",
+              "slug": "theme-radius-shadow",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 3 > Border Radius / Shadow Intensity",
+              "description": "Border radius and Flat, Soft, Medium, or Hard shadows.",
+              "feature": "Fine-tune the feel from sharp to soft.",
+              "advantage": "Small touches match your style.",
+              "benefit": "A finished, pro look.",
+              "promised_land": "Which means the details feel right even to visitors who could not say why.",
+              "tags": [
+                "radius",
+                "shadow"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Background Style",
+              "slug": "theme-background",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 3 > Background Style",
+              "description": "Solid color, gradient, or image. Upload or search free stock photos, with an optional color overlay.",
+              "feature": "Stock photos and overlays built in.",
+              "advantage": "No trip to a photo site or editor.",
+              "benefit": "Striking backgrounds in seconds.",
+              "promised_land": "Which means your quiz grabs attention in a busy feed without paying for a designer.",
+              "tags": [
+                "background",
+                "gradient",
+                "image",
+                "pexels",
+                "overlay"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Background Display",
+              "slug": "theme-background-display",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 3 > Background Display",
+              "description": "Show or hide the background on the standalone page and on embeds separately.",
+              "feature": "Full look on its own page, blend-in look inside your site.",
+              "advantage": "One quiz fits both places.",
+              "benefit": "Clean embeds.",
+              "promised_land": "Which means the quiz melts into your landing page instead of looking pasted on.",
+              "tags": [
+                "embed",
+                "background"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Live Preview",
+              "slug": "theme-live-preview",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 3 > Desktop View / Mobile View",
+              "description": "See the design on desktop and mobile as you change it.",
+              "feature": "Changes show instantly on both screen sizes.",
+              "advantage": "No publish-and-check loop.",
+              "benefit": "You catch mobile problems early.",
+              "promised_land": "Which means the phone visitors from your ads see a quiz that looks just as good as it did on your laptop.",
+              "tags": [
+                "preview",
+                "mobile",
+                "desktop"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Lead Capture Setup",
+          "slug": "lead-capture",
+          "route": "/dashboard/quiz-builder/:id",
+          "nav_path": "Quiz Builder > Step 4: Lead Capture",
+          "description": "Choose when to ask for details, which fields to collect, consent text, and a webhook.",
+          "feature": "The lead form is built into the quiz flow, not bolted on.",
+          "advantage": "You collect contact details at the moment people want their result.",
+          "benefit": "More leads from the same traffic.",
+          "promised_land": "Which means the visitors you paid for leave their name and email instead of just leaving.",
+          "tags": [
+            "lead capture",
+            "form",
+            "opt-in"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Form builder with custom fields shows the lead-collection power clearly.",
+            "data_needed": "Name, Email, plus custom Phone and Company fields, 'Before Results' selected, consent text filled.",
+            "url_hint": "/dashboard/quiz-builder/:id"
+          },
+          "children": [
+            {
+              "name": "Capture Position",
+              "slug": "capture-position",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 4 > Capture Position",
+              "description": "Before Results (recommended) or Before Starting.",
+              "feature": "Ask for details before the result, when curiosity peaks.",
+              "advantage": "People trade an email to see their answer.",
+              "benefit": "Higher opt-in rates.",
+              "promised_land": "Which means curiosity does the selling, so you do not have to beg for the email.",
+              "tags": [
+                "capture position",
+                "before results",
+                "gate"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Custom Lead Fields",
+              "slug": "custom-lead-fields",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 4 > Add custom lead field",
+              "description": "Add fields next to Name and Email: short text, phone, email, number, or long text. Set placeholder, required, and order. Up to 20 fields.",
+              "feature": "Collect exactly the details your sales team needs.",
+              "advantage": "No separate form tool.",
+              "benefit": "Richer leads.",
+              "promised_land": "Which means your sales rep calls with the phone number and company already in hand.",
+              "tags": [
+                "custom fields",
+                "phone",
+                "company",
+                "form fields"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Consent Text",
+              "slug": "consent-text",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 4 > Custom Consent Text",
+              "description": "Required consent checkbox with your own wording or default GDPR-friendly text.",
+              "feature": "Consent is built into every submission.",
+              "advantage": "You collect leads the clean way.",
+              "benefit": "Less compliance worry.",
+              "promised_land": "Which means you email your leads knowing they said yes.",
+              "tags": [
+                "consent",
+                "gdpr",
+                "privacy"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Builder Webhook URL",
+              "slug": "builder-webhook",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 4 > Webhook URL",
+              "description": "Optional URL that gets every completed submission in real time.",
+              "feature": "Send leads straight to your own system.",
+              "advantage": "No manual export.",
+              "benefit": "Leads land where you work.",
+              "promised_land": "Which means a new lead is in your CRM before they even finish reading their result.",
+              "tags": [
+                "webhook",
+                "zapier",
+                "automation"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Questions",
+          "slug": "questions",
+          "route": "/dashboard/quiz-builder/:id",
+          "nav_path": "Quiz Builder > Step 5: Questions",
+          "description": "Add, edit, reorder, and branch questions across 12 types, with a flow diagram and voice answers.",
+          "feature": "12 question types and branching in one visual editor.",
+          "advantage": "Ask each question the way it should be answered.",
+          "benefit": "Better answers, fewer drop-offs.",
+          "promised_land": "Which means people enjoy answering, so they reach the end and become leads.",
+          "tags": [
+            "questions",
+            "editor"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Question list with editor drawer shows the heart of the product.",
+            "data_needed": "7-8 questions of mixed types (image choice, rating, NPS, multiple choice) with the editor drawer open on an image choice question.",
+            "url_hint": "/dashboard/quiz-builder/:id"
+          },
+          "children": [
+            {
+              "name": "Question Type Picker",
+              "slug": "question-type-picker",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 5 > Add Question",
+              "description": "Choose from 12 question types with a live preview of each.",
+              "feature": "See each type before you pick it.",
+              "advantage": "No guessing how a format will look.",
+              "benefit": "The right format first time.",
+              "promised_land": "Which means every question feels natural to answer, so fewer people quit halfway.",
+              "tags": [
+                "question types",
+                "picker",
+                "preview"
+              ],
+              "screenshot": null,
+              "children": [
+                {
+                  "name": "Multiple Choice",
+                  "slug": "qtype-multiple-choice",
+                  "route": "/dashboard/quiz-builder/:id",
+                  "nav_path": "Quiz Builder > Step 5 > Add Question > Multiple Choice",
+                  "description": "One answer from a list.",
+                  "feature": "Multiple Choice: One answer from a list.",
+                  "advantage": "A format built for this kind of answer.",
+                  "benefit": "Cleaner data from each question.",
+                  "promised_land": "Which means the answer you get back is one you can actually act on.",
+                  "tags": [
+                    "question type",
+                    "multiple-choice"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Multiple Select",
+                  "slug": "qtype-multiple-select",
+                  "route": "/dashboard/quiz-builder/:id",
+                  "nav_path": "Quiz Builder > Step 5 > Add Question > Multiple Select",
+                  "description": "Several answers from a list.",
+                  "feature": "Multiple Select: Several answers from a list.",
+                  "advantage": "A format built for this kind of answer.",
+                  "benefit": "Cleaner data from each question.",
+                  "promised_land": "Which means the answer you get back is one you can actually act on.",
+                  "tags": [
+                    "question type",
+                    "multiple-select"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "True / False",
+                  "slug": "qtype-true-false",
+                  "route": "/dashboard/quiz-builder/:id",
+                  "nav_path": "Quiz Builder > Step 5 > Add Question > True / False",
+                  "description": "A quick binary choice.",
+                  "feature": "True / False: A quick binary choice.",
+                  "advantage": "A format built for this kind of answer.",
+                  "benefit": "Cleaner data from each question.",
+                  "promised_land": "Which means the answer you get back is one you can actually act on.",
+                  "tags": [
+                    "question type",
+                    "true-false"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Yes / No / Maybe",
+                  "slug": "qtype-yes-no-maybe",
+                  "route": "/dashboard/quiz-builder/:id",
+                  "nav_path": "Quiz Builder > Step 5 > Add Question > Yes / No / Maybe",
+                  "description": "Simple feedback.",
+                  "feature": "Yes / No / Maybe: Simple feedback.",
+                  "advantage": "A format built for this kind of answer.",
+                  "benefit": "Cleaner data from each question.",
+                  "promised_land": "Which means the answer you get back is one you can actually act on.",
+                  "tags": [
+                    "question type",
+                    "yes-no-maybe"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Short Text",
+                  "slug": "qtype-short-text",
+                  "route": "/dashboard/quiz-builder/:id",
+                  "nav_path": "Quiz Builder > Step 5 > Add Question > Short Text",
+                  "description": "A one-line written answer.",
+                  "feature": "Short Text: A one-line written answer.",
+                  "advantage": "A format built for this kind of answer.",
+                  "benefit": "Cleaner data from each question.",
+                  "promised_land": "Which means the answer you get back is one you can actually act on.",
+                  "tags": [
+                    "question type",
+                    "short-text"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Long Text",
+                  "slug": "qtype-long-text",
+                  "route": "/dashboard/quiz-builder/:id",
+                  "nav_path": "Quiz Builder > Step 5 > Add Question > Long Text",
+                  "description": "A longer written answer.",
+                  "feature": "Long Text: A longer written answer.",
+                  "advantage": "A format built for this kind of answer.",
+                  "benefit": "Cleaner data from each question.",
+                  "promised_land": "Which means the answer you get back is one you can actually act on.",
+                  "tags": [
+                    "question type",
+                    "long-text"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Image Choice",
+                  "slug": "qtype-image-choice",
+                  "route": "/dashboard/quiz-builder/:id",
+                  "nav_path": "Quiz Builder > Step 5 > Add Question > Image Choice",
+                  "description": "Pick from pictures.",
+                  "feature": "Image Choice: Pick from pictures.",
+                  "advantage": "A format built for this kind of answer.",
+                  "benefit": "Cleaner data from each question.",
+                  "promised_land": "Which means the answer you get back is one you can actually act on.",
+                  "tags": [
+                    "question type",
+                    "image-choice"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Image Button",
+                  "slug": "qtype-image-button",
+                  "route": "/dashboard/quiz-builder/:id",
+                  "nav_path": "Quiz Builder > Step 5 > Add Question > Image Button",
+                  "description": "Clickable image cards.",
+                  "feature": "Image Button: Clickable image cards.",
+                  "advantage": "A format built for this kind of answer.",
+                  "benefit": "Cleaner data from each question.",
+                  "promised_land": "Which means the answer you get back is one you can actually act on.",
+                  "tags": [
+                    "question type",
+                    "image-button"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Rating Scale",
+                  "slug": "qtype-rating-scale",
+                  "route": "/dashboard/quiz-builder/:id",
+                  "nav_path": "Quiz Builder > Step 5 > Add Question > Rating Scale",
+                  "description": "A 1 to 5 rating.",
+                  "feature": "Rating Scale: A 1 to 5 rating.",
+                  "advantage": "A format built for this kind of answer.",
+                  "benefit": "Cleaner data from each question.",
+                  "promised_land": "Which means the answer you get back is one you can actually act on.",
+                  "tags": [
+                    "question type",
+                    "rating-scale"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Net Promoter Score",
+                  "slug": "qtype-nps",
+                  "route": "/dashboard/quiz-builder/:id",
+                  "nav_path": "Quiz Builder > Step 5 > Add Question > Net Promoter Score",
+                  "description": "0 to 10 'how likely are you to recommend'.",
+                  "feature": "Net Promoter Score: 0 to 10 'how likely are you to recommend'.",
+                  "advantage": "A format built for this kind of answer.",
+                  "benefit": "Cleaner data from each question.",
+                  "promised_land": "Which means the answer you get back is one you can actually act on.",
+                  "tags": [
+                    "question type",
+                    "nps"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Ranking",
+                  "slug": "qtype-ranking",
+                  "route": "/dashboard/quiz-builder/:id",
+                  "nav_path": "Quiz Builder > Step 5 > Add Question > Ranking",
+                  "description": "Drag items into order.",
+                  "feature": "Ranking: Drag items into order.",
+                  "advantage": "A format built for this kind of answer.",
+                  "benefit": "Cleaner data from each question.",
+                  "promised_land": "Which means the answer you get back is one you can actually act on.",
+                  "tags": [
+                    "question type",
+                    "ranking"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Matrix",
+                  "slug": "qtype-matrix",
+                  "route": "/dashboard/quiz-builder/:id",
+                  "nav_path": "Quiz Builder > Step 5 > Add Question > Matrix",
+                  "description": "A grid of rows and columns.",
+                  "feature": "Matrix: A grid of rows and columns.",
+                  "advantage": "A format built for this kind of answer.",
+                  "benefit": "Cleaner data from each question.",
+                  "promised_land": "Which means the answer you get back is one you can actually act on.",
+                  "tags": [
+                    "question type",
+                    "matrix"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Question Editor",
+              "slug": "question-editor",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 5 > Question > Content / Settings / Logic tabs",
+              "description": "A drawer with Content (text, description, answer options), Settings (required), and Logic tabs.",
+              "feature": "Everything about a question sits in one panel.",
+              "advantage": "Edit without leaving the list.",
+              "benefit": "Fast, focused editing.",
+              "promised_land": "Which means tweaking a question takes seconds, so you actually improve the quiz.",
+              "tags": [
+                "editor",
+                "drawer",
+                "content",
+                "settings"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Answer Scoring",
+              "slug": "answer-scoring",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 5 > Question > Content > Answer Options",
+              "description": "Give each answer points, or tie it to a category that matches an outcome.",
+              "feature": "Each answer quietly votes for a result.",
+              "advantage": "The quiz does the sorting for you.",
+              "benefit": "People land in the right segment automatically.",
+              "promised_land": "Which means you know who is a hot buyer and who is just browsing before you ever talk to them.",
+              "tags": [
+                "points",
+                "category",
+                "scoring",
+                "segmentation"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Image Answers",
+              "slug": "image-answers",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 5 > Question > Answer image",
+              "description": "Upload a picture for each answer or search for one.",
+              "feature": "Answers people can see, not just read.",
+              "advantage": "Visual quizzes feel like a game.",
+              "benefit": "More clicks, more finishes.",
+              "promised_land": "Which means your quiz gets shared like a fun personality test, not skipped like a form.",
+              "tags": [
+                "images",
+                "upload",
+                "search"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "'Other' with Details",
+              "slug": "other-option",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 5 > Question > Collect details for 'Other'",
+              "description": "An Other answer that opens a written field, with custom label, prompt, and hint.",
+              "feature": "Catch answers you did not think to list.",
+              "advantage": "No lost insight when choices do not fit.",
+              "benefit": "You learn what people really mean.",
+              "promised_land": "Which means the surprise answer that reveals a new product idea lands in your inbox.",
+              "tags": [
+                "other",
+                "write-in",
+                "free text"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Logic Jump Branching",
+              "slug": "logic-jump",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 5 > Question > Logic",
+              "description": "Send each answer to the next question, a specific question, or straight to results.",
+              "feature": "Each answer can change the path.",
+              "advantage": "People skip questions that do not apply.",
+              "benefit": "Shorter, sharper quizzes.",
+              "promised_land": "Which means a beginner and an expert each get a quiz that feels written just for them.",
+              "tags": [
+                "branching",
+                "logic",
+                "conditional",
+                "skip logic"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Reorder and Delete",
+              "slug": "question-reorder",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 5 > Drag handle / arrows / trash",
+              "description": "Drag or use arrows to reorder; delete with confirm.",
+              "feature": "Rearrange the flow by dragging.",
+              "advantage": "Test a new order in seconds.",
+              "benefit": "Easy tuning.",
+              "promised_land": "Which means moving your strongest question to the front is a drag, not a rebuild.",
+              "tags": [
+                "reorder",
+                "drag and drop",
+                "delete"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Flow Diagram",
+              "slug": "flow-diagram",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 5 > Flow Diagram tab",
+              "description": "A visual map of the path respondents take through questions and branches.",
+              "feature": "See every branch and early ending as a map.",
+              "advantage": "Spot dead ends before visitors hit them.",
+              "benefit": "Logic you trust.",
+              "promised_land": "Which means you publish a branching quiz without that nagging fear that some path is broken.",
+              "tags": [
+                "flow",
+                "diagram",
+                "map",
+                "branching"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "A branching flow map is a rare, striking visual most quiz tools lack.",
+                "data_needed": "8-10 questions with 2-3 logic jumps and one early End Quiz branch.",
+                "url_hint": "/dashboard/quiz-builder/:id"
+              },
+              "children": []
+            },
+            {
+              "name": "Voice Answers",
+              "slug": "voice-answers",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 5 > Allow voice answers",
+              "description": "Respondents speak answers to Short and Long Text questions; speech is transcribed and tidied for them to edit.",
+              "feature": "People talk instead of type.",
+              "advantage": "Long answers come in without the typing effort.",
+              "benefit": "Richer, longer written answers.",
+              "promised_land": "Which means a busy prospect on their phone tells you their real problem in their own words.",
+              "tags": [
+                "voice",
+                "speech to text",
+                "transcription",
+                "credits"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Outcomes",
+          "slug": "outcomes",
+          "route": "/dashboard/quiz-builder/:id",
+          "nav_path": "Quiz Builder > Step 6: Results",
+          "description": "Create the results people can get and the logic that picks them.",
+          "feature": "Each result is its own message with its own rules.",
+          "advantage": "People get a result that fits them, not a generic thank-you.",
+          "benefit": "Results that build trust.",
+          "promised_land": "Which means the quiz ends like a doctor's diagnosis with a clear next step, not a pat on the back.",
+          "tags": [
+            "outcomes",
+            "results"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Outcome cards with score ranges show the logic engine plainly.",
+            "data_needed": "3-4 outcomes (Beginner 0-30, Intermediate 31-60, Expert 61-100) with titles and descriptions.",
+            "url_hint": "/dashboard/quiz-builder/:id"
+          },
+          "children": [
+            {
+              "name": "Outcome Editor",
+              "slug": "outcome-editor",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 6 > Add Outcome > Content / Logic / Settings",
+              "description": "Title and description, the rule that picks it, and an optional redirect.",
+              "feature": "One panel for what the result says and when it shows.",
+              "advantage": "Clear control over every result.",
+              "benefit": "No wrong results.",
+              "promised_land": "Which means every person hears the message meant for them.",
+              "tags": [
+                "outcome",
+                "editor"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Score Ranges",
+              "slug": "outcome-score-ranges",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 6 > Outcome > Logic",
+              "description": "Minimum and maximum score per outcome for points quizzes.",
+              "feature": "Simple number ranges map scores to results.",
+              "advantage": "Easy to set, easy to check.",
+              "benefit": "Predictable results.",
+              "promised_land": "Which means the same score always lands on the same result.",
+              "tags": [
+                "points",
+                "score range"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Category Match",
+              "slug": "outcome-category",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 6 > Outcome > Logic",
+              "description": "Category name that matches answer categories; most-picked wins.",
+              "feature": "Personality-style results without math.",
+              "advantage": "Great for 'Which X are you?' quizzes.",
+              "benefit": "Fun, shareable results.",
+              "promised_land": "Which means people screenshot their result and post it, bringing you new visitors for free.",
+              "tags": [
+                "category",
+                "tally",
+                "personality"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Rule-Based Conditions",
+              "slug": "outcome-rules",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 6 > Outcome > Logic > Add Condition",
+              "description": "Answer equals, Answer contains, Score greater than, Score less than, with Match all or Match any.",
+              "feature": "Write your own if-this-then-that rules.",
+              "advantage": "Handle cases points and categories cannot.",
+              "benefit": "Precise matching.",
+              "promised_land": "Which means the prospect who said 'budget over $10k' goes straight to your premium offer.",
+              "tags": [
+                "rules",
+                "conditions",
+                "logic"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Redirect URL",
+              "slug": "outcome-redirect",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 6 > Outcome > Settings",
+              "description": "Send people who get this result to your own page.",
+              "feature": "Each result can go to a different page.",
+              "advantage": "Route people to the offer that matches them.",
+              "benefit": "Result-specific funnels.",
+              "promised_land": "Which means each segment lands on the sales page written for them.",
+              "tags": [
+                "redirect",
+                "url",
+                "funnel"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "How it Works Guide",
+              "slug": "outcome-how-it-works",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 6 > How it Works tab",
+              "description": "A built-in walkthrough of outcome logic.",
+              "feature": "Help sits right where you need it.",
+              "advantage": "Learn outcome logic without leaving the builder.",
+              "benefit": "Confident setup.",
+              "promised_land": "Which means your first scoring quiz works right the first time.",
+              "tags": [
+                "help",
+                "guide"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Follow-up Series in Builder",
+              "slug": "builder-follow-up",
+              "route": "/dashboard/quiz-builder/:id",
+              "nav_path": "Quiz Builder > Step 6 > AI follow-up series",
+              "description": "Set up the Mail AI email series from the Results step.",
+              "feature": "Plan the follow-up while the results are fresh in your head.",
+              "advantage": "Quiz and follow-up built together.",
+              "benefit": "No forgotten follow-up.",
+              "promised_land": "Which means every quiz you ship already has its email sequence ready.",
+              "tags": [
+                "follow-up",
+                "mail"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Results Page Designer",
+      "slug": "results-page-designer",
+      "nav_path": "My Quizzes > Design Results Page",
+      "summary": "Click-to-add page designer for the result people see after they finish. Required before publishing.",
+      "features": [
+        {
+          "name": "Results Page Designer",
+          "slug": "results-designer",
+          "route": "/dashboard/results-designer/:id",
+          "nav_path": "My Quizzes > Design / Edit Results Page",
+          "description": "Add elements on the left, edit them on the right, preview, then save. Per quiz or per outcome.",
+          "feature": "A visual page builder made for quiz results.",
+          "advantage": "Design the most-read page of your funnel without a web designer.",
+          "benefit": "Result pages that sell the next step.",
+          "promised_land": "Which means the moment people care most is the moment they see your offer.",
+          "tags": [
+            "results page",
+            "designer",
+            "page builder"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A designed results page with score gauge and offer card is the payoff shot of the whole product.",
+            "data_needed": "A finished result: headline with {name}, speedometer score, outcome description, video embed, and a product offer card with button.",
+            "url_hint": "/dashboard/results-designer/:id"
+          },
+          "children": [
+            {
+              "name": "Headline and Subheadline",
+              "slug": "rd-headline",
+              "route": "/dashboard/results-designer/:id",
+              "nav_path": "Results Designer > Add Elements > Headline / Subheadline",
+              "description": "Big, clear text at the top of the result.",
+              "feature": "Lead with the result in plain words.",
+              "advantage": "People instantly know what they got.",
+              "benefit": "Strong first impression.",
+              "promised_land": "Which means the result lands in the first second.",
+              "tags": [
+                "headline",
+                "text"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Score Display",
+              "slug": "rd-score-display",
+              "route": "/dashboard/results-designer/:id",
+              "nav_path": "Results Designer > Add Elements > Score Display",
+              "description": "Speedometer, Thermometer, Percentage, or Progress Bar.",
+              "feature": "Show the score as a gauge, not a bare number.",
+              "advantage": "Scores feel real and visual.",
+              "benefit": "More engaging results.",
+              "promised_land": "Which means people feel their score, and that feeling is what makes them want the fix.",
+              "tags": [
+                "score",
+                "speedometer",
+                "thermometer",
+                "gauge"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "AI Insight",
+              "slug": "rd-ai-insight",
+              "route": "/dashboard/results-designer/:id",
+              "nav_path": "Results Designer > Add Elements > AI Insight",
+              "description": "AI-written analysis with strengths, growth areas, and an action plan. Set tone, length, and a custom prompt.",
+              "feature": "Each person gets a written analysis based on their answers.",
+              "advantage": "Personal advice at scale.",
+              "benefit": "Results that feel one-to-one.",
+              "promised_land": "Which means a stranger reads their result and feels like you sat down with them.",
+              "tags": [
+                "ai",
+                "insight",
+                "personalization"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Outcome Description",
+              "slug": "rd-outcome-description",
+              "route": "/dashboard/results-designer/:id",
+              "nav_path": "Results Designer > Add Elements > Outcome Description",
+              "description": "Drops in the message from the outcome the person got.",
+              "feature": "One page shows each person their own result text.",
+              "advantage": "No separate page per outcome needed.",
+              "benefit": "Less build work.",
+              "promised_land": "Which means one page design serves every result.",
+              "tags": [
+                "outcome",
+                "description"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Video Embed",
+              "slug": "rd-video",
+              "route": "/dashboard/results-designer/:id",
+              "nav_path": "Results Designer > Add Elements > Video Embed",
+              "description": "YouTube, Vimeo, Wistia, or custom embed.",
+              "feature": "Put a video right under the result.",
+              "advantage": "Explain the next step face to face.",
+              "benefit": "Warmer handoff to your offer.",
+              "promised_land": "Which means your pitch plays at the exact moment the person is most curious.",
+              "tags": [
+                "video",
+                "youtube",
+                "vimeo",
+                "wistia"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Product / Offer",
+              "slug": "rd-offer",
+              "route": "/dashboard/results-designer/:id",
+              "nav_path": "Results Designer > Add Elements > Product / Offer",
+              "description": "Title, description, optional price, image, and button.",
+              "feature": "A ready offer card on the result page.",
+              "advantage": "Turn a result into a sale.",
+              "benefit": "Revenue from your quiz.",
+              "promised_land": "Which means the quiz stops being a toy and starts paying for your ads.",
+              "tags": [
+                "offer",
+                "product",
+                "cta",
+                "sales"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Image, Text, and Button",
+              "slug": "rd-basic-elements",
+              "route": "/dashboard/results-designer/:id",
+              "nav_path": "Results Designer > Add Elements > Image / Text Block / Button",
+              "description": "Images, text, and buttons with link, color, and new-window option.",
+              "feature": "Basic blocks to finish any layout.",
+              "advantage": "Build the page you picture.",
+              "benefit": "Full creative control.",
+              "promised_land": "Which means the results page says exactly what you want it to say.",
+              "tags": [
+                "image",
+                "text",
+                "button"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Merge Tags",
+              "slug": "rd-merge-tags",
+              "route": "/dashboard/results-designer/:id",
+              "nav_path": "Results Designer > text elements",
+              "description": "{name}, {email}, {score}, {max_score}, {result_name}, {result_description}.",
+              "feature": "Text fills in with each person's own details.",
+              "advantage": "Every page greets people by name.",
+              "benefit": "Personal pages without extra work.",
+              "promised_land": "Which means the results page reads like it was written for the person who took the quiz.",
+              "tags": [
+                "merge tags",
+                "personalization"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Page Theme",
+              "slug": "rd-theme",
+              "route": "/dashboard/results-designer/:id",
+              "nav_path": "Results Designer > Theme",
+              "description": "Default or Use Quiz Theme, Dark or Light, Colors Only or Entire Theme.",
+              "feature": "Match the result page to the quiz in one click.",
+              "advantage": "No mismatched ending.",
+              "benefit": "A seamless experience.",
+              "promised_land": "Which means the visitor never feels bounced to a different site right before your offer.",
+              "tags": [
+                "theme",
+                "dark mode"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Preview and Edit Mode",
+              "slug": "rd-preview",
+              "route": "/dashboard/results-designer/:id",
+              "nav_path": "Results Designer > Preview / Edit Mode",
+              "description": "Toggle between editing and a respondent's view.",
+              "feature": "See the real result page before saving.",
+              "advantage": "Catch layout issues early.",
+              "benefit": "Launch-ready pages.",
+              "promised_land": "Which means what you approve is exactly what visitors see.",
+              "tags": [
+                "preview"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Share & Embed",
+      "slug": "share-embed",
+      "nav_path": "My Quizzes > Share and Embed",
+      "summary": "Link, embed code, Pages, and per-quiz webhook, follow-up email, and Sales Suite settings.",
+      "features": [
+        {
+          "name": "Share & Embed",
+          "slug": "share-embed-page",
+          "route": "/dashboard/share/:id",
+          "nav_path": "My Quizzes > Share and Embed",
+          "description": "Direct link, embed code, and per-quiz delivery settings on one page.",
+          "feature": "Everything to get a quiz in front of people, in one place.",
+          "advantage": "Go from built to live in one screen.",
+          "benefit": "Faster launches.",
+          "promised_land": "Which means you can post your quiz to your list minutes after you finish it.",
+          "tags": [
+            "share",
+            "embed",
+            "publish"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Link, embed code, and connected integrations on one page show how the quiz reaches the world.",
+            "data_needed": "A published quiz with link and embed code shown, webhook saved, Sales Suite switched on, Sharing Performance numbers filled.",
+            "url_hint": "/dashboard/share/:id"
+          },
+          "children": [
+            {
+              "name": "Quiz Picker",
+              "slug": "share-quiz-picker",
+              "route": "/dashboard/share",
+              "nav_path": "Sidebar > (no quiz) > Share",
+              "description": "Choose a quiz when you arrive without one selected.",
+              "feature": "No dead end if you land here first.",
+              "advantage": "Pick and go.",
+              "benefit": "Smooth navigation.",
+              "promised_land": "Which means you never get stuck on an empty page.",
+              "tags": [
+                "picker"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Direct Link",
+              "slug": "share-direct-link",
+              "route": "/dashboard/share/:id",
+              "nav_path": "Share and Embed > Direct Link",
+              "description": "Copy the quiz link or Open Quiz.",
+              "feature": "One link that works anywhere.",
+              "advantage": "Drop it in emails, ads, and posts.",
+              "benefit": "Traffic from every channel.",
+              "promised_land": "Which means one link in your bio can collect leads around the clock.",
+              "tags": [
+                "link",
+                "url",
+                "social"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Embed Code",
+              "slug": "share-embed-code",
+              "route": "/dashboard/share/:id",
+              "nav_path": "Share and Embed > Embed Code",
+              "description": "Copy responsive iframe code for any site that accepts HTML.",
+              "feature": "Paste one snippet into any website, page builder, or page that accepts HTML. No extra scripts.",
+              "advantage": "Your quiz lives on your own pages.",
+              "benefit": "Leads come from your site.",
+              "promised_land": "Which means visitors never leave your site to take the quiz.",
+              "tags": [
+                "embed",
+                "iframe",
+                "wordpress",
+                "gohighlevel",
+                "clickfunnels"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Pages Listing",
+              "slug": "share-pages",
+              "route": "/dashboard/share/:id",
+              "nav_path": "Share and Embed > The CRM Platform Pages",
+              "description": "Your quizzes show up in The CRM Platform Pages and auto-resize when embedded.",
+              "feature": "Drop a quiz on a page without copying code.",
+              "advantage": "No iframe fiddling.",
+              "benefit": "Faster page builds.",
+              "promised_land": "Which means your landing page and its quiz come together in one tool, one afternoon.",
+              "tags": [
+                "pages",
+                "the crm platform",
+                "auto-resize"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Completion Webhook",
+              "slug": "share-webhook",
+              "route": "/dashboard/share/:id",
+              "nav_path": "Share and Embed > Completion Webhook",
+              "description": "Https URL that receives lead, score, outcome, and answers on every finish.",
+              "feature": "Real-time data to your automation tool or your own server.",
+              "advantage": "Connect to tools Quiz does not list.",
+              "benefit": "Your stack stays in sync.",
+              "promised_land": "Which means every lead triggers your existing automations with no copy-paste.",
+              "tags": [
+                "webhook",
+                "zapier",
+                "make",
+                "automation"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Sales Suite per Quiz",
+              "slug": "share-crm",
+              "route": "/dashboard/share/:id",
+              "nav_path": "Share and Embed > Sales Suite",
+              "description": "Send this quiz's leads to Sales Suite with extra tags and an optional deal in a chosen pipeline and stage.",
+              "feature": "Leads become CRM contacts and deals automatically.",
+              "advantage": "Sales sees quiz leads instantly.",
+              "benefit": "No manual entry.",
+              "promised_land": "Which means your sales team opens the CRM and the hot quiz leads are already waiting in the right stage.",
+              "tags": [
+                "crm",
+                "crm",
+                "deal",
+                "pipeline"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Background Display Settings",
+              "slug": "share-background-display",
+              "route": "/dashboard/share/:id",
+              "nav_path": "Share and Embed > Background Display Settings",
+              "description": "Show or hide the background on the standalone page and embeds.",
+              "feature": "Tune the embed look right where you grab the code.",
+              "advantage": "Clean blends on any host page.",
+              "benefit": "Pro-looking embeds.",
+              "promised_land": "Which means the quiz looks native on every site you paste it into.",
+              "tags": [
+                "background",
+                "embed"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Sharing Performance",
+              "slug": "share-performance",
+              "route": "/dashboard/share/:id",
+              "nav_path": "Share and Embed > Sharing Performance",
+              "description": "Total submissions, questions, outcomes, and published status.",
+              "feature": "Quick health check next to the share tools.",
+              "advantage": "Know if it is live and working.",
+              "benefit": "No surprise offline quiz.",
+              "promised_land": "Which means you never send traffic to an unpublished quiz.",
+              "tags": [
+                "stats",
+                "status"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI Follow-up Emails",
+      "slug": "ai-follow-up",
+      "nav_path": "Share and Embed / Quiz Builder Step 6 > AI follow-up series",
+      "summary": "A personalized email series of up to 30 emails, written by AI at send time from each lead's answers and result, sent through Mail.",
+      "features": [
+        {
+          "name": "AI Follow-up Series",
+          "slug": "follow-up-series",
+          "route": "/dashboard/share/:id",
+          "nav_path": "Share and Embed > AI follow-up series",
+          "description": "Up to 30 emails per lead, written at send time using their answers and result, sent through Mail.",
+          "feature": "Every lead gets emails written for their own answers, not one blast for all.",
+          "advantage": "Follow-up that feels personal at any volume.",
+          "benefit": "Warmer leads that buy.",
+          "promised_land": "Which means a lead gets an email on day three that talks about the exact problem they told your quiz about.",
+          "tags": [
+            "email",
+            "follow-up",
+            "ai",
+            "mail",
+            "nurture"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Email series editor with per-result CTAs shows AI personalization in action.",
+            "data_needed": "Series switched on, 5-7 emails with days set, purpose and beats filled on two, CTA links per outcome, a generated sample email preview.",
+            "url_hint": "/dashboard/share/:id"
+          },
+          "children": [
+            {
+              "name": "Sender and From Address",
+              "slug": "fu-sender",
+              "route": "/dashboard/share/:id",
+              "nav_path": "AI follow-up series > From email address / Sender",
+              "description": "Pick a verified Mail sender.",
+              "feature": "Emails come from your real name and domain.",
+              "advantage": "Better inbox trust.",
+              "benefit": "More opens.",
+              "promised_land": "Which means your follow-up lands in the inbox looking like it came from you, because it did.",
+              "tags": [
+                "sender",
+                "from address"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Schedule by Day",
+              "slug": "fu-schedule",
+              "route": "/dashboard/share/:id",
+              "nav_path": "AI follow-up series > Number of emails / Day",
+              "description": "Set up to 30 emails; daily by default, Day 0 right after the quiz, any day editable.",
+              "feature": "Set the rhythm once; it runs for every lead.",
+              "advantage": "Nobody falls through the cracks.",
+              "benefit": "Consistent nurture.",
+              "promised_land": "Which means leads hear from you on day one and keep hearing from you, without you lifting a finger.",
+              "tags": [
+                "schedule",
+                "sequence",
+                "drip"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Email Briefs",
+              "slug": "fu-briefs",
+              "route": "/dashboard/share/:id",
+              "nav_path": "AI follow-up series > Email > Purpose / Beats / Example",
+              "description": "Let the AI decide, or give purpose, must-hit beats, and an example email.",
+              "feature": "Steer the AI with a brief instead of writing every email.",
+              "advantage": "Your message, written fresh for each lead.",
+              "benefit": "Less writing.",
+              "promised_land": "Which means you write the strategy once and never stare at a blank email again.",
+              "tags": [
+                "brief",
+                "prompt",
+                "copywriting"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Call to Action by Result",
+              "slug": "fu-cta-by-result",
+              "route": "/dashboard/share/:id",
+              "nav_path": "AI follow-up series > Call to action by result",
+              "description": "A link and button label per outcome.",
+              "feature": "Each result gets its own offer in the emails.",
+              "advantage": "The right offer to the right person.",
+              "benefit": "Higher click-through.",
+              "promised_land": "Which means beginners get the starter offer and experts get the premium one, automatically.",
+              "tags": [
+                "cta",
+                "segmentation",
+                "offer"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Preview Sample Email",
+              "slug": "fu-preview",
+              "route": "/dashboard/share/:id",
+              "nav_path": "AI follow-up series > Preview sample email",
+              "description": "Generate a sample for a test lead. Nothing is sent.",
+              "feature": "See what the AI will write before it goes out.",
+              "advantage": "No surprises in customers' inboxes.",
+              "benefit": "Confidence to switch it on.",
+              "promised_land": "Which means you approve the voice before a single real lead reads it.",
+              "tags": [
+                "preview",
+                "test"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Auto Stop on Unsubscribe",
+              "slug": "fu-auto-stop",
+              "route": "/dashboard/share/:id",
+              "nav_path": "AI follow-up series",
+              "description": "Unsubscribe link in every email; unsubscribes, bounces, and suppressions cancel the rest.",
+              "feature": "The series stops itself when it should.",
+              "advantage": "No emailing people who opted out.",
+              "benefit": "Clean sender reputation.",
+              "promised_land": "Which means you stay welcome in inboxes for the long run.",
+              "tags": [
+                "unsubscribe",
+                "compliance",
+                "deliverability"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Leads",
+      "slug": "leads",
+      "nav_path": "Sidebar > Leads",
+      "summary": "Everyone who finished your quizzes, with full answers, search, and CSV export.",
+      "features": [
+        {
+          "name": "Leads List",
+          "slug": "leads-list",
+          "route": "/dashboard/leads",
+          "nav_path": "Sidebar > Leads",
+          "description": "Leads from all quizzes, or one quiz's leads from its card.",
+          "feature": "Every lead with their result, in one list.",
+          "advantage": "No digging through form tools.",
+          "benefit": "You know who to call.",
+          "promised_land": "Which means your follow-up list builds itself from people who already told you what they need.",
+          "tags": [
+            "leads",
+            "contacts",
+            "list"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A full lead table with names, outcomes, and scores shows the payoff.",
+            "data_needed": "20+ realistic leads with names, emails, outcomes, scores, and dates across 2-3 quizzes.",
+            "url_hint": "/dashboard/leads"
+          },
+          "children": [
+            {
+              "name": "Lead Search",
+              "slug": "leads-search",
+              "route": "/dashboard/leads",
+              "nav_path": "Sidebar > Leads > Search",
+              "description": "Search by email, name, or outcome.",
+              "feature": "Find a lead or a whole segment fast.",
+              "advantage": "Pull all 'Expert' results in one search.",
+              "benefit": "Targeted follow-up.",
+              "promised_land": "Which means you can call every high scorer before lunch.",
+              "tags": [
+                "search",
+                "filter",
+                "segment"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Per-Quiz Leads",
+              "slug": "leads-per-quiz",
+              "route": "/dashboard/leads/:quizId",
+              "nav_path": "My Quizzes > Quiz card > Leads",
+              "description": "One quiz's leads, with View All Leads to go back.",
+              "feature": "Focus on one campaign's leads.",
+              "advantage": "Clean campaign reporting.",
+              "benefit": "Clear results per funnel.",
+              "promised_land": "Which means you can tell a client exactly how many leads their quiz brought in.",
+              "tags": [
+                "per quiz",
+                "campaign"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Lead Details",
+              "slug": "lead-details",
+              "route": "/dashboard/leads",
+              "nav_path": "Sidebar > Leads > Lead row",
+              "description": "Contact details, total score, outcome, and every answer.",
+              "feature": "See each lead's full answers, not just their email.",
+              "advantage": "You walk into the sales call knowing their pain.",
+              "benefit": "Better conversations.",
+              "promised_land": "Which means your first sales call sounds like your fifth, because you already know their story.",
+              "tags": [
+                "lead details",
+                "answers",
+                "responses"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Export CSV",
+              "slug": "leads-export",
+              "route": "/dashboard/leads/:quizId",
+              "nav_path": "Leads > Export CSV",
+              "description": "Download a quiz's leads as a spreadsheet.",
+              "feature": "Take your data anywhere.",
+              "advantage": "No lock-in.",
+              "benefit": "Use leads in any tool.",
+              "promised_land": "Which means your leads are always yours, in a file you can open anywhere.",
+              "tags": [
+                "csv",
+                "export",
+                "download"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Analytics",
+      "slug": "analytics",
+      "nav_path": "Sidebar > Analytics",
+      "summary": "Funnel, trends, outcomes, and question-by-question drop-off for each quiz.",
+      "features": [
+        {
+          "name": "Quiz Analytics",
+          "slug": "quiz-analytics",
+          "route": "/dashboard/analytics/:id",
+          "nav_path": "Sidebar > Analytics > View Analytics",
+          "description": "Pick a quiz and see its funnel, trends, outcomes, question engagement, and recent leads.",
+          "feature": "Shows where people drop off, question by question.",
+          "advantage": "Fix the exact question that loses people.",
+          "benefit": "More finishes from the same traffic.",
+          "promised_land": "Which means you stop guessing why the quiz underperforms and fix the one thing that matters.",
+          "tags": [
+            "analytics",
+            "reporting"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Funnel, area chart, and pie chart together make the strongest data shot.",
+            "data_needed": "A quiz with 500+ starts, a clear funnel drop, 30-day activity trend, 3-4 outcomes in the pie, per-question drop-off numbers.",
+            "url_hint": "/dashboard/analytics/:id"
+          },
+          "children": [
+            {
+              "name": "Quiz Selector",
+              "slug": "analytics-picker",
+              "route": "/dashboard/analytics",
+              "nav_path": "Sidebar > Analytics",
+              "description": "List of quizzes with View Analytics.",
+              "feature": "Jump to any quiz's report.",
+              "advantage": "One entry point for all reports.",
+              "benefit": "Easy navigation.",
+              "promised_land": "Which means the numbers you need are one click from the sidebar.",
+              "tags": [
+                "picker"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Conversion Funnel",
+              "slug": "analytics-funnel",
+              "route": "/dashboard/analytics/:id",
+              "nav_path": "Analytics > Conversion Funnel",
+              "description": "Completion Rate, Opt-in Rate, and Overall Conversion.",
+              "feature": "See the whole journey from start to lead.",
+              "advantage": "Know which stage leaks.",
+              "benefit": "Targeted fixes.",
+              "promised_land": "Which means you know whether to fix the questions or the opt-in, not both.",
+              "tags": [
+                "funnel",
+                "conversion",
+                "opt-in rate"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Overview Numbers",
+              "slug": "analytics-overview",
+              "route": "/dashboard/analytics/:id",
+              "nav_path": "Analytics > Overview",
+              "description": "Total Starts, Average Score, Completion Rate, Lead Capture Rate, Total Leads.",
+              "feature": "Core numbers at the top of the report.",
+              "advantage": "Quick read on health.",
+              "benefit": "Clear status.",
+              "promised_land": "Which means you can report results to a client in one screenshot.",
+              "tags": [
+                "kpi",
+                "starts",
+                "completion"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Activity Trends",
+              "slug": "analytics-trends",
+              "route": "/dashboard/analytics/:id",
+              "nav_path": "Analytics > Activity Trends",
+              "description": "Chart of activity over time.",
+              "feature": "See spikes and dips by day.",
+              "advantage": "Tie changes to your campaigns.",
+              "benefit": "Learn what drives traffic.",
+              "promised_land": "Which means you see the day your email went out light up the chart.",
+              "tags": [
+                "trends",
+                "chart",
+                "time series"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Outcome Distribution",
+              "slug": "analytics-outcomes",
+              "route": "/dashboard/analytics/:id",
+              "nav_path": "Analytics > Outcome Distribution",
+              "description": "How many people got each result.",
+              "feature": "See your audience split into segments.",
+              "advantage": "Know your market's mix.",
+              "benefit": "Smarter offers.",
+              "promised_land": "Which means you build the product most of your audience is actually asking for.",
+              "tags": [
+                "outcomes",
+                "distribution",
+                "pie chart"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Question Engagement",
+              "slug": "analytics-questions",
+              "route": "/dashboard/analytics/:id",
+              "nav_path": "Analytics > Question Engagement",
+              "description": "Responses, average score, drop-off, and answer distribution per question.",
+              "feature": "Question-level drop-off and answer spread.",
+              "advantage": "Spot the question that kills the quiz.",
+              "benefit": "Higher completion.",
+              "promised_land": "Which means one small rewrite can turn quitters into leads.",
+              "tags": [
+                "drop-off",
+                "questions",
+                "answers"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Recent Leads in Report",
+              "slug": "analytics-recent-leads",
+              "route": "/dashboard/analytics/:id",
+              "nav_path": "Analytics > Recent Leads",
+              "description": "Name, email, result, score, and date.",
+              "feature": "Faces behind the numbers.",
+              "advantage": "Jump from data to people.",
+              "benefit": "Faster follow-up.",
+              "promised_land": "Which means a good week of numbers turns straight into a call list.",
+              "tags": [
+                "leads",
+                "recent"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Analytics CSV Export",
+              "slug": "analytics-export",
+              "route": "/dashboard/analytics/:id",
+              "nav_path": "Analytics > Export CSV",
+              "description": "Download responses as CSV.",
+              "feature": "Raw data for deeper analysis.",
+              "advantage": "Use your own spreadsheets.",
+              "benefit": "Full data access.",
+              "promised_land": "Which means your data team gets everything without asking you twice.",
+              "tags": [
+                "csv",
+                "export"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Integrations",
+      "slug": "integrations",
+      "nav_path": "Avatar menu > Integrations",
+      "summary": "Connect Mail and Sales Suite once; use webhooks for everything else.",
+      "features": [
+        {
+          "name": "Integrations Hub",
+          "slug": "integrations-hub",
+          "route": "/dashboard/integrations",
+          "nav_path": "Avatar menu > Integrations",
+          "description": "Mail, Sales Suite, and custom webhooks, with more tools listed as coming soon.",
+          "feature": "Connect your email and CRM once, then switch them on per quiz.",
+          "advantage": "Quiz leads flow into the tools you already use.",
+          "benefit": "No copy-paste.",
+          "promised_land": "Which means a lead goes from quiz to CRM to inbox with nobody touching a spreadsheet.",
+          "tags": [
+            "integrations",
+            "connect"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Connected cards show The CRM Platform ecosystem but it is mostly a settings page.",
+            "data_needed": "Mail and Sales Suite both shown Connected.",
+            "url_hint": "/dashboard/integrations"
+          },
+          "children": [
+            {
+              "name": "Mail Connection",
+              "slug": "int-mail",
+              "route": "/dashboard/integrations",
+              "nav_path": "Integrations > Mail",
+              "description": "Paste a Mail API key and Connect or Disconnect.",
+              "feature": "One key unlocks AI follow-up emails.",
+              "advantage": "Setup in under a minute.",
+              "benefit": "Email follow-up ready.",
+              "promised_land": "Which means every quiz can start nurturing leads the same day you build it.",
+              "tags": [
+                "mail",
+                "email",
+                "api key"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Sales Suite Connection",
+              "slug": "int-crm",
+              "route": "/dashboard/integrations",
+              "nav_path": "Integrations > Sales Suite",
+              "description": "API key and address; every lead is tagged Quiz and repeat emails update the same contact with a note.",
+              "feature": "No duplicate contacts; repeat takers get a note with the new result.",
+              "advantage": "Your CRM stays clean.",
+              "benefit": "Full lead history.",
+              "promised_land": "Which means your rep sees that a lead retook the quiz last night and calls while they are warm.",
+              "tags": [
+                "crm",
+                "crm",
+                "dedupe"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Custom Webhooks",
+              "slug": "int-webhooks",
+              "route": "/dashboard/integrations",
+              "nav_path": "Integrations > Custom Webhooks > Configure in Quiz Settings",
+              "description": "Per-quiz webhooks for your automation tool or your own server.",
+              "feature": "Reach any tool through one URL.",
+              "advantage": "No waiting for a native integration.",
+              "benefit": "Works with your stack today.",
+              "promised_land": "Which means your email list, CRM, or spreadsheet gets your leads now, not someday.",
+              "tags": [
+                "webhook",
+                "zapier",
+                "make"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Coming Soon Integrations",
+              "slug": "int-coming-soon",
+              "route": "/dashboard/integrations",
+              "nav_path": "Integrations > Available Integrations",
+              "description": "More email, CRM, spreadsheet, and chat connections show as Coming Soon.",
+              "feature": "A clear view of what is next.",
+              "advantage": "Plan your stack.",
+              "benefit": "No false promises.",
+              "promised_land": "Which means you know to use a webhook today instead of waiting.",
+              "tags": [
+                "roadmap",
+                "coming soon"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Account, Help & Navigation",
+      "slug": "account-help",
+      "nav_path": "Avatar menu / Top bar / Sidebar > Instructions",
+      "summary": "Profile, settings, The CRM Platform app launcher, collapsible sidebar, and built-in guides.",
+      "features": [
+        {
+          "name": "The CRM Platform Sign-In",
+          "slug": "sso",
+          "route": "/login",
+          "nav_path": "Top bar > Log In",
+          "description": "Sign in with your The CRM Platform account (single sign-on).",
+          "feature": "One login for every The CRM Platform app.",
+          "advantage": "No extra password.",
+          "benefit": "Faster access.",
+          "promised_land": "Which means you jump between your quiz, CRM, and email tools without logging in again.",
+          "tags": [
+            "sso",
+            "login",
+            "keycloak"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "App Launcher",
+          "slug": "app-launcher",
+          "route": "/dashboard",
+          "nav_path": "Top bar > App launcher",
+          "description": "Switch to other The CRM Platform apps.",
+          "feature": "Your whole toolkit one click away.",
+          "advantage": "No bookmarks to hunt.",
+          "benefit": "Smooth workflow.",
+          "promised_land": "Which means building the quiz, the page, and the email feels like one job, not three.",
+          "tags": [
+            "launcher",
+            "the crm platform",
+            "apps"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Collapsible Sidebar and Breadcrumbs",
+          "slug": "sidebar-nav",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > collapse arrow / Top bar breadcrumbs",
+          "description": "Collapse the sidebar to icons; breadcrumbs show where you are.",
+          "feature": "More room when you need it, a trail when you are deep.",
+          "advantage": "Never lost in the app.",
+          "benefit": "Comfortable work on small screens.",
+          "promised_land": "Which means the builder gets the full screen on your laptop.",
+          "tags": [
+            "sidebar",
+            "navigation",
+            "breadcrumbs"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Edit Profile",
+          "slug": "edit-profile",
+          "route": "/dashboard/edit-profile",
+          "nav_path": "Avatar menu > Edit Profile",
+          "description": "First and last name, bio, company, website, location.",
+          "feature": "Keep your details current.",
+          "advantage": "Accurate account info.",
+          "benefit": "A tidy account.",
+          "promised_land": "Which means your account reflects who you are today.",
+          "tags": [
+            "profile"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Settings",
+          "slug": "settings",
+          "route": "/dashboard/settings",
+          "nav_path": "Avatar menu > Settings",
+          "description": "Confirm before deleting toggle.",
+          "feature": "Choose speed or safety for deletes.",
+          "advantage": "Work your way.",
+          "benefit": "Fewer accidents or fewer clicks.",
+          "promised_land": "Which means power users move fast and careful users stay safe.",
+          "tags": [
+            "settings",
+            "confirm delete"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Instructions & Tutorials",
+          "slug": "instructions",
+          "route": "/dashboard/instructions",
+          "nav_path": "Sidebar > Instructions",
+          "description": "In-app guide with a What's New tab.",
+          "feature": "Help and release notes inside the app.",
+          "advantage": "Answers without leaving your work.",
+          "benefit": "Faster learning.",
+          "promised_land": "Which means you learn a new feature the same day it ships.",
+          "tags": [
+            "help",
+            "guide",
+            "whats new",
+            "tutorials"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Public User Guide",
+          "slug": "user-guide",
+          "route": "/user-guide",
+          "nav_path": "Avatar menu > User Guide",
+          "description": "The full public guide.",
+          "feature": "Share-ready help anyone can read.",
+          "advantage": "Onboard a team member with one link.",
+          "benefit": "Less support time.",
+          "promised_land": "Which means your assistant can learn the tool without you teaching them.",
+          "tags": [
+            "user guide",
+            "docs"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Respondent Experience",
+      "slug": "respondent-experience",
+      "nav_path": "Public quiz link / embed",
+      "summary": "What quiz takers see: one question at a time, keyboard shortcuts, voice answers, lead form, and designed result.",
+      "features": [
+        {
+          "name": "Live Quiz",
+          "slug": "live-quiz",
+          "route": "/quiz/:id",
+          "nav_path": "Public > /quiz/:id",
+          "description": "One question at a time on a branded page.",
+          "feature": "A focused, one-question-at-a-time flow.",
+          "advantage": "Feels quick, not like a form.",
+          "benefit": "More finishes.",
+          "promised_land": "Which means people glide to the end and hand you their email without feeling asked.",
+          "tags": [
+            "public quiz",
+            "respondent"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The respondent view on a styled theme is the product as customers experience it.",
+            "data_needed": "A themed quiz mid-way (question 4 of 7) with an image choice question and progress visible, desktop and mobile.",
+            "url_hint": "/quiz/:id"
+          },
+          "children": [
+            {
+              "name": "Keyboard Shortcuts",
+              "slug": "kb-shortcuts",
+              "route": "/quiz/:id",
+              "nav_path": "Public quiz",
+              "description": "Number keys 1-9 pick answers; arrows move between questions.",
+              "feature": "Take the quiz without the mouse.",
+              "advantage": "Fast for power users and accessible.",
+              "benefit": "Smooth flow.",
+              "promised_land": "Which means desktop visitors move through the quiz quickly.",
+              "tags": [
+                "keyboard",
+                "accessibility"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Voice Answer Button",
+              "slug": "respondent-voice",
+              "route": "/quiz/:id",
+              "nav_path": "Public quiz > text question > microphone",
+              "description": "Speak, get a tidied transcript, edit, continue. Falls back to typing.",
+              "feature": "Talk instead of type on text questions.",
+              "advantage": "Long answers without thumbs.",
+              "benefit": "Richer answers.",
+              "promised_land": "Which means mobile visitors tell you their whole story instead of three typed words.",
+              "tags": [
+                "voice",
+                "microphone"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Lead Form Gate",
+              "slug": "respondent-lead-form",
+              "route": "/quiz/:id",
+              "nav_path": "Public quiz > Start Quiz / Get My Results",
+              "description": "Lead form before the first question or before results.",
+              "feature": "The ask comes at the right moment.",
+              "advantage": "People trade details for their result.",
+              "benefit": "More leads.",
+              "promised_land": "Which means your email list grows from people eager to hear from you.",
+              "tags": [
+                "lead form",
+                "opt-in"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Result or Redirect",
+              "slug": "respondent-result",
+              "route": "/quiz/:id",
+              "nav_path": "Public quiz > results",
+              "description": "Designed results page with AI Insight, or a redirect to the outcome's URL.",
+              "feature": "Every finish ends on a page built to convert.",
+              "advantage": "No dead-end thank-you.",
+              "benefit": "More sales from results.",
+              "promised_land": "Which means the quiz hands each person straight to their best next step.",
+              "tags": [
+                "results",
+                "redirect"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Embedded Quiz",
+              "slug": "embed-view",
+              "route": "/embed/:id",
+              "nav_path": "Embed code on your site",
+              "description": "Iframe version that resizes to fit its content.",
+              "feature": "Looks native inside any page.",
+              "advantage": "No scroll boxes or cut-off quizzes.",
+              "benefit": "Clean embeds.",
+              "promised_land": "Which means the quiz reads like part of your page, not a widget stuck on it.",
+              "tags": [
+                "embed",
+                "iframe",
+                "auto-resize"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Public Website",
+      "slug": "public-website",
+      "nav_path": "Public site top nav",
+      "summary": "Marketing pages: landing, public template gallery, interactive demo, and user guide.",
+      "features": [
+        {
+          "name": "Public Template Gallery",
+          "slug": "public-templates",
+          "route": "/templates",
+          "nav_path": "Public site > Templates",
+          "description": "Browse quiz and survey templates before signing in.",
+          "feature": "See the starting points before you commit.",
+          "advantage": "Picture your quiz on day one.",
+          "benefit": "Easy decision.",
+          "promised_land": "Which means you sign up already knowing which quiz you will launch first.",
+          "tags": [
+            "templates",
+            "marketing"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Similar to in-app gallery; secondary.",
+            "data_needed": "Full template grid.",
+            "url_hint": "/templates"
+          },
+          "children": []
+        },
+        {
+          "name": "Interactive Demo",
+          "slug": "public-demo",
+          "route": "/demo",
+          "nav_path": "Public site > Demo",
+          "description": "Take a sample quiz and see a category rule pick the result.",
+          "feature": "Feel the product before you buy.",
+          "advantage": "Understand branching and outcomes by doing.",
+          "benefit": "Clear value.",
+          "promised_land": "Which means you see how your own customers will feel before you build anything.",
+          "tags": [
+            "demo",
+            "try"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Landing Page",
+          "slug": "public-landing",
+          "route": "/",
+          "nav_path": "Public site > Home",
+          "description": "Product overview and sign-in.",
+          "feature": "One page explains the whole tool.",
+          "advantage": "Fast understanding.",
+          "benefit": "Easy start.",
+          "promised_land": "Which means you know in one scroll whether Quiz fits your business.",
+          "tags": [
+            "landing",
+            "marketing"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "dashboard-home",
+    "quiz-library",
+    "builder-stepper",
+    "template-gallery",
+    "theme-design",
+    "lead-capture",
+    "questions",
+    "flow-diagram",
+    "outcomes",
+    "results-designer",
+    "share-embed-page",
+    "follow-up-series",
+    "leads-list",
+    "quiz-analytics",
+    "live-quiz"
+  ],
+  "motion_moments": [
+    {
+      "slug": "template-to-theme",
+      "title": "Pick a template, restyle in one click",
+      "steps": [
+        "Open Create New Quiz",
+        "Click the Lead Capture & Funnels category",
+        "Click Lead Qualifier Quiz",
+        "Jump to Theme & Design",
+        "Click The Converter, then Luxury, and watch the live preview restyle"
+      ],
+      "duration_s": 6,
+      "route": "/dashboard/quiz-builder"
+    },
+    {
+      "slug": "logic-jump-flow",
+      "title": "Branch an answer and see the map",
+      "steps": [
+        "Open a question's Logic tab",
+        "Set one answer to jump to question 6",
+        "Save Question",
+        "Click the Flow Diagram tab to see the new branch"
+      ],
+      "duration_s": 6,
+      "route": "/dashboard/quiz-builder/:id"
+    },
+    {
+      "slug": "results-designer-build",
+      "title": "Build a results page in seconds",
+      "steps": [
+        "Click Headline and type 'Sarah, you're an Expert'",
+        "Click Score Display and choose Speedometer",
+        "Click Product / Offer",
+        "Toggle Preview"
+      ],
+      "duration_s": 7,
+      "route": "/dashboard/results-designer/:id"
+    },
+    {
+      "slug": "respondent-to-result",
+      "title": "Take the quiz, get the result",
+      "steps": [
+        "Press 1 to pick an answer",
+        "Arrow to the next question twice",
+        "Fill name and email, tick consent",
+        "Click Get My Results and watch the gauge fill"
+      ],
+      "duration_s": 6,
+      "route": "/quiz/:id"
+    }
+  ],
+  "notes": "Marketing page (the crm platform/quiz) says 13+ templates, 8 themes, and a Likert type, and treats AI Insight as held. Code has 32 templates + Start from Scratch, 14 system themes, 12 question types (no separate Likert), and a live AI Insight results element. Reconcile the marketing page before quoting counts or promoting AI Insight."
+}

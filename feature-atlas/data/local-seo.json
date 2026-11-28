@@ -1,0 +1,1340 @@
+{
+  "app": "Local SEO",
+  "slug": "local-seo",
+  "site_page": "/local-seo/",
+  "tagline": "Real local pages for the services you offer and the places you serve.",
+  "elevator_pitch": "Local SEO is the local search workspace inside Blog. Describe your business once, and it plans keyword clusters, writes a full page for each one you approve, scores every draft for thin or duplicate content, and drips the good ones onto your site. It also writes your Google Business Profile posts and a local business homepage.",
+  "in_app_guide_route": "/user-guide (Part 2 - Local SEO)",
+  "parent_app": "Blog",
+  "areas": [
+    {
+      "name": "Workspace Shell & Entry",
+      "slug": "workspace-shell",
+      "nav_path": "Blog Sidebar > Local SEO",
+      "summary": "How you get into Local SEO, move around, and get back to the blog. One Local SEO business per blog.",
+      "features": [
+        {
+          "name": "Open Local SEO from Blog",
+          "slug": "open-local-spark",
+          "route": "/local-seo",
+          "nav_path": "Blog Sidebar > Local SEO (bottom button)",
+          "description": "A button at the bottom of the Blog sidebar opens the Local SEO workspace for the active blog.",
+          "feature": "Local SEO lives inside your blog app. One click on the sidebar button.",
+          "advantage": "No second login, no second tool, no second bill. Your blog and your local pages sit side by side.",
+          "benefit": "You run blog content and local search pages from one place.",
+          "promised_land": "Which means you stop juggling tabs and passwords, and local SEO finally feels like part of the job instead of another project you keep putting off.",
+          "tags": [
+            "entry",
+            "blog",
+            "workspace",
+            "local seo"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Dedicated Local SEO sidebar",
+          "slug": "local-spark-sidebar",
+          "route": "/local-seo",
+          "nav_path": "Local SEO Sidebar",
+          "description": "Its own sidebar in three groups: Main (Dashboard), Tools (six tools), Settings. Collapses to icons.",
+          "feature": "A focused menu built only for local search work.",
+          "advantage": "Tools lock with a 'Complete business setup first' hint until the profile is done, so you never land on an empty tool.",
+          "benefit": "You always know the next step, and every screen has the data it needs.",
+          "promised_land": "Which means you never waste a morning clicking around a tool that has nothing to show you yet.",
+          "tags": [
+            "navigation",
+            "sidebar",
+            "setup gate"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Setup gate on tools",
+              "slug": "setup-gate",
+              "route": "/local-seo",
+              "nav_path": "Local SEO Sidebar > Tools",
+              "description": "Page Planning through Website Preview stay greyed out until business setup is complete.",
+              "feature": "Locked tools until the profile exists.",
+              "advantage": "The AI always has your real business facts before it writes.",
+              "benefit": "No generic, wrong, or empty output from skipping setup.",
+              "promised_land": "Which means the first page you see was written about your business, not some placeholder company.",
+              "tags": [
+                "onboarding",
+                "guardrail"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Back to Blog Dashboard",
+              "slug": "back-to-blog",
+              "route": "/posts",
+              "nav_path": "Local SEO Sidebar > Back to Blog Dashboard",
+              "description": "A highlighted exit button at the bottom of the sidebar returns to Blog posts.",
+              "feature": "One big, obvious exit.",
+              "advantage": "You never get lost between the two workspaces.",
+              "benefit": "You hop between blog and local work in one click.",
+              "promised_land": "Which means switching hats takes a second, not a search for the right menu.",
+              "tags": [
+                "navigation",
+                "exit"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Workspace header bar",
+          "slug": "workspace-header",
+          "route": "/local-seo",
+          "nav_path": "Top bar",
+          "description": "Top bar shows your business name and category, AI credits, a View your blog link, theme toggle, account menu, and The CRM Platform app launcher.",
+          "feature": "Business identity, credits, and your live blog one glance away.",
+          "advantage": "You always know which business you are working on and how many AI credits are left.",
+          "benefit": "No surprises mid-generation and no editing the wrong business.",
+          "promised_land": "Which means you work with confidence, even when you manage more than one blog.",
+          "tags": [
+            "header",
+            "credits",
+            "app launcher",
+            "theme"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "AI credits counter",
+              "slug": "credits-counter",
+              "route": "/local-seo",
+              "nav_path": "Top bar > Credits",
+              "description": "Shows remaining AI credits; click to add more.",
+              "feature": "Credits visible on every screen.",
+              "advantage": "You see the cost before you hit Generate.",
+              "benefit": "No stalled work from a surprise empty balance.",
+              "promised_land": "Which means a big page-building session never dies halfway through.",
+              "tags": [
+                "credits",
+                "billing"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "View your blog",
+              "slug": "view-blog-link",
+              "route": "/local-seo",
+              "nav_path": "Top bar > External link icon",
+              "description": "Opens the live blog in a new tab.",
+              "feature": "One click from the workspace to the real site.",
+              "advantage": "Check what visitors see without hunting for the URL.",
+              "benefit": "You confirm changes landed.",
+              "promised_land": "Which means you can show a customer or partner the live site right now.",
+              "tags": [
+                "preview",
+                "live site"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "The CRM Platform app launcher",
+              "slug": "app-launcher",
+              "route": "/local-seo",
+              "nav_path": "Top bar > App launcher",
+              "description": "Switch to other The CRM Platform apps from the Local SEO header.",
+              "feature": "The whole The CRM Platform suite one menu away.",
+              "advantage": "Jump to Mail, Brands, and more without new logins.",
+              "benefit": "Your marketing stack acts like one product.",
+              "promised_land": "Which means one account runs your whole business toolkit.",
+              "tags": [
+                "suite",
+                "navigation"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "In-page explainers on every tool",
+          "slug": "in-page-guides",
+          "route": "/local-seo",
+          "nav_path": "Every tool > About ... (collapsible)",
+          "description": "Each screen has a collapsible 'About' guide with plain-language how-it-works steps and a Tip. Opens automatically while you are still onboarding.",
+          "feature": "Teaching lives next to the button, not in a separate manual.",
+          "advantage": "You learn local SEO while doing it.",
+          "benefit": "No agency needed to explain the basics.",
+          "promised_land": "Which means a business owner with zero SEO background can run the whole system on day one.",
+          "tags": [
+            "help",
+            "onboarding",
+            "education"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Settings & Business Setup",
+      "slug": "settings",
+      "nav_path": "Local SEO Sidebar > Settings",
+      "summary": "The five-step Business Setup wizard that feeds every AI tool, plus Homepage Mode for the public blog.",
+      "features": [
+        {
+          "name": "Five-step Business Setup wizard",
+          "slug": "business-setup-wizard",
+          "route": "/local-seo/settings",
+          "nav_path": "Sidebar > Settings > Business Setup",
+          "description": "A five-step wizard that captures your business once and saves each step as you go.",
+          "feature": "Describe the business once. Every page, FAQ, and GBP post reuses it.",
+          "advantage": "No retyping your services and towns into every prompt. Leave mid-way and come back.",
+          "benefit": "Every piece of AI content sounds like your business and names your real places.",
+          "promised_land": "Which means your pages read like a local who knows the area wrote them, not a robot that swapped in a city name.",
+          "tags": [
+            "setup",
+            "wizard",
+            "business profile",
+            "onboarding"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Stepper wizard with progress, chips, and a radius slider is very visual.",
+            "data_needed": "Realistic plumbing or dental business: name, category, several services, 5-8 service cities, neighborhoods, landmarks filled in.",
+            "url_hint": "/local-seo/settings"
+          },
+          "children": [
+            {
+              "name": "Step 1: Business Identity",
+              "slug": "step-business-identity",
+              "route": "/local-seo/settings",
+              "nav_path": "Settings > Business Setup > Business Identity",
+              "description": "Business name, category, description, unique selling points, tone (Professional, Friendly, Authoritative, Casual, Empathetic, Enthusiastic), and pricing position (Budget-Friendly, Mid-Range, Premium, Luxury).",
+              "feature": "Tone and pricing are set once and applied to every page.",
+              "advantage": "A luxury spa and a budget handyman get pages that sound right for each.",
+              "benefit": "Content matches the customer you actually want.",
+              "promised_land": "Which means the right customers call you, and the price shoppers you don't want stop wasting your time.",
+              "tags": [
+                "tone",
+                "brand voice",
+                "pricing",
+                "usp"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Step 2: Location & Service Area",
+              "slug": "step-location-service-area",
+              "route": "/local-seo/settings",
+              "nav_path": "Settings > Business Setup > Location & Service Area",
+              "description": "Primary location with address suggestions, a 5-100 mile service radius slider, and lists for service cities, postal codes, neighborhoods, landmarks, and local terminology.",
+              "feature": "Maps the real places you serve, down to the neighborhood and the words locals use.",
+              "advantage": "Pages mention the towns, landmarks, and local slang your buyers search with.",
+              "benefit": "Your pages match how neighbors actually describe where they live.",
+              "promised_land": "Which means when someone nearby searches the way they talk, your business is the one that sounds like home.",
+              "tags": [
+                "service area",
+                "radius",
+                "cities",
+                "neighborhoods",
+                "landmarks"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Radius slider and chip lists of towns make a strong map-style visual.",
+                "data_needed": "A primary address set, radius around 25 mi, 6+ cities and a few neighborhoods and landmarks as chips.",
+                "url_hint": "/local-seo/settings"
+              },
+              "children": [
+                {
+                  "name": "Address search suggestions",
+                  "slug": "address-autocomplete",
+                  "route": "/local-seo/settings",
+                  "nav_path": "Settings > Location & Service Area > Primary Location",
+                  "description": "Type your address and pick from suggestions.",
+                  "feature": "No typos in the place everything else is built around.",
+                  "advantage": "Your base location is exact.",
+                  "benefit": "Nearby suggestions and pages start from the right spot.",
+                  "promised_land": "Which means you never discover months later that half your pages point at the wrong town.",
+                  "tags": [
+                    "address",
+                    "autocomplete"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Find Nearby Places",
+                  "slug": "find-nearby-places",
+                  "route": "/local-seo/settings",
+                  "nav_path": "Settings > Location & Service Area > Find Nearby Places",
+                  "description": "Suggests nearby cities, postal codes, neighborhoods, and landmarks and parks within your radius. Click a suggestion to add it.",
+                  "feature": "The tool finds the places for you instead of you guessing from memory.",
+                  "advantage": "You cover towns and neighborhoods you forgot you serve.",
+                  "benefit": "A fuller service map in a few clicks.",
+                  "promised_land": "Which means you stop leaving whole neighborhoods to competitors just because nobody wrote them down.",
+                  "tags": [
+                    "nearby places",
+                    "suggestions",
+                    "service area"
+                  ],
+                  "screenshot": {
+                    "priority": 2,
+                    "why": "Clickable suggestion chips grouped by type look great.",
+                    "data_needed": "Primary location set, radius chosen, Find Nearby Places results loaded with cities, postal codes, neighborhoods, landmarks.",
+                    "url_hint": "/local-seo/settings"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Step 3: Services",
+              "slug": "step-services",
+              "route": "/local-seo/settings",
+              "nav_path": "Settings > Business Setup > Services",
+              "description": "Each service with a short description, the priority services to feature most, and the typical customer problems you solve.",
+              "feature": "Keyword research starts from what you sell and the problems people bring you.",
+              "advantage": "Pages target the jobs you want, like 'clogged drain', not vague topics.",
+              "benefit": "More of the work you actually want to do.",
+              "promised_land": "Which means your phone rings for the high-value jobs, not the ones you'd rather refer out.",
+              "tags": [
+                "services",
+                "priority services",
+                "customer problems"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Step 4: Contact & Competition",
+              "slug": "step-contact-competition",
+              "route": "/local-seo/settings",
+              "nav_path": "Settings > Business Setup > Contact & Competition",
+              "description": "Phone, email, website, Google Business Profile URL, call to action, competitor names or URLs, and a Brand Knowledge Base box.",
+              "feature": "Your call to action and contact details flow into every page automatically.",
+              "advantage": "Every page ends with a clear way to reach you.",
+              "benefit": "Readers turn into calls and form fills.",
+              "promised_land": "Which means the traffic you earn actually turns into booked jobs instead of just page views.",
+              "tags": [
+                "contact",
+                "call to action",
+                "competitors"
+              ],
+              "screenshot": null,
+              "children": [
+                {
+                  "name": "Brand Knowledge Base (Brands)",
+                  "slug": "brand-knowledge-base",
+                  "route": "/local-seo/settings",
+                  "nav_path": "Settings > Contact & Competition > Brand Knowledge Base",
+                  "description": "Paste a Brands export or any brand notes: certifications, awards, history, testimonials, processes, seasonal services.",
+                  "feature": "Your real story feeds every AI-written page.",
+                  "advantage": "Pages include proof only you have, not generic filler.",
+                  "benefit": "Content that stands apart from every other plumber in town.",
+                  "promised_land": "Which means a stranger reading your page can tell you're the real, trusted local choice before they ever call.",
+                  "tags": [
+                    "brands",
+                    "brand voice",
+                    "context",
+                    "integration"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Step 5: Review & Launch",
+              "slug": "step-review-launch",
+              "route": "/local-seo/settings",
+              "nav_path": "Settings > Business Setup > Review & Launch",
+              "description": "A summary of everything plus a Profile Completeness checklist (name and category, primary location, a service, service cities, contact). Complete Setup unlocks every tool and sends you to keyword research.",
+              "feature": "A checklist shows exactly what is missing before you launch.",
+              "advantage": "No half-empty profiles producing weak pages.",
+              "benefit": "You launch with a complete profile and go straight to keywords.",
+              "promised_land": "Which means the first batch of pages is good enough to publish, not a practice round.",
+              "tags": [
+                "review",
+                "launch",
+                "completeness"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Update Business profile",
+          "slug": "update-business",
+          "route": "/local-seo/settings",
+          "nav_path": "Sidebar > Settings > Update Business",
+          "description": "After setup, reopen the same steps to edit the profile anytime.",
+          "feature": "Change once, and future pages pick it up.",
+          "advantage": "New service or new town? Add it and generate.",
+          "benefit": "Your pages grow with the business.",
+          "promised_land": "Which means opening a second location or adding a service line doesn't mean starting your SEO over.",
+          "tags": [
+            "edit",
+            "profile"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Homepage Mode",
+          "slug": "homepage-mode",
+          "route": "/local-seo/settings",
+          "nav_path": "Sidebar > Settings > Homepage Mode",
+          "description": "Choose Blog Homepage (post list) or Local Business Homepage (landing page with services, FAQs, and contact; posts move to /posts).",
+          "feature": "Turn the blog into a local business website with one switch.",
+          "advantage": "Visitors land on your services and phone number, not last week's post.",
+          "benefit": "A homepage that sells instead of just listing articles.",
+          "promised_land": "Which means someone who finds you on their phone sees who you are and how to call you in two seconds.",
+          "tags": [
+            "homepage",
+            "landing page",
+            "website"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Two side-by-side mode cards plus the generated business homepage on the live site.",
+            "data_needed": "Setup complete, Local Business Homepage selected and generated, live blog showing services, FAQs, contact block.",
+            "url_hint": "/local-seo/settings"
+          },
+          "children": [
+            {
+              "name": "Generate Business Homepage",
+              "slug": "generate-homepage",
+              "route": "/local-seo/settings",
+              "nav_path": "Settings > Homepage Mode > Generate Homepage",
+              "description": "Writes the business homepage from your profile. Regenerate after profile changes. The live page includes LocalBusiness, FAQ, and breadcrumb schema.",
+              "feature": "A full homepage written from facts you already entered.",
+              "advantage": "No copywriter, no page builder.",
+              "benefit": "A professional local homepage in about a minute.",
+              "promised_land": "Which means you finally have a website you're proud to put on your truck and business card.",
+              "tags": [
+                "homepage",
+                "ai writing",
+                "schema"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dashboard",
+      "slug": "dashboard",
+      "nav_path": "Local SEO Sidebar > Main > Dashboard",
+      "summary": "Command center: onboarding steps, page and keyword counts, health score, risk warnings, recommended actions, and quick links.",
+      "features": [
+        {
+          "name": "Welcome screen",
+          "slug": "welcome-screen",
+          "route": "/local-seo",
+          "nav_path": "Sidebar > Dashboard (before setup)",
+          "description": "Before setup, the Dashboard explains the three pillars (Keyword Research, Content Generation, Risk Scoring) and points you to setup.",
+          "feature": "Starts with the why, then one clear first step.",
+          "advantage": "You know what the system does before you type anything.",
+          "benefit": "No confusion on day one.",
+          "promised_land": "Which means you start feeling in control of local search before you've written a single page.",
+          "tags": [
+            "onboarding",
+            "welcome"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Getting Started tracker",
+          "slug": "getting-started-tracker",
+          "route": "/local-seo",
+          "nav_path": "Sidebar > Dashboard > Getting Started",
+          "description": "Five linked steps: set up profile, generate keyword clusters, approve clusters, generate page content, review and publish. Tracks where you are.",
+          "feature": "The app knows your current step and links straight to it.",
+          "advantage": "No guessing what to do next.",
+          "benefit": "You reach your first published page fast.",
+          "promised_land": "Which means you go from 'I should do local SEO' to live pages in one sitting.",
+          "tags": [
+            "onboarding",
+            "checklist",
+            "progress"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Numbered progress steps with completed checkmarks read instantly.",
+            "data_needed": "A business mid-way: profile done, clusters generated and approved, pages not yet published.",
+            "url_hint": "/local-seo"
+          },
+          "children": []
+        },
+        {
+          "name": "At a Glance metrics",
+          "slug": "at-a-glance",
+          "route": "/local-seo",
+          "nav_path": "Sidebar > Dashboard > At a Glance",
+          "description": "Cards for Pages (published, draft, scheduled, needs review), Health score (0-100%), Keyword clusters (approved count), and Internal links (orphan pages count).",
+          "feature": "Your whole local SEO program in four numbers.",
+          "advantage": "See progress and problems without opening each tool.",
+          "benefit": "You spot gaps in seconds.",
+          "promised_land": "Which means you can answer 'how's our local SEO going?' without a spreadsheet or an agency report.",
+          "tags": [
+            "metrics",
+            "dashboard",
+            "health score",
+            "kpi"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Metric cards with color-coded health score are the hero dashboard shot.",
+            "data_needed": "20+ pages across statuses, 15+ approved clusters, 30+ internal links, health score in the green.",
+            "url_hint": "/local-seo"
+          },
+          "children": []
+        },
+        {
+          "name": "Risk Warnings",
+          "slug": "risk-warnings",
+          "route": "/local-seo",
+          "nav_path": "Sidebar > Dashboard > Risk Warnings",
+          "description": "Lists pages flagged for quality risk with a severity badge.",
+          "feature": "Problems come to you instead of hiding in page 47.",
+          "advantage": "Fix risky pages before they go live.",
+          "benefit": "A cleaner, safer site.",
+          "promised_land": "Which means you don't wake up to a site full of pages Google ignores.",
+          "tags": [
+            "risk",
+            "quality",
+            "warnings"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Recommended Actions",
+          "slug": "recommended-actions",
+          "route": "/local-seo",
+          "nav_path": "Sidebar > Dashboard > Recommended Actions",
+          "description": "A prioritized list of next moves with a short reason for each.",
+          "feature": "The app tells you the highest-value task right now.",
+          "advantage": "No planning meeting needed.",
+          "benefit": "Your limited time goes to what matters most.",
+          "promised_land": "Which means fifteen minutes between jobs is enough to move your local SEO forward.",
+          "tags": [
+            "recommendations",
+            "next steps"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Quick Actions",
+          "slug": "quick-actions",
+          "route": "/local-seo",
+          "nav_path": "Sidebar > Dashboard > Quick Actions",
+          "description": "Shortcut buttons to Page Planning, Content Generator, GBP Tools, and Settings.",
+          "feature": "One click from overview to action.",
+          "advantage": "Less navigation.",
+          "benefit": "Faster sessions.",
+          "promised_land": "Which means you get in, do the thing, and get back to your customers.",
+          "tags": [
+            "shortcuts"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Page Planning (Keyword Clusters)",
+      "slug": "page-planning",
+      "nav_path": "Local SEO Sidebar > Tools > Page Planning",
+      "summary": "AI keyword research turns your profile into keyword clusters with intent, volume estimates, competition, and a page recommendation. You approve what fits.",
+      "features": [
+        {
+          "name": "Generate keyword clusters",
+          "slug": "generate-keyword-clusters",
+          "route": "/local-seo/planning",
+          "nav_path": "Sidebar > Page Planning > Generate Clusters",
+          "description": "One click creates 10-15 keyword clusters from your business profile. Later runs use Generate More.",
+          "feature": "Keyword research without a keyword tool, a spreadsheet, or an SEO hire.",
+          "advantage": "A full page plan built around your services and towns.",
+          "benefit": "You know exactly which pages to build.",
+          "promised_land": "Which means you stop guessing what people search for and start showing up when they do.",
+          "tags": [
+            "keyword research",
+            "ai",
+            "clusters",
+            "planning"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Grid of keyword cluster cards with colored intent and recommendation badges is the signature planning shot.",
+            "data_needed": "12+ clusters for a real-looking local business, mixed intents, volumes, competition, recommendations.",
+            "url_hint": "/local-seo/planning"
+          },
+          "children": []
+        },
+        {
+          "name": "Keyword cluster cards",
+          "slug": "keyword-cluster-cards",
+          "route": "/local-seo/planning",
+          "nav_path": "Sidebar > Page Planning > Review Clusters",
+          "description": "Each cluster shows the primary keyword, related keywords, intent, estimated monthly searches, competition, and a recommendation.",
+          "feature": "Groups related searches into one page instead of fifty near-duplicates.",
+          "advantage": "One strong page per topic, not a pile of thin city-swap pages.",
+          "benefit": "Pages that stand on their own.",
+          "promised_land": "Which means your site looks like a real business, not a spam farm Google learns to skip.",
+          "tags": [
+            "clusters",
+            "intent",
+            "search volume",
+            "competition"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Search intent labels",
+              "slug": "search-intent",
+              "route": "/local-seo/planning",
+              "nav_path": "Page Planning > Cluster > Intent badge",
+              "description": "Each cluster is tagged Informational, Commercial, Transactional, or Navigational.",
+              "feature": "Tells you whether a searcher wants to learn or to buy.",
+              "advantage": "Write buyer pages for buyers and help pages for researchers.",
+              "benefit": "Pages that match what the searcher came for.",
+              "promised_land": "Which means people who are ready to hire land on a page that makes hiring you easy.",
+              "tags": [
+                "intent"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Page recommendation",
+              "slug": "page-recommendation",
+              "route": "/local-seo/planning",
+              "nav_path": "Page Planning > Cluster > Recommendation badge",
+              "description": "Each cluster is marked Create Page, Add Section, or Skip, with a reason.",
+              "feature": "The tool tells you when a keyword doesn't deserve its own page.",
+              "advantage": "No wasted pages, no thin duplicates.",
+              "benefit": "A tighter site that earns trust.",
+              "promised_land": "Which means every page you publish has a reason to exist.",
+              "tags": [
+                "recommendation",
+                "thin content"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Volume and competition estimates",
+              "slug": "volume-competition",
+              "route": "/local-seo/planning",
+              "nav_path": "Page Planning > Cluster > Monthly searches / Competition",
+              "description": "Estimated monthly searches and a low/medium/high competition rating. Internal planning estimates, not Google data.",
+              "feature": "Rough size and difficulty at a glance.",
+              "advantage": "Pick easier wins first.",
+              "benefit": "Early traction instead of fighting the biggest players on day one.",
+              "promised_land": "Which means you see early calls from pages you can actually win, which keeps you going.",
+              "tags": [
+                "search volume",
+                "competition",
+                "estimates"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Approve or reject clusters",
+          "slug": "approve-reject-clusters",
+          "route": "/local-seo/planning",
+          "nav_path": "Sidebar > Page Planning > Approve / Reject",
+          "description": "Approve or reject clusters one by one, tick several and Approve Selected, or Approve All Recommended in one click.",
+          "feature": "You stay the editor. Bulk approve when you trust the list.",
+          "advantage": "Fast control over what gets built.",
+          "benefit": "Only the pages you want reach the writer.",
+          "promised_land": "Which means nothing goes on your site that you didn't sign off on.",
+          "tags": [
+            "approval",
+            "bulk actions",
+            "human control"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Approve Selected",
+              "slug": "approve-selected",
+              "route": "/local-seo/planning",
+              "nav_path": "Page Planning > Approve Selected (n)",
+              "description": "Select any clusters with a checkbox and approve them together.",
+              "feature": "Bulk approval with hand-picked control.",
+              "advantage": "Review ten clusters in a minute.",
+              "benefit": "Planning done fast.",
+              "promised_land": "Which means planning a month of pages takes less time than your coffee break.",
+              "tags": [
+                "bulk"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Approve All Recommended",
+              "slug": "approve-all-recommended",
+              "route": "/local-seo/planning",
+              "nav_path": "Page Planning > Approve All Recommended (n)",
+              "description": "Approves every pending cluster marked Create Page.",
+              "feature": "Trust the recommendations with one click.",
+              "advantage": "Skip line-by-line review when you are busy.",
+              "benefit": "A full page plan instantly.",
+              "promised_land": "Which means even your busiest week still moves your local SEO forward.",
+              "tags": [
+                "bulk",
+                "recommendations"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Ready for Content list",
+          "slug": "ready-for-content",
+          "route": "/local-seo/planning",
+          "nav_path": "Sidebar > Page Planning > Ready for Content",
+          "description": "Approved clusters listed with Awaiting Content or Page Created status.",
+          "feature": "Shows which approved ideas still need a page.",
+          "advantage": "Nothing falls through the cracks.",
+          "benefit": "Every approved keyword becomes a page.",
+          "promised_land": "Which means the plan you approved actually ships.",
+          "tags": [
+            "status",
+            "pipeline"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Content Generator",
+      "slug": "content-generator",
+      "nav_path": "Local SEO Sidebar > Tools > Content Generator",
+      "summary": "Turns approved clusters into full local pages, then lets you review six tabs, regenerate parts, score quality, and publish or schedule behind a 30% index-worthiness gate.",
+      "features": [
+        {
+          "name": "Ready to Generate queue",
+          "slug": "ready-to-generate",
+          "route": "/local-seo/content",
+          "nav_path": "Sidebar > Content Generator > Ready to Generate",
+          "description": "Approved clusters without a page, each with a Generate button.",
+          "feature": "Your to-do list and your write button in the same row.",
+          "advantage": "Build pages one click at a time.",
+          "benefit": "A steady pipeline of pages.",
+          "promised_land": "Which means you always know what's next and never stare at a blank page.",
+          "tags": [
+            "queue",
+            "generation"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "AI page generation",
+          "slug": "generate-page",
+          "route": "/local-seo/content",
+          "nav_path": "Sidebar > Content Generator > Generate",
+          "description": "Writes a full local page for a cluster: about 800-1,500 words with headings, FAQs, local signals, and a call to action, built from your business profile.",
+          "feature": "Writes from your real services, towns, and proof, with rules against city-stuffing and doorway pages.",
+          "advantage": "A complete draft to review, instead of hours of writing from scratch.",
+          "benefit": "Useful local pages you would not have time to write by hand.",
+          "promised_land": "Which means you show up for searches in towns you serve without spending your nights writing.",
+          "tags": [
+            "ai writing",
+            "local pages",
+            "content"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Generated page detail view with long content and tab bar is the core product shot.",
+            "data_needed": "A generated page for a real-looking service + town with full content, FAQs, local signals.",
+            "url_hint": "/local-seo/content/:id"
+          },
+          "children": []
+        },
+        {
+          "name": "Pages list",
+          "slug": "pages-list",
+          "route": "/local-seo/content",
+          "nav_path": "Sidebar > Content Generator > Pages",
+          "description": "All pages with title, slug, word count, page type, risk score, and status (Draft, Needs Review, Scheduled, Published).",
+          "feature": "Every local page and its health in one list.",
+          "advantage": "See what's live, what's waiting, and what's risky.",
+          "benefit": "Clear control of your whole library.",
+          "promised_land": "Which means you manage fifty pages as easily as five.",
+          "tags": [
+            "pages",
+            "status",
+            "library"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Status-badged list of many pages shows scale.",
+            "data_needed": "15+ pages with mixed statuses and risk scores.",
+            "url_hint": "/local-seo/content"
+          },
+          "children": []
+        },
+        {
+          "name": "Page detail review (six tabs)",
+          "slug": "page-detail-tabs",
+          "route": "/local-seo/content/:id",
+          "nav_path": "Content Generator > Page > Tabs",
+          "description": "Each page opens in six tabs: Content, SEO, FAQs, Local Signals, Risk Analysis, Schema.",
+          "feature": "Every part of an SEO page, sorted and reviewable.",
+          "advantage": "Check the parts that matter without reading raw HTML.",
+          "benefit": "Confident sign-off on every page.",
+          "promised_land": "Which means you publish knowing exactly what's on the page with your name on it.",
+          "tags": [
+            "review",
+            "tabs",
+            "editor"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Content tab",
+              "slug": "tab-content",
+              "route": "/local-seo/content/:id",
+              "nav_path": "Page > Content",
+              "description": "The full page body with Regenerate.",
+              "feature": "Rewrite the body with one click.",
+              "advantage": "Don't love it? Get a fresh version.",
+              "benefit": "Better pages without editing by hand.",
+              "promised_land": "Which means 'good enough' is never where you have to stop.",
+              "tags": [
+                "content",
+                "regenerate"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "SEO tab",
+              "slug": "tab-seo",
+              "route": "/local-seo/content/:id",
+              "nav_path": "Page > SEO",
+              "description": "Meta title, meta description, and headings, with Regenerate.",
+              "feature": "Search snippets written for you.",
+              "advantage": "Better titles in results.",
+              "benefit": "More clicks from the same rankings.",
+              "promised_land": "Which means more people choose you from the search results over the business listed right above you.",
+              "tags": [
+                "meta",
+                "seo",
+                "headings"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "FAQs tab",
+              "slug": "tab-faqs",
+              "route": "/local-seo/content/:id",
+              "nav_path": "Page > FAQs",
+              "description": "Question-and-answer items for the page, with Regenerate.",
+              "feature": "Answers the questions customers ask before calling.",
+              "advantage": "Fewer repeat questions on the phone.",
+              "benefit": "Buyers arrive already sold.",
+              "promised_land": "Which means calls are shorter and more of them end in a booked job.",
+              "tags": [
+                "faq"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Local Signals tab",
+              "slug": "tab-local-signals",
+              "route": "/local-seo/content/:id",
+              "nav_path": "Page > Local Signals",
+              "description": "The local references in the page (areas, landmarks, terms), with Regenerate.",
+              "feature": "Shows how local the page really is.",
+              "advantage": "Spot pages that feel generic.",
+              "benefit": "Pages that prove you serve the area.",
+              "promised_land": "Which means neighbors trust you're actually around the corner, not a call center two states away.",
+              "tags": [
+                "local signals",
+                "relevance"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Risk Analysis tab",
+              "slug": "tab-risk-analysis",
+              "route": "/local-seo/content/:id",
+              "nav_path": "Page > Risk Analysis",
+              "description": "Score Quality returns Overall Risk, Index Worthiness, Local Signal Strength, Thin Content Risk, and Duplicate Intent.",
+              "feature": "A quality check built for local SEO traps: thin and duplicate pages.",
+              "advantage": "Catch weak pages before Google does.",
+              "benefit": "A site made of pages worth indexing.",
+              "promised_land": "Which means you grow your site without the fear of one lazy page dragging the rest down.",
+              "tags": [
+                "quality score",
+                "risk",
+                "thin content",
+                "duplicate"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Row of score meters with warning banners is a strong trust visual.",
+                "data_needed": "A scored page with mixed scores, e.g. good index worthiness, moderate duplicate intent.",
+                "url_hint": "/local-seo/content/:id"
+              },
+              "children": []
+            },
+            {
+              "name": "Schema tab",
+              "slug": "tab-schema",
+              "route": "/local-seo/content/:id",
+              "nav_path": "Page > Schema",
+              "description": "Generate Schema creates JSON-LD markup for the page.",
+              "feature": "Structured data without touching code.",
+              "advantage": "Search engines understand your business, services, and FAQs.",
+              "benefit": "Richer, clearer search listings.",
+              "promised_land": "Which means you get the technical SEO an agency would charge for, without learning what JSON-LD is.",
+              "tags": [
+                "schema",
+                "json-ld",
+                "structured data"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Section regenerate",
+          "slug": "section-regenerate",
+          "route": "/local-seo/content/:id",
+          "nav_path": "Page > Content / SEO / FAQs / Local Signals > Regenerate",
+          "description": "Rewrite one part of a page without touching the rest.",
+          "feature": "Fix the weak part only.",
+          "advantage": "Keep what you like, redo what you don't.",
+          "benefit": "Faster edits, fewer credits spent.",
+          "promised_land": "Which means polishing a page takes a click, not a rewrite.",
+          "tags": [
+            "regenerate",
+            "editing"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "30% publishing gate",
+          "slug": "publishing-gate",
+          "route": "/local-seo/content/:id",
+          "nav_path": "Page > Publish Now (disabled below 30% index worthiness)",
+          "description": "Publish is blocked while Index Worthiness is below 30%. A Duplicate Intent warning shows above 50%.",
+          "feature": "A built-in quality floor. Weak pages can't slip out.",
+          "advantage": "You can't publish something that hurts you by accident.",
+          "benefit": "Only pages worth indexing go live.",
+          "promised_land": "Which means you can hand the tool to an assistant without worrying they'll flood the site with junk.",
+          "tags": [
+            "guardrail",
+            "quality",
+            "publishing"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Publish, schedule, unpublish",
+          "slug": "publish-controls",
+          "route": "/local-seo/content/:id",
+          "nav_path": "Page > Publish Now / Schedule / Unschedule / Unpublish / Delete Page",
+          "description": "Publish now, schedule a date and time, unschedule, unpublish back to draft, or delete. Each action confirms what happened.",
+          "feature": "Full control of timing with clear confirmations.",
+          "advantage": "No doubt about whether a page is live.",
+          "benefit": "Pages go out when you want them.",
+          "promised_land": "Which means you can queue next month's pages today and stop thinking about it.",
+          "tags": [
+            "publishing",
+            "scheduling",
+            "status"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Publishing Plan (drip scheduler)",
+          "slug": "drip-scheduler",
+          "route": "/local-seo/content",
+          "nav_path": "Content Generator > Publishing Plan",
+          "description": "Pick a Start Date and Pages Per Day (1-10). Draft pages are spread across the calendar, with a summary of days needed and a warning above five per day. Clear Schedule moves them back to draft.",
+          "feature": "Steady, natural growth instead of dumping 40 pages at once.",
+          "advantage": "Set it once and pages publish on their own.",
+          "benefit": "A site that grows every week without you.",
+          "promised_land": "Which means your local SEO keeps working while you're out doing the jobs it brings in.",
+          "tags": [
+            "drip",
+            "scheduling",
+            "calendar",
+            "automation"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Scheduler with date picker, pages-per-day, and calendar summary is visual and unique.",
+            "data_needed": "10+ draft pages, start date set, 2 pages per day, summary of total days shown.",
+            "url_hint": "/local-seo/content"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Internal Linking",
+      "slug": "internal-linking",
+      "nav_path": "Local SEO Sidebar > Tools > Internal Linking",
+      "summary": "Connect local pages to each other with chosen anchor text and spot orphan pages.",
+      "features": [
+        {
+          "name": "Add internal link",
+          "slug": "add-internal-link",
+          "route": "/local-seo/linking",
+          "nav_path": "Sidebar > Internal Linking > Add Link",
+          "description": "Pick a Source Page and Target Page, write Anchor Text and optional Context, then Create Internal Link. Needs at least two pages.",
+          "feature": "Deliberate links with the words you choose, no HTML.",
+          "advantage": "Visitors and search engines find your related pages.",
+          "benefit": "Pages support each other and pass strength along.",
+          "promised_land": "Which means one page ranking well lifts the rest of your service pages with it.",
+          "tags": [
+            "internal links",
+            "anchor text",
+            "seo"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Link form dialog is simple but clear.",
+            "data_needed": "At least 5 pages to choose from, a filled anchor text.",
+            "url_hint": "/local-seo/linking"
+          },
+          "children": []
+        },
+        {
+          "name": "Links list and orphan detection",
+          "slug": "links-list-orphans",
+          "route": "/local-seo/linking",
+          "nav_path": "Sidebar > Internal Linking > Links list",
+          "description": "Lists every link (source, target, anchor, Auto badge for generated links), highlights orphan pages, and lets you delete links.",
+          "feature": "Shows which pages nothing points to.",
+          "advantage": "No lonely pages that nobody finds.",
+          "benefit": "A connected site.",
+          "promised_land": "Which means every page you paid for in time and credits actually gets seen.",
+          "tags": [
+            "orphan pages",
+            "links",
+            "audit"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "List of source-to-target links shows the site web.",
+            "data_needed": "15+ links between pages, including some Auto links, zero or one orphan page.",
+            "url_hint": "/local-seo/linking"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "GBP Tools",
+      "slug": "gbp-tools",
+      "nav_path": "Local SEO Sidebar > Tools > GBP Tools",
+      "summary": "AI content for your Google Business Profile in four tabs, with copy and mark-as-used tracking.",
+      "features": [
+        {
+          "name": "GBP content generator",
+          "slug": "gbp-generator",
+          "route": "/local-seo/gbp",
+          "nav_path": "Sidebar > GBP Tools > Generate",
+          "description": "Generates Google Business Profile content in four tabs: Posts, Q&A, Reviews, Services.",
+          "feature": "Fresh profile content on demand, written from your business facts.",
+          "advantage": "Your Google profile stays active without writer's block.",
+          "benefit": "A profile that looks alive and cared for.",
+          "promised_land": "Which means people comparing you on Google Maps see a busy, trusted business, not a stale listing.",
+          "tags": [
+            "google business profile",
+            "gbp",
+            "maps",
+            "ai"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Tabbed cards of ready-to-paste Google posts are highly visual.",
+            "data_needed": "Several generated items in each tab: posts, Q&A pairs, review responses, service descriptions.",
+            "url_hint": "/local-seo/gbp"
+          },
+          "children": [
+            {
+              "name": "Posts tab",
+              "slug": "gbp-posts",
+              "route": "/local-seo/gbp",
+              "nav_path": "GBP Tools > Posts",
+              "description": "Google Business Profile post ideas: news and updates.",
+              "feature": "A ready post whenever you need one.",
+              "advantage": "Post often without thinking about what to say.",
+              "benefit": "An active profile.",
+              "promised_land": "Which means your listing looks open for business every time a neighbor checks it.",
+              "tags": [
+                "posts"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Q&A tab",
+              "slug": "gbp-qa",
+              "route": "/local-seo/gbp",
+              "nav_path": "GBP Tools > Q&A",
+              "description": "Common questions and answers to pre-answer on your profile.",
+              "feature": "Answers questions before strangers do.",
+              "advantage": "You control the answers people see.",
+              "benefit": "Fewer doubts before the call.",
+              "promised_land": "Which means a prospect's last question is answered before they pick up the phone.",
+              "tags": [
+                "q&a"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Reviews tab",
+              "slug": "gbp-reviews",
+              "route": "/local-seo/gbp",
+              "nav_path": "GBP Tools > Reviews",
+              "description": "Review response templates.",
+              "feature": "Thoughtful replies without starting from scratch.",
+              "advantage": "Reply to every review quickly.",
+              "benefit": "Customers see you care.",
+              "promised_land": "Which means even a bad review becomes proof you treat people right.",
+              "tags": [
+                "reviews",
+                "responses"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Services tab",
+              "slug": "gbp-services",
+              "route": "/local-seo/gbp",
+              "nav_path": "GBP Tools > Services",
+              "description": "Service descriptions for your profile.",
+              "feature": "Clear service copy in your tone.",
+              "advantage": "Every service described properly.",
+              "benefit": "Searchers see exactly what you do.",
+              "promised_land": "Which means fewer calls asking 'do you do this?' and more calls saying 'when can you come?'",
+              "tags": [
+                "services"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Copy and Mark as used",
+          "slug": "gbp-copy-used",
+          "route": "/local-seo/gbp",
+          "nav_path": "GBP Tools > item > Copy / Mark as used",
+          "description": "Copy any item to the clipboard, paste it into Google, then Mark as used. Used items get a badge.",
+          "feature": "Tracks what you already posted.",
+          "advantage": "No repeating the same post twice.",
+          "benefit": "A clean, simple routine.",
+          "promised_land": "Which means keeping your Google profile fresh becomes a two-minute habit.",
+          "tags": [
+            "clipboard",
+            "tracking"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Locations",
+      "slug": "locations",
+      "nav_path": "Local SEO Sidebar > Tools > Locations",
+      "summary": "Manage multiple offices or service bases, with one primary location.",
+      "features": [
+        {
+          "name": "Add and edit locations",
+          "slug": "manage-locations",
+          "route": "/local-seo/locations",
+          "nav_path": "Sidebar > Locations > Add Location / Edit / Delete",
+          "description": "Add a location with name, full address, city, state, zip, phone, and email. Edit or delete anytime.",
+          "feature": "Every office or service base in one list.",
+          "advantage": "Multi-location businesses keep each place's details straight.",
+          "benefit": "Correct contact info for every area.",
+          "promised_land": "Which means a customer across town calls the office that can actually get to them today.",
+          "tags": [
+            "locations",
+            "multi-location",
+            "address"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Location cards with a starred primary are clean but simple.",
+            "data_needed": "3-4 locations with full addresses, one marked primary.",
+            "url_hint": "/local-seo/locations"
+          },
+          "children": []
+        },
+        {
+          "name": "Set Primary location",
+          "slug": "set-primary-location",
+          "route": "/local-seo/locations",
+          "nav_path": "Locations > Set Primary",
+          "description": "Star one location as your main, default location.",
+          "feature": "One clear home base.",
+          "advantage": "Pages and contact details default to the right place.",
+          "benefit": "Consistent business info everywhere.",
+          "promised_land": "Which means Google and customers see one consistent story about where you are.",
+          "tags": [
+            "primary",
+            "default"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Website Preview",
+      "slug": "website-preview",
+      "nav_path": "Local SEO Sidebar > Tools > Website Preview",
+      "summary": "Check published pages as visitors will see them, in desktop or mobile view.",
+      "features": [
+        {
+          "name": "Desktop and mobile preview",
+          "slug": "desktop-mobile-preview",
+          "route": "/local-seo/website",
+          "nav_path": "Sidebar > Website Preview > Desktop / Mobile",
+          "description": "Pick a published page and view title, meta description, content, FAQs, and local references in Desktop or Mobile view.",
+          "feature": "See the page the way a customer on a phone sees it.",
+          "advantage": "Catch issues before you share a link.",
+          "benefit": "Pages you're proud to send.",
+          "promised_land": "Which means you text a page to a customer without worrying how it looks on their phone.",
+          "tags": [
+            "preview",
+            "mobile",
+            "desktop",
+            "responsive"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Side-by-side device frames sell the result.",
+            "data_needed": "Several published pages, one selected with full content, FAQs, local references, mobile view on.",
+            "url_hint": "/local-seo/website"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Agent Native Control",
+      "slug": "godmode",
+      "nav_path": "Blog > Agent Native callout > Run Local SEO (via Campaigns Superpowers)",
+      "summary": "Run Local SEO from a conversation with your AI agent: load context, generate and approve keywords, generate and score pages, and set page status with safeguards.",
+      "features": [
+        {
+          "name": "Run Local SEO by conversation",
+          "slug": "godmode-local-spark",
+          "route": "(agent) Campaigns Superpowers",
+          "nav_path": "Blog Posts > Agent Native callout > Run Local SEO",
+          "description": "Tell your AI agent to work in Local SEO. It loads your setup, generates local keywords, approves clusters, writes pages, scores them, and changes status. New pages are drafts by default; deleting is not available to the agent.",
+          "feature": "Local SEO work by asking, not clicking, with drafts and ownership checks built in.",
+          "advantage": "Hand the busywork to an agent that plays by the same quality rules.",
+          "benefit": "Pages get planned and drafted while you do other things.",
+          "promised_land": "Which means you can say 'plan my next ten local pages' from your phone and come back to drafts ready for review.",
+          "tags": [
+            "ai agent",
+            "agent native",
+            "mcp",
+            "automation",
+            "campaigns"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "at-a-glance",
+    "keyword-cluster-cards",
+    "generate-page",
+    "tab-risk-analysis",
+    "drip-scheduler",
+    "gbp-generator",
+    "business-setup-wizard",
+    "desktop-mobile-preview"
+  ],
+  "motion_moments": [
+    {
+      "slug": "approve-clusters-motion",
+      "title": "Approve a plan in one click",
+      "steps": [
+        "Open Page Planning with 12 generated clusters",
+        "Tick three cluster checkboxes",
+        "Click Approve All Recommended",
+        "Clusters slide into Ready for Content with Awaiting Content badges"
+      ],
+      "duration_s": 5,
+      "route": "/local-seo/planning"
+    },
+    {
+      "slug": "score-quality-motion",
+      "title": "Score a page before it goes live",
+      "steps": [
+        "Open a generated page",
+        "Click the Risk Analysis tab",
+        "Click Score Quality",
+        "Score meters fill in; Publish Now enables above 30% index worthiness"
+      ],
+      "duration_s": 6,
+      "route": "/local-seo/content/:id"
+    },
+    {
+      "slug": "drip-schedule-motion",
+      "title": "Drip a month of pages",
+      "steps": [
+        "Open Publishing Plan in Content Generator",
+        "Pick a start date",
+        "Set Pages Per Day to 2",
+        "Click schedule; the summary shows pages spread across the calendar"
+      ],
+      "duration_s": 6,
+      "route": "/local-seo/content"
+    },
+    {
+      "slug": "gbp-copy-motion",
+      "title": "Google post in two clicks",
+      "steps": [
+        "Open GBP Tools on the Posts tab",
+        "Click Generate",
+        "Click the clipboard on a new post",
+        "Click Mark as used; the Used badge appears"
+      ],
+      "duration_s": 5,
+      "route": "/local-seo/gbp"
+    }
+  ]
+}

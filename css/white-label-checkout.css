@@ -1,0 +1,194 @@
+/* /white-label-checkout/: the pay step of the White Label sale. Builds on white-label.css.
+   It carries the look of the offer section on /white-label/ (Mike, 2026-11-27): one plain dark
+   background, the yellow strip on top, bright yellow accents, Geist and Geist Mono, the dashed
+   receipt, and classic direct-response blocks. Everything sits inside ONE container (.wl-co-wrap),
+   so nothing is wider than the page gutters at any width from 320px up.
+   Arrangement (Mike, 2026-11-27): the payment form starts at the top of the right column, so the
+   form is on screen without scrolling. The order receipt is in the left column, under the intro.
+   The inside of the Pay checkout cannot be styled from here. It sits in a plain white card. */
+.wl-co { padding-bottom: 0; background: #08080f; }
+.wl-co .wl-alert-inner { cursor: default; }
+.wl-co-page { overflow: visible; background: #08080f; }
+/* Same container as the thank-you page (.ty-wrap): 1040px of content, the same gutters. */
+.wl-co-wrap { box-sizing: border-box; width: 100%; max-width: calc(1040px + 2 * clamp(16px, 4.5vw, 32px)); margin: 0 auto; padding: clamp(14px, 2vw, 22px) clamp(16px, 4.5vw, 32px) clamp(56px, 7vw, 90px); }
+.wl-co-wrap > *, .wl-co-grid > *, .wl-co-right > * { min-width: 0; }
+
+/* Logo row */
+.wl-co-brand { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: clamp(14px, 2vw, 22px); }
+.wl-co-brand img { display: block; width: auto; height: clamp(26px, 2.6vw, 34px); }
+.wl-co-secure { display: inline-flex; align-items: center; gap: 8px; color: rgba(244, 244, 248, .8); font-family: "Geist Mono", monospace; font-size: 12.5px; font-weight: 650; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; }
+.wl-co-secure svg { width: 18px; height: 18px; color: var(--wl-dr, #ffe500); }
+
+/* The two columns. In the HTML the blocks are in phone order; on a computer the grid places them:
+   left = intro, order, what you get, trust items. Right = the payment card and the guarantee. */
+.wl-co-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 8fr); grid-template-rows: auto auto auto 1fr; grid-template-areas: "head right" "receipt right" "got right" "trust right"; gap: 20px 32px; align-items: start; }
+.wl-co-head { grid-area: head; }
+.wl-co-receipt { grid-area: receipt; }
+.wl-co-right { grid-area: right; display: grid; gap: 16px; }
+.wl-co-got { grid-area: got; }
+.wl-co-trust { grid-area: trust; }
+.wl-co-countline { display: none; }
+
+/* Intro: headline and the three steps */
+.wl-co-head { padding-top: 6px; }
+.wl-co-head h1 { margin: 16px 0 0; color: #fff; font-size: clamp(36px, 4.4vw, 58px); font-weight: 840; letter-spacing: -0.05em; line-height: 1; text-wrap: balance; }
+.wl-co-head h1 span { display: block; margin-top: .16em; color: var(--wl-dr, #ffe500); font-size: .66em; letter-spacing: -0.04em; line-height: 1.05; }
+.wl-co-lede { margin: 16px 0 0; color: rgba(244, 244, 248, .9); font-size: clamp(17px, 1.7vw, 20px); line-height: 1.45; }
+.wl-co-steps { display: flex; align-items: flex-start; gap: 0; max-width: 440px; margin: 22px 0 6px; padding: 0; list-style: none; }
+.wl-co-steps li { position: relative; display: grid; flex: 1 1 0; justify-items: center; gap: 7px; color: rgba(244, 244, 248, .62); font-size: 14px; line-height: 1.2; text-align: center; }
+.wl-co-steps li + li::before { content: ""; position: absolute; top: 17px; right: calc(50% + 24px); left: calc(-50% + 24px); border-top: 4px dashed rgba(255, 255, 255, .3); }
+.wl-co-steps li.is-now::before { border-color: var(--wl-dr, #ffe500); }
+.wl-co-steps span { display: grid; place-items: center; width: 38px; height: 38px; border: 4px solid rgba(255, 255, 255, .34); border-radius: 50%; background: #08080f; color: rgba(244, 244, 248, .7); font-size: 17px; font-weight: 850; line-height: 1; }
+.wl-co-steps svg { width: 20px; height: 20px; }
+.wl-co .wl-co-steps b { color: inherit; font-weight: 750; }
+.wl-co-steps .is-done { color: #fff; }
+.wl-co-steps .is-done span { border-color: #17a35a; background: #17a35a; color: #fff; }
+.wl-co-steps .is-now { color: var(--wl-dr, #ffe500); }
+.wl-co-steps .is-now span { border-color: var(--wl-dr, #ffe500); background: var(--wl-dr, #ffe500); color: #050505; box-shadow: 0 0 30px rgba(255, 229, 0, .4); }
+
+/* The order summary as a dark receipt (dashed rows, yellow total bar) */
+.wl-order { overflow: hidden; border: 1px solid rgba(255, 255, 255, .16); border-radius: 18px; background: rgba(255, 255, 255, .055); color: #f4f4f8; box-shadow: 0 0 100px rgba(255, 229, 0, .08), 0 30px 70px rgba(0, 0, 0, .5); }
+.wl-order h2 { margin: 0; padding: 15px clamp(16px, 2.2vw, 24px); border-bottom: 2px dashed rgba(255, 255, 255, .2); background: rgba(255, 255, 255, .06); color: #fff; font-size: clamp(21px, 2.2vw, 26px); font-weight: 820; letter-spacing: -0.02em; }
+.wl-order-more > summary { display: none; }
+.wl-order dl { margin: 0; }
+.wl-order-list { padding: 0 clamp(16px, 2.2vw, 24px); }
+.wl-order-list div { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 11px 0; border-top: 2px dashed rgba(255, 255, 255, .2); }
+.wl-order-list div:first-child { border-top: 0; }
+.wl-order dt { color: #fff; font-size: clamp(15.5px, 1.5vw, 17px); font-weight: 720; line-height: 1.3; }
+.wl-order dt small { display: block; margin-top: 3px; color: rgba(244, 244, 248, .76); font-size: 14px; font-weight: 500; }
+.wl-order dd { display: grid; flex: none; justify-items: end; gap: 1px; margin: 0; color: #fff; font-size: clamp(15.5px, 1.6vw, 18px); font-weight: 830; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.wl-order dd s { color: rgba(244, 244, 248, .7); font-size: .86em; font-weight: 650; text-decoration-color: #ff3b30; text-decoration-thickness: 3px; }
+.wl-co .wl-order dd b { color: var(--wl-dr, #ffe500); font-weight: 830; }
+.wl-order-main dt { font-size: clamp(19px, 2vw, 23px); font-weight: 830; }
+.wl-order-main dd { color: var(--wl-dr, #ffe500); font-size: clamp(18px, 1.9vw, 22px); }
+.wl-order-total div { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 14px; padding: 15px clamp(16px, 2.2vw, 24px); background: var(--wl-dr, #ffe500); color: #050505; }
+.wl-order-total div + div { border-top: 3px dashed #050505; }
+.wl-order-total dt, .wl-order-total dd { color: #050505; font-size: clamp(19px, 2.2vw, 25px); font-weight: 860; letter-spacing: -0.02em; }
+
+/* The payment card: a plain white card around the Pay checkout, so the light form looks at home.
+   Its black header holds the price and the countdown. */
+.wl-co-pay { overflow: hidden; border: 4px solid var(--wl-dr, #ffe500); border-radius: 20px; background: #fff; color: #050505; box-shadow: 0 0 90px rgba(255, 229, 0, .16), 0 36px 80px rgba(0, 0, 0, .6); scroll-margin-top: calc(var(--wl-bar-h, 46px) + 12px); }
+.wl-co-pay-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 16px; padding: 12px clamp(14px, 2vw, 20px); background: #050505; color: #fff; }
+.wl-co-pay-head h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: 0; color: #fff; font-size: clamp(19px, 1.9vw, 23px); font-weight: 820; letter-spacing: -0.02em; line-height: 1.15; }
+.wl-co-pay-head h2 span { color: var(--wl-dr, #ffe500); white-space: nowrap; }
+.wl-co-pay-head p { margin: 0; color: rgba(244, 244, 248, .86); font-size: 14.5px; font-weight: 650; white-space: nowrap; }
+.wl-co-pay-head .wl-timer-slot, .wl-co-countline .wl-timer-slot { display: inline; padding: 0; border: 0; color: var(--wl-dr, #ffe500); font: inherit; }
+.wl-co-pay-head .wl-timer-compact { color: var(--wl-dr, #ffe500); font-size: 16.5px; }
+.wl-co-pay-body { padding: clamp(6px, 1.2vw, 12px); }
+.wl-checkout-embed { min-height: 420px; }
+.wl-checkout-embed iframe { display: block; width: 100%; max-width: 100%; border: 0; }
+
+/* Trust items */
+.wl-co-trust { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 0; padding: 0; list-style: none; }
+.wl-co-trust li { display: grid; justify-items: center; align-content: start; gap: 8px; padding: 14px 8px; border: 1px solid rgba(255, 255, 255, .16); border-radius: 14px; color: rgba(244, 244, 248, .78); font-size: 13.5px; line-height: 1.35; text-align: center; }
+.wl-co-trust svg { width: 28px; height: 28px; color: var(--wl-dr, #ffe500); }
+.wl-co .wl-co-trust b { display: block; color: #fff; font-size: 14.5px; }
+
+/* What you get */
+.wl-co-got { padding: 20px clamp(16px, 2.2vw, 24px) 22px; border: 1px solid rgba(255, 255, 255, .16); border-radius: 18px; background: rgba(255, 255, 255, .055); }
+.wl-co-got h2 { margin: 0; color: #fff; font-size: clamp(21px, 2.2vw, 26px); font-weight: 820; letter-spacing: -0.02em; }
+.wl-co-got ul { display: grid; gap: 12px; margin: 14px 0 0; padding: 0; list-style: none; }
+.wl-co-got li { display: grid; grid-template-columns: 26px 1fr; gap: 12px; align-items: start; color: rgba(244, 244, 248, .84); font-size: 16.5px; line-height: 1.42; }
+.wl-co-got li svg { box-sizing: border-box; width: 26px; height: 26px; padding: 4px; border-radius: 50%; background: var(--wl-dr, #ffe500); color: #050505; }
+.wl-co .wl-co-got b { color: #fff; }
+.wl-co-note { margin: 16px 0 0; padding-top: 14px; border-top: 2px dashed rgba(255, 255, 255, .2); color: var(--wl-dr, #ffe500); font-size: 16px; font-weight: 650; line-height: 1.45; }
+
+/* Guarantee */
+.wl-co-guar { display: grid; grid-template-columns: 104px 1fr; gap: 18px; align-items: center; padding: 20px clamp(16px, 2.2vw, 24px); border: 3px double #c8962f; border-radius: 18px; background: #fffdf3; color: #050505; }
+.wl-co-guar .wl-seal { width: 104px; height: auto; }
+.wl-co-guar h2 { margin: 0; color: #050505; font-size: clamp(19px, 2vw, 23px); font-weight: 820; letter-spacing: -0.02em; line-height: 1.15; }
+.wl-co-guar p { margin: 8px 0 0; color: #2a2a33; font-size: 15.5px; line-height: 1.45; }
+
+/* What happens after you pay: full width, three steps in a row */
+.wl-co-after { margin-top: clamp(40px, 5vw, 60px); padding: 24px clamp(16px, 2.6vw, 30px) 26px; border: 1px solid rgba(255, 255, 255, .16); border-radius: 18px; background: rgba(255, 255, 255, .055); }
+.wl-co-after h2 { margin: 0; color: #fff; font-size: clamp(24px, 2.8vw, 34px); font-weight: 820; letter-spacing: -0.03em; text-align: center; }
+.wl-co-after ol { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin: 20px 0 0; padding: 0; list-style: none; counter-reset: after; }
+.wl-co-after li { position: relative; padding-top: 58px; color: rgba(244, 244, 248, .84); font-size: 16.5px; line-height: 1.45; counter-increment: after; }
+.wl-co-after li::before { content: counter(after); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 46px; height: 46px; border: 4px solid var(--wl-dr, #ffe500); border-radius: 50%; color: var(--wl-dr, #ffe500); font-size: 21px; font-weight: 850; line-height: 1; }
+.wl-co-after li + li::after { content: ""; position: absolute; top: 21px; right: calc(100% + 6px); width: calc(100% - 46px - 6px); border-top: 4px dashed rgba(255, 229, 0, .5); }
+.wl-co .wl-co-after b { display: block; margin-bottom: 2px; color: #fff; font-size: 18px; }
+
+/* Questions, and the way back */
+.wl-co-faq { max-width: 860px; margin: clamp(48px, 6vw, 76px) auto 0; }
+.wl-co-faq h2 { margin: 0; color: #fff; font-size: clamp(28px, 3.6vw, 42px); font-weight: 820; letter-spacing: -0.035em; text-align: center; }
+.wl-co-faq .wl-faq { margin-top: 24px; }
+.wl-co-faq .wl-faq details { border: 0; border-radius: 14px; color: #050505; }
+.wl-co-back { margin: 26px 0 0; text-align: center; }
+.wl-co-back a { color: rgba(244, 244, 248, .8); font-size: 16px; text-underline-offset: 4px; }
+.wl-co-back a:hover { color: #fff; }
+.wl-co .wl-foot--checkout { margin-top: 0; padding-bottom: 40px; }
+
+@media (max-width: 900px) {
+  /* One column, in this order: intro, countdown, order (closed), payment, guarantee, what you get, trust */
+  .wl-co-grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-template-areas: "head" "count" "receipt" "right" "got" "trust"; gap: 14px; max-width: 620px; margin-inline: auto; }
+  .wl-co-head { padding-top: 0; text-align: center; }
+  .wl-co-head .wl-kicker { display: none; }
+  .wl-co-head h1 { margin-top: 0; font-size: clamp(32px, 7vw, 46px); }
+  .wl-co-lede { margin-top: 10px; font-size: 16.5px; }
+  .wl-co-steps { margin: 16px auto 0; }
+  .wl-co-countline { grid-area: count; display: block; margin: 0; padding: 10px 12px; border: 2px dashed rgba(255, 229, 0, .55); border-radius: 14px; background: rgba(255, 229, 0, .06); color: #fff; font-size: 16.5px; font-weight: 700; text-align: center; }
+  .wl-co-countline .wl-timer-compact { color: var(--wl-dr, #ffe500); font-size: 19px; }
+  .wl-co-pay-head p { display: none; }
+  /* The order starts closed: a yellow bar with the total. A tap opens the list. */
+  .wl-order h2 { display: none; }
+  .wl-order-more > summary { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: baseline; padding: 13px 16px; background: var(--wl-dr, #ffe500); color: #050505; cursor: pointer; list-style: none; }
+  .wl-order-more > summary::-webkit-details-marker { display: none; }
+  .wl-order-more > summary span { font-size: 18px; font-weight: 850; letter-spacing: -0.01em; }
+  .wl-co .wl-order-more > summary b { color: #050505; font-size: 19px; font-weight: 860; white-space: nowrap; }
+  .wl-order-more > summary i { grid-column: 1 / -1; font-size: 14.5px; font-style: normal; font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
+  .wl-order-more > summary i::after { content: " ▾"; }
+  .wl-order-more[open] > summary i::after { content: " ▴"; }
+  .wl-order-more > summary:focus-visible { outline: 3px solid #fff; outline-offset: -5px; }
+  .wl-order[data-wl-mode="sale"] .wl-order-total { display: none; }
+  .wl-order-list div { padding: 9px 0; }
+  .wl-co-after ol { grid-template-columns: 1fr; gap: 16px; }
+  .wl-co-after li { min-height: 46px; padding: 0 0 0 60px; }
+  .wl-co-after li + li::after { display: none; }
+}
+@media (max-width: 600px) {
+  .wl-co-secure { font-size: 11px; letter-spacing: .06em; }
+  .wl-co-pay { border-width: 3px; border-radius: 16px; }
+  .wl-co-pay-body { padding: 4px; }
+  .wl-co-guar { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+  .wl-co-trust { grid-template-columns: 1fr; }
+  .wl-co-trust li { grid-template-columns: 28px 1fr; justify-items: start; align-items: center; gap: 12px; padding: 12px 14px; text-align: left; }
+}
+@media (max-width: 359px) {
+  .wl-order dt { font-size: 15px; }
+  .wl-order dd { font-size: 15px; }
+  .wl-order-more > summary span { font-size: 16px; }
+  .wl-co .wl-order-more > summary b { font-size: 17px; }
+}
+
+/* Top of the page: the required box and the help for current members */
+.wl-co-top { display: grid; gap: 12px; margin-bottom: clamp(18px, 2.4vw, 28px); }
+.wl-co-ack { padding: clamp(16px, 2.2vw, 24px); border: 4px solid var(--wl-dr, #ffe500); border-radius: 18px; background: #fff; color: #050505; scroll-margin-top: calc(var(--wl-bar-h, 46px) + 12px); }
+.wl-co-ack.is-done { border-color: #17a35a; }
+.wl-co .wl-co-ack :is(h2, h3, p, li, b, label) { color: #050505; }
+.wl-co-ack h2 { margin: 0; font-size: clamp(21px, 2.3vw, 27px); font-weight: 840; letter-spacing: -0.02em; line-height: 1.15; }
+.wl-co-ack-row { display: grid; grid-template-columns: 32px 1fr; gap: 14px; align-items: center; margin-top: 14px; padding: 14px 16px; border-radius: 12px; background: #fff6a6; font-size: clamp(17.5px, 1.8vw, 20px); font-weight: 780; line-height: 1.3; cursor: pointer; }
+.wl-co-ack-row input { width: 30px; height: 30px; margin: 0; accent-color: #050505; cursor: pointer; }
+.wl-co-ack-row input:focus-visible { outline: 3px solid #050505; outline-offset: 3px; }
+.wl-co-ack-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 32px; margin-top: 16px; }
+html[data-promo-phase="evergreen"] .wl-co-ack-cols { grid-template-columns: 1fr; }
+.wl-co-ack h3 { margin: 0 0 6px; font-size: 18px; font-weight: 830; }
+.wl-co-ack ul { display: grid; gap: 4px; margin: 0; padding-left: 20px; }
+.wl-co-ack :is(li, .wl-co-ack-cols p) { font-size: 16.5px; line-height: 1.45; }
+.wl-co-ack-cols p { margin: 0; }
+.wl-co-ack-status { margin: 0; font-size: 16.5px; font-weight: 750; }
+.wl-co-ack-status:not(:empty) { margin-top: 14px; }
+.wl-co-members { border: 2px solid var(--wl-dr, #ffe500); border-radius: 14px; color: #fff; }
+.wl-co-members > summary { padding: 15px 18px; color: #fff; font-size: clamp(17px, 1.7vw, 19px); font-weight: 780; cursor: pointer; }
+.wl-co-members > summary i { color: var(--wl-dr, #ffe500); font-style: normal; text-decoration: underline; text-underline-offset: 4px; }
+.wl-co-members > summary:focus-visible { outline: 3px solid #fff; outline-offset: 3px; border-radius: 12px; }
+.wl-co-members .wl-members { max-width: none; margin: 0; border-radius: 0 0 11px 11px; }
+.wl-co-lock { display: grid; justify-items: center; gap: 10px; padding: 26px 18px; border-radius: 12px; background: #fff6a6; text-align: center; }
+.wl-co-lock[hidden] { display: none; }
+.wl-co .wl-co-lock :is(b, p) { margin: 0; color: #050505; font-size: 18px; line-height: 1.4; }
+.wl-co .wl-co-lock b { font-size: 23px; }
+.wl-checkout-embed.is-locked { max-height: 420px; overflow: hidden; opacity: .3; filter: grayscale(1); pointer-events: none; }
+@media (max-width: 700px) { .wl-co-ack-cols { grid-template-columns: 1fr; } }
+.wl-co-ack a.wl-co-ack-go { display: inline-block; margin-top: 8px; padding: 10px 0; color: #050505; font-size: 17.5px; font-weight: 800; text-decoration: underline; text-underline-offset: 4px; }
+.wl-co-ack a.wl-co-ack-go[hidden] { display: none; }
+.wl-co-ack a.wl-co-ack-go:focus-visible { outline: 3px solid #050505; outline-offset: 3px; }
+.wl-co-pay { scroll-margin-top: 90px; }

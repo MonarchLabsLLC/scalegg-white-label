@@ -1,0 +1,1190 @@
+{
+  "app": "High Ticket Offers",
+  "slug": "high-ticket-offers",
+  "site_page": "/high-ticket-offers/",
+  "tagline": "The AI writing partner for high-ticket VSLs and sales call scripts.",
+  "elevator_pitch": "High Ticket Offers has two focused tools: a VSL Creator that writes a video sales letter slide by slide, with on-screen copy, image direction, and the exact words to say, and a Sales Script tool that builds a call script from a proven blueprint. Feed it your brand through Brands, uploaded files, or pasted notes, then refine the draft in a saved conversation. Export to Word, PDF, Markdown, text, or rich text, and review every claim before it goes live.",
+  "in_app_guide_route": "/user-guide",
+  "areas": [
+    {
+      "name": "Sign In & Access",
+      "slug": "sign-in-access",
+      "nav_path": "Home page > Sign in",
+      "summary": "One The CRM Platform login gets you in. First-time users add a name, and blocked accounts see a clear Access Restricted page.",
+      "features": [
+        {
+          "name": "The CRM Platform SSO Sign In",
+          "slug": "platform-sso-sign-in",
+          "route": "/login",
+          "nav_path": "Home page > Sign in > Continue with The CRM Platform SSO",
+          "description": "Sign in with the same The CRM Platform account you use everywhere else.",
+          "feature": "One button: Continue with The CRM Platform SSO.",
+          "advantage": "No new password. No separate account for this tool.",
+          "benefit": "You are writing in seconds, not filling out sign-up forms.",
+          "promised_land": "Which means one login opens your whole The CRM Platform toolkit, and you never hunt for another password.",
+          "tags": [
+            "login",
+            "sso",
+            "keycloak",
+            "the crm platform account"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "First-Run Onboarding",
+          "slug": "first-run-onboarding",
+          "route": "/onboarding",
+          "nav_path": "Sign in > Welcome to High Ticket Offers",
+          "description": "Asks for first and last name the first time you sign in.",
+          "feature": "A short welcome form that only asks for your first and last name.",
+          "advantage": "Two fields, once. Then it gets out of the way.",
+          "benefit": "Your account is set up with your real name from day one.",
+          "promised_land": "Which means you go from sign-in to your first draft without a setup chore in between.",
+          "tags": [
+            "onboarding",
+            "welcome",
+            "profile name"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Access Restricted Page",
+          "slug": "access-restricted-page",
+          "route": "/access-denied",
+          "nav_path": "Sign in > Access Restricted",
+          "description": "Tells you plainly when your account does not have High Ticket Offers yet.",
+          "feature": "A clear page that says your account is not enabled, with ways to ask for access or go back.",
+          "advantage": "No blank screen or cryptic error.",
+          "benefit": "You know exactly why you cannot get in and what to do next.",
+          "promised_land": "Which means you are never left guessing whether the app is broken or you are.",
+          "tags": [
+            "access",
+            "permissions",
+            "restricted"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Automatic Re-Login",
+          "slug": "automatic-re-login",
+          "route": "/dashboard",
+          "nav_path": "Any screen",
+          "description": "Sends you back to sign in when your session ends, with your work saved.",
+          "feature": "When a session times out, the app says so and takes you straight to sign in.",
+          "advantage": "Your conversations are stored on the server, not in the browser tab.",
+          "benefit": "A timeout costs you a click, not a draft.",
+          "promised_land": "Which means you can walk away mid-VSL and come back knowing every word is still there.",
+          "tags": [
+            "session",
+            "security",
+            "timeout"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Dashboard",
+      "slug": "dashboard",
+      "nav_path": "Top bar > High Ticket Offers logo",
+      "summary": "Home screen. Pick one of two writing tools and see the three steps from brand to finished draft.",
+      "features": [
+        {
+          "name": "Two-Tool Launchpad",
+          "slug": "two-tool-launchpad",
+          "route": "/dashboard",
+          "nav_path": "Dashboard",
+          "description": "Two big cards: High Ticket VSL Creator and High Ticket Sales Script.",
+          "feature": "A home screen with exactly two jobs on it: write a VSL, or write a sales script.",
+          "advantage": "No menu maze. Each card opens a tool built for that one job.",
+          "benefit": "You start the right kind of draft with one click.",
+          "promised_land": "Which means you spend your energy on the offer, not on figuring out the software.",
+          "tags": [
+            "dashboard",
+            "home",
+            "vsl",
+            "sales script"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Clean two-card layout shows the whole product at a glance.",
+            "data_needed": "Signed-in user; both tool cards and the three-step strip visible.",
+            "url_hint": "/dashboard"
+          },
+          "children": [
+            {
+              "name": "High Ticket VSL Creator Card",
+              "slug": "vsl-creator-card",
+              "route": "/chat/vsl",
+              "nav_path": "Dashboard > Create a VSL",
+              "description": "Opens the VSL tool.",
+              "feature": "A card labeled Video Sales Letters with a Create a VSL button.",
+              "advantage": "Goes straight to your VSL conversations.",
+              "benefit": "You are one click from a new video sales letter.",
+              "promised_land": "Which means the gap between an idea and a first VSL draft is a single click.",
+              "tags": [
+                "vsl",
+                "video sales letter"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "High Ticket Sales Script Card",
+              "slug": "sales-script-card",
+              "route": "/chat/script",
+              "nav_path": "Dashboard > Create a sales script",
+              "description": "Opens the sales script tool.",
+              "feature": "A card labeled Sales Conversations with a Create a sales script button.",
+              "advantage": "Goes straight to your script conversations.",
+              "benefit": "You are one click from a call script.",
+              "promised_land": "Which means you can prep for tomorrow's sales calls tonight, in minutes.",
+              "tags": [
+                "sales script",
+                "call script"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Brand-to-Draft Steps",
+          "slug": "brand-to-draft-steps",
+          "route": "/dashboard",
+          "nav_path": "Dashboard > From your brand to your next draft",
+          "description": "Three-step reminder: bring your context, make it yours, put it to work.",
+          "feature": "A short strip that shows the whole workflow in three lines.",
+          "advantage": "New users learn the method without reading a manual.",
+          "benefit": "You know to bring brand context first, which makes the first draft better.",
+          "promised_land": "Which means your first draft sounds like your business, not like a generic AI template.",
+          "tags": [
+            "getting started",
+            "workflow",
+            "tips"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Top Bar",
+          "slug": "top-bar",
+          "route": "/dashboard",
+          "nav_path": "Top bar",
+          "description": "Logo home link, The CRM Platform app launcher, and avatar menu.",
+          "feature": "One slim bar: logo to go home, launcher to switch apps, avatar for your account.",
+          "advantage": "Everything you need to move around sits in the same spot on every screen.",
+          "benefit": "You never get lost inside the app.",
+          "promised_land": "Which means you always know the way back home, no matter how deep you are in a draft.",
+          "tags": [
+            "navigation",
+            "header",
+            "logo"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "VSL Creator",
+      "slug": "vsl-creator",
+      "nav_path": "Dashboard > High Ticket VSL Creator",
+      "summary": "Writes a high-ticket video sales letter slide by slide: on-screen copy, image direction, and the exact words to say on each slide.",
+      "features": [
+        {
+          "name": "Slide-by-Slide VSL Draft",
+          "slug": "slide-by-slide-vsl-draft",
+          "route": "/chat/vsl/:id",
+          "nav_path": "VSL Creator > Conversation",
+          "description": "Turns your brand intake into a full VSL, one numbered slide at a time.",
+          "feature": "An AI writer built on a structured VSL slide outline and a finished example VSL deck.",
+          "advantage": "It follows a tested slide framework instead of guessing at structure. Every slide is spelled out on its own, never lumped together.",
+          "benefit": "You get a complete, build-ready VSL deck plan, not a wall of text.",
+          "promised_land": "Which means you can open your slide software and start building tonight, instead of staring at a blank first slide for a week.",
+          "tags": [
+            "vsl",
+            "video sales letter",
+            "slides",
+            "framework",
+            "ai writer"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Streaming slide-by-slide draft is the hero moment of the product.",
+            "data_needed": "A VSL conversation for a realistic high-ticket offer with several slides rendered (slide copy, image notes, Slide SCRIPT).",
+            "url_hint": "/chat/vsl/:id"
+          },
+          "children": [
+            {
+              "name": "Slide Copy",
+              "slug": "vsl-slide-copy",
+              "route": "/chat/vsl/:id",
+              "nav_path": "VSL Creator > Conversation > Slide N",
+              "description": "The headline, bullets, and text that go on each slide.",
+              "feature": "On-screen copy for every numbered slide, matched to the outline's purpose for that slide.",
+              "advantage": "Each slide does one persuasive job, in a deliberate order.",
+              "benefit": "Your deck reads as one tight argument from hook to call to action.",
+              "promised_land": "Which means viewers follow the story to the buy button instead of drifting off at slide six.",
+              "tags": [
+                "slide copy",
+                "headline",
+                "bullets"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Image Direction per Slide",
+              "slug": "vsl-image-direction",
+              "route": "/chat/vsl/:id",
+              "nav_path": "VSL Creator > Conversation > Slide N",
+              "description": "Tells you what picture or image each slide needs.",
+              "feature": "Plain notes on the visual for every single slide.",
+              "advantage": "No guessing what to put behind the words.",
+              "benefit": "You or your designer can source images in one pass.",
+              "promised_land": "Which means your VSL looks finished and professional without a long back-and-forth with a designer.",
+              "tags": [
+                "images",
+                "visual direction",
+                "design notes"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Slide Script (What to Say)",
+              "slug": "vsl-slide-script",
+              "route": "/chat/vsl/:id",
+              "nav_path": "VSL Creator > Conversation > Slide N > Slide SCRIPT",
+              "description": "The exact words the presenter says while each slide is on screen.",
+              "feature": "A word-for-word spoken script under every slide.",
+              "advantage": "Slides and voiceover are written together, so they always match.",
+              "benefit": "You can hit record and read. No ad-libbing.",
+              "promised_land": "Which means you record your VSL in one calm session instead of ten nervous retakes.",
+              "tags": [
+                "voiceover",
+                "script",
+                "presenter",
+                "recording"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Start New VSL Conversation",
+          "slug": "start-new-vsl-conversation",
+          "route": "/chat/vsl",
+          "nav_path": "VSL Creator > Start new conversation",
+          "description": "Opens a fresh, empty VSL conversation.",
+          "feature": "A clean conversation with a starter screen: Use Brands, Upload a file, or paste your intake.",
+          "advantage": "The empty screen tells you exactly what to give it first.",
+          "benefit": "Your first message is the right one.",
+          "promised_land": "Which means you never waste the first ten minutes wondering how to begin.",
+          "tags": [
+            "new vsl",
+            "start",
+            "empty state"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "VSL Create From Files",
+          "slug": "vsl-create-from-files",
+          "route": "/chat/vsl/:id",
+          "nav_path": "VSL Creator > Composer > Create from files",
+          "description": "One click sends Create my VSL using the files you attached.",
+          "feature": "A shortcut button that appears once files are attached.",
+          "advantage": "No prompt writing. The attached brand files do the talking.",
+          "benefit": "Your first full draft starts with one click.",
+          "promised_land": "Which means even on a tired Friday afternoon, a first VSL draft is one button away.",
+          "tags": [
+            "create my vsl",
+            "shortcut",
+            "files"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Sales Script",
+      "slug": "sales-script",
+      "nav_path": "Dashboard > High Ticket Sales Script",
+      "summary": "Builds a high-ticket sales call script from a proven call blueprint, tailored to your offer and buyer.",
+      "features": [
+        {
+          "name": "Blueprint-Based Sales Call Script",
+          "slug": "blueprint-sales-call-script",
+          "route": "/chat/script/:id",
+          "nav_path": "Sales Script > Conversation",
+          "description": "Writes a full sales call script tailored to your offer and audience.",
+          "feature": "An AI writer trained on a sales call script blueprint.",
+          "advantage": "It keeps a set call structure and fills it with your brand, offer, and buyer details.",
+          "benefit": "You get a natural, confident script: opening, discovery questions, offer, objections, close.",
+          "promised_land": "Which means you walk into a high-ticket call knowing what to say next, and stop freezing when the price comes up.",
+          "tags": [
+            "sales script",
+            "call script",
+            "discovery call",
+            "closing",
+            "blueprint"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A long, structured script streaming in shows the tool doing real work.",
+            "data_needed": "A script conversation for a realistic coaching or service offer with discovery, objection, and close sections visible.",
+            "url_hint": "/chat/script/:id"
+          },
+          "children": [
+            {
+              "name": "Objection Handling",
+              "slug": "script-objection-handling",
+              "route": "/chat/script/:id",
+              "nav_path": "Sales Script > Conversation",
+              "description": "Weaves answers to your buyers' common objections into the script.",
+              "feature": "Tell it the objections you hear most and it writes the replies into the call.",
+              "advantage": "Answers are ready before the prospect asks.",
+              "benefit": "You handle price, timing, and trust worries without scrambling.",
+              "promised_land": "Which means 'I need to think about it' stops being the end of the call.",
+              "tags": [
+                "objections",
+                "price",
+                "close"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Script Refinement Requests",
+              "slug": "script-refinement",
+              "route": "/chat/script/:id",
+              "nav_path": "Sales Script > Conversation > Message box",
+              "description": "Ask for more discovery questions, a softer close, or a new call length.",
+              "feature": "Plain-language edits in the same conversation.",
+              "advantage": "The script changes without starting over.",
+              "benefit": "Your script fits how you actually sell.",
+              "promised_land": "Which means the script sounds like you on a good day, not like a robot reading a page.",
+              "tags": [
+                "revise",
+                "discovery questions",
+                "tone"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Start New Script Conversation",
+          "slug": "start-new-script-conversation",
+          "route": "/chat/script",
+          "nav_path": "Sales Script > Start new conversation",
+          "description": "Opens a fresh, empty sales script conversation.",
+          "feature": "A clean starter screen that asks for your brand first.",
+          "advantage": "It points you to Brands, file upload, or paste right away.",
+          "benefit": "Your script starts from your real offer.",
+          "promised_land": "Which means the first draft is already close to usable, not a generic template you have to rewrite.",
+          "tags": [
+            "new script",
+            "start"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Script Create From Files",
+          "slug": "script-create-from-files",
+          "route": "/chat/script/:id",
+          "nav_path": "Sales Script > Composer > Create from files",
+          "description": "One click sends Create my Sales Script using your attached files.",
+          "feature": "A shortcut button that appears once files are attached.",
+          "advantage": "No prompt to write.",
+          "benefit": "A full first script with one click.",
+          "promised_land": "Which means you can have a call script ready before your coffee gets cold.",
+          "tags": [
+            "create my sales script",
+            "shortcut"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Conversations",
+      "slug": "conversations",
+      "nav_path": "Tool screen > Conversations panel (left)",
+      "summary": "Every VSL and script lives in its own saved conversation. Search, open, rename, and delete from the left panel.",
+      "features": [
+        {
+          "name": "Conversations Panel",
+          "slug": "conversations-panel",
+          "route": "/chat/vsl",
+          "nav_path": "VSL Creator or Sales Script > Conversations",
+          "description": "A saved list of your conversations for the tool you are in.",
+          "feature": "A full-height left panel on desktop, a slide-out drawer on phones. VSLs and scripts are kept in separate lists.",
+          "advantage": "Your work is organized by job automatically.",
+          "benefit": "You find any past draft in seconds.",
+          "promised_land": "Which means every VSL you ever wrote becomes a library you can reuse, not a lost file.",
+          "tags": [
+            "history",
+            "saved work",
+            "sidebar",
+            "mobile drawer"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Populated history list shows the product as an ongoing workspace.",
+            "data_needed": "8-12 conversations with realistic titles and recent dates; one selected.",
+            "url_hint": "/chat/vsl/:id"
+          },
+          "children": [
+            {
+              "name": "New Conversation",
+              "slug": "new-conversation",
+              "route": "/chat/vsl",
+              "nav_path": "Conversations > New conversation",
+              "description": "Start a fresh draft from the panel.",
+              "feature": "A button at the top of the list.",
+              "advantage": "New work is one click away, even mid-draft.",
+              "benefit": "You can test a new angle without touching the old one.",
+              "promised_land": "Which means you can try a bold new hook with zero risk to the version that already works.",
+              "tags": [
+                "new",
+                "create"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Search Conversations",
+              "slug": "search-conversations",
+              "route": "/chat/vsl",
+              "nav_path": "Conversations > Search conversations",
+              "description": "Filter the list by typing part of a title.",
+              "feature": "A search box with a one-click clear.",
+              "advantage": "No scrolling through old drafts.",
+              "benefit": "You find the right draft fast.",
+              "promised_land": "Which means your best past work is always within reach when a new launch comes up.",
+              "tags": [
+                "search",
+                "filter"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Rename Conversation",
+              "slug": "rename-conversation",
+              "route": "/chat/vsl/:id",
+              "nav_path": "Conversations > Pencil icon",
+              "description": "Give a conversation a clear title.",
+              "feature": "Inline rename with Enter to save and Escape to cancel. The new title shows at once in the header and list.",
+              "advantage": "Titles stay in sync everywhere.",
+              "benefit": "Your list reads like a clean project index.",
+              "promised_land": "Which means anyone on your team can open the list and know exactly which draft is which.",
+              "tags": [
+                "rename",
+                "title"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Auto-Titles",
+              "slug": "auto-titles",
+              "route": "/chat/vsl/:id",
+              "nav_path": "Conversations",
+              "description": "Names each new conversation for you after the first reply.",
+              "feature": "A short title written from what you asked for.",
+              "advantage": "No more lists full of 'New Conversation'.",
+              "benefit": "Your list organizes itself.",
+              "promised_land": "Which means you never open five untitled chats to find the one you need.",
+              "tags": [
+                "auto title",
+                "naming"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Delete Conversation",
+              "slug": "delete-conversation",
+              "route": "/chat/vsl/:id",
+              "nav_path": "Conversations > Trash icon",
+              "description": "Remove a conversation after a confirm step.",
+              "feature": "A trash icon with a confirm dialog.",
+              "advantage": "No accidental deletes.",
+              "benefit": "Your list stays clean.",
+              "promised_land": "Which means your workspace holds only the drafts that matter.",
+              "tags": [
+                "delete",
+                "cleanup"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Back to Dashboard",
+          "slug": "back-to-dashboard",
+          "route": "/chat/vsl",
+          "nav_path": "Tool header > Back arrow",
+          "description": "Back arrow next to the tool name returns you home.",
+          "feature": "A back arrow in the tool header, plus the logo.",
+          "advantage": "Switching tools takes one click.",
+          "benefit": "You move between VSLs and scripts freely.",
+          "promised_land": "Which means you can write the VSL and the call script for the same offer in one sitting.",
+          "tags": [
+            "navigation",
+            "back"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Brand Context & Files",
+      "slug": "brand-context-files",
+      "nav_path": "Conversation > Use Brands / Upload a file / + Add context",
+      "summary": "Give the AI your real brand, offer, and audience: Brands documents, uploaded files, a linked brand kit, or pasted text.",
+      "features": [
+        {
+          "name": "Use Brands",
+          "slug": "use-brands",
+          "route": "/chat/vsl/:id",
+          "nav_path": "Conversation > Use Brands",
+          "description": "Pick up to three Brands documents to feed your brand into the conversation.",
+          "feature": "A searchable picker that pulls documents from your The CRM Platform Brands account.",
+          "advantage": "Your brand intake is written once in Brands and reused here. No copy and paste.",
+          "benefit": "The AI writes with your real offer, audience, and voice.",
+          "promised_land": "Which means your VSL sounds like your business on the first draft, not like every other AI sales page.",
+          "tags": [
+            "brands",
+            "brand intake",
+            "brand document",
+            "context"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Picker dialog with real brand documents shows The CRM Platform family working together.",
+            "data_needed": "Brands account with 4-6 named brand documents; one already attached.",
+            "url_hint": "/chat/vsl/:id"
+          },
+          "children": [
+            {
+              "name": "Document Search",
+              "slug": "brands-document-search",
+              "route": "/chat/vsl/:id",
+              "nav_path": "Use Brands > Search your documents",
+              "description": "Search your Brands documents by name.",
+              "feature": "A search box inside the picker.",
+              "advantage": "Find the right brand fast when you run several.",
+              "benefit": "No scrolling long lists.",
+              "promised_land": "Which means agencies with many clients pick the right brand every time.",
+              "tags": [
+                "search",
+                "brands"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Up to Three Documents",
+              "slug": "brands-three-documents",
+              "route": "/chat/vsl/:id",
+              "nav_path": "Use Brands > Selected documents",
+              "description": "Attach up to three documents; remove any with X.",
+              "feature": "Chips above the message box show what is attached.",
+              "advantage": "Combine brand, offer, and audience docs in one draft.",
+              "benefit": "The AI sees the full picture.",
+              "promised_land": "Which means the draft ties your story, your offer, and your buyer together without you stitching them.",
+              "tags": [
+                "multiple documents",
+                "attach"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Create One in Brands",
+              "slug": "create-in-brands",
+              "route": "/chat/vsl/:id",
+              "nav_path": "Use Brands > Open Brands",
+              "description": "Link to build a brand document if you do not have one.",
+              "feature": "A direct link to Brands from the picker and the starter screen.",
+              "advantage": "No dead end when your brand is not written down yet.",
+              "benefit": "You fix the gap in minutes.",
+              "promised_land": "Which means even a brand-new offer can get a solid VSL today.",
+              "tags": [
+                "brands",
+                "create brand"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Upload a File",
+          "slug": "upload-a-file",
+          "route": "/chat/vsl/:id",
+          "nav_path": "Conversation > Upload a file",
+          "description": "Drag in brand intakes, old VSLs, or notes as AI context.",
+          "feature": "Drag-and-drop upload for PDF, TXT, MD, DOC, DOCX, CSV, and JSON, up to 50 MB each, several at a time.",
+          "advantage": "Small files go straight into the message. Big files are searched, so the AI pulls only the parts it needs.",
+          "benefit": "You can hand over a whole intake packet, not a summary.",
+          "promised_land": "Which means nothing important about your offer gets left out of the draft.",
+          "tags": [
+            "upload",
+            "files",
+            "pdf",
+            "docx",
+            "context"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Upload dialog with files in progress is concrete and visual.",
+            "data_needed": "Two or three realistic files (brand intake PDF, old script DOCX) showing Ready for AI context.",
+            "url_hint": "/chat/vsl/:id"
+          },
+          "children": [
+            {
+              "name": "Done Starts the Draft",
+              "slug": "upload-done-starts-draft",
+              "route": "/chat/vsl/:id",
+              "nav_path": "Upload a file > Done",
+              "description": "Clicking Done sends Create my VSL or Create my Sales Script for you.",
+              "feature": "The upload dialog finishes by kicking off the draft.",
+              "advantage": "Upload and write in one motion.",
+              "benefit": "Your draft starts the second your files are in.",
+              "promised_land": "Which means the path from folder of notes to first draft is two clicks.",
+              "tags": [
+                "done",
+                "auto send"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Context Files List",
+              "slug": "context-files-list",
+              "route": "/chat/vsl/:id",
+              "nav_path": "Composer > N context files available to the AI",
+              "description": "See every file the AI can use in this conversation.",
+              "feature": "A fold-out list with file names and sizes above the message box.",
+              "advantage": "You know exactly what the AI is reading.",
+              "benefit": "No guessing why a draft missed something.",
+              "promised_land": "Which means you stay in charge of what goes into your copy.",
+              "tags": [
+                "files",
+                "context list"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Brand Kit Link",
+          "slug": "brand-kit-link",
+          "route": "/chat/vsl/:id",
+          "nav_path": "Conversation header > Brand kit",
+          "description": "Link The CRM Platform brand kit to the conversation.",
+          "feature": "A Brand kit menu that links one kit. If the kit has a brand document, it is added for you.",
+          "advantage": "Your brand follows you across The CRM Platform apps.",
+          "benefit": "Set it once and the right brand is always in the room.",
+          "promised_land": "Which means you never write a VSL for Client A with Client B's details by mistake.",
+          "tags": [
+            "brand kit",
+            "the crm platform",
+            "brand"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Paste Your Intake",
+          "slug": "paste-intake",
+          "route": "/chat/vsl/:id",
+          "nav_path": "Conversation > Message box",
+          "description": "Paste brand notes, an intake, or an old VSL straight into the chat.",
+          "feature": "The message box accepts long pasted text.",
+          "advantage": "No setup needed to get started.",
+          "benefit": "You can work from whatever you have right now.",
+          "promised_land": "Which means a scribbled offer in a notes app is enough to start.",
+          "tags": [
+            "paste",
+            "intake",
+            "notes"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Writing & Revising",
+      "slug": "writing-revising",
+      "nav_path": "Conversation > Message box",
+      "summary": "Talk to the AI in plain words. Replies stream in live, each with a word count and copy button.",
+      "features": [
+        {
+          "name": "Conversational Revisions",
+          "slug": "conversational-revisions",
+          "route": "/chat/vsl/:id",
+          "nav_path": "Conversation > Message box",
+          "description": "Ask for changes in plain words, in the same conversation.",
+          "feature": "Keep refining the draft: shorter hook, warmer tone, rewrite slide 4, add objection answers.",
+          "advantage": "The AI remembers your brand and the draft. No starting over.",
+          "benefit": "Each round gets closer to copy you will actually use.",
+          "promised_land": "Which means you shape the draft like working with a copywriter, without the invoice or the wait.",
+          "tags": [
+            "revise",
+            "edit",
+            "chat",
+            "rewrite"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Back-and-forth revision shows the conversation model.",
+            "data_needed": "Conversation with a draft, a revision request, and the revised reply.",
+            "url_hint": "/chat/vsl/:id"
+          },
+          "children": []
+        },
+        {
+          "name": "Live Streaming Replies",
+          "slug": "live-streaming-replies",
+          "route": "/chat/vsl/:id",
+          "nav_path": "Conversation",
+          "description": "Watch the draft appear as it is written.",
+          "feature": "Replies stream in word by word with a Writing... indicator.",
+          "advantage": "You read while it writes. No spinner-and-wait.",
+          "benefit": "You can spot a wrong turn early and redirect.",
+          "promised_land": "Which means long VSLs never feel like a black box you just hope comes out right.",
+          "tags": [
+            "streaming",
+            "live",
+            "real time"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Message Composer",
+          "slug": "message-composer",
+          "route": "/chat/vsl/:id",
+          "nav_path": "Conversation > Message box",
+          "description": "Enter to send, Shift + Enter for a new line, + to add context.",
+          "feature": "One box for requests, pasting, and adding files or Brands docs.",
+          "advantage": "Everything you need to steer the draft sits in one place.",
+          "benefit": "Fast, keyboard-friendly writing.",
+          "promised_land": "Which means your hands stay on the keyboard and your mind stays on the offer.",
+          "tags": [
+            "composer",
+            "keyboard",
+            "add context"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Word Count per Message",
+          "slug": "word-count-per-message",
+          "route": "/chat/vsl/:id",
+          "nav_path": "Conversation > Message footer",
+          "description": "Every message shows its word count.",
+          "feature": "A word count under each message.",
+          "advantage": "See length at a glance.",
+          "benefit": "You know if a script fits your call length or video runtime.",
+          "promised_land": "Which means no more surprise 40-minute VSLs when you planned for 15.",
+          "tags": [
+            "word count",
+            "length"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Jump to Latest",
+          "slug": "jump-to-latest",
+          "route": "/chat/vsl/:id",
+          "nav_path": "Conversation > Jump to latest",
+          "description": "Scroll up while it writes, then snap back to the bottom.",
+          "feature": "A floating button appears when you scroll away from the newest text.",
+          "advantage": "Reread earlier slides without losing your place.",
+          "benefit": "Easy review of long drafts.",
+          "promised_land": "Which means you can check slide 2 while slide 20 is still being written.",
+          "tags": [
+            "scroll",
+            "navigation"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Formatted Output",
+          "slug": "formatted-output",
+          "route": "/chat/vsl/:id",
+          "nav_path": "Conversation",
+          "description": "Headings, lists, tables, and links render cleanly.",
+          "feature": "Markdown formatting shown as clean, readable text.",
+          "advantage": "Drafts are easy to scan, not raw symbols.",
+          "benefit": "You can read and share the draft as is.",
+          "promised_land": "Which means you hand a client something that already looks professional.",
+          "tags": [
+            "markdown",
+            "tables",
+            "formatting"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Interrupted Reply Recovery",
+          "slug": "interrupted-reply-recovery",
+          "route": "/chat/vsl/:id",
+          "nav_path": "Conversation",
+          "description": "If a reply is cut off, your document picks stay ready to retry.",
+          "feature": "The app keeps your selected Brands documents when a response breaks.",
+          "advantage": "No re-picking context after a hiccup.",
+          "benefit": "A retry is one click.",
+          "promised_land": "Which means a bad connection costs you seconds, not your setup.",
+          "tags": [
+            "retry",
+            "error",
+            "recovery"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Copy & Export",
+      "slug": "copy-export",
+      "nav_path": "Conversation header > Copy chat / Export",
+      "summary": "Take your finished copy anywhere: copy one message, copy the whole chat, or download as a file.",
+      "features": [
+        {
+          "name": "Export Conversation",
+          "slug": "export-conversation",
+          "route": "/chat/vsl/:id",
+          "nav_path": "Conversation header > Export",
+          "description": "Download the conversation as TXT, Markdown, PDF, Word, or Rich Text.",
+          "feature": "A one-click export menu with five file formats.",
+          "advantage": "Your draft goes straight into the tool you already use: Word, Docs, your slide builder, your team's drive.",
+          "benefit": "No reformatting, no copy-paste mess.",
+          "promised_land": "Which means your VSL is in your designer's inbox or your teleprompter the same afternoon.",
+          "tags": [
+            "export",
+            "download",
+            "pdf",
+            "word",
+            "docx",
+            "markdown",
+            "rtf"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Open export menu with five formats is a clear proof point.",
+            "data_needed": "A finished VSL conversation with the Export menu open.",
+            "url_hint": "/chat/vsl/:id"
+          },
+          "children": []
+        },
+        {
+          "name": "Copy Chat",
+          "slug": "copy-chat",
+          "route": "/chat/vsl/:id",
+          "nav_path": "Conversation header > Copy chat",
+          "description": "Copy the whole conversation in one click.",
+          "feature": "A single button that puts the full chat on your clipboard.",
+          "advantage": "No dragging to select pages of text.",
+          "benefit": "Paste the whole thing anywhere instantly.",
+          "promised_land": "Which means sharing a draft with your team takes one click and one paste.",
+          "tags": [
+            "copy",
+            "clipboard"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Copy One Message",
+          "slug": "copy-one-message",
+          "route": "/chat/vsl/:id",
+          "nav_path": "Conversation > Message > Copy",
+          "description": "Copy just one reply.",
+          "feature": "A copy button at the bottom of every message.",
+          "advantage": "Grab only the final version, not the whole back-and-forth.",
+          "benefit": "Clean text, ready to paste.",
+          "promised_land": "Which means the copy that lands in your deck is exactly the version you approved.",
+          "tags": [
+            "copy",
+            "message"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Account & Apps",
+      "slug": "account-apps",
+      "nav_path": "Top bar > Avatar menu",
+      "summary": "Your profile, The CRM Platform app launcher, a link to your The CRM Platform dashboard, and log out.",
+      "features": [
+        {
+          "name": "Avatar Menu",
+          "slug": "avatar-menu",
+          "route": "/dashboard",
+          "nav_path": "Top bar > Avatar",
+          "description": "My profile, User Guide, The CRM Platform Dashboard, and Log out.",
+          "feature": "One menu for everything about your account.",
+          "advantage": "Account tasks never clutter the writing screen.",
+          "benefit": "You find help or your profile in one click.",
+          "promised_land": "Which means the writing screen stays about writing.",
+          "tags": [
+            "account",
+            "menu",
+            "logout"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "My Profile",
+              "slug": "my-profile",
+              "route": "/profile",
+              "nav_path": "Avatar > My profile",
+              "description": "See your name, email, user ID, and member-since date.",
+              "feature": "A simple account details page.",
+              "advantage": "Your account info in one place.",
+              "benefit": "Quick answers when support asks who you are.",
+              "promised_land": "Which means sorting out an account question takes a minute, not an email thread.",
+              "tags": [
+                "profile",
+                "account details"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "The CRM Platform Dashboard Link",
+              "slug": "platform-dashboard-link",
+              "route": "https://app.example.com/",
+              "nav_path": "Avatar > The CRM Platform Dashboard",
+              "description": "Opens your The CRM Platform dashboard in a new tab.",
+              "feature": "A direct link to plans and your whole The CRM Platform account.",
+              "advantage": "Plan and billing live in one home.",
+              "benefit": "Manage your plan without leaving your draft.",
+              "promised_land": "Which means your draft stays open while you handle account business.",
+              "tags": [
+                "the crm platform",
+                "plan",
+                "billing"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Log Out",
+              "slug": "log-out",
+              "route": "/dashboard",
+              "nav_path": "Avatar > Log out",
+              "description": "Sign out of High Ticket Offers.",
+              "feature": "One click to end your session.",
+              "advantage": "Safe on shared computers.",
+              "benefit": "Your client work stays private.",
+              "promised_land": "Which means you can use a shared office computer without worry.",
+              "tags": [
+                "logout",
+                "security"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "The CRM Platform App Launcher",
+          "slug": "scale-plus-app-launcher",
+          "route": "/dashboard",
+          "nav_path": "Top bar > App launcher",
+          "description": "Jump to other The CRM Platform apps without signing in again.",
+          "feature": "A launcher next to the logo on larger screens.",
+          "advantage": "Your whole marketing suite is one click away, on one login.",
+          "benefit": "Move from VSL to Brands, pages, or email in seconds.",
+          "promised_land": "Which means your VSL, your brand, and your launch live in one connected place instead of ten logins.",
+          "tags": [
+            "app launcher",
+            "the crm platform",
+            "switch apps"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform Automations Hooks",
+          "slug": "scale-plus-automations-hooks",
+          "route": "",
+          "nav_path": "The CRM Platform automations (optional connection)",
+          "description": "Optional link to The CRM Platform automations: new and renamed conversations can trigger workflows.",
+          "feature": "Conversation created and conversation renamed events, plus a rename-conversation action, for connected The CRM Platform automations.",
+          "advantage": "High Ticket Offers can plug into your wider The CRM Platform workflows without sharing message text or brand data.",
+          "benefit": "Your drafting work can kick off follow-up steps elsewhere in your stack.",
+          "promised_land": "Which means starting a new VSL can set the rest of your launch checklist in motion, while your copy stays private.",
+          "tags": [
+            "automations",
+            "integrations",
+            "workflows",
+            "triggers"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "User Guide & Help",
+      "slug": "user-guide-help",
+      "nav_path": "Avatar > User Guide",
+      "summary": "A searchable in-app guide with What's New, open to anyone without signing in, plus a link to the Help Center.",
+      "features": [
+        {
+          "name": "In-App User Guide",
+          "slug": "in-app-user-guide",
+          "route": "/user-guide",
+          "nav_path": "Avatar > User Guide",
+          "description": "The full guide inside the app, readable without signing in.",
+          "feature": "A public guide page with section navigation for every part of the app.",
+          "advantage": "Help lives where you work, and your team can read it before they have a login.",
+          "benefit": "Answers in seconds, not support tickets.",
+          "promised_land": "Which means a new team member can be productive on day one without a training call.",
+          "tags": [
+            "user guide",
+            "help",
+            "docs",
+            "public"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Guide Search",
+              "slug": "guide-search",
+              "route": "/user-guide",
+              "nav_path": "User Guide > Search the guide",
+              "description": "Search the guide by keyword.",
+              "feature": "A search box that filters guide sections.",
+              "advantage": "Jump to the exact answer.",
+              "benefit": "No reading the whole guide.",
+              "promised_land": "Which means you find the fix and get back to writing in under a minute.",
+              "tags": [
+                "search",
+                "help"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "What's New",
+              "slug": "whats-new",
+              "route": "/user-guide#whats-new",
+              "nav_path": "User Guide > What's New",
+              "description": "The latest changes to the app, newest first.",
+              "feature": "A dated changelog in the guide.",
+              "advantage": "You see new features the day they ship.",
+              "benefit": "You use improvements right away.",
+              "promised_land": "Which means you always get the full value of what you are paying for.",
+              "tags": [
+                "changelog",
+                "updates",
+                "release notes"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "FAQ & Help Center Link",
+              "slug": "faq-help-center",
+              "route": "/user-guide#faq-help",
+              "nav_path": "User Guide > FAQ & Help / Support",
+              "description": "Answers to common questions and a link to the Help Center.",
+              "feature": "A short FAQ plus a Support button.",
+              "advantage": "Common snags are solved without waiting.",
+              "benefit": "Less time stuck.",
+              "promised_land": "Which means a missing file or lost conversation is a two-minute fix, not a lost afternoon.",
+              "tags": [
+                "faq",
+                "support",
+                "help center"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "slide-by-slide-vsl-draft",
+    "blueprint-sales-call-script",
+    "use-brandbaser",
+    "two-tool-launchpad",
+    "upload-a-file",
+    "export-conversation",
+    "conversations-panel",
+    "conversational-revisions"
+  ],
+  "motion_moments": [
+    {
+      "slug": "brands-to-vsl-draft",
+      "title": "Brand document in, VSL slides out",
+      "steps": [
+        "Click Use Brands on a new VSL conversation",
+        "Click a brand document to attach it",
+        "Type 'Create my VSL' and press Enter",
+        "Slides 1 and 2 stream in with copy, image notes, and Slide SCRIPT"
+      ],
+      "duration_s": 7,
+      "route": "/chat/vsl/:id"
+    },
+    {
+      "slug": "upload-done-auto-draft",
+      "title": "Drop a file, get a sales script",
+      "steps": [
+        "Click Upload a file in a new Sales Script conversation",
+        "Drag a brand intake PDF into the box",
+        "Wait for Ready for AI context",
+        "Click Done and watch the script start writing"
+      ],
+      "duration_s": 6,
+      "route": "/chat/script/:id"
+    },
+    {
+      "slug": "revise-and-export",
+      "title": "Revise, then export to Word",
+      "steps": [
+        "Type 'Make the opening hook shorter' and send",
+        "Revised hook streams in",
+        "Click Export in the header",
+        "Click Word (.docx)"
+      ],
+      "duration_s": 6,
+      "route": "/chat/vsl/:id"
+    }
+  ]
+}

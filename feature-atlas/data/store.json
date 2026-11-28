@@ -1,0 +1,2897 @@
+{
+  "app": "Store",
+  "slug": "store",
+  "site_page": "/store/",
+  "tagline": "An online store builder that handles checkout, orders, and fulfillment.",
+  "elevator_pitch": "Store is an online store builder for creators and small brands. Pick a designed storefront, add physical or digital products, get paid through Stripe or PayPal, and let print-on-demand partners make and ship orders. Orders, customers, promotions, and cart recovery all run from one dashboard for a 3% platform fee.",
+  "in_app_guide_route": "/user-guide",
+  "scope_note": "Platform Admin screens (/scaleadmin: Platform Dashboard, Tenants, AI Connection) are internal and excluded. The marketing page lists 5 POD partners; the code and guide now support 7 (adds Lulu Direct and ShineOn). The guide FAQ still says custom domains are coming, but Settings > Store > Domain supports them.",
+  "areas": [
+    {
+      "name": "Getting Started & Workspace",
+      "slug": "getting-started",
+      "nav_path": "Sign-up > Onboarding > Sidebar header",
+      "summary": "Sign-up, a three-step setup wizard, up to three stores per account, team invitations, and shared The CRM Platform Team Workspaces.",
+      "features": [
+        {
+          "name": "Store sign-up",
+          "slug": "account-signup",
+          "route": "/signup",
+          "nav_path": "Store > Sign up",
+          "description": "Name, email, and a password create your store and sign you straight in.",
+          "feature": "A store account from one short form: name, email, password.",
+          "advantage": "You land in store setup right away. No second sign-in screen.",
+          "benefit": "You can start building a store tonight without waiting on a sales call.",
+          "promised_land": "Which means the store you keep talking about finally exists before you lose your nerve.",
+          "tags": [
+            "signup",
+            "account",
+            "the crm platform login"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Setup wizard",
+          "slug": "setup-wizard",
+          "route": "/admin",
+          "nav_path": "First login > Onboarding",
+          "description": "Three steps: store name and URL, currency, then an industry design or a manual template and theme.",
+          "feature": "A guided three-step setup that names the store, sets its currency, and picks its look.",
+          "advantage": "An industry design fills in template, theme, and starter content in one click, so you never face a blank page.",
+          "benefit": "You get a store that already looks like your kind of business in minutes.",
+          "promised_land": "Which means your first impression looks professional from day one, not like a weekend project.",
+          "tags": [
+            "onboarding",
+            "wizard",
+            "industry designs",
+            "setup"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Step 3 grid of industry designs is colorful and instantly understood.",
+            "data_needed": "Fresh account on step 3 with industry preset cards and images loaded",
+            "url_hint": "/admin"
+          },
+          "children": [
+            {
+              "name": "Industry designs",
+              "slug": "onboarding-industry-designs",
+              "route": "/admin",
+              "nav_path": "Onboarding > Step 3 > Industry designs",
+              "description": "Pick from 48 business presets such as Bakery, Jewelry, Barbershop, or Smart Home.",
+              "feature": "48 ready-made store presets grouped by industry.",
+              "advantage": "Each preset pairs a matching template, theme, and starter content with photos.",
+              "benefit": "You pick the business you run and get a store that fits it.",
+              "promised_land": "Which means shoppers see a store that feels made for them, not a generic template.",
+              "tags": [
+                "presets",
+                "industry",
+                "templates"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Store switcher and extra stores",
+          "slug": "store-switcher",
+          "route": "/admin",
+          "nav_path": "Sidebar header > Store switcher > Create New Store",
+          "description": "Switch stores or create a new one, up to 3 stores per account.",
+          "feature": "One login runs up to three separate stores, each with its own slug.",
+          "advantage": "Switch between brands from the sidebar instead of juggling logins.",
+          "benefit": "You can test a second brand or niche without opening a new account.",
+          "promised_land": "Which means a new idea gets its own shop the same day you think of it.",
+          "tags": [
+            "multi-store",
+            "switcher",
+            "create store"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Team invitation acceptance",
+          "slug": "team-invite-accept",
+          "route": "/admin/invite/$token",
+          "nav_path": "Invitation email > Accept Invitation",
+          "description": "Invited people sign in or create an account with the invited email and join the store.",
+          "feature": "Invitation links that let a new member join without creating a store of their own.",
+          "advantage": "The page explains any problem: wrong email, expired link, or already accepted.",
+          "benefit": "Your helper is inside the store in minutes, not stuck on a login loop.",
+          "promised_land": "Which means you stop being the only person who can keep the shop running.",
+          "tags": [
+            "team",
+            "invitation",
+            "accept"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform Team Workspaces",
+          "slug": "team-workspaces",
+          "route": "/auth/scale-workspace/callback",
+          "nav_path": "The CRM Platform app switcher > Team Workspace",
+          "description": "Open Store from a Team Workspace to share one existing store with workspace members.",
+          "feature": "Workspace members work in the same catalog, orders, and customers. Store does not copy the store.",
+          "advantage": "The owner keeps payouts, refunds, billing, credentials, and team control. Access ends when workspace access ends.",
+          "benefit": "Your team helps run the shop while money and keys stay with you.",
+          "promised_land": "Which means you can delegate the busywork without handing over the bank account.",
+          "tags": [
+            "team workspace",
+            "the crm platform",
+            "sharing",
+            "permissions"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Notification bell",
+          "slug": "notification-bell",
+          "route": "/admin",
+          "nav_path": "Top bar > Bell",
+          "description": "In-dashboard alerts for store activity.",
+          "feature": "A bell in the top bar that collects store notices.",
+          "advantage": "Important events show up where you already work.",
+          "benefit": "You notice what needs attention without digging through email.",
+          "promised_land": "Which means fewer surprises and fewer customers left waiting.",
+          "tags": [
+            "notifications",
+            "alerts"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Edit from the storefront",
+          "slug": "edit-from-storefront",
+          "route": "/$storeSlug/products/$productSlug",
+          "nav_path": "Storefront product page > Edit product",
+          "description": "Team members see an Edit product button on the live product page.",
+          "feature": "A shortcut on the public product page that opens that exact product in the editor.",
+          "advantage": "Spot a typo while browsing your store and fix it in one click. Shoppers never see the button.",
+          "benefit": "You fix mistakes the moment you notice them.",
+          "promised_land": "Which means your store stays clean without a hunt through the admin.",
+          "tags": [
+            "edit",
+            "storefront",
+            "shortcut"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "In-app Agent",
+          "slug": "store-agent",
+          "route": "/admin",
+          "nav_path": "Top bar > Agent",
+          "description": "A chat panel beside your work that reads your products, categories, discounts, FAQs, and sales, and prepares changes for you to approve.",
+          "feature": "Ask questions about your store or ask it to draft a product, improve copy or pricing, update a category, or write FAQs.",
+          "advantage": "Every change shows up as a review card with the current and new values. Nothing changes until you click Approve change.",
+          "benefit": "You get store busywork done by asking, and you stay in control of every edit.",
+          "promised_land": "Which means your catalog stays fresh without you living in the product editor.",
+          "tags": [
+            "agent",
+            "chat",
+            "assistant",
+            "drafts",
+            "approvals"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Dashboard",
+      "slug": "dashboard",
+      "nav_path": "Sidebar > Main > Dashboard",
+      "summary": "Revenue, orders, average order value, and customers with charts and date filters across Overview, Products, and Orders tabs.",
+      "features": [
+        {
+          "name": "Analytics dashboard",
+          "slug": "analytics-dashboard",
+          "route": "/admin",
+          "nav_path": "Sidebar > Dashboard",
+          "description": "KPI cards for revenue, orders, average order value, and unique customers with period comparison.",
+          "feature": "Four headline numbers with up or down change versus the previous period.",
+          "advantage": "Your store's pulse sits on one screen, built from real paid orders, not spreadsheets.",
+          "benefit": "You know in seconds if this week beat last week.",
+          "promised_land": "Which means you make decisions from facts instead of gut feel at 11 p.m.",
+          "tags": [
+            "analytics",
+            "kpi",
+            "revenue",
+            "aov",
+            "dashboard"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Charts and KPI cards are the classic dashboard proof shot.",
+            "data_needed": "30 days of paid orders across several products; mixed statuses",
+            "url_hint": "/admin"
+          },
+          "children": [
+            {
+              "name": "Date range filter",
+              "slug": "dashboard-date-filter",
+              "route": "/admin",
+              "nav_path": "Dashboard > Today / Yesterday / 7 / 30 / 90 days",
+              "description": "One date control drives every chart and table on all three tabs.",
+              "feature": "Date buttons from Today to 90 days that apply to charts, products, and orders together.",
+              "advantage": "Today and Yesterday show exactly one day, never a leftover weekly window.",
+              "benefit": "You compare apples to apples every time you check.",
+              "promised_land": "Which means you trust the numbers enough to act on them.",
+              "tags": [
+                "date filter",
+                "today",
+                "yesterday",
+                "period"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Overview tab charts",
+              "slug": "dashboard-overview",
+              "route": "/admin",
+              "nav_path": "Dashboard > Overview",
+              "description": "Revenue Over Time, Orders Per Day, and Revenue by Day of Week charts.",
+              "feature": "Three charts that show when money comes in and on which days.",
+              "advantage": "Spot your best days and slow stretches at a glance.",
+              "benefit": "You time launches and promos for the days buyers actually show up.",
+              "promised_land": "Which means every campaign lands when your customers are ready to spend.",
+              "tags": [
+                "charts",
+                "revenue over time",
+                "orders per day",
+                "day of week"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Products tab",
+              "slug": "dashboard-products",
+              "route": "/admin",
+              "nav_path": "Dashboard > Products",
+              "description": "Top Products by Revenue and a Product Performance table.",
+              "feature": "A ranked view of which products earn the most in the chosen period.",
+              "advantage": "See winners and dead weight without exporting anything.",
+              "benefit": "You push the products that sell and fix or drop the ones that do not.",
+              "promised_land": "Which means your catalog gets stronger every month instead of just bigger.",
+              "tags": [
+                "top products",
+                "product performance",
+                "best sellers"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Orders tab",
+              "slug": "dashboard-orders",
+              "route": "/admin",
+              "nav_path": "Dashboard > Orders",
+              "description": "Order Status Distribution and Recent Orders for the selected range.",
+              "feature": "A status mix chart plus the latest orders in one place.",
+              "advantage": "See how many orders still need shipping or payment right now.",
+              "benefit": "Nothing slips through the cracks on a busy day.",
+              "promised_land": "Which means customers get their stuff and come back.",
+              "tags": [
+                "order status",
+                "recent orders"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Orders",
+      "slug": "orders",
+      "nav_path": "Sidebar > Store > Orders",
+      "summary": "The order desk: every order, its items, money breakdown, customer, shipping, refunds, receipts, provider fulfillment, and returns.",
+      "features": [
+        {
+          "name": "Orders list",
+          "slug": "orders-list",
+          "route": "/admin/orders",
+          "nav_path": "Sidebar > Orders",
+          "description": "All orders with customer, status, total, date, and a View order button.",
+          "feature": "One list of every order with status and totals.",
+          "advantage": "Find any order fast and open it in one click.",
+          "benefit": "You answer 'where is my order?' emails in seconds.",
+          "promised_land": "Which means support stops eating your evenings.",
+          "tags": [
+            "orders",
+            "order list",
+            "status"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Order details",
+          "slug": "order-details",
+          "route": "/admin/orders/$orderId",
+          "nav_path": "Orders > View order",
+          "description": "Items, order summary, customer, shipping address, and payment with the 3% platform fee line.",
+          "feature": "A full order record with subtotal, tax, shipping, and fee breakdown.",
+          "advantage": "Every fact about a sale sits on one page, so you never cross-check your payment account.",
+          "benefit": "You know exactly what was bought, by whom, and what you kept.",
+          "promised_land": "Which means you run the shop like a business owner, not a detective.",
+          "tags": [
+            "order details",
+            "platform fee",
+            "payment",
+            "customer"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Rich order page with items, totals, and fulfillment cards.",
+            "data_needed": "A paid physical order with 2-3 items, tax, shipping, tracking",
+            "url_hint": "/admin/orders/$orderId"
+          },
+          "children": [
+            {
+              "name": "Order status updates",
+              "slug": "order-status",
+              "route": "/admin/orders/$orderId",
+              "nav_path": "Order > Status",
+              "description": "Move orders through Pending, Paid, Fulfilled, or Cancelled. Refunds and disputes handled in Stripe update the order to Refunded or Disputed on their own.",
+              "feature": "Clear status controls that trigger customer fulfillment emails.",
+              "advantage": "Customers hear about shipping without you writing each email.",
+              "benefit": "Your buyers feel looked after automatically.",
+              "promised_land": "Which means more five-star feelings with less typing.",
+              "tags": [
+                "status",
+                "fulfilled",
+                "cancelled"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Issue refund",
+              "slug": "issue-refund",
+              "route": "/admin/orders/$orderId",
+              "nav_path": "Order > Issue Refund",
+              "description": "Refund chosen items or an amount with an optional reason.",
+              "feature": "Refunds from the order page, by item or by amount, through the payment processor.",
+              "advantage": "No need to open Stripe and match the order by hand.",
+              "benefit": "Unhappy customers get their money back fast.",
+              "promised_land": "Which means a bad moment ends as a fair one, and your reputation stays clean.",
+              "tags": [
+                "refund",
+                "stripe",
+                "partial refund"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Download receipt",
+              "slug": "download-receipt",
+              "route": "/admin/orders/$orderId",
+              "nav_path": "Order > Download receipt",
+              "description": "A print-friendly PDF receipt with store logo, business details, items, tax, and total.",
+              "feature": "Branded PDF receipts with your legal name, address, and tax ID.",
+              "advantage": "Send a proper receipt to buyers who need one for their books.",
+              "benefit": "Business buyers get paperwork that looks official.",
+              "promised_land": "Which means you look like a real company to the customers who expense purchases.",
+              "tags": [
+                "receipt",
+                "pdf",
+                "invoice"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Resend order email",
+              "slug": "resend-order-email",
+              "route": "/admin/orders/$orderId",
+              "nav_path": "Order > Resend order email",
+              "description": "Send a fresh receipt and confirmation, optionally to a different address for that send only.",
+              "feature": "A one-click resend that includes active download links and logs the action.",
+              "advantage": "Fix 'I never got my email' without changing the order or the customer record.",
+              "benefit": "The customer gets the receipt and download links again right away.",
+              "promised_land": "Which means a lost email gets fixed before it turns into a refund request.",
+              "tags": [
+                "resend",
+                "confirmation email",
+                "download links"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Provider fulfillment panels",
+              "slug": "order-pod-fulfillment",
+              "route": "/admin/orders/$orderId",
+              "nav_path": "Order > Lulu Direct / ShineOn / Shipments",
+              "description": "Print job status, costs, tracking, and Hold / Ready / Cancel controls for provider orders.",
+              "feature": "Provider fulfillment status shown right on the order, with actions the provider allows.",
+              "advantage": "Cancel a Lulu print job or hold a ShineOn order without leaving Store.",
+              "benefit": "You control production from the same screen as the sale.",
+              "promised_land": "Which means a customer's last-minute change is a click, not a scramble.",
+              "tags": [
+                "lulu",
+                "shineon",
+                "tracking",
+                "shipments",
+                "print job"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Custom fields and order notes",
+              "slug": "order-custom-fields-notes",
+              "route": "/admin/orders/$orderId",
+              "nav_path": "Order > Items and note",
+              "description": "Shopper answers to product custom fields and the cart note show on the order page and in your new-order email.",
+              "feature": "Every serial number, name, or note a shopper types comes with the order.",
+              "advantage": "Turn on Cart notes and shoppers can leave a note in the cart and again at checkout.",
+              "benefit": "You see special requests the moment the order arrives.",
+              "promised_land": "Which means you get the personal order right the first time, without chasing the buyer.",
+              "tags": [
+                "custom fields",
+                "cart notes",
+                "order notes",
+                "new-order email"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Returns & Refunds",
+          "slug": "returns-refunds",
+          "route": "/admin/orders/returns",
+          "nav_path": "Orders > Returns & Refunds",
+          "description": "Customer return requests with Requested, Approved, Rejected, and Refunded tabs.",
+          "feature": "A return queue where customers ask and you approve, reject, and refund through Stripe.",
+          "advantage": "Every return has a reason, a note, and a saved refund ID.",
+          "benefit": "Returns get handled the same fair way every time.",
+          "promised_land": "Which means customers buy with confidence because they know you stand behind the sale.",
+          "tags": [
+            "returns",
+            "rma",
+            "refunds",
+            "stripe"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Products",
+      "slug": "products",
+      "nav_path": "Sidebar > Store > Products",
+      "summary": "The catalog: a fast products table, a full product editor for physical and digital goods, categories, tags, CSV import and export, and URL redirects.",
+      "features": [
+        {
+          "name": "My Products table",
+          "slug": "products-table",
+          "route": "/admin/products",
+          "nav_path": "Sidebar > Products",
+          "description": "Searchable product list with filters, custom columns, row actions, and bulk status changes.",
+          "feature": "A catalog table built for quick jobs: filter, preview, rename, copy link, and change status in bulk.",
+          "advantage": "Common catalog chores take one or two clicks instead of opening every product.",
+          "benefit": "You clean up a big catalog in minutes.",
+          "promised_land": "Which means your store stays tidy even when you add products every week.",
+          "tags": [
+            "products",
+            "catalog",
+            "table",
+            "bulk"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A full catalog table with thumbnails and colored status badges.",
+            "data_needed": "20+ products with images, categories, mixed statuses, variants",
+            "url_hint": "/admin/products"
+          },
+          "children": [
+            {
+              "name": "Filters and search",
+              "slug": "products-filters",
+              "route": "/admin/products",
+              "nav_path": "Products > All Statuses / All Categories / All Types",
+              "description": "Filter by status, several categories (including Uncategorized), and type; search names, slugs, SKUs.",
+              "feature": "Multi-select category filter plus status and type filters.",
+              "advantage": "Find the exact slice of the catalog you want to work on.",
+              "benefit": "You stop scrolling and start fixing.",
+              "promised_land": "Which means catalog work feels quick, not like a chore you avoid.",
+              "tags": [
+                "filter",
+                "search",
+                "sku",
+                "category"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Customize Columns",
+              "slug": "products-columns",
+              "route": "/admin/products",
+              "nav_path": "Products > Customize Columns",
+              "description": "Show or hide Category, Status, Type, Price, Inventory, Files, and Variants. Remembered per store.",
+              "feature": "A table that shows only what you care about and remembers it.",
+              "advantage": "Your view is ready each time you open Products.",
+              "benefit": "You see the facts that matter to your store.",
+              "promised_land": "Which means less noise and faster decisions.",
+              "tags": [
+                "columns",
+                "view",
+                "table"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Row actions",
+              "slug": "products-row-actions",
+              "route": "/admin/products",
+              "nav_path": "Products > row ... menu",
+              "description": "View in Store, Copy Link, Rename, and Archive from each row. Hover a thumbnail for a larger preview.",
+              "feature": "Quick actions on every row, no editor needed.",
+              "advantage": "Preview, share, or retitle a product without leaving the list. The URL stays the same on rename.",
+              "benefit": "Small fixes stay small.",
+              "promised_land": "Which means you fix things the moment you see them.",
+              "tags": [
+                "view in store",
+                "copy link",
+                "rename",
+                "hover preview"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Bulk status changes",
+              "slug": "products-bulk-status",
+              "route": "/admin/products",
+              "nav_path": "Products > select rows > Change Status",
+              "description": "Publish, unpublish, or archive many products at once with a confirmation for archive.",
+              "feature": "Bulk status changes across selected products.",
+              "advantage": "Launch or retire a whole collection in one move.",
+              "benefit": "Seasonal changes take seconds.",
+              "promised_land": "Which means your store always shows what you are actually selling today.",
+              "tags": [
+                "bulk",
+                "publish",
+                "archive"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Low stock tab and badge",
+              "slug": "low-stock",
+              "route": "/admin/products",
+              "nav_path": "Products > Low Stock",
+              "description": "A Low Stock filter plus a red sidebar badge when items run low.",
+              "feature": "Low-stock warnings built into the catalog and sidebar.",
+              "advantage": "You see which products need restocking before they sell out.",
+              "benefit": "You reorder in time.",
+              "promised_land": "Which means you never lose a sale to an empty shelf you did not see coming.",
+              "tags": [
+                "inventory",
+                "low stock",
+                "alerts"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Digital file count",
+              "slug": "products-files-column",
+              "route": "/admin/products",
+              "nav_path": "Products > Files column",
+              "description": "Shows how many downloads each digital product has, with an amber 0 files warning.",
+              "feature": "A warning for digital products with nothing to deliver.",
+              "advantage": "Catch empty digital products before a buyer does.",
+              "benefit": "Every digital sale delivers.",
+              "promised_land": "Which means no awkward 'where is my download?' emails.",
+              "tags": [
+                "digital",
+                "files",
+                "warning"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Product editor",
+          "slug": "product-editor",
+          "route": "/admin/products/$productId",
+          "nav_path": "Products > product",
+          "description": "One editor for physical and digital products, grouped into Product, Selling, and Promotion tabs.",
+          "feature": "A single editor that covers details, images, variants, files, pricing, purchase options, subscriptions, promotions, SEO, and marketplaces.",
+          "advantage": "Everything about a product lives in one place, sorted by job.",
+          "benefit": "You build a complete, sell-ready product page without hunting across screens.",
+          "promised_land": "Which means you launch products faster and they look like they came from a big brand.",
+          "tags": [
+            "product editor",
+            "product desk",
+            "edit product"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The main working screen with grouped tabs and a rich product.",
+            "data_needed": "A physical product with images, variants, price, category, tags",
+            "url_hint": "/admin/products/$productId"
+          },
+          "children": [
+            {
+              "name": "Details",
+              "slug": "product-details",
+              "route": "/admin/products/$productId",
+              "nav_path": "Product > Details",
+              "description": "Name, descriptions, status, type, organization, vendor and notes, and quick stats.",
+              "feature": "The core product record with a clear status menu and organization card near the top.",
+              "advantage": "The basics are fast to fill and easy to scan.",
+              "benefit": "You get a product live without missing a field.",
+              "promised_land": "Which means fewer half-finished listings sitting in drafts.",
+              "tags": [
+                "details",
+                "name",
+                "description"
+              ],
+              "screenshot": null,
+              "children": [
+                {
+                  "name": "Product status menu",
+                  "slug": "product-status-menu",
+                  "route": "/admin/products/$productId",
+                  "nav_path": "Product > Details > Status & Type",
+                  "description": "Active, Draft, Unlisted, or Archived, each with a plain explanation.",
+                  "feature": "Four clear visibility choices, including Unlisted for direct-link-only products.",
+                  "advantage": "Share a secret product by link while it stays out of the catalog and search.",
+                  "benefit": "You control exactly who sees what.",
+                  "promised_land": "Which means you can run private offers without building a separate store.",
+                  "tags": [
+                    "status",
+                    "unlisted",
+                    "draft",
+                    "archived"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Organization: category and tags",
+                  "slug": "product-organization",
+                  "route": "/admin/products/$productId",
+                  "nav_path": "Product > Details > Organization",
+                  "description": "Assign a category and tags right under Status & Type.",
+                  "feature": "Category and tag controls with suggestions from your catalog-wide tag list.",
+                  "advantage": "Products land in the right menus and filters.",
+                  "benefit": "Shoppers find things where they expect them.",
+                  "promised_land": "Which means browsing turns into buying instead of bouncing.",
+                  "tags": [
+                    "category",
+                    "tags"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "AI product descriptions",
+                  "slug": "ai-product-description",
+                  "route": "/admin/products/$productId",
+                  "nav_path": "Product > Details > Generate AI Description",
+                  "description": "Draft or refine a short summary and full description from facts, tone, and an optional reference URL.",
+                  "feature": "AI that writes both descriptions at once and keeps your old copy if a request fails.",
+                  "advantage": "No personal AI key and no plan upgrade needed. You review before saving.",
+                  "benefit": "Blank-page product copy stops being your bottleneck.",
+                  "promised_land": "Which means you add ten products in the time one used to take.",
+                  "tags": [
+                    "ai",
+                    "description",
+                    "copywriting",
+                    "refine"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Rich description with safe media",
+                  "slug": "rich-description",
+                  "route": "/admin/products/$productId",
+                  "nav_path": "Product > Details > Rich Description",
+                  "description": "A formatted editor with an HTML mode for approved video, audio, and iframe embeds.",
+                  "feature": "Rich text that keeps approved embeds and strips unsafe code on save.",
+                  "advantage": "Add a demo video to the product page without breaking the store.",
+                  "benefit": "Your product page shows, not just tells.",
+                  "promised_land": "Which means shoppers understand the product before they have to ask.",
+                  "tags": [
+                    "rich text",
+                    "embed",
+                    "video",
+                    "html"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Public sample",
+                  "slug": "public-sample",
+                  "route": "/admin/products/$productId",
+                  "nav_path": "Product > Details > Public sample",
+                  "description": "Upload one PDF, MP3, WAV, or EPUB sample up to 25 MB shown under the buy button.",
+                  "feature": "A free-sample card right where the buying decision happens.",
+                  "advantage": "Shoppers listen or read a preview without leaving the page.",
+                  "benefit": "Digital products sell on proof, not promises.",
+                  "promised_land": "Which means more 'I have to have this' moments and fewer doubts at checkout.",
+                  "tags": [
+                    "sample",
+                    "preview",
+                    "audio",
+                    "pdf",
+                    "ebook"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Free product",
+                  "slug": "free-product",
+                  "route": "/admin/products/$productId",
+                  "nav_path": "Product > Pricing > Free product",
+                  "description": "One switch sets price to $0; all-free orders check out without payment details.",
+                  "feature": "Free products that still create orders and deliver files.",
+                  "advantage": "Run lead magnets through the same store and checkout.",
+                  "benefit": "Every freebie builds your customer list.",
+                  "promised_land": "Which means today's free download becomes next month's paying customer.",
+                  "tags": [
+                    "free",
+                    "lead magnet",
+                    "zero price"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Courses fulfillment",
+                  "slug": "courses-fulfillment",
+                  "route": "/admin/products/$productId",
+                  "nav_path": "Product > Details > Courses fulfillment",
+                  "description": "Attach a published Courses course and plan to grant access after purchase.",
+                  "feature": "Course access granted automatically when the order is paid.",
+                  "advantage": "Sell a course in your store without manual enrollments.",
+                  "benefit": "Buyers get into the course right away.",
+                  "promised_land": "Which means you sleep while students enroll themselves.",
+                  "tags": [
+                    "courses.gg",
+                    "course access",
+                    "integration"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Images",
+              "slug": "product-images",
+              "route": "/admin/products/$productId",
+              "nav_path": "Product > Images",
+              "description": "Multi-upload up to 10 images, pick a cover, and map images to colors, sizes, or options.",
+              "feature": "Image-to-variant mapping with swatches, so choosing a color shows its photo.",
+              "advantage": "Shoppers see the exact version they are choosing.",
+              "benefit": "Fewer wrong-color orders and returns.",
+              "promised_land": "Which means buyers get what they pictured and trust you next time.",
+              "tags": [
+                "images",
+                "gallery",
+                "cover",
+                "variant mapping"
+              ],
+              "screenshot": null,
+              "children": [
+                {
+                  "name": "Product Pin",
+                  "slug": "product-pin",
+                  "route": "/admin/products/$productId",
+                  "nav_path": "Product > Images > Product Pin",
+                  "description": "Custom Pinterest image, title, description, and link with a preview.",
+                  "feature": "Per-product control over how an item looks when saved to Pinterest.",
+                  "advantage": "Your pins look intentional, and blank fields fall back to the product.",
+                  "benefit": "Pinterest sends shoppers to a listing that looks great.",
+                  "promised_land": "Which means free traffic from people already planning to buy.",
+                  "tags": [
+                    "pinterest",
+                    "pin",
+                    "social"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Variants",
+              "slug": "product-variants",
+              "route": "/admin/products/$productId",
+              "nav_path": "Product > Variants",
+              "description": "Option types, variants with SKU, price, stock, inventory policy, image, and buttons or dropdown display.",
+              "feature": "Real variants with their own price, stock, and image, shown as dropdowns or as buttons and swatches.",
+              "advantage": "Sell sizes and colors from one page with correct stock for each.",
+              "benefit": "Shoppers pick what they want without confusion.",
+              "promised_land": "Which means one great product page does the work of ten.",
+              "tags": [
+                "variants",
+                "sku",
+                "size",
+                "color",
+                "inventory policy"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Digital Files",
+              "slug": "digital-files",
+              "route": "/admin/products/$productId",
+              "nav_path": "Product > Digital Files",
+              "description": "Upload paid files up to 500 MB or link an external URL, with download limits and link expiry.",
+              "feature": "Delivery files labelled Uploaded file or External URL, with real upload progress and safe retry.",
+              "advantage": "You always know what buyers will receive and how it is hosted.",
+              "benefit": "Digital orders deliver themselves.",
+              "promised_land": "Which means you sell ebooks and downloads around the clock without lifting a finger.",
+              "tags": [
+                "digital",
+                "downloads",
+                "files",
+                "expiry",
+                "download limit"
+              ],
+              "screenshot": null,
+              "children": [
+                {
+                  "name": "Replace file and notify buyers",
+                  "slug": "digital-file-update",
+                  "route": "/admin/products/$productId",
+                  "nav_path": "Product > Digital Files > Replace file",
+                  "description": "Prepare a new version, review the eligible buyer count, then publish and notify.",
+                  "feature": "Updated files reach existing buyers through their old links, with an email through Mail.",
+                  "advantage": "Ship a new edition without re-sending links by hand.",
+                  "benefit": "Past buyers always have the latest version.",
+                  "promised_land": "Which means your customers feel looked after long after they paid.",
+                  "tags": [
+                    "file update",
+                    "new version",
+                    "notify buyers"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "File history",
+                  "slug": "digital-file-history",
+                  "route": "/admin/products/$productId",
+                  "nav_path": "Product > Digital Files > File history",
+                  "description": "Keeps original and published versions of each file.",
+                  "feature": "A version trail for every paid file.",
+                  "advantage": "Restore an older version if a new one has a problem.",
+                  "benefit": "Mistakes are recoverable.",
+                  "promised_land": "Which means you can update boldly without fear of losing the good copy.",
+                  "tags": [
+                    "history",
+                    "versions",
+                    "restore"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Pricing & Inventory",
+              "slug": "product-pricing",
+              "route": "/admin/products/$productId",
+              "nav_path": "Product > Pricing & Inventory",
+              "description": "Price, compare-at price, cost, SKU, stock, weight, and base-currency labels.",
+              "feature": "Pricing with compare-at and cost fields in your own base currency.",
+              "advantage": "Show sale pricing and track your margin per item.",
+              "benefit": "You price with profit in view.",
+              "promised_land": "Which means every sale actually pays you.",
+              "tags": [
+                "price",
+                "compare at",
+                "cost",
+                "inventory",
+                "weight"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Purchase Options",
+              "slug": "purchase-options",
+              "route": "/admin/products/$productId",
+              "nav_path": "Product > Purchase Options",
+              "description": "Offer other real products or bundles as choices on one page, like eBook, Printed Book, or Both.",
+              "feature": "Formats that keep their own SKU, stock, files, and print provider instead of fake variants.",
+              "advantage": "A printed book still goes to Lulu and the eBook still downloads, from one page.",
+              "benefit": "Shoppers pick the format they want without hunting.",
+              "promised_land": "Which means one page sells every edition and buyers upgrade to the bundle on their own.",
+              "tags": [
+                "purchase options",
+                "formats",
+                "ebook",
+                "print",
+                "bundle"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Subscription plans",
+              "slug": "subscription-plans",
+              "route": "/admin/products/$productId",
+              "nav_path": "Product > Subscription",
+              "description": "Recurring plans with price, interval, trial days, description, and features.",
+              "feature": "Subscription pricing built into the product.",
+              "advantage": "Sell memberships and refills, not only one-time items.",
+              "benefit": "Revenue repeats every month.",
+              "promised_land": "Which means you start the month with money already coming in.",
+              "tags": [
+                "subscription",
+                "recurring",
+                "trial",
+                "membership"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Marketing: order bumps and related products",
+              "slug": "product-marketing",
+              "route": "/admin/products/$productId",
+              "nav_path": "Product > Marketing",
+              "description": "Order bumps with headline, discount, and placement, plus related products.",
+              "feature": "Add-on offers on the product page, cart, or checkout, plus related picks.",
+              "advantage": "Every order has a natural chance to grow.",
+              "benefit": "Bigger orders from the same traffic.",
+              "promised_land": "Which means more profit per customer without spending more on ads.",
+              "tags": [
+                "order bump",
+                "upsell",
+                "related products",
+                "aov"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Product specials",
+              "slug": "product-specials",
+              "route": "/admin/products/$productId",
+              "nav_path": "Product > Specials",
+              "description": "Percentage, fixed off, sale price, or BOGO deals with start and end dates.",
+              "feature": "Scheduled deals that apply the same price on the product page, cart, and checkout.",
+              "advantage": "Set a sale once and it turns on and off by itself.",
+              "benefit": "Promotions run on time with no midnight edits.",
+              "promised_land": "Which means you can plan a whole sales calendar and then go live your life.",
+              "tags": [
+                "specials",
+                "sale",
+                "bogo",
+                "schedule"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "SEO",
+              "slug": "product-seo",
+              "route": "/admin/products/$productId",
+              "nav_path": "Product > SEO",
+              "description": "SEO title and description, plus automatic product schema in the page HTML.",
+              "feature": "Search and AI-answer-ready product pages with real price, stock, and variants.",
+              "advantage": "Search engines and AI tools can read your product facts directly.",
+              "benefit": "Your products show up where people search.",
+              "promised_land": "Which means customers find you without paying for every click.",
+              "tags": [
+                "seo",
+                "schema",
+                "meta",
+                "ai search"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Marketplace tab",
+              "slug": "product-marketplace-tab",
+              "route": "/admin/products/$productId",
+              "nav_path": "Product > Marketplace",
+              "description": "A block per connected marketplace with a list or unlist toggle.",
+              "feature": "Per-product marketplace listing controls.",
+              "advantage": "Decide product by product where it should appear.",
+              "benefit": "You stay in control of each channel.",
+              "promised_land": "Which means expansion happens on your terms.",
+              "tags": [
+                "marketplace",
+                "channels"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Add Product",
+          "slug": "add-product",
+          "route": "/admin/products/new",
+          "nav_path": "Products > Add Product",
+          "description": "Create a new physical or digital product saved to the store you are in.",
+          "feature": "A new-product flow with the same status menu and base-currency pricing.",
+          "advantage": "Start a listing in seconds and publish when ready.",
+          "benefit": "Ideas become products fast.",
+          "promised_land": "Which means you test more products and find your winners sooner.",
+          "tags": [
+            "new product",
+            "create"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Categories",
+          "slug": "categories",
+          "route": "/admin/products/categories",
+          "nav_path": "Products > Manage Categories",
+          "description": "Create categories nested as deep as you like.",
+          "feature": "Multi-level categories that appear in the storefront menu.",
+          "advantage": "Big catalogs stay easy to browse.",
+          "benefit": "Shoppers drill down to exactly what they want.",
+          "promised_land": "Which means a bigger catalog sells more instead of overwhelming people.",
+          "tags": [
+            "categories",
+            "nested",
+            "collections"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Manage Tags",
+          "slug": "manage-tags",
+          "route": "/admin/products",
+          "nav_path": "Products > Manage Tags",
+          "description": "Add, rename, or delete tags across the whole catalog.",
+          "feature": "Catalog-wide tag control that updates every product on rename.",
+          "advantage": "Fix a messy tag once instead of product by product.",
+          "benefit": "Filters and menus stay clean.",
+          "promised_land": "Which means your store feels organized to every shopper.",
+          "tags": [
+            "tags",
+            "rename",
+            "catalog"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "CSV Import / Export",
+          "slug": "csv-import-export",
+          "route": "/admin/products/import",
+          "nav_path": "Products > Import / Export",
+          "description": "Import products from CSV with preview, export all products, or download a sample CSV.",
+          "feature": "Bulk catalog moves with a preview before anything saves.",
+          "advantage": "Bring a whole catalog in at once and keep a backup.",
+          "benefit": "Moving stores is an afternoon, not a month.",
+          "promised_land": "Which means switching to Store does not mean starting over.",
+          "tags": [
+            "csv",
+            "import",
+            "export",
+            "bulk"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "URL Redirects",
+          "slug": "url-redirects",
+          "route": "/admin/products/redirects",
+          "nav_path": "Products > URL Redirects",
+          "description": "Automatic redirects on product URL changes plus manual rules to a product or external URL.",
+          "feature": "Old links keep working after a rename or removal.",
+          "advantage": "Ads, bookmarks, and search results never hit a dead page.",
+          "benefit": "Every link you ever shared still sells.",
+          "promised_land": "Which means you can clean up your store without losing the traffic you earned.",
+          "tags": [
+            "redirects",
+            "301",
+            "seo",
+            "links"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Sync POD Stock",
+          "slug": "sync-pod-stock",
+          "route": "/admin/products",
+          "nav_path": "Products > Sync POD Stock",
+          "description": "Pull stock from print-on-demand providers into the catalog.",
+          "feature": "One button refreshes provider stock.",
+          "advantage": "Your store does not sell what the provider cannot make.",
+          "benefit": "Fewer cancelled orders.",
+          "promised_land": "Which means fewer apology emails.",
+          "tags": [
+            "pod",
+            "stock sync"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Bundles",
+      "slug": "bundles",
+      "nav_path": "Sidebar > Store > Bundles",
+      "summary": "Group products into one priced bundle with automatic savings shown to shoppers.",
+      "features": [
+        {
+          "name": "Product bundles",
+          "slug": "product-bundles",
+          "route": "/admin/products/bundles",
+          "nav_path": "Sidebar > Bundles",
+          "description": "Create bundles with a name, products, a bundle price, and shown savings in your base currency.",
+          "feature": "Real bundles where shoppers pick variants for each item and the price is checked on the server.",
+          "advantage": "Bundle lines stay together in the cart and cannot be broken apart.",
+          "benefit": "Customers buy the whole set instead of one piece.",
+          "promised_land": "Which means shoppers can buy the complete set in one step, with the savings shown.",
+          "tags": [
+            "bundles",
+            "kits",
+            "savings",
+            "aov"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Bundle cards with price and savings tell the value story.",
+            "data_needed": "3 bundles with product images, bundle price, and savings",
+            "url_hint": "/admin/products/bundles"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Specials",
+      "slug": "specials",
+      "nav_path": "Sidebar > Store > Specials",
+      "summary": "A command center for every product deal with store-wide sale settings.",
+      "features": [
+        {
+          "name": "Specials dashboard",
+          "slug": "specials-dashboard",
+          "route": "/admin/specials",
+          "nav_path": "Sidebar > Specials",
+          "description": "Revenue and average discount cards plus a table of every special by type, status, and end date.",
+          "feature": "Every deal across the store in one sortable, filterable table.",
+          "advantage": "Sort by ending soon or biggest discount and jump into any product.",
+          "benefit": "You always know what is on sale and when it ends.",
+          "promised_land": "Which means no forgotten sale quietly eating your margin.",
+          "tags": [
+            "specials",
+            "deals",
+            "sales",
+            "promotions"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Stat cards plus a colored deal table.",
+            "data_needed": "6-10 products with mixed active, scheduled, and expired specials",
+            "url_hint": "/admin/specials"
+          },
+          "children": [
+            {
+              "name": "Global Specials Settings",
+              "slug": "specials-global-settings",
+              "route": "/admin/specials",
+              "nav_path": "Specials > Global Specials Settings",
+              "description": "Home section, menu item, countdown timers, badges, savings labels, stock urgency, social proof, flash sales, daily deals, stacking, scheduling, emails.",
+              "feature": "Store-wide sale mechanics in one panel with a live preview.",
+              "advantage": "Turn on countdowns and urgency without code.",
+              "benefit": "Your sales feel like events.",
+              "promised_land": "Which means shoppers buy now instead of 'maybe later'.",
+              "tags": [
+                "countdown",
+                "flash sale",
+                "daily deal",
+                "urgency",
+                "badges"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Storefront Specials page",
+              "slug": "specials-storefront",
+              "route": "/$storeSlug/specials",
+              "nav_path": "Storefront > Specials",
+              "description": "A public page that gathers every active deal.",
+              "feature": "A ready-made sale page shoppers can browse.",
+              "advantage": "Deal hunters find every offer in one place.",
+              "benefit": "More sales from bargain lovers.",
+              "promised_land": "Which means your sale traffic has somewhere great to land.",
+              "tags": [
+                "specials page",
+                "storefront",
+                "sale"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Customers",
+      "slug": "customers",
+      "nav_path": "Sidebar > Store > Customers",
+      "summary": "Customer records created from orders, with order history, notes, and tags.",
+      "features": [
+        {
+          "name": "Customer list",
+          "slug": "customer-list",
+          "route": "/admin/customers",
+          "nav_path": "Sidebar > Customers",
+          "description": "Name, email, tags, order count, total spent, last order, with search and tag filter.",
+          "feature": "A built-in customer list that fills itself from orders.",
+          "advantage": "See your best buyers and filter by tag like VIP or Wholesale.",
+          "benefit": "You know who your regulars are.",
+          "promised_land": "Which means you can treat your best customers like the VIPs they are.",
+          "tags": [
+            "customers",
+            "crm",
+            "tags",
+            "search"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Customer profile",
+          "slug": "customer-profile",
+          "route": "/admin/customers/$customerId",
+          "nav_path": "Customers > customer",
+          "description": "Totals, member since, full order history, private notes, tags, and editable name and phone.",
+          "feature": "One page with a customer's whole story and your team's notes.",
+          "advantage": "Anyone on the team can pick up a conversation with full context.",
+          "benefit": "Customers never have to repeat themselves.",
+          "promised_land": "Which means small-shop service that feels personal, even as you grow.",
+          "tags": [
+            "customer profile",
+            "notes",
+            "order history"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Marketing Hub",
+      "slug": "marketing",
+      "nav_path": "Sidebar > Marketing > Marketing",
+      "summary": "Discounts, abandoned carts, reviews, gift cards, referrals, loyalty, and email templates in one tabbed hub.",
+      "features": [
+        {
+          "name": "Discounts",
+          "slug": "discounts",
+          "route": "/admin/marketing",
+          "nav_path": "Marketing > Discounts",
+          "description": "Every discount with usage counts, plus a full create page.",
+          "feature": "Coupon codes and automatic discounts with usage tracking.",
+          "advantage": "See which offers people actually use.",
+          "benefit": "You stop guessing which promo works.",
+          "promised_land": "Which means your next promo is built on what already worked.",
+          "tags": [
+            "discounts",
+            "coupons",
+            "promo codes"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Create Discount",
+              "slug": "create-discount",
+              "route": "/admin/discounts/new",
+              "nav_path": "Marketing > Discounts > Create Discount",
+              "description": "Code or automatic mode; percentage, fixed, BOGO, or volume tiers; limits, eligibility, products, dates, combinable.",
+              "feature": "Four discount types including buy-X-get-Y and volume tiers, with a live summary.",
+              "advantage": "Build the exact deal you want, from a simple code to 'buy 3, save 15%'.",
+              "benefit": "Offers that fit your business, not a one-size coupon.",
+              "promised_land": "Which means promotions that grow order size instead of just cutting price.",
+              "tags": [
+                "create discount",
+                "bogo",
+                "tiered",
+                "automatic discount",
+                "usage limit"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "A clear form with discount type options and summary card.",
+                "data_needed": "Tiered discount being built with 2-3 tiers filled in",
+                "url_hint": "/admin/discounts/new"
+              },
+              "children": []
+            },
+            {
+              "name": "Automatic discount banner",
+              "slug": "automatic-discount-banner",
+              "route": "/$storeSlug",
+              "nav_path": "Storefront > banner",
+              "description": "Shoppers see automatic discounts without typing a code.",
+              "feature": "Deals that apply and announce themselves.",
+              "advantage": "No forgotten codes at checkout.",
+              "benefit": "More shoppers get the deal and finish buying.",
+              "promised_land": "Which means your offer actually converts instead of frustrating people.",
+              "tags": [
+                "automatic discount",
+                "banner"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Abandoned Carts",
+          "slug": "abandoned-carts",
+          "route": "/admin/marketing",
+          "nav_path": "Marketing > Abandoned Carts",
+          "description": "Track unfinished carts, cart value, emails sent, and recovery rate.",
+          "feature": "Built-in three-email recovery at 1, 24, and 72 hours with an optional final discount.",
+          "advantage": "People who almost bought get reminded automatically.",
+          "benefit": "You win back sales you would have lost.",
+          "promised_land": "Which means some of the sales that walked out the door can come back without you chasing them.",
+          "tags": [
+            "abandoned cart",
+            "recovery",
+            "email"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Reviews",
+          "slug": "reviews-moderation",
+          "route": "/admin/marketing",
+          "nav_path": "Marketing > Reviews",
+          "description": "Approve, reject, or delete reviews; filter by status; show reviews under category listings.",
+          "feature": "Moderated reviews with automatic Verified purchase badges.",
+          "advantage": "Only reviews you approve go live.",
+          "benefit": "Real social proof on every product.",
+          "promised_land": "Which means new visitors trust you like your past customers already do.",
+          "tags": [
+            "reviews",
+            "moderation",
+            "verified purchase",
+            "social proof"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Reviews beneath listings",
+              "slug": "catalog-reviews",
+              "route": "/admin/marketing",
+              "nav_path": "Marketing > Reviews > Reviews beneath product listings",
+              "description": "Show up to 12 recent approved reviews on category pages and All Products.",
+              "feature": "Review blocks on browse pages, not only product pages.",
+              "advantage": "Shoppers see proof while still browsing.",
+              "benefit": "More clicks into products.",
+              "promised_land": "Which means trust starts before a shopper even picks a product.",
+              "tags": [
+                "reviews",
+                "category pages"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Gift Cards",
+          "slug": "gift-cards",
+          "route": "/admin/marketing",
+          "nav_path": "Marketing > Gift Cards",
+          "description": "Create $25, $50, or $100 cards with an optional recipient; track active, redeemed, expired, outstanding value.",
+          "feature": "Gift cards with unique codes that redeem at checkout.",
+          "advantage": "Sell store credit to people who do not know what to buy.",
+          "benefit": "Holiday and last-minute gift revenue.",
+          "promised_land": "Which means your fans can send you new customers wrapped as a gift.",
+          "tags": [
+            "gift cards",
+            "store credit"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Referrals",
+          "slug": "referrals",
+          "route": "/admin/marketing",
+          "nav_path": "Marketing > Referrals",
+          "description": "Set a referrer reward and a referred-customer discount; track codes and rewards.",
+          "feature": "A built-in refer-a-friend program.",
+          "advantage": "Happy customers bring friends and both get rewarded.",
+          "benefit": "Growth from word of mouth, tracked.",
+          "promised_land": "Which means your customers become your sales team.",
+          "tags": [
+            "referrals",
+            "refer a friend",
+            "word of mouth"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Loyalty",
+          "slug": "loyalty",
+          "route": "/admin/marketing",
+          "nav_path": "Marketing > Loyalty",
+          "description": "Points per $1 spent, redemption value, minimum redemption, members, and manual point adjustments.",
+          "feature": "A points program with history for every change.",
+          "advantage": "Buyers earn points and come back to spend them.",
+          "benefit": "More repeat orders.",
+          "promised_land": "Which means customers pick your store over the cheaper stranger down the street.",
+          "tags": [
+            "loyalty",
+            "points",
+            "rewards",
+            "retention"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Email templates",
+          "slug": "email-templates",
+          "route": "/admin/marketing",
+          "nav_path": "Marketing > Emails",
+          "description": "Edit, preview, turn on or off, reset, or generate each customer email with AI.",
+          "feature": "Customer email templates with variables, live preview, and AI drafting.",
+          "advantage": "Every receipt and update sounds like your brand.",
+          "benefit": "Emails customers actually read.",
+          "promised_land": "Which means every message after the sale builds loyalty instead of looking like a robot wrote it.",
+          "tags": [
+            "email templates",
+            "ai",
+            "preview",
+            "variables"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Editor plus preview of a branded email.",
+            "data_needed": "Order confirmation template with store logo and sample order data",
+            "url_hint": "/admin/marketing"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Integrations",
+      "slug": "integrations",
+      "nav_path": "Sidebar > Integrations > Integrations",
+      "summary": "A board of connections grouped by Marketplaces, Shipping, Payments, Email Marketing, and Business.",
+      "features": [
+        {
+          "name": "Integrations board",
+          "slug": "integrations-board",
+          "route": "/admin/integrations",
+          "nav_path": "Sidebar > Integrations",
+          "description": "Cards for each service with Configure and an on/off switch, filtered by tabs.",
+          "feature": "One board for every connection your store uses.",
+          "advantage": "See what is connected at a glance.",
+          "benefit": "Setup is organized, not scattered.",
+          "promised_land": "Which means your store's tools work together instead of fighting each other.",
+          "tags": [
+            "integrations",
+            "apps",
+            "connections"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Mail",
+              "slug": "mail-integration",
+              "route": "/admin/integrations",
+              "nav_path": "Integrations > Email Marketing > Mail",
+              "description": "Connect the store to Mail and send store emails from a verified Mail sender.",
+              "feature": "Order, refund, fulfillment, and cart activity flows to Mail automations; no delivery keys in Store.",
+              "advantage": "Receipts and follow-ups come from your own domain.",
+              "benefit": "Your emails land and look like you.",
+              "promised_land": "Which means every buyer can flow into real marketing sequences without extra wiring.",
+              "tags": [
+                "mail",
+                "email",
+                "automations",
+                "sender"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Courses",
+              "slug": "coursesgg-integration",
+              "route": "/admin/integrations",
+              "nav_path": "Integrations > Courses",
+              "description": "Enable course access fulfillment for products.",
+              "feature": "Sell courses through the store with automatic enrollment.",
+              "advantage": "Store and course platform talk to each other.",
+              "benefit": "Less manual work per sale.",
+              "promised_land": "Which means your course business scales without extra admin.",
+              "tags": [
+                "courses.gg",
+                "course"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "AliExpress",
+              "slug": "aliexpress",
+              "route": "/admin/integrations/aliexpress",
+              "nav_path": "Integrations > AliExpress",
+              "description": "Connect with App Key and Secret, search the catalog, and import products with images and variants.",
+              "feature": "Supplier catalog search and import inside Store.",
+              "advantage": "Add dropship products without copying listings by hand.",
+              "benefit": "Test new products fast.",
+              "promised_land": "Which means you can fill a store without buying inventory first.",
+              "tags": [
+                "aliexpress",
+                "dropshipping",
+                "import"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "CJDropshipping",
+              "slug": "cjdropshipping",
+              "route": "/admin/integrations/cjdropshipping",
+              "nav_path": "Integrations > CJDropshipping",
+              "description": "Connect with a CJ API key, search, and import products.",
+              "feature": "Direct CJ catalog access with clear key errors.",
+              "advantage": "Import dropship products in minutes.",
+              "benefit": "More products, no warehouse.",
+              "promised_land": "Which means you sell before you ever touch a box.",
+              "tags": [
+                "cj",
+                "dropshipping",
+                "import"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Marketplace and business cards",
+              "slug": "marketplace-cards",
+              "route": "/admin/integrations/$slug",
+              "nav_path": "Integrations > Marketplaces / Business",
+              "description": "Cards describing Etsy, eBay, TikTok Shop, Walmart, Amazon, Instagram Shop, and other business tools.",
+              "feature": "Channel information in one place. Listing sync is not available yet.",
+              "advantage": "Know which channels exist and plan ahead.",
+              "benefit": "A clear map of where to sell next.",
+              "promised_land": "Which means growth plans start from the same dashboard you already use.",
+              "tags": [
+                "etsy",
+                "ebay",
+                "tiktok shop",
+                "amazon",
+                "zapier"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Print on Demand",
+      "slug": "print-on-demand",
+      "nav_path": "Sidebar > Integrations > Print on Demand",
+      "summary": "Connect seven providers, import products, and let paid orders route to the maker for printing and shipping.",
+      "features": [
+        {
+          "name": "Print on Demand hub",
+          "slug": "pod-hub",
+          "route": "/admin/print-on-demand",
+          "nav_path": "Sidebar > Print on Demand",
+          "description": "Provider cards with Configure, Test Connection, and Save for each provider.",
+          "feature": "Seven provider connections using your own accounts.",
+          "advantage": "Sell printed products with no stock and no upfront cost.",
+          "benefit": "You pay only when you make a sale.",
+          "promised_land": "Which means you can launch merch without a garage full of boxes.",
+          "tags": [
+            "print on demand",
+            "pod",
+            "merch"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Provider logo grid tells the no-inventory story.",
+            "data_needed": "Several providers connected with status badges",
+            "url_hint": "/admin/print-on-demand"
+          },
+          "children": [
+            {
+              "name": "Printful",
+              "slug": "printful",
+              "route": "/admin/print-on-demand/printful",
+              "nav_path": "Print on Demand > Printful",
+              "description": "Import products with auto-mapped mockups, size guides, refresh reports, and retry.",
+              "feature": "Mockups tagged to the right colors, plus supplier size charts on product pages.",
+              "advantage": "Imports arrive ready to sell and shoppers pick the right size.",
+              "benefit": "Fewer returns from wrong sizes.",
+              "promised_land": "Which means your merch looks pro and fits the first time.",
+              "tags": [
+                "printful",
+                "mockups",
+                "size guide",
+                "refresh"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Catalog of real products with Add to store.",
+                "data_needed": "Connected Printful account with several published products",
+                "url_hint": "/admin/print-on-demand/printful"
+              },
+              "children": []
+            },
+            {
+              "name": "Printify",
+              "slug": "printify",
+              "route": "/admin/print-on-demand/printify",
+              "nav_path": "Print on Demand > Printify",
+              "description": "API token plus shop selection; import with mockup matching.",
+              "feature": "Printify's catalog linked to your store.",
+              "advantage": "Pick from a wide catalog and sell right away.",
+              "benefit": "More product choices.",
+              "promised_land": "Which means your fans get the exact merch they ask for.",
+              "tags": [
+                "printify",
+                "pod"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Gelato",
+              "slug": "gelato",
+              "route": "/admin/print-on-demand/gelato",
+              "nav_path": "Print on Demand > Gelato",
+              "description": "Browse catalogs on the connected Gelato account.",
+              "feature": "Local production networks through Gelato.",
+              "advantage": "Orders can print closer to your buyers.",
+              "benefit": "Faster delivery for international customers.",
+              "promised_land": "Which means global buyers stop waiting weeks.",
+              "tags": [
+                "gelato",
+                "local production"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Teescape",
+              "slug": "teescape",
+              "route": "/admin/print-on-demand/teescape",
+              "nav_path": "Print on Demand > Teescape",
+              "description": "Connect with auth token, API key, and webhook URL.",
+              "feature": "T-shirt fulfillment connection.",
+              "advantage": "Shirts ship without you printing them.",
+              "benefit": "Apparel with no inventory.",
+              "promised_land": "Which means a design idea becomes a product today.",
+              "tags": [
+                "teescape",
+                "t-shirts"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "TeeLaunch",
+              "slug": "teelaunch",
+              "route": "/admin/print-on-demand/teelaunch",
+              "nav_path": "Print on Demand > TeeLaunch",
+              "description": "Connect with an access token.",
+              "feature": "US-based fulfillment connection.",
+              "advantage": "Another maker option for your catalog.",
+              "benefit": "More products to test.",
+              "promised_land": "Which means you are never stuck with one supplier.",
+              "tags": [
+                "teelaunch",
+                "pod"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Lulu book publishing",
+              "slug": "lulu",
+              "route": "/admin/print-on-demand/lulu",
+              "nav_path": "Print on Demand > Lulu Direct",
+              "description": "Upload print-ready PDFs, validate them, and sell printed books; paid orders go to Lulu with tracking.",
+              "feature": "Printed books next to your digital products, fulfilled by Lulu.",
+              "advantage": "Sell paperbacks without a printer or a warehouse.",
+              "benefit": "Your book exists in real hands.",
+              "promised_land": "Which means you can finally say 'order the paperback' and mean it.",
+              "tags": [
+                "lulu",
+                "books",
+                "print books",
+                "publishing"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "ShineOn",
+              "slug": "shineon",
+              "route": "/admin/print-on-demand/shineon",
+              "nav_path": "Print on Demand > ShineOn",
+              "description": "Import jewelry templates or SKUs with engraving and artwork personalization; Hold, Ready, Cancel on orders.",
+              "feature": "Personalized jewelry with customer engraving collected on the product page.",
+              "advantage": "Sell custom gifts that make people emotional.",
+              "benefit": "High-value personalized orders.",
+              "promised_land": "Which means you sell the gift someone cries over, not another mug.",
+              "tags": [
+                "shineon",
+                "jewelry",
+                "engraving",
+                "personalization"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Content: FAQ",
+      "slug": "content-faq",
+      "nav_path": "Sidebar > Content > FAQ",
+      "summary": "Manage the storefront FAQ page.",
+      "features": [
+        {
+          "name": "FAQ manager",
+          "slug": "faq-manager",
+          "route": "/admin/faq",
+          "nav_path": "Sidebar > FAQ",
+          "description": "Add, edit, reorder, and delete FAQs with rich-text answers shown on the store's FAQ page.",
+          "feature": "A store FAQ you edit like a document.",
+          "advantage": "Answer common questions once, publicly.",
+          "benefit": "Fewer repeat support emails.",
+          "promised_land": "Which means shoppers get answers at 2 a.m. and buy instead of waiting for you.",
+          "tags": [
+            "faq",
+            "support",
+            "content"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Storefront",
+      "slug": "storefront",
+      "nav_path": "Sidebar > Storefront",
+      "summary": "Design and control the public store: templates and themes, page sections, branding, pages, cart and checkout, and the menu.",
+      "features": [
+        {
+          "name": "Store Design",
+          "slug": "store-design",
+          "route": "/admin/storefront/design",
+          "nav_path": "Storefront > Store Design",
+          "description": "Industry, Template, and Style tabs for choosing the store's look.",
+          "feature": "6 templates, 17 compatible themes, and 48 industry presets.",
+          "advantage": "Change the whole look in a few clicks.",
+          "benefit": "A store that looks designed, not assembled.",
+          "promised_land": "Which means shoppers judge your products, not your web skills.",
+          "tags": [
+            "design",
+            "templates",
+            "themes",
+            "presets"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Template and theme galleries are the most visual screens in the app.",
+            "data_needed": "Template grid with previews and a selected theme",
+            "url_hint": "/admin/storefront/design"
+          },
+          "children": [
+            {
+              "name": "Industry presets",
+              "slug": "design-industry",
+              "route": "/admin/storefront/design",
+              "nav_path": "Store Design > Industry",
+              "description": "Apply a full preset for your kind of business with photos.",
+              "feature": "One click sets template, theme, and starter content.",
+              "advantage": "Skip the design decisions you are not sure about.",
+              "benefit": "A fitting store in minutes.",
+              "promised_land": "Which means you launch this week, not 'once it looks right'.",
+              "tags": [
+                "industry",
+                "presets"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Templates",
+              "slug": "design-templates",
+              "route": "/admin/storefront/design",
+              "nav_path": "Store Design > Template",
+              "description": "Studio, Minimal, Modern, Creator, Product-Focused, Content-Driven.",
+              "feature": "Six distinct layouts for different kinds of brands.",
+              "advantage": "Pick the layout that fits how you sell.",
+              "benefit": "Your store shape matches your story.",
+              "promised_land": "Which means the store feels like your brand, not everyone's.",
+              "tags": [
+                "templates",
+                "layouts"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Themes",
+              "slug": "design-themes",
+              "route": "/admin/storefront/design",
+              "nav_path": "Store Design > Style",
+              "description": "17 themes with colors, fonts, corner radius, and spacing.",
+              "feature": "Curated themes filtered to match your template.",
+              "advantage": "No clashing colors or bad font pairs.",
+              "benefit": "A polished look without a designer.",
+              "promised_land": "Which means your store looks expensive even on a small budget.",
+              "tags": [
+                "themes",
+                "colors",
+                "fonts"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Page Sections",
+          "slug": "page-sections",
+          "route": "/admin/storefront/customize",
+          "nav_path": "Storefront > Page Sections",
+          "description": "Tabs for Announcement, Hero, Navigation, Sections, Product, Footer, Contact, and Buttons.",
+          "feature": "A store customizer with live previews for every part of the page.",
+          "advantage": "Edit your home and product pages without code.",
+          "benefit": "Your store says exactly what you want.",
+          "promised_land": "Which means you update your store in minutes whenever your business changes.",
+          "tags": [
+            "customizer",
+            "page sections",
+            "home page"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Announcement bar",
+              "slug": "announcement-bar",
+              "route": "/admin/storefront/customize",
+              "nav_path": "Page Sections > Announcement",
+              "description": "Message, title color, and optional link across the top.",
+              "feature": "A site-wide banner you control.",
+              "advantage": "Announce a sale or shipping deal everywhere at once.",
+              "benefit": "Every visitor sees your offer.",
+              "promised_land": "Which means no one misses the deal you are running.",
+              "tags": [
+                "announcement",
+                "banner"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Hero",
+              "slug": "hero-editor",
+              "route": "/admin/storefront/customize",
+              "nav_path": "Page Sections > Hero",
+              "description": "Headline, subheadline, button, background image, and overlay.",
+              "feature": "A first-screen message and image you set.",
+              "advantage": "Visitors know what you sell in one look.",
+              "benefit": "Stronger first impressions.",
+              "promised_land": "Which means fewer people bounce before they scroll.",
+              "tags": [
+                "hero",
+                "headline"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Home page section builder",
+              "slug": "sections-builder",
+              "route": "/admin/storefront/customize",
+              "nav_path": "Page Sections > Sections",
+              "description": "Add up to 30 sections: Featured Products, Rich Text, Custom HTML, Specials, Bundles, Recently Viewed; reorder, duplicate, hide.",
+              "feature": "A stackable home page with scoped Custom HTML that cannot break the rest of the store.",
+              "advantage": "Build a home page that tells your story in the order you choose.",
+              "benefit": "Your home page sells, not just sits there.",
+              "promised_land": "Which means your store feels custom-built without paying a developer.",
+              "tags": [
+                "sections",
+                "home page builder",
+                "custom html",
+                "featured products"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "A builder list with section cards and live store behind it.",
+                "data_needed": "6-8 sections of mixed types with products and images",
+                "url_hint": "/admin/storefront/customize"
+              },
+              "children": []
+            },
+            {
+              "name": "Catalog layout",
+              "slug": "catalog-layout",
+              "route": "/admin/storefront/customize",
+              "nav_path": "Page Sections > Sections > Catalog layout",
+              "description": "2 to 5 products per row and 12, 24, 48, or All per page.",
+              "feature": "Grid controls that load large catalogs in batches.",
+              "advantage": "Pick the density that fits your products.",
+              "benefit": "Browsing feels right on every device.",
+              "promised_land": "Which means shoppers see more of what you sell without getting lost.",
+              "tags": [
+                "grid",
+                "catalog",
+                "pagination"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Product page designer",
+              "slug": "product-page-designer",
+              "route": "/admin/storefront/customize",
+              "nav_path": "Page Sections > Product",
+              "description": "Backgrounds, gradients, purchase card style, typography, spacing, dividers, and sample behavior with live preview.",
+              "feature": "Product-page styling across every product in one save.",
+              "advantage": "Make the buy area stand out without code.",
+              "benefit": "Product pages that look premium.",
+              "promised_land": "Which means shoppers feel they are buying from a brand they can trust.",
+              "tags": [
+                "product page",
+                "design",
+                "purchase card"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Live preview makes design changes obvious.",
+                "data_needed": "A product with images, variants, and a sample, gradient background on",
+                "url_hint": "/admin/storefront/customize"
+              },
+              "children": []
+            },
+            {
+              "name": "Footer",
+              "slug": "footer-editor",
+              "route": "/admin/storefront/customize",
+              "nav_path": "Page Sections > Footer",
+              "description": "Tagline, social links, link columns, mobile accordions or grid, alignment, and Powered by switch.",
+              "feature": "A footer with colored social badges and phone-friendly layouts.",
+              "advantage": "Visitors find policies and socials easily on any screen.",
+              "benefit": "A tidy, trustworthy bottom of every page.",
+              "promised_land": "Which means shoppers who scroll to the bottom find reasons to stay.",
+              "tags": [
+                "footer",
+                "social links",
+                "mobile"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Contact info",
+              "slug": "contact-info",
+              "route": "/admin/storefront/customize",
+              "nav_path": "Page Sections > Contact",
+              "description": "Email, phone, and address shown on the store.",
+              "feature": "Contact details you choose to show.",
+              "advantage": "Shoppers know a real business is behind the store.",
+              "benefit": "More trust.",
+              "promised_land": "Which means hesitant first-time buyers feel safe checking out.",
+              "tags": [
+                "contact",
+                "trust"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Checkout button styling",
+              "slug": "button-editor",
+              "route": "/admin/storefront/customize",
+              "nav_path": "Page Sections > Buttons",
+              "description": "Button text, color, text color, shape, weight, and show price on the Pay button.",
+              "feature": "A custom Pay button with a live sample.",
+              "advantage": "Your main button matches your brand.",
+              "benefit": "A confident final click.",
+              "promised_land": "Which means the last step feels like your store, not a generic form.",
+              "tags": [
+                "buttons",
+                "pay button"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Branding",
+          "slug": "branding",
+          "route": "/admin/storefront/branding",
+          "nav_path": "Storefront > Branding",
+          "description": "Store logo, dark-theme logo, favicon, and the Powered by Store switch.",
+          "feature": "Logo versions for light and dark themes plus your browser-tab icon.",
+          "advantage": "Your brand looks right on every background.",
+          "benefit": "A store that is fully yours.",
+          "promised_land": "Which means customers remember your name, not the platform's.",
+          "tags": [
+            "branding",
+            "logo",
+            "favicon",
+            "white label"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Pages",
+          "slug": "pages",
+          "route": "/admin/storefront/pages",
+          "nav_path": "Storefront > Pages",
+          "description": "Legal pages from templates plus your own content pages with banners.",
+          "feature": "Privacy, Terms, and Shipping templates with AI regeneration, plus custom pages.",
+          "advantage": "Required policies done fast and About pages that look good.",
+          "benefit": "A complete, legit-looking store.",
+          "promised_land": "Which means payment providers and shoppers see a business that has its act together.",
+          "tags": [
+            "pages",
+            "legal",
+            "privacy",
+            "terms",
+            "about"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Content pages",
+              "slug": "content-pages",
+              "route": "/admin/storefront/pages/$slug",
+              "nav_path": "Pages > Create content page",
+              "description": "Title, URL slug, editor, and a Visible on storefront switch.",
+              "feature": "Simple custom pages linked into your menu.",
+              "advantage": "Tell your story on About and Contact pages.",
+              "benefit": "Shoppers connect with the person behind the store.",
+              "promised_land": "Which means buyers choose you because they like you.",
+              "tags": [
+                "content page",
+                "about",
+                "contact"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Header banners",
+              "slug": "page-banners",
+              "route": "/admin/storefront/pages/$slug",
+              "nav_path": "Pages > page > Header banner",
+              "description": "Image or color banner with height, alignment, and a shared design across all pages.",
+              "feature": "One banner design reused on every content page.",
+              "advantage": "Consistent pages with one setting.",
+              "benefit": "A polished site.",
+              "promised_land": "Which means your store feels like a brand, page after page.",
+              "tags": [
+                "banner",
+                "header"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "AI legal drafts",
+              "slug": "ai-legal-pages",
+              "route": "/admin/storefront/pages",
+              "nav_path": "Pages > legal page > Regenerate with AI",
+              "description": "Draft policy text with AI and review before saving.",
+              "feature": "Policy drafts that keep current text if AI fails.",
+              "advantage": "Skip staring at a blank policy page.",
+              "benefit": "Required pages done today.",
+              "promised_land": "Which means fewer reasons to delay launch.",
+              "tags": [
+                "ai",
+                "legal",
+                "policy"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Cart & Checkout",
+          "slug": "cart-checkout-settings",
+          "route": "/admin/checkout",
+          "nav_path": "Storefront > Cart & Checkout",
+          "description": "Cart style, checkout layout, cart options, checkout fields, and trust blocks.",
+          "feature": "Fly-out, full-page, or skip-cart flows with single or multi-step checkout.",
+          "advantage": "Shape the buying path your customers see.",
+          "benefit": "Fewer abandoned checkouts.",
+          "promised_land": "Which means more of your traffic becomes paid orders.",
+          "tags": [
+            "cart",
+            "checkout",
+            "conversion"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Trust blocks and cart previews are visual and conversion-focused.",
+            "data_needed": "Fly-out cart selected, trust blocks with payment logos and a testimonial",
+            "url_hint": "/admin/checkout"
+          },
+          "children": [
+            {
+              "name": "Cart options",
+              "slug": "cart-options",
+              "route": "/admin/checkout",
+              "nav_path": "Cart & Checkout > Cart options",
+              "description": "Thumbnails, discount field, cart notes, upsell suggestions, item savings, free shipping progress bar.",
+              "feature": "Cart features that push order size up.",
+              "advantage": "Shoppers see savings and how close they are to free shipping.",
+              "benefit": "Bigger carts.",
+              "promised_land": "Which means each visitor is worth more.",
+              "tags": [
+                "cart",
+                "upsell",
+                "free shipping bar"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Checkout fields",
+              "slug": "checkout-fields",
+              "route": "/admin/checkout",
+              "nav_path": "Cart & Checkout > Checkout fields",
+              "description": "Shipping address, phone, marketing opt-in, and email placeholder hints.",
+              "feature": "Collect only what you need.",
+              "advantage": "A shorter form.",
+              "benefit": "Faster checkout.",
+              "promised_land": "Which means fewer people quit halfway.",
+              "tags": [
+                "checkout fields",
+                "opt-in"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Trust & Reassurance blocks",
+              "slug": "trust-blocks",
+              "route": "/admin/checkout",
+              "nav_path": "Cart & Checkout > Trust & Reassurance Blocks",
+              "description": "Payment logos, testimonials, delivery estimates, guarantee presets, and a countdown timer.",
+              "feature": "Drag-and-drop trust blocks with guarantee wording presets.",
+              "advantage": "Answer 'is this safe?' right beside the pay button.",
+              "benefit": "Buyers feel sure.",
+              "promised_land": "Which means they click pay instead of opening a new tab to think.",
+              "tags": [
+                "trust",
+                "guarantee",
+                "countdown",
+                "testimonials"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Navigation menu",
+          "slug": "navigation-menu",
+          "route": "/admin/storefront/navigation",
+          "nav_path": "Storefront > Navigation",
+          "description": "Menu builder with products, categories, tags, pages, system pages, and custom URLs, plus dropdown and mega menus up to three levels deep.",
+          "feature": "A nested menu builder with submenu links, a parent menu picker, preview, and broken-link warnings.",
+          "advantage": "Your menu never points to a missing page.",
+          "benefit": "Shoppers always find their way.",
+          "promised_land": "Which means no dead ends between a visitor and a sale.",
+          "tags": [
+            "navigation",
+            "menu",
+            "header",
+            "dropdown",
+            "mega menu",
+            "submenu"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Menu tree plus live preview.",
+            "data_needed": "A 2-level menu with categories and pages",
+            "url_hint": "/admin/storefront/navigation"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Settings",
+      "slug": "settings",
+      "nav_path": "Sidebar > Settings",
+      "summary": "Store, shipping, notifications, payments, AI writing, team, account, webhooks, and activity log.",
+      "features": [
+        {
+          "name": "Store Settings",
+          "slug": "store-settings",
+          "route": "/admin/settings/store",
+          "nav_path": "Settings > Store > Store Settings",
+          "description": "General, Domain, SEO, and Integrations tabs.",
+          "feature": "Every store-wide setting in four tabs.",
+          "advantage": "Set it once and the whole store follows.",
+          "benefit": "A store that runs by your rules.",
+          "promised_land": "Which means fewer small fires every week.",
+          "tags": [
+            "settings",
+            "store"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Business and receipt details",
+              "slug": "receipt-details",
+              "route": "/admin/settings/store",
+              "nav_path": "Store Settings > General",
+              "description": "Legal name, address, support email, tax ID, and receipt logo.",
+              "feature": "Your business identity on every receipt and email.",
+              "advantage": "Official-looking paperwork.",
+              "benefit": "Business buyers are happy.",
+              "promised_land": "Which means you look established from the first order.",
+              "tags": [
+                "receipt",
+                "business details",
+                "tax id"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Sales tax",
+              "slug": "sales-tax",
+              "route": "/admin/settings/store",
+              "nav_path": "Store Settings > General > Sales tax",
+              "description": "Optional tax name and rate, tax on shipping, and tax-inclusive prices.",
+              "feature": "A labelled tax line at checkout and on receipts.",
+              "advantage": "Charge tax where you must without add-ons.",
+              "benefit": "Clean totals.",
+              "promised_land": "Which means tax time is less painful.",
+              "tags": [
+                "tax",
+                "vat",
+                "gst"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Regional settings",
+              "slug": "regional-settings",
+              "route": "/admin/settings/store",
+              "nav_path": "Store Settings > General",
+              "description": "Display currencies, region, language format, timezone, weight unit, and low-stock alerts.",
+              "feature": "Local formats and preview currencies for shoppers.",
+              "advantage": "International shoppers see familiar prices.",
+              "benefit": "Less confusion abroad.",
+              "promised_land": "Which means buyers in other countries feel at home.",
+              "tags": [
+                "currency",
+                "timezone",
+                "language",
+                "weight"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Custom domain",
+              "slug": "custom-domain",
+              "route": "/admin/settings/store",
+              "nav_path": "Store Settings > Domain",
+              "description": "Your store subdomain or your own domain via Domain Manager with SSL included.",
+              "feature": "Connect your domain from Domain Manager without pasting DNS back.",
+              "advantage": "Your store lives at your own address.",
+              "benefit": "A real brand URL.",
+              "promised_land": "Which means people type your name, not ours.",
+              "tags": [
+                "domain",
+                "ssl",
+                "dns"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Store SEO",
+              "slug": "store-seo",
+              "route": "/admin/settings/store",
+              "nav_path": "Store Settings > SEO",
+              "description": "Meta title, description, Open Graph image, and search preview.",
+              "feature": "Control how your store appears in search and link previews.",
+              "advantage": "Shared links look great.",
+              "benefit": "More clicks from search and social.",
+              "promised_land": "Which means free traffic that already wants what you sell.",
+              "tags": [
+                "seo",
+                "open graph",
+                "meta"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Tracking pixels",
+              "slug": "tracking-pixels",
+              "route": "/admin/settings/store",
+              "nav_path": "Store Settings > Integrations",
+              "description": "Facebook Pixel, Google Analytics, TikTok, and Pinterest IDs.",
+              "feature": "Paste an ID, get tracking.",
+              "advantage": "Measure ads without a developer.",
+              "benefit": "Know which ads pay.",
+              "promised_land": "Which means your ad budget goes to what works.",
+              "tags": [
+                "pixel",
+                "analytics",
+                "tracking"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Custom code, feeds, and demo mode",
+              "slug": "store-advanced",
+              "route": "/admin/settings/store",
+              "nav_path": "Store Settings > Custom Code / Feeds & Sitemaps / Demo Mode",
+              "description": "Approved code embeds, product feed and sitemap links, and a sample-data demo mode.",
+              "feature": "Advanced tools for embeds, shopping feeds, and safe practice.",
+              "advantage": "Try features on sample data and feed shopping channels.",
+              "benefit": "Confidence before going live.",
+              "promised_land": "Which means you learn the store without risking real orders.",
+              "tags": [
+                "custom code",
+                "feeds",
+                "sitemap",
+                "demo mode"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Shipping",
+          "slug": "shipping",
+          "route": "/admin/settings/shipping",
+          "nav_path": "Settings > Store > Shipping",
+          "description": "Up to three shipping methods with price and delivery estimate, plus a free-shipping threshold.",
+          "feature": "Simple shipping with automatic 'add $X for free shipping' prompts.",
+          "advantage": "Shoppers add more to reach free shipping.",
+          "benefit": "Bigger orders.",
+          "promised_land": "Which means shipping becomes a sales tool instead of a cost.",
+          "tags": [
+            "shipping",
+            "free shipping",
+            "rates"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Notifications",
+          "slug": "notifications-settings",
+          "route": "/admin/settings/notifications",
+          "nav_path": "Settings > Store > Notifications",
+          "description": "Merchant email, customer and merchant email toggles, Email Sender, abandoned-cart recovery, reply and fallback.",
+          "feature": "One place for every automatic email the store sends.",
+          "advantage": "Turn emails on or off and choose your Mail sender.",
+          "benefit": "Customers and you stay informed.",
+          "promised_land": "Which means nobody is left wondering what happened to an order.",
+          "tags": [
+            "notifications",
+            "email",
+            "abandoned cart",
+            "sender"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Payments",
+          "slug": "payments",
+          "route": "/admin/settings/payments",
+          "nav_path": "Settings > Admin > Payments",
+          "description": "Base currency (including Indian rupee and five African currencies), Stripe Connect, PayPal (Sandbox or Live), your own payment gateway for The CRM Platform members, and a fee calculator.",
+          "feature": "Standard processors, your currency, and a clear view of what you keep.",
+          "advantage": "Get paid straight to your own accounts.",
+          "benefit": "Money arrives on the processor's schedule.",
+          "promised_land": "Which means you run a real business with real payouts from day one.",
+          "tags": [
+            "payments",
+            "stripe",
+            "paypal",
+            "currency",
+            "fees",
+            "razorpay",
+            "instamojo",
+            "paystack",
+            "gateways"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Bring your own payment gateway",
+              "slug": "own-payment-gateway",
+              "route": "/admin/settings/payments",
+              "nav_path": "Settings > Payments > Gateways",
+              "description": "The CRM Platform members click Check membership, then connect their own Stripe, Razorpay, Instamojo, or Paystack account, with separate test and live switches.",
+              "feature": "Connect the payment account you already use, including gateways for India and Africa.",
+              "advantage": "Sales through your own gateway carry no extra Store transaction fee.",
+              "benefit": "You keep more of every sale and can sell in local currencies.",
+              "promised_land": "Which means buyers in your market pay the way they trust, and the margin stays in your pocket.",
+              "tags": [
+                "payments",
+                "gateways",
+                "stripe",
+                "razorpay",
+                "instamojo",
+                "paystack",
+                "no fee"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "AI Writing",
+          "slug": "ai-writing-settings",
+          "route": "/admin/settings/ai-writing",
+          "nav_path": "Settings > Admin > AI Writing",
+          "description": "Status of the shared AI connection for descriptions, emails, and policies.",
+          "feature": "Shared AI with no personal key needed.",
+          "advantage": "Know if AI is ready before you try it.",
+          "benefit": "No wasted clicks.",
+          "promised_land": "Which means AI help is there when you need it.",
+          "tags": [
+            "ai",
+            "connection",
+            "status"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Team",
+          "slug": "team",
+          "route": "/admin/settings/team",
+          "nav_path": "Settings > Admin > Team",
+          "description": "Invite Admin, Manager, or Staff with a role permissions guide; up to 5 members.",
+          "feature": "Role-based access so each helper sees only what they need.",
+          "advantage": "Share work safely.",
+          "benefit": "Less on your plate.",
+          "promised_land": "Which means you can grow past one-person-does-everything.",
+          "tags": [
+            "team",
+            "roles",
+            "permissions",
+            "invite"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Account",
+          "slug": "account",
+          "route": "/admin/settings/account",
+          "nav_path": "Settings > Admin > Account",
+          "description": "Profile, avatar, security and sessions, and a Danger Zone to delete the store.",
+          "feature": "Personal settings and safe store deletion.",
+          "advantage": "Keep your login tidy and secure.",
+          "benefit": "Peace of mind.",
+          "promised_land": "Which means you stay in control of your account.",
+          "tags": [
+            "account",
+            "profile",
+            "security"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Webhooks",
+          "slug": "webhooks",
+          "route": "/admin/settings/webhooks",
+          "nav_path": "Settings > Advanced > Webhooks",
+          "description": "Signed events for orders, products, and customers with filters, tests, and delivery logs.",
+          "feature": "Signed webhooks with recent delivery history.",
+          "advantage": "Connect automation tools or your own tools safely.",
+          "benefit": "Automations beyond the store.",
+          "promised_land": "Which means your store can trigger the rest of your business.",
+          "tags": [
+            "webhooks",
+            "zapier",
+            "api",
+            "automation"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Activity Log",
+          "slug": "activity-log",
+          "route": "/admin/settings/activity",
+          "nav_path": "Settings > Advanced > Activity Log",
+          "description": "Changes by you and your team, filterable by action.",
+          "feature": "A record of who changed what.",
+          "advantage": "Answer 'who did this?' instantly.",
+          "benefit": "Accountability.",
+          "promised_land": "Which means you can trust your team with more.",
+          "tags": [
+            "activity log",
+            "audit"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Storefront Shopper Experience",
+      "slug": "shopper-experience",
+      "nav_path": "Public store (your store address)",
+      "summary": "What customers see: catalog, product pages, cart, checkout, confirmation, order tracking, and customer accounts.",
+      "features": [
+        {
+          "name": "Store home and catalog",
+          "slug": "storefront-home",
+          "route": "/$storeSlug",
+          "nav_path": "Storefront > Home / Products / Category",
+          "description": "Home page sections, product grid, category pages, search and filters, and color previews.",
+          "feature": "Fast server-rendered pages that search engines and AI tools can read.",
+          "advantage": "Shoppers find and browse quickly on any device.",
+          "benefit": "More browsers become buyers.",
+          "promised_land": "Which means your store takes orders around the clock, whether or not you are at your desk.",
+          "tags": [
+            "storefront",
+            "catalog",
+            "search",
+            "category"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The finished store is the ultimate proof.",
+            "data_needed": "A designed store with hero, featured products, and real images",
+            "url_hint": "/$storeSlug"
+          },
+          "children": []
+        },
+        {
+          "name": "Product page",
+          "slug": "storefront-product-page",
+          "route": "/$storeSlug/products/$productSlug",
+          "nav_path": "Storefront > Product",
+          "description": "Gallery with zoom, variants, purchase options, samples, size guide, reviews, sharing, and quick actions.",
+          "feature": "A product page built to sell: images, proof, and choices in one place.",
+          "advantage": "Shoppers get every answer without leaving the page.",
+          "benefit": "Higher conversion.",
+          "promised_land": "Which means the product sells itself.",
+          "tags": [
+            "product page",
+            "gallery",
+            "zoom"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Shows gallery, variants, sample card, and reviews together.",
+            "data_needed": "Product with 5+ images, variants, sample, and approved reviews",
+            "url_hint": "/$storeSlug/products/$productSlug"
+          },
+          "children": [
+            {
+              "name": "Image zoom viewer",
+              "slug": "image-zoom",
+              "route": "/$storeSlug/products/$productSlug",
+              "nav_path": "Product > main image > zoom",
+              "description": "Full-screen gallery with arrows, keyboard, and image counter.",
+              "feature": "Close-up views of every image.",
+              "advantage": "Shoppers inspect details.",
+              "benefit": "Confident buying.",
+              "promised_land": "Which means fewer 'it looked different online' returns.",
+              "tags": [
+                "zoom",
+                "gallery"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Write a review",
+              "slug": "write-review",
+              "route": "/$storeSlug/products/$productSlug",
+              "nav_path": "Product > Write a review",
+              "description": "Signed-in customers rate 1-5 stars with a comment; verified purchase badge added automatically.",
+              "feature": "Customer reviews that enter your moderation queue.",
+              "advantage": "Real buyers share real experiences.",
+              "benefit": "Growing social proof.",
+              "promised_land": "Which means every happy customer helps sell the next one.",
+              "tags": [
+                "reviews",
+                "stars"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Wishlist, compare, quick view, notify me",
+              "slug": "shopper-tools",
+              "route": "/$storeSlug/compare",
+              "nav_path": "Product > Wishlist / Compare / Quick view / Notify me",
+              "description": "Save items, compare products side by side, preview from the grid, and get notified when back in stock.",
+              "feature": "Shopping tools usually found on big retail sites.",
+              "advantage": "Shoppers keep interest instead of leaving.",
+              "benefit": "More return visits.",
+              "promised_land": "Which means 'not today' becomes 'yes' later.",
+              "tags": [
+                "wishlist",
+                "compare",
+                "quick view",
+                "back in stock"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Recently viewed and social share",
+              "slug": "recently-viewed-share",
+              "route": "/$storeSlug/products/$productSlug",
+              "nav_path": "Product > Recently viewed / Share",
+              "description": "Recently viewed products and colored social share buttons including Pinterest.",
+              "feature": "Easy return paths and one-tap sharing.",
+              "advantage": "Shoppers find items again and tell friends.",
+              "benefit": "Free word of mouth.",
+              "promised_land": "Which means your customers market for you.",
+              "tags": [
+                "recently viewed",
+                "share",
+                "pinterest"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Cart",
+          "slug": "storefront-cart",
+          "route": "/$storeSlug/cart",
+          "nav_path": "Storefront > Cart",
+          "description": "Fly-out or full cart with a phone-friendly layout, sticky checkout bar, and bundles kept together.",
+          "feature": "A cart that reads well on phones.",
+          "advantage": "No sideways scrolling or tiny buttons.",
+          "benefit": "Mobile buyers finish.",
+          "promised_land": "Which means phone traffic turns into money.",
+          "tags": [
+            "cart",
+            "mobile"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Checkout",
+          "slug": "storefront-checkout",
+          "route": "/checkout/$storeSlug",
+          "nav_path": "Storefront > Checkout",
+          "description": "Stripe or PayPal, discounts, gift cards, order bumps, customer login, and free-order handling.",
+          "feature": "Checkout that skips shipping for digital-only carts and explains payment errors with retry.",
+          "advantage": "Shoppers pay the way they like, with no dead ends.",
+          "benefit": "More completed orders.",
+          "promised_land": "Which means the sale you worked for actually closes.",
+          "tags": [
+            "checkout",
+            "stripe",
+            "paypal",
+            "gift card"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Clean checkout with order summary and trust blocks.",
+            "data_needed": "A cart with 2 items, an order bump, and trust blocks on",
+            "url_hint": "/checkout/$storeSlug"
+          },
+          "children": []
+        },
+        {
+          "name": "Order confirmation and downloads",
+          "slug": "confirmation-downloads",
+          "route": "/checkout/confirmation",
+          "nav_path": "Checkout > Confirmation",
+          "description": "Separate digital download access and physical tracking with account sign-in by purchase email.",
+          "feature": "Instant download access after payment.",
+          "advantage": "Buyers get their files right away.",
+          "benefit": "Instant gratification.",
+          "promised_land": "Which means happy customers who buy again.",
+          "tags": [
+            "confirmation",
+            "downloads",
+            "digital delivery"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Order status lookup",
+          "slug": "order-status-lookup",
+          "route": "/$storeSlug/order-status",
+          "nav_path": "Storefront footer > Track Order",
+          "description": "Email plus order number shows a timeline, items, and tracking link; customers can request a return.",
+          "feature": "Self-service tracking with no account needed.",
+          "advantage": "Customers answer their own 'where is it?' question.",
+          "benefit": "Fewer support emails.",
+          "promised_land": "Which means you spend time growing, not answering tracking questions.",
+          "tags": [
+            "order tracking",
+            "returns",
+            "self service"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Customer account",
+          "slug": "customer-account",
+          "route": "/$storeSlug/account",
+          "nav_path": "Storefront > Account",
+          "description": "Order history, receipts, downloads, addresses, wishlist, subscriptions, referrals, loyalty, and editable name and phone in Your details.",
+          "feature": "A full customer portal for every store.",
+          "advantage": "Customers manage themselves.",
+          "benefit": "Loyal repeat buyers.",
+          "promised_land": "Which means your store feels like a place people belong, not a one-time checkout.",
+          "tags": [
+            "account",
+            "order history",
+            "downloads",
+            "loyalty"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Policy and info pages",
+          "slug": "storefront-policies",
+          "route": "/$storeSlug/privacy",
+          "nav_path": "Storefront > Privacy / Terms / Shipping / Returns / Impressum / FAQ / About",
+          "description": "Built-in legal, returns, Impressum, FAQ, and About pages.",
+          "feature": "Ready routes for the pages every store needs.",
+          "advantage": "Nothing missing when shoppers or processors check.",
+          "benefit": "A trustworthy store.",
+          "promised_land": "Which means shoppers see nothing that makes them hesitate.",
+          "tags": [
+            "legal",
+            "impressum",
+            "returns",
+            "faq"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "analytics-dashboard",
+    "product-editor",
+    "store-design",
+    "sections-builder",
+    "product-page-designer",
+    "cart-checkout-settings",
+    "printful",
+    "storefront-home",
+    "storefront-product-page",
+    "setup-wizard",
+    "specials-dashboard",
+    "create-discount",
+    "email-templates",
+    "navigation-menu"
+  ],
+  "motion_moments": [
+    {
+      "slug": "industry-preset-apply",
+      "title": "One click turns a blank store into a bakery",
+      "steps": [
+        "Open Storefront > Store Design > Industry",
+        "Click the Bakery preset card",
+        "Watch the preview swap template, theme, and photos",
+        "Confirm the preset to save it"
+      ],
+      "duration_s": 6,
+      "route": "/admin/storefront/design"
+    },
+    {
+      "slug": "home-sections-reorder",
+      "title": "Build the home page, section by section",
+      "steps": [
+        "Open Page Sections > Sections",
+        "Click Add Section > Featured Products",
+        "Move it up with the arrow",
+        "Duplicate a Rich Text section",
+        "Click Save Changes"
+      ],
+      "duration_s": 7,
+      "route": "/admin/storefront/customize"
+    },
+    {
+      "slug": "dashboard-date-switch",
+      "title": "Today versus 30 days in one click",
+      "steps": [
+        "Open Dashboard",
+        "Click Today",
+        "Click 30 days and watch the charts redraw",
+        "Switch to the Products tab"
+      ],
+      "duration_s": 5,
+      "route": "/admin"
+    },
+    {
+      "slug": "variant-image-swap",
+      "title": "Pick a color, see that color",
+      "steps": [
+        "Open a storefront product page",
+        "Click a color swatch",
+        "Watch the matching mockup jump to the main image",
+        "Open the zoom viewer and arrow through"
+      ],
+      "duration_s": 5,
+      "route": "/$storeSlug/products/$productSlug"
+    }
+  ]
+}

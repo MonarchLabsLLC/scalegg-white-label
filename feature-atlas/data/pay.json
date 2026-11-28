@@ -1,0 +1,2716 @@
+{
+  "app": "Pay",
+  "slug": "pay",
+  "site_page": "/pay",
+  "tagline": "Sell on your own Stripe or PayPal and build the affiliate army that sells for you.",
+  "elevator_pitch": "Pay is a checkout, sales funnel, and affiliate platform for digital products. Connect your own Stripe or PayPal, build the offer, the funnel, and the checkout, and the money from every sale goes straight to your account. Then run your own affiliate program: approved affiliates get tracked links and ready-made promo assets, and you pay them from one payout ledger with due dates, refund buffers, and tax forms handled.",
+  "in_app_guide_route": "/user-guide",
+  "sources": [
+    "Scalegg-Affiliate-Marketplace worktree docs/User-Guide.md (2026-09-28)",
+    "client/src/App.tsx routes, layout/vendor-layout.tsx, affiliate-layout.tsx, admin-layout.tsx, and page components",
+    "Scalegg/scalegg/index.html marketing page"
+  ],
+  "areas": [
+    {
+      "name": "Get Started",
+      "slug": "get-started",
+      "nav_path": "Public site > Sign up / Sign In",
+      "summary": "One The CRM Platform login, clear fees, and a public User Guide.",
+      "features": [
+        {
+          "name": "Account sign-up",
+          "slug": "account-signup",
+          "route": "/signup",
+          "nav_path": "Public site > Sign up",
+          "description": "Create your account, then pick one of three cards: Affiliate, Vendor, or Both. Choose your username with a live Available or Taken check and suggestions.",
+          "feature": "A short sign-up that asks how you will use Pay and sets your username, the start of every affiliate link.",
+          "advantage": "One login also opens Courses, Store, and Invoices, so your whole selling setup starts in one place.",
+          "benefit": "You can build and launch your first offer the same day.",
+          "promised_land": "Which means you can test a product idea this weekend without stitching together another pile of tools.",
+          "tags": [
+            "account",
+            "affiliate",
+            "register",
+            "the crm platform login",
+            "signup",
+            "username",
+            "vendor"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Pricing page",
+          "slug": "pricing-page",
+          "route": "/pricing",
+          "nav_path": "Public site > Pricing",
+          "description": "Payments run on your own Stripe or PayPal, so your processor's own fees are separate and the money from each sale lands with you. Pay is included in your plan.",
+          "feature": "One page that shows what reaches your account on an example sale.",
+          "advantage": "The math is on the page before you sign up, not buried in terms.",
+          "benefit": "You know exactly what a sale puts in your pocket.",
+          "promised_land": "Which means you can price your offer with confidence instead of guessing at hidden cuts.",
+          "tags": [
+            "pricing",
+            "fees",
+            "1%",
+            "stripe",
+            "paypal"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform sign-in",
+          "slug": "scale-plus-sign-in",
+          "route": "/login",
+          "nav_path": "Top nav > Sign In",
+          "description": "Pick the Vendor or Affiliate dashboard, then sign in with your The CRM Platform account. Pay remembers your choice on that device and switches on the first time you open it.",
+          "feature": "One shared The CRM Platform login, with access turned on for you automatically.",
+          "advantage": "No second account, no second password, no support ticket to get in.",
+          "benefit": "You go from click to dashboard in seconds.",
+          "promised_land": "Which means you spend your time selling, not resetting passwords.",
+          "tags": [
+            "login",
+            "sign in",
+            "keycloak",
+            "sso",
+            "the crm platform"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Dashboard switcher",
+          "slug": "dashboard-switcher",
+          "route": "/dashboard",
+          "nav_path": "Side menu > Vendor / Affiliate switch",
+          "description": "Flip the same account between Vendor and Affiliate mode from the switch at the top of the side menu; the menu changes to match.",
+          "feature": "One account plays both roles: sell your own products and promote other people's.",
+          "advantage": "No second login to earn commissions on top of your own sales.",
+          "benefit": "You run both sides of the affiliate game from one seat.",
+          "promised_land": "Which means every product you love can become income, not just the ones you build.",
+          "tags": [
+            "vendor mode",
+            "affiliate mode",
+            "toggle",
+            "switch role"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "App shell and The CRM Platform launcher",
+          "slug": "app-shell",
+          "route": "/vendor/dashboard",
+          "nav_path": "Rail + navy menu + Top bar",
+          "description": "An icon rail that opens one navy menu with every area's pages, plus a top bar with help, the notifications bell, the Agent, what you are owed, and your account menu. On a phone the menu slides in as a drawer.",
+          "feature": "Everything you need sits one click from any page, and phones get a slide-out menu.",
+          "advantage": "You can jump to what you're owed, another The CRM Platform app, or your settings without hunting.",
+          "benefit": "The app stays out of your way.",
+          "promised_land": "Which means your hands stay on the work that makes money.",
+          "tags": [
+            "sidebar",
+            "navigation",
+            "app launcher",
+            "account menu",
+            "mobile"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "In-app User Guide",
+          "slug": "user-guide",
+          "route": "/user-guide",
+          "nav_path": "Top bar > ? (help); public footer > User Guide",
+          "description": "Public, searchable guide with a What's New tab and a Support button. A dot on the help icon means there is a release you have not read yet.",
+          "feature": "Help lives inside the product, open to anyone, with search and release notes in one place.",
+          "advantage": "Answers take seconds, even before you sign up.",
+          "benefit": "You never feel stuck alone at 11 p.m.",
+          "promised_land": "Which means a question never stalls your launch.",
+          "tags": [
+            "help",
+            "docs",
+            "user guide",
+            "what's new",
+            "support",
+            "search"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Changelog",
+          "slug": "changelog",
+          "route": "/changelog",
+          "nav_path": "Top bar > ? (help) > What's new",
+          "description": "Full history of product updates.",
+          "feature": "Every change is dated and listed in one place.",
+          "advantage": "You see what's new without digging through emails.",
+          "benefit": "You stay current with no effort.",
+          "promised_land": "Which means you catch new tools the week they ship, not months later.",
+          "tags": [
+            "changelog",
+            "release notes",
+            "updates"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Vendor Dashboard",
+      "slug": "vendor-dashboard",
+      "nav_path": "Vendor sidebar > Dashboard",
+      "summary": "The seller's home: one big number for what you made, figures that show their change, a $ / Orders chart, recent sales, and your top campaigns and affiliates.",
+      "features": [
+        {
+          "name": "Vendor KPI dashboard",
+          "slug": "vendor-kpi-dashboard",
+          "route": "/vendor/dashboard",
+          "nav_path": "Vendor sidebar > Dashboard",
+          "description": "Opens on what you made in the range, from your products and your affiliate earnings together. Sales, Revenue, Refunds, Commissions you pay, and Active subscriptions each show their change. A $ / Orders chart sits above your last 10 sales (Load more up to 100), Top campaigns, and Top affiliates.",
+          "feature": "One big number for what you actually made, then plain figures that each show how they changed against the period before.",
+          "advantage": "You know what you actually made today in one glance.",
+          "benefit": "You stop guessing how the business is doing.",
+          "promised_land": "Which means you can close the laptop at night knowing the real number.",
+          "tags": [
+            "dashboard",
+            "kpi",
+            "latest sales",
+            "net",
+            "recent sales",
+            "refunds",
+            "revenue",
+            "top affiliates",
+            "top campaigns"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Clean KPI cards and a live sales list read instantly as a business dashboard.",
+            "data_needed": "A vendor with several weeks of sales across 2-3 campaigns, some refunds, and recent orders.",
+            "url_hint": "/vendor/dashboard"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Campaigns",
+      "slug": "campaigns",
+      "nav_path": "Vendor sidebar > Campaigns",
+      "summary": "Each campaign is a product launch: its sales funnels, checkouts, affiliate program, and promo tools live together. The Campaigns menu holds All Campaigns plus every campaign tool, each with a Campaign dropdown.",
+      "features": [
+        {
+          "name": "Campaign list",
+          "slug": "campaign-list",
+          "route": "/vendor/sales-funnels",
+          "nav_path": "Campaigns > All Campaigns",
+          "description": "Cards for every campaign with one status (Live, Pending, or Test), the main product's image, commission, sales funnels, and affiliates; create or clone in one click.",
+          "feature": "Clone copies a campaign with all its flows at once.",
+          "advantage": "New launches start from what already works.",
+          "benefit": "You never build from zero twice.",
+          "promised_land": "Which means your next launch takes a day, not a month.",
+          "tags": [
+            "campaigns",
+            "clone",
+            "new campaign",
+            "funnels list"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A grid of campaign cards with status badges shows the whole business.",
+            "data_needed": "4-6 campaigns in mixed Live, Test, and Draft states, some In Marketplace.",
+            "url_hint": "/vendor/sales-funnels"
+          },
+          "children": []
+        },
+        {
+          "name": "Campaign studio",
+          "slug": "campaign-dashboard",
+          "route": "/vendor/campaign/:id",
+          "nav_path": "Campaigns > open card",
+          "description": "One screen for a campaign: Campaign Configuration, Sales Funnels, and Checkouts, a Go live button with the launch checklist, and links to sales, promotions, and affiliate tools already filtered to this campaign.",
+          "feature": "Everything for one launch on one screen.",
+          "advantage": "You run the whole offer without hunting through menus.",
+          "benefit": "Launch day feels in control.",
+          "promised_land": "Which means you can answer 'how's the launch going?' in five seconds.",
+          "tags": [
+            "campaign dashboard",
+            "hub",
+            "overview"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The campaign hub with stats strip and tool tiles is the product's command center.",
+            "data_needed": "A Live campaign with 30 days of revenue, clicks, and a few refunds; all tool tiles visible.",
+            "url_hint": "/vendor/campaign/:id"
+          },
+          "children": [
+            {
+              "name": "Campaign breadcrumb",
+              "slug": "campaign-switcher",
+              "route": "/vendor/campaign/:id",
+              "nav_path": "Any campaign page > breadcrumb",
+              "description": "Click the campaign name in the breadcrumb to jump to any page of that campaign, grouped as Build and sell, Sales and promotions, and Affiliate program.",
+              "feature": "Switch in place instead of backing out to a list.",
+              "advantage": "Moving between launches takes one click.",
+              "benefit": "You manage many offers without losing your place.",
+              "promised_land": "Which means running five products feels as light as running one.",
+              "tags": [
+                "campaign switcher",
+                "navigation"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "In setup / Test / Live",
+              "slug": "draft-test-live",
+              "route": "/vendor/campaign/:id",
+              "nav_path": "Campaign dashboard > header > mode switch",
+              "description": "In setup hides the campaign, Test runs the whole funnel with no card and no charge, and Go live opens the launch checklist with review feedback and Request Live.",
+              "feature": "A real Test mode: anyone with the link walks the full funnel, and test orders stay out of revenue, commissions, fees, payouts, and analytics.",
+              "advantage": "You can prove every step works before one real buyer sees it.",
+              "benefit": "Launch day stops being a gamble.",
+              "promised_land": "Which means you press Live with calm hands instead of praying the checkout works.",
+              "tags": [
+                "test mode",
+                "draft",
+                "live",
+                "publish",
+                "sandbox",
+                "go-live"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "The three-state switch with the Test banner shows safe launching at a glance.",
+                "data_needed": "A campaign in Test mode with a few TEST orders and the copy-test-link tool visible.",
+                "url_hint": "/vendor/campaign/:id"
+              },
+              "children": [
+                {
+                  "name": "Test tools",
+                  "slug": "test-tools",
+                  "route": "/vendor/campaign/:id",
+                  "nav_path": "Campaign dashboard > Test mode tools",
+                  "description": "Copy the test checkout link and Clear test orders when you're done.",
+                  "feature": "Share the test funnel with a partner and wipe the test data in one click.",
+                  "advantage": "Your reports stay clean after testing.",
+                  "benefit": "You can test as often as you like.",
+                  "promised_land": "Which means you never ship a broken upsell because testing felt like a chore.",
+                  "tags": [
+                    "test checkout link",
+                    "clear test orders"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Publishing checklist",
+              "slug": "publishing-checklist",
+              "route": "/vendor/sales-funnels",
+              "nav_path": "Campaign studio > Go live",
+              "description": "Launch checklist: a main product with a price, an entry page, a thank-you page or popup, affiliate settings, and a checkout for every funnel step.",
+              "feature": "The app tells you what is missing before you go live.",
+              "advantage": "No half-built campaign reaches buyers.",
+              "benefit": "You launch complete, every time.",
+              "promised_land": "Which means your first buyer gets the same polished experience as your hundredth.",
+              "tags": [
+                "publish",
+                "checklist",
+                "go live"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Marketplace toggle",
+              "slug": "marketplace-toggle",
+              "route": "/vendor/campaign/:id",
+              "nav_path": "Campaign details > Status and visibility > List in the Marketplace",
+              "description": "A Live campaign with an affiliate program is listed in the Marketplace once your account and campaign are approved and it makes its first real sale. Turn it off to keep the campaign out.",
+              "feature": "One switch puts your offer in front of affiliates looking for something to promote.",
+              "advantage": "Affiliates can find you without you cold-emailing them.",
+              "benefit": "Affiliates you have never met can find and promote your offer.",
+              "promised_land": "Which means new partners show up on their own instead of you begging for promotions.",
+              "tags": [
+                "marketplace",
+                "listing",
+                "visibility"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "30-day performance strip",
+              "slug": "campaign-performance-strip",
+              "route": "/vendor/campaign/:id",
+              "nav_path": "Campaign dashboard > performance strip",
+              "description": "Revenue, Orders, Clicks, Conversion, EPC, and Refund Rate for this campaign over 30 days.",
+              "feature": "The six numbers that matter for one offer, side by side.",
+              "advantage": "You see if the campaign is healthy without building a report.",
+              "benefit": "You spot problems early.",
+              "promised_land": "Which means you fix a leaky funnel this week, not after the money is gone.",
+              "tags": [
+                "epc",
+                "conversion",
+                "refund rate",
+                "campaign stats"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Campaign audience in Mail",
+              "slug": "mail-audience",
+              "route": "/vendor/campaign/:id",
+              "nav_path": "Campaign dashboard > View campaign audience in Mail",
+              "description": "Opens the buyers tagged for this campaign inside Mail.",
+              "feature": "Buyers are tagged per campaign automatically, so the list is ready to email.",
+              "advantage": "You can follow up with buyers without exporting a CSV.",
+              "benefit": "Every sale becomes a relationship.",
+              "promised_land": "Which means your next launch starts with a warm list, not a cold one.",
+              "tags": [
+                "mail",
+                "email list",
+                "buyers",
+                "integration"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Campaign tools menu",
+              "slug": "campaign-shelf",
+              "route": "/vendor/campaign/:id",
+              "nav_path": "Campaigns menu",
+              "description": "Checkouts, Affiliate Portals, Leaderboards, Coupons, Tracking Links, Page Tracking, and QR Codes & Sales Proof sit in the Campaigns menu, each with a Campaign dropdown. Opened from a campaign, that campaign is already chosen.",
+              "feature": "All of one campaign's screens live in one panel, locked to that campaign.",
+              "advantage": "You never set up a coupon or portal on the wrong product.",
+              "benefit": "Each launch feels like its own tidy workspace.",
+              "promised_land": "Which means you can hand a campaign to a teammate and they know where everything is.",
+              "tags": [
+                "campaign shelf",
+                "navigation",
+                "campaign tools"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Thank-you popup",
+              "slug": "thank-you-popup",
+              "route": "/vendor/campaign/:id",
+              "nav_path": "Campaign details > Thank-you page or popup",
+              "description": "After the final offer, show a thank-you popup instead of sending buyers to another page. Edit it visually or in HTML, and preview it before saving.",
+              "feature": "A thank-you message that keeps buyers on the checkout.",
+              "advantage": "No separate thank-you page to build and host.",
+              "benefit": "Every buyer gets a clear finish to their order.",
+              "promised_land": "Which means a new customer's first moment with you feels finished, not abandoned.",
+              "tags": [
+                "thank you",
+                "popup",
+                "after purchase"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Affiliate Settings",
+          "slug": "affiliate-settings",
+          "route": "/vendor/affiliate-settings/:id",
+          "nav_path": "Campaign > Configuration > Affiliate Settings",
+          "description": "Pick No Affiliate Program, one-tier, or two-tier commissions, and set terms and application rules.",
+          "feature": "Checkout-only, standard affiliate, or JV-broker two-tier, all from one screen.",
+          "advantage": "You choose exactly how partners earn on each offer.",
+          "benefit": "Your partner program fits the product, not the other way around.",
+          "promised_land": "Which means you can reward the people who bring you buyers in the way that keeps them loyal.",
+          "tags": [
+            "affiliate settings",
+            "commission",
+            "two-tier",
+            "no affiliate program"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Commission rate",
+              "slug": "commission-rate",
+              "route": "/vendor/affiliate-settings/:id",
+              "nav_path": "Affiliate Settings > commission",
+              "description": "Set the direct-sale commission rate; none needed when the program is off.",
+              "feature": "Commissions are figured the same way every time, on the sale price or after processing fees, your choice.",
+              "advantage": "Affiliates know what they will earn.",
+              "benefit": "Clear pay attracts serious partners.",
+              "promised_land": "Which means the affiliates who show up are the ones ready to send traffic.",
+              "tags": [
+                "commission",
+                "rate",
+                "percentage"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Two-tier JV commissions",
+              "slug": "two-tier-commissions",
+              "route": "/vendor/affiliate-settings/:id",
+              "nav_path": "Affiliate Settings > Two-Tier",
+              "description": "Pay a second-tier override to the JV broker who recruited an affiliate.",
+              "feature": "Real second-tier ledger entries that follow the same due dates and payout rules as normal commissions.",
+              "advantage": "JV brokers have a reason to recruit affiliates for you.",
+              "benefit": "Your recruiting runs on autopilot.",
+              "promised_land": "Which means one well-connected partner can fill your launch with affiliates you never had to find.",
+              "tags": [
+                "two-tier",
+                "jv broker",
+                "override",
+                "sub-affiliates"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Affiliate terms",
+              "slug": "affiliate-terms",
+              "route": "/vendor/affiliate-settings/:id",
+              "nav_path": "Affiliate Settings > Terms",
+              "description": "Write terms applicants must accept.",
+              "feature": "Terms are accepted inside the join flow, on record.",
+              "advantage": "Everyone agrees to your rules before they promote.",
+              "benefit": "Your brand stays protected.",
+              "promised_land": "Which means no spammy promo ever shows up with your name on it and no terms behind it.",
+              "tags": [
+                "terms",
+                "affiliate agreement",
+                "compliance"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Application form",
+              "slug": "application-form",
+              "route": "/vendor/affiliate-settings/:id",
+              "nav_path": "Affiliate Settings > Require application",
+              "description": "Build a custom questionnaire; applications land in a review queue.",
+              "feature": "You screen affiliates with your own questions before they get a link.",
+              "advantage": "Only partners you trust promote you.",
+              "benefit": "Quality over quantity, on your terms.",
+              "promised_land": "Which means you sleep fine knowing who is sending traffic to your offer.",
+              "tags": [
+                "application",
+                "questionnaire",
+                "approval",
+                "vetting"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Campaign Partner Policy",
+              "slug": "campaign-partner-policy",
+              "route": "/vendor/affiliate-settings/:id",
+              "nav_path": "Affiliate Settings > Campaign Partner Policy",
+              "description": "Set payout schedule, minimum payout, refund buffer, tax requirement, and performance bonuses.",
+              "feature": "Your payout terms and bonuses show right next to each affiliate's link, with live progress.",
+              "advantage": "Affiliates see exactly when and how they get paid, and what bonus they are chasing.",
+              "benefit": "Partners push harder because the finish line is visible.",
+              "promised_land": "Which means your top affiliates keep mailing for you because they can see the bonus getting closer.",
+              "tags": [
+                "partner policy",
+                "payout schedule",
+                "bonuses",
+                "contest",
+                "refund buffer"
+              ],
+              "screenshot": null,
+              "children": [
+                {
+                  "name": "Performance bonuses",
+                  "slug": "performance-bonuses",
+                  "route": "/vendor/affiliate-settings/:id",
+                  "nav_path": "Campaign Partner Policy > Performance bonuses",
+                  "description": "Add bonuses by completed sales, sales revenue, or new opt-ins, with a target and reward; payouts wait for your approval.",
+                  "feature": "Bonuses are tracked for you and paid only after you approve them.",
+                  "advantage": "You run incentive programs without a spreadsheet.",
+                  "benefit": "Rewards feel fair and automatic.",
+                  "promised_land": "Which means you can offer a big launch prize without fearing a tracking dispute.",
+                  "tags": [
+                    "bonus",
+                    "incentive",
+                    "target",
+                    "reward"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sales Funnels",
+          "slug": "sales-funnels",
+          "route": "/vendor/sales-flows/:id",
+          "nav_path": "Campaign > Sales Funnels",
+          "description": "Each sales funnel is a card with its entry page and how many products, upsells, and downsells it has. Rename, set as default, clone, or delete, and open each in the Sales Funnel Builder.",
+          "feature": "Every flow is a map of cards: main product, upsells, downsells, and order bumps.",
+          "advantage": "You build the whole buyer path in one place.",
+          "benefit": "Every buyer sees the right next offer.",
+          "promised_land": "Which means each customer is worth more to you without buying more traffic.",
+          "tags": [
+            "sales funnel",
+            "sales flow",
+            "upsell",
+            "downsell",
+            "order bump"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Sales funnel cards",
+              "slug": "sales-flow-manager",
+              "route": "/vendor/sales-flows/:id",
+              "nav_path": "Sales Funnels > New sales funnel",
+              "description": "Add, name, clone, and pick an entry page for each sales funnel in a campaign, with a fold-away guide at the top.",
+              "feature": "One campaign can hold several flows for different traffic sources.",
+              "advantage": "You can test a new flow without breaking the old one.",
+              "benefit": "You improve without risk.",
+              "promised_land": "Which means you can try a bolder offer on cold traffic while your proven flow keeps paying.",
+              "tags": [
+                "sales flow",
+                "entry page"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Sales Funnel Builder",
+              "slug": "sales-flow-canvas",
+              "route": "/vendor/sales-flow/:id",
+              "nav_path": "Sales Funnels > Open builder",
+              "description": "A canvas-first builder with product cards, connection lines, and each step's page address along the top. A funnel check reads All systems go or lists what still needs you. Click any card to edit it.",
+              "feature": "You see the customer journey as a picture, and the app stops you from building a broken flow.",
+              "advantage": "Upsells and downsells take minutes to lay out.",
+              "benefit": "Funnel building feels like sketching, not coding.",
+              "promised_land": "Which means the funnel in your head is live today, not after you hire a developer.",
+              "tags": [
+                "canvas",
+                "drag and drop",
+                "funnel builder",
+                "visual"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "A visual canvas with connected product cards is the signature builder shot.",
+                "data_needed": "A flow with a main product, two upsells, a downsell, and an order bump, all connected and named.",
+                "url_hint": "/vendor/sales-flow/:id"
+              },
+              "children": [
+                {
+                  "name": "Card actions",
+                  "slug": "card-actions",
+                  "route": "/vendor/sales-flow/:id",
+                  "nav_path": "Canvas > card > edit / duplicate / delete",
+                  "description": "Edit, duplicate, or delete any card right on the canvas.",
+                  "feature": "Changes happen in place.",
+                  "advantage": "Iterating is fast.",
+                  "benefit": "You keep momentum.",
+                  "promised_land": "Which means small tweaks happen the moment you think of them.",
+                  "tags": [
+                    "duplicate",
+                    "edit card"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Main product editor",
+                  "slug": "edit-main-product",
+                  "route": "/vendor/edit-main-product/:funnelId/:flowId/:cardId",
+                  "nav_path": "Canvas > main card > settings",
+                  "description": "Edit the main product, its price, affiliate commission, page address, and tracking code, then go straight to its checkout.",
+                  "feature": "A guided wizard turns a library product into a priced offer with a checkout.",
+                  "advantage": "You never miss a setting.",
+                  "benefit": "Launching an offer feels simple.",
+                  "promised_land": "Which means you can go from idea to buyable link in one sitting.",
+                  "tags": [
+                    "main product",
+                    "wizard",
+                    "pricing"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Upsell and downsell editors",
+                  "slug": "edit-upsell-downsell",
+                  "route": "/vendor/edit-upsell/:funnelId/:flowId/:cardId",
+                  "nav_path": "Canvas > upsell/downsell card > settings",
+                  "description": "Edit each upsell or downsell's product, price, affiliate commission, page address, and tracking code, then go straight to its own checkout.",
+                  "feature": "Each follow-up offer gets its own price, commission override, and page URL.",
+                  "advantage": "You can pay affiliates differently on backend offers.",
+                  "benefit": "Backend profit is under your control.",
+                  "promised_land": "Which means your upsells can make the launch profitable even when the front end only breaks even.",
+                  "tags": [
+                    "upsell",
+                    "downsell",
+                    "affiliate override",
+                    "oto"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Affiliate commission override",
+                  "slug": "card-commission-override",
+                  "route": "/vendor/sales-flow/:id",
+                  "nav_path": "Builder > card > Affiliate commission",
+                  "description": "Pay a different affiliate rate on any offer, including the main product, than the campaign default.",
+                  "feature": "Per-offer commission rates right on the funnel card.",
+                  "advantage": "Reward affiliates more on the offers you most want pushed.",
+                  "benefit": "Your commissions match your margins on every step.",
+                  "promised_land": "Which means a low-margin upsell never eats your profit, and a high-margin one gets the push it deserves.",
+                  "tags": [
+                    "commission",
+                    "override",
+                    "upsell",
+                    "affiliate"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Tracking code and stats on the builder",
+                  "slug": "builder-tracking-stats",
+                  "route": "/vendor/sales-flow/:id",
+                  "nav_path": "Builder > card > Tracking code; Builder > Show stats",
+                  "description": "Each card has one line of tracking code to paste on that step's page. Turn on Show stats to see each card's last 30 days right under it.",
+                  "feature": "Real visitor numbers on every step of the funnel picture.",
+                  "advantage": "You see where people drop off without opening a report.",
+                  "benefit": "You fix the weak step first.",
+                  "promised_land": "Which means every change you make to the funnel goes where it pays the most.",
+                  "tags": [
+                    "tracking code",
+                    "stats",
+                    "funnel",
+                    "conversion"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Funnel Performance",
+          "slug": "funnel-performance",
+          "route": "/vendor/funnel-performance",
+          "nav_path": "Campaigns > Funnel Performance; Campaign studio > Funnel performance",
+          "description": "Every step of a sales funnel with visitors, buyers, take rate, revenue, and revenue per visitor, plus affiliate clicks, conversion, and affiliate EPC. Filter by dates or by one affiliate.",
+          "feature": "A step-by-step scorecard for each sales funnel.",
+          "advantage": "You see what each visitor and each affiliate click is worth.",
+          "benefit": "You know which step to improve and which affiliates bring buyers.",
+          "promised_land": "Which means you grow the funnel with facts instead of hunches.",
+          "tags": [
+            "funnel performance",
+            "take rate",
+            "epc",
+            "conversion",
+            "analytics"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Send to Funnel Mapping",
+              "slug": "send-to-funnel-mapping",
+              "route": "/vendor/funnel-performance",
+              "nav_path": "Funnel Performance > Send to Funnel Mapping",
+              "description": "Open a sales funnel in Funnel Mapping as a map with your real prices and take rates. Switch between Real-time data and Simulation to test ideas.",
+              "feature": "Your live funnel numbers on a visual map.",
+              "advantage": "Test a new price or step on the map before you change the real funnel.",
+              "benefit": "You try ideas without risking sales.",
+              "promised_land": "Which means you only roll out the changes the numbers say will win.",
+              "tags": [
+                "funnel mapping",
+                "simulation",
+                "map",
+                "forecast"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Checkouts",
+          "slug": "checkout",
+          "route": "/vendor/checkouts",
+          "nav_path": "Campaigns > Checkouts",
+          "description": "One card for every step of each sales funnel, with Edit, Get links, Clone, and Delete, and a count of how many steps are ready. Add more checkouts for a sales page, a webinar, or a members area.",
+          "feature": "Payments go to your own Stripe or PayPal account, so the money from every sale is yours from the first order.",
+          "advantage": "You keep your processor, your payout schedule, and your customer relationship.",
+          "benefit": "No platform sitting between you and your money.",
+          "promised_land": "Which means revenue lands in your account on your processor's schedule, not on someone else's.",
+          "tags": [
+            "checkout",
+            "stripe",
+            "paypal",
+            "payments"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Payment Gateways",
+              "slug": "connect-payments",
+              "route": "/settings/payments",
+              "nav_path": "Settings > Payment Gateways",
+              "description": "Connect your Stripe or PayPal account once, and every checkout in every campaign charges through it. Test orders run before you switch a campaign to Live.",
+              "feature": "Your own processor behind every checkout, connected in a few clicks.",
+              "advantage": "No new merchant account and no money held by a middleman.",
+              "benefit": "You are paid the way you already get paid.",
+              "promised_land": "Which means you can start selling today with the account you already trust.",
+              "tags": [
+                "stripe",
+                "paypal",
+                "connect",
+                "payments"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Checkout editor",
+              "slug": "checkout-designer",
+              "route": "/vendor/checkout-settings/:id",
+              "nav_path": "Checkouts > Edit",
+              "description": "A step-by-step editor: Template, Content, Colors, Typography, Style, Checkout settings, and Checkout Page, with the live checkout on the right. Custom brand colors, gradient buttons, and up to 10 testimonials in a carousel.",
+              "feature": "Pick a layout and brand it with no code.",
+              "advantage": "Your checkout matches your sales page.",
+              "benefit": "Buyers trust what they see.",
+              "promised_land": "Which means fewer people bail at the last step because the page looked off.",
+              "tags": [
+                "checkout template",
+                "theme",
+                "fonts",
+                "branding"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Template and theme picker next to a live checkout preview is highly visual.",
+                "data_needed": "A branded checkout with product image, two pricing tiers, and an order bump, in a non-default theme.",
+                "url_hint": "/vendor/checkout-settings/:id"
+              },
+              "children": [
+                {
+                  "name": "Live preview",
+                  "slug": "checkout-preview",
+                  "route": "/vendor/checkout-settings/:id",
+                  "nav_path": "Check Out > preview toolbar",
+                  "description": "Desktop/mobile toggle, dark mode, zoom, and fullscreen preview.",
+                  "feature": "See exactly what buyers see on every device before you publish.",
+                  "advantage": "No surprise on a phone.",
+                  "benefit": "You publish with certainty.",
+                  "promised_land": "Which means mobile buyers get a checkout that just works.",
+                  "tags": [
+                    "preview",
+                    "mobile",
+                    "dark mode"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Checkout field settings",
+              "slug": "checkout-field-settings",
+              "route": "/vendor/checkout-settings/:id",
+              "nav_path": "Checkout editor > Checkout settings > Fields",
+              "description": "Name and email always; turn company name, phone, and billing address on, off, or required. The company name shows on the checkout and is saved with the sale.",
+              "feature": "Ask only what you need, per campaign.",
+              "advantage": "Shorter forms for simple offers, full address for physical or tax needs.",
+              "benefit": "Checkout feels quick.",
+              "promised_land": "Which means more people finish buying because the form didn't ask for their life story.",
+              "tags": [
+                "form fields",
+                "billing address",
+                "phone",
+                "company"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Checkouts in 42 languages",
+              "slug": "checkout-languages",
+              "route": "/vendor/checkout-settings/:id",
+              "nav_path": "Checkout editor > Checkout settings > Language",
+              "description": "Checkouts open in the buyer's language, with language and currency buttons in the corner and a price estimate in their currency. Charging stays in US dollars, and buyer emails go out in the language they checked out in.",
+              "feature": "A checkout that speaks 42 languages and shows prices in the buyer's own currency.",
+              "advantage": "Buyers abroad understand exactly what they pay.",
+              "benefit": "You sell to the whole world from one checkout.",
+              "promised_land": "Which means a buyer in Madrid or Tokyo feels as at home on your checkout as one in Miami.",
+              "tags": [
+                "languages",
+                "currency",
+                "international",
+                "checkout"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Checkout Pages",
+              "slug": "checkout-pages",
+              "route": "/vendor/checkout-settings/:id",
+              "nav_path": "Checkout editor > Checkout Page",
+              "description": "A page Pay hosts around the checkout, in the checkout's colors and fonts, for the main product and every upsell and downsell. Up to 25 per campaign, with your business name in the footer.",
+              "feature": "A hosted checkout page in one click for every step of the funnel.",
+              "advantage": "No page to build elsewhere just to take the order.",
+              "benefit": "Every offer has a place to buy, fast.",
+              "promised_land": "Which means you can launch an upsell tonight without opening a page builder.",
+              "tags": [
+                "checkout page",
+                "hosted",
+                "upsell",
+                "downsell"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Address autocomplete",
+              "slug": "address-autocomplete",
+              "route": "/checkout/:id",
+              "nav_path": "Public checkout > billing address",
+              "description": "Real-time address suggestions with valid/questionable markers that auto-fill city, state, ZIP, and country.",
+              "feature": "Works internationally and fills the form for the buyer.",
+              "advantage": "Fewer typos and failed orders.",
+              "benefit": "Buyers glide through.",
+              "promised_land": "Which means clean customer records without chasing bad addresses later.",
+              "tags": [
+                "address",
+                "autocomplete",
+                "validation"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Pricing options",
+              "slug": "pricing-options",
+              "route": "/vendor/edit-main-product/:funnelId/:flowId/:cardId",
+              "nav_path": "Sales Funnel Builder > card > Price",
+              "description": "One-time, installments, or subscriptions, with trials and several price points. Drag the price points into the order buyers see them.",
+              "feature": "Mix tiers and trials on one checkout, each with its own name and description.",
+              "advantage": "Buyers pick the plan they can afford.",
+              "benefit": "More people say yes.",
+              "promised_land": "Which means the buyer who can't pay in full today still becomes your customer.",
+              "tags": [
+                "pricing",
+                "subscription",
+                "installments",
+                "trial",
+                "tiers",
+                "payment plan"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Order bumps",
+              "slug": "order-bumps",
+              "route": "/vendor/sales-flow/:id",
+              "nav_path": "Canvas > order bump card",
+              "description": "Checkbox add-ons on the checkout.",
+              "feature": "A one-click extra at the moment the buyer is already saying yes.",
+              "advantage": "Bigger average order.",
+              "benefit": "More profit per buyer.",
+              "promised_land": "Which means the same ad spend brings home more money.",
+              "tags": [
+                "order bump",
+                "aov",
+                "add-on"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Generated checkout assets",
+              "slug": "checkout-assets",
+              "route": "/vendor/checkouts/:id",
+              "nav_path": "Checkouts > Get links",
+              "description": "Direct link, embed widget, HTML button, and modal popup button, each with one-click copy.",
+              "feature": "Four ready-to-paste formats for any page builder.",
+              "advantage": "You can sell from any site you already have.",
+              "benefit": "No developer needed.",
+              "promised_land": "Which means your buy button goes live on your page in under a minute.",
+              "tags": [
+                "checkout link",
+                "embed",
+                "buy button",
+                "modal"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Public checkout page",
+              "slug": "public-checkout",
+              "route": "/checkout/:id",
+              "nav_path": "Buyer > checkout link",
+              "description": "Hosted checkout with plan choice, coupon codes, and several ways to pay, plus a Test Mode path. Layouts fit the space they are embedded in, with the price first. Billing support opens the customer billing portal.",
+              "feature": "Supports `?coupon=CODE` auto-apply and a card-free Test Mode run.",
+              "advantage": "Buyers pay the way they like.",
+              "benefit": "Checkout friction drops.",
+              "promised_land": "Which means the sale you earned with your marketing actually closes.",
+              "tags": [
+                "checkout",
+                "payment methods",
+                "coupon"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Purchase receipt",
+              "slug": "purchase-receipt",
+              "route": "/receipt",
+              "nav_path": "Buyer > after purchase",
+              "description": "Online receipt with product, vendor, receipt number, payment summary, and a link to the billing portal.",
+              "feature": "Buyers get a clean record and self-service access.",
+              "advantage": "Fewer 'where is my receipt' emails.",
+              "benefit": "Your support inbox stays quiet.",
+              "promised_land": "Which means you answer real questions, not paperwork requests.",
+              "tags": [
+                "receipt",
+                "thank you",
+                "billing"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Affiliate Portals",
+          "slug": "affiliate-portals",
+          "route": "/vendor/portals?campaign=:id",
+          "nav_path": "Campaigns > Affiliate Portals",
+          "description": "One promo tools card per sales funnel with a Live / Paused switch, a Default badge, the landing page, and how many asset types are filled. Affiliates sign in to their portal for their link, stats, and promo materials.",
+          "feature": "The portal is built for you automatically and can live on any page by embed or link.",
+          "advantage": "Affiliates get everything they need in one place.",
+          "benefit": "Promoting you is easy, so more people do it.",
+          "promised_land": "Which means affiliates can say yes to your launch without chasing you for links and swipes.",
+          "tags": [
+            "affiliate portal",
+            "jv page",
+            "affiliate hub",
+            "embed"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Portal cards with Edit/Embed/Link/Settings show a complete partner hub.",
+            "data_needed": "A campaign with two sales flows, both portals active, one starred default, branded hero image.",
+            "url_hint": "/vendor/portals?campaign=:id"
+          },
+          "children": [
+            {
+              "name": "Portal card actions",
+              "slug": "portal-card-actions",
+              "route": "/vendor/portals?campaign=:id",
+              "nav_path": "Affiliate Portals > card",
+              "description": "Edit assets, Share & embed, Copy link, Settings, Make default, Preview, and Delete, with a Live / Paused switch.",
+              "feature": "Publish, hide, or share a portal in one click.",
+              "advantage": "You control who sees it and where.",
+              "benefit": "No web work to launch a JV page.",
+              "promised_land": "Which means your affiliate page goes up the same afternoon you decide to launch.",
+              "tags": [
+                "embed",
+                "iframe",
+                "portal link"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Portal settings",
+              "slug": "portal-settings",
+              "route": "/vendor/portals?campaign=:id",
+              "nav_path": "Affiliate Portals > Settings",
+              "description": "Info, Links, and Branding: the default landing page, extra landing pages, your own walkthrough video, your other sales funnels and campaigns, and what people see before they join.",
+              "feature": "Brand the portal and choose which tools and stats affiliates see.",
+              "advantage": "It looks like your business.",
+              "benefit": "Partners take you seriously.",
+              "promised_land": "Which means big-name affiliates see a pro operation, not a side project.",
+              "tags": [
+                "branding",
+                "portal settings",
+                "gravity",
+                "public stats"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Portal Editor",
+              "slug": "portal-editor",
+              "route": "/vendor/portal/:funnelId/:flowId",
+              "nav_path": "Affiliate Portals > Edit",
+              "description": "A promo tools editor with asset types listed on the left. Changes save by themselves, with Save, Save & Exit, and Preview at the top, and a QR generator.",
+              "feature": "Every swipe, banner, and ad sits in one editor with a rich-text editor and live preview.",
+              "advantage": "You write promo assets once and every affiliate uses them.",
+              "benefit": "Your message stays on brand across hundreds of promoters.",
+              "promised_land": "Which means you can stop pasting swipes into Google Docs and emailing them around.",
+              "tags": [
+                "promo assets",
+                "swipes",
+                "banners",
+                "editor"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "A tabbed asset editor with rich text and live preview is a strong builder visual.",
+                "data_needed": "Several swipes with subject lines, banners uploaded, and merge tokens shown filled in the preview.",
+                "url_hint": "/vendor/portal/:funnelId/:flowId"
+              },
+              "children": [
+                {
+                  "name": "Email swipes",
+                  "slug": "email-swipes",
+                  "route": "/vendor/portal/:funnelId/:flowId",
+                  "nav_path": "Portal Editor > Swipes",
+                  "description": "Multi-subject emails with rich HTML and plain-text bodies.",
+                  "feature": "Affiliates get ready-to-send emails with their link already inside.",
+                  "advantage": "Promoting takes them minutes.",
+                  "benefit": "More emails go out.",
+                  "promised_land": "Which means your offer hits more inboxes on launch day.",
+                  "tags": [
+                    "swipes",
+                    "email copy",
+                    "subject lines"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Banners",
+                  "slug": "portal-banners",
+                  "route": "/vendor/portal/:funnelId/:flowId",
+                  "nav_path": "Portal Editor > Banners",
+                  "description": "Upload image banners; the server wraps them in each affiliate's link.",
+                  "feature": "Banner code comes pre-linked for every affiliate.",
+                  "advantage": "No broken or untracked banners.",
+                  "benefit": "Every click counts.",
+                  "promised_land": "Which means affiliates get credit and you get traffic, with zero confusion.",
+                  "tags": [
+                    "banners",
+                    "display ads"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Reviews, articles, and video reviews",
+                  "slug": "portal-reviews-articles",
+                  "route": "/vendor/portal/:funnelId/:flowId",
+                  "nav_path": "Portal Editor > Blog Reviews / Articles / Video Reviews",
+                  "description": "Review templates, advertorials, and video scripts or embeds.",
+                  "feature": "Long-form content ready for bloggers and YouTubers.",
+                  "advantage": "Content affiliates can post the same day.",
+                  "benefit": "Your offer shows up in search and video.",
+                  "promised_land": "Which means you gain reviews that keep selling long after launch week.",
+                  "tags": [
+                    "blog review",
+                    "article",
+                    "video review",
+                    "content"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Social, Facebook ads, page ads, and signatures",
+                  "slug": "portal-social-ads",
+                  "route": "/vendor/portal/:funnelId/:flowId",
+                  "nav_path": "Portal Editor > Social Media / Facebook Ads / Thank You Page Ads / Logout Page Ads / Signatures",
+                  "description": "Ready-to-post social copy, Facebook ad copy and creative, thank-you and logout page ads, and email and forum signatures.",
+                  "feature": "Covers every place an affiliate can drop a link.",
+                  "advantage": "Partners promote everywhere, not just email.",
+                  "benefit": "Wider reach with no extra work from you.",
+                  "promised_land": "Which means your offer shows up in feeds, footers, and exit pages all at once.",
+                  "tags": [
+                    "social media",
+                    "facebook ads",
+                    "signatures",
+                    "thank you page ads"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Merge tokens",
+                  "slug": "merge-tokens",
+                  "route": "/vendor/portal/:funnelId/:flowId",
+                  "nav_path": "Portal Editor > token chips",
+                  "description": "Insert {{affiliate_link}}, {{affiliate_link:DEST_ID}}, {{affiliate_name}}, {{product_name}}, and {{vendor_name}}.",
+                  "feature": "Tokens fill with each affiliate's real data when they copy the asset.",
+                  "advantage": "Every affiliate gets personalized copy with the right link.",
+                  "benefit": "No one sends a swipe with the wrong link.",
+                  "promised_land": "Which means every sale lands with the partner who earned it.",
+                  "tags": [
+                    "merge tokens",
+                    "personalization",
+                    "affiliate link"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Portal QR code",
+                  "slug": "portal-qr",
+                  "route": "/vendor/portal/:funnelId/:flowId",
+                  "nav_path": "Portal Editor > QR Code",
+                  "description": "Generate a sized PNG or SVG QR for any checkout or landing URL.",
+                  "feature": "QR codes built right next to the assets.",
+                  "advantage": "Offline and event promotion made easy.",
+                  "benefit": "Your offer reaches the room, not just the inbox.",
+                  "promised_land": "Which means a slide at a live event can turn into sales.",
+                  "tags": [
+                    "qr code",
+                    "png",
+                    "svg"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "QR Codes & Sales Proof",
+          "slug": "campaign-tools-page",
+          "route": "/vendor/tools?campaign=:id",
+          "nav_path": "Campaigns > QR Codes & Sales Proof",
+          "description": "A QR-code generator and the Sales Proof popup for your sales pages.",
+          "feature": "Quick promo utilities grouped per campaign.",
+          "advantage": "Handy tools without another subscription.",
+          "benefit": "Fewer tabs, fewer tools to pay for.",
+          "promised_land": "Which means you cancel one more monthly app.",
+          "tags": [
+            "tools",
+            "qr",
+            "promo tools"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Sales Proof widget",
+              "slug": "sales-proof-widget",
+              "route": "/vendor/tools?campaign=:id",
+              "nav_path": "Tools > Sales Proof",
+              "description": "A 'Someone just purchased…' popup for your sales pages, embedded with one script tag.",
+              "feature": "Real purchase activity from your campaign, shown live on your page.",
+              "advantage": "Visitors see others buying.",
+              "benefit": "Hesitant buyers feel safe.",
+              "promised_land": "Which means more fence-sitters decide today instead of 'later'.",
+              "tags": [
+                "social proof",
+                "sales popup",
+                "fomo",
+                "embed script"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "The popup preview is a recognizable, eye-catching element.",
+                "data_needed": "A campaign with several recent real sales so the popup has names and products to show.",
+                "url_hint": "/vendor/tools?campaign=:id"
+              },
+              "children": []
+            },
+            {
+              "name": "QR code generator",
+              "slug": "qr-generator",
+              "route": "/vendor/tools?campaign=:id",
+              "nav_path": "Tools > QR Code",
+              "description": "Downloadable PNG or SVG QR for any URL.",
+              "feature": "Built in, no third-party site.",
+              "advantage": "Print or slide-ready codes in seconds.",
+              "benefit": "Offline promo is easy.",
+              "promised_land": "Which means a business card can send buyers straight to checkout.",
+              "tags": [
+                "qr code"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Leaderboards",
+          "slug": "leaderboards",
+          "route": "/vendor/leaderboards?campaign=:id",
+          "nav_path": "Campaigns > Leaderboards",
+          "description": "Affiliate contests ranked by net or gross sales, sales count, gross or net commissions, clicks, or unique clicks, with prize pictures, teams, tied places, contests on chosen price points, and Make a copy for the next contest. Public page and embed.",
+          "feature": "Evergreen or dated contests with blocked-affiliate lists and column toggles, published at /leaderboard/:permalink.",
+          "advantage": "Affiliates compete in the open.",
+          "benefit": "Launches get a scoreboard people fight to top.",
+          "promised_land": "Which means your affiliates push one more mailing to take the top spot.",
+          "tags": [
+            "leaderboard",
+            "contest",
+            "jv contest",
+            "rankings"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A public ranked leaderboard is highly visual and social.",
+            "data_needed": "An active contest with 8-10 affiliates, real sales numbers, and dates set.",
+            "url_hint": "/leaderboard/:permalink"
+          },
+          "children": []
+        },
+        {
+          "name": "Coupons",
+          "slug": "coupons",
+          "route": "/vendor/coupons?campaign=:id",
+          "nav_path": "Campaigns > Coupons",
+          "description": "Fixed or percent codes scoped by funnel, product, and price, with recurring rules and limits.",
+          "feature": "Coupons stick to the sale, so rebills honor them and commissions use the discounted price.",
+          "advantage": "Run promos without breaking subscriptions or overpaying affiliates.",
+          "benefit": "Discounts become a tool, not a risk.",
+          "promised_land": "Which means you can run a Black Friday sale without a spreadsheet of fixes afterward.",
+          "tags": [
+            "coupons",
+            "discount",
+            "promo code",
+            "sale"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Coupon form with scope cascade is a clean form visual.",
+            "data_needed": "Two or three active coupons with usage counts and an expiry date.",
+            "url_hint": "/vendor/coupons?campaign=:id"
+          },
+          "children": []
+        },
+        {
+          "name": "Vendor tracking links",
+          "slug": "vendor-tracking-links",
+          "route": "/vendor/tracking-links?campaign=:id",
+          "nav_path": "Campaigns > Tracking Links",
+          "description": "Named redirect links with goals, optional cost-per-click, and clicks, sales, EPC, and ROI stats.",
+          "feature": "Tracks your own traffic sources to sales and ROI, and chains into affiliate attribution.",
+          "advantage": "You know which ad or post pays.",
+          "benefit": "You spend where it works.",
+          "promised_land": "Which means you stop feeding money to the ad that never sold a thing.",
+          "tags": [
+            "tracking links",
+            "roi",
+            "epc",
+            "utm",
+            "ad tracking"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Cart Abandons",
+          "slug": "cart-abandons",
+          "route": "/vendor/cart-abandons?campaign=:id",
+          "nav_path": "Campaigns > Campaign studio > Cart abandons; Customers > Cart Abandons",
+          "description": "Shoppers who entered details but didn't pay, with status, filters, recovered revenue, and CSV export.",
+          "feature": "Later purchases mark leads Recovered and credit the original affiliate.",
+          "advantage": "You see money left on the table and who to follow up with.",
+          "benefit": "Lost sales become second chances.",
+          "promised_land": "Which means buyers who got distracted still end up as customers.",
+          "tags": [
+            "cart abandonment",
+            "recovery",
+            "leads",
+            "csv"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Stat strip plus a table of abandoned carts tells a clear recovery story.",
+            "data_needed": "A campaign with 20+ abandons, some recovered, with recovered revenue above zero.",
+            "url_hint": "/vendor/cart-abandons?campaign=:id"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Product Library",
+      "slug": "product-library",
+      "nav_path": "Rail > Products",
+      "summary": "Reusable product assets with delivery and support built in. Pricing is set later, inside each campaign.",
+      "features": [
+        {
+          "name": "Product library",
+          "slug": "product-library-list",
+          "route": "/vendor/products",
+          "nav_path": "Products > Product Library",
+          "description": "All your products as cards with edit, duplicate, and archive.",
+          "feature": "Products carry no price, so one product can sit in many campaigns at different prices.",
+          "advantage": "Build a product once, sell it everywhere.",
+          "benefit": "Less busywork, more offers.",
+          "promised_land": "Which means a bundle, a promo, and an evergreen offer can all share one product setup.",
+          "tags": [
+            "products",
+            "library",
+            "duplicate",
+            "archive"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Add product wizard",
+          "slug": "add-product-wizard",
+          "route": "/vendor/add-product",
+          "nav_path": "Products > Add Product",
+          "description": "One page with three sections: Basic information, Fulfillment, and Support.",
+          "feature": "Delivery and support are set up with the product, not bolted on later.",
+          "advantage": "Buyers get their product automatically after paying.",
+          "benefit": "No manual fulfillment.",
+          "promised_land": "Which means buyers get what they paid for without you fulfilling each order by hand.",
+          "tags": [
+            "add product",
+            "wizard",
+            "create product"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "The four-step wizard shows how simple setup is.",
+            "data_needed": "A product with image, description, and a Courses fulfillment choice selected.",
+            "url_hint": "/vendor/add-product"
+          },
+          "children": [
+            {
+              "name": "Fulfillment options",
+              "slug": "fulfillment-options",
+              "route": "/vendor/add-product",
+              "nav_path": "Add Product > Fulfillment",
+              "description": "Upload files (up to 5 x 100MB), a download link, Courses access, a webhook, an automation app connected through The CRM Platform, or a native integration.",
+              "feature": "Six ways to deliver, including instant course access.",
+              "advantage": "Whatever you sell, it reaches the buyer on its own.",
+              "benefit": "Delivery is solved.",
+              "promised_land": "Which means no buyer ever emails 'where is my download?'",
+              "tags": [
+                "fulfillment",
+                "delivery",
+                "download",
+                "webhook",
+                "zapier"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Courses delivery",
+              "slug": "coursesgg-delivery",
+              "route": "/vendor/add-product",
+              "nav_path": "Fulfillment Setup > Courses",
+              "description": "Pick a community, plan, and monthly or yearly access to grant after purchase; refunds remove it.",
+              "feature": "Same login as Courses, no separate connect step, and access is revoked on refund.",
+              "advantage": "Selling a course or membership needs no glue code.",
+              "benefit": "Sale and access stay in sync.",
+              "promised_land": "Which means buyers land in your course in seconds and refunders lose access on their own.",
+              "tags": [
+                "courses.gg",
+                "membership",
+                "course access",
+                "integration"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Support information",
+              "slug": "support-information",
+              "route": "/vendor/add-product",
+              "nav_path": "Add Product > Support",
+              "description": "Support email plus optional helpdesk, phone, live chat (pick from ChatAgent), Facebook group, social links, and address.",
+              "feature": "Pull a ChatAgent support bot straight into the product.",
+              "advantage": "Buyers know how to reach you.",
+              "benefit": "Customers feel looked after.",
+              "promised_land": "Which means fewer refunds from buyers who just needed a quick answer.",
+              "tags": [
+                "support",
+                "chatagent",
+                "live chat",
+                "helpdesk"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sales and Reporting",
+      "slug": "vendor-reports",
+      "nav_path": "Rail > Sales and Reporting",
+      "summary": "Transactions and Reports for the seller, in one menu.",
+      "features": [
+        {
+          "name": "Transactions ledger",
+          "slug": "vendor-transactions",
+          "route": "/vendor/reports",
+          "nav_path": "Sales and Reporting > Transactions",
+          "description": "Every sale with the vendor and affiliate on each row, a type menu, Advanced filters by campaign, sales funnel, price point, and affiliate, a totals strip, upcoming renewals, failed rebills, a Test orders tab, and CSV export. Click a sale for a wide side panel.",
+          "feature": "One ledger for all campaigns, exportable in one click.",
+          "advantage": "Your bookkeeper gets clean data.",
+          "benefit": "Tax time is painless.",
+          "promised_land": "Which means you hand over one file instead of a shoebox of receipts.",
+          "tags": [
+            "transactions",
+            "ledger",
+            "csv",
+            "export"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Reports",
+          "slug": "vendor-analytics",
+          "route": "/vendor/reports?tab=analytics",
+          "nav_path": "Sales and Reporting > Reports",
+          "description": "Revenue bar chart, revenue, orders, AOV, refund rate, top products, top affiliates, and new customers by month.",
+          "feature": "Shows which products and which partners drive the money.",
+          "advantage": "You know where to double down.",
+          "benefit": "Decisions come from data, not gut.",
+          "promised_land": "Which means you put your next dollar where it already grows.",
+          "tags": [
+            "analytics",
+            "revenue chart",
+            "top affiliates",
+            "top products",
+            "aov"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A revenue chart with top products and affiliates is the classic analytics shot.",
+            "data_needed": "90 days of sales across products and several affiliates, so the chart and top lists are full.",
+            "url_hint": "/vendor/reports?tab=analytics"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Customers",
+      "slug": "customers",
+      "nav_path": "Vendor sidebar > Customers",
+      "summary": "Every buyer with their full purchase history, saved customer lists, your own customer fields, and abandoned carts.",
+      "features": [
+        {
+          "name": "Customer table",
+          "slug": "customer-table",
+          "route": "/vendor/customers",
+          "nav_path": "Customers > Customers",
+          "description": "Name, email, purchases, total spend, and last purchase, with search, custom dates, and a full customer record in a side panel.",
+          "feature": "Buyers across all campaigns in one searchable list.",
+          "advantage": "Support questions get answered fast.",
+          "benefit": "You know your best buyers.",
+          "promised_land": "Which means you can thank and re-sell to the people who already love you.",
+          "tags": [
+            "customers",
+            "buyers",
+            "receipt history",
+            "search"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Customer lists",
+          "slug": "customer-lists",
+          "route": "/vendor/customers?tab=lists",
+          "nav_path": "Customers > Customer lists",
+          "description": "Find a group of buyers by what they spent, how often they bought, refunds, or their last purchase. Save it as a list or export it as a CSV.",
+          "feature": "Saved groups of your buyers, found in plain words.",
+          "advantage": "Pull your best buyers or your quiet ones in seconds.",
+          "benefit": "You know exactly who to send your next offer to.",
+          "promised_land": "Which means your next launch starts with the people most likely to buy.",
+          "tags": [
+            "customer lists",
+            "segments",
+            "export",
+            "buyers"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Customer fields",
+          "slug": "customer-fields",
+          "route": "/vendor/customers?tab=fields",
+          "nav_path": "Customers > Customer fields",
+          "description": "Add your own fields to customer records with a simple Add a field form.",
+          "feature": "Your own details on every customer record.",
+          "advantage": "Keep the facts that matter to your business next to each buyer.",
+          "benefit": "No side spreadsheet to keep in step.",
+          "promised_land": "Which means everything you know about a buyer lives in one place.",
+          "tags": [
+            "custom fields",
+            "customers",
+            "records"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Cart Abandons tab",
+          "slug": "customers-cart-abandons",
+          "route": "/vendor/customers",
+          "nav_path": "Customers > Cart Abandons",
+          "description": "The same abandoned-cart report, across campaigns.",
+          "feature": "Abandons sit next to customers, not in a separate tool.",
+          "advantage": "Follow-up targets are one tab away.",
+          "benefit": "Nothing slips.",
+          "promised_land": "Which means almost-customers get a second look.",
+          "tags": [
+            "cart abandons"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Affiliates",
+      "slug": "vendor-affiliates",
+      "nav_path": "Vendor sidebar > Affiliates",
+      "summary": "Invite, approve, manage, and measure every partner, and see the bonuses they promise.",
+      "features": [
+        {
+          "name": "Affiliate management",
+          "slug": "affiliate-management",
+          "route": "/vendor/affiliates",
+          "nav_path": "Affiliates > Affiliates",
+          "description": "Approve, reject, or suspend; filter by campaign and status; copy links; set per-affiliate commission overrides.",
+          "feature": "Give a top partner a custom rate without changing the campaign.",
+          "advantage": "You reward your best people.",
+          "benefit": "Partners stay loyal.",
+          "promised_land": "Which means your star affiliate promotes you instead of your competitor.",
+          "tags": [
+            "affiliates",
+            "approve",
+            "suspend",
+            "commission override"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Fraud review",
+              "slug": "affiliate-fraud-flags",
+              "route": "/vendor/affiliates?tab=review",
+              "nav_path": "Affiliates > Fraud review",
+              "description": "Pay flags affiliates whose sales look wrong: buying through their own link, odd click patterns, or refund and chargeback rates far above the rest. Each flag says why.",
+              "feature": "Suspicious sales are pointed out before their commissions come due.",
+              "advantage": "You hold a payout with the reason in front of you.",
+              "benefit": "Your commission budget pays real promotion.",
+              "promised_land": "Which means you stop paying people for sales that come straight back.",
+              "tags": [
+                "fraud",
+                "self-referral",
+                "refunds",
+                "risk"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Affiliate bans",
+              "slug": "affiliate-bans",
+              "route": "/vendor/affiliates?tab=banned",
+              "nav_path": "Affiliates > Banned",
+              "description": "Ban an affiliate from one campaign or all of yours. Their links stop earning, and the reason stays on their record.",
+              "feature": "One switch shuts off a bad partner.",
+              "advantage": "No more commissions on their clicks.",
+              "benefit": "Your program stays clean.",
+              "promised_land": "Which means one bad actor can't keep costing you money.",
+              "tags": [
+                "ban",
+                "affiliates",
+                "suspend"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Invite affiliates",
+          "slug": "invite-affiliates",
+          "route": "/vendor/affiliates?tab=invite",
+          "nav_path": "Affiliates > Invite affiliates",
+          "description": "Invite the affiliates you already work with from a CSV or Excel file, by hand, or from the funnels you already sell with. Each person gets one email and joins your campaigns in one click. The Invites tab shows who opened, clicked, joined, or declined.",
+          "feature": "Bring your existing affiliates over in one invite.",
+          "advantage": "No application form for people you already trust.",
+          "benefit": "Your launch starts with partners on day one.",
+          "promised_land": "Which means the affiliates who made your last launch work are promoting this one this week.",
+          "tags": [
+            "invite",
+            "recruit",
+            "import",
+            "affiliates"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Performance",
+          "slug": "affiliate-performance",
+          "route": "/vendor/affiliates?tab=performance",
+          "nav_path": "Affiliates > Performance",
+          "description": "Per-affiliate grid: clicks, uniques, sales, gross/net sales, refunds, gross/net commissions, conversion, refund rate, EPC; CSV export.",
+          "feature": "Joins clicks, sales, and the commission ledger with plain Gross vs Net labels.",
+          "advantage": "You see who sends buyers and who sends refunds.",
+          "benefit": "You grow the right partnerships.",
+          "promised_land": "Which means you spend your JV time on the partners who actually move the needle.",
+          "tags": [
+            "affiliate performance",
+            "epc",
+            "refund rate",
+            "grid"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A dense performance grid shows serious partner analytics.",
+            "data_needed": "15+ affiliates with varied clicks, sales, and refund rates over 30 days.",
+            "url_hint": "/vendor/affiliates?tab=performance"
+          },
+          "children": []
+        },
+        {
+          "name": "Affiliate bonuses (vendor view)",
+          "slug": "vendor-affiliate-bonuses",
+          "route": "/vendor/affiliate-bonuses",
+          "nav_path": "Affiliates > Affiliate bonuses",
+          "description": "See the bonuses affiliates promise buyers on your products.",
+          "feature": "One view of every bonus attached to your offers.",
+          "advantage": "You know what buyers are being promised.",
+          "benefit": "No surprises from your partners' promotions.",
+          "promised_land": "Which means your brand stays protected while affiliates compete to sell it.",
+          "tags": [
+            "bonuses",
+            "affiliates",
+            "compliance"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Partnership Contracts",
+      "slug": "partnership-contracts",
+      "nav_path": "Affiliates > Partnership Contracts (Vendor); Network > Partnership Contracts (Affiliate)",
+      "summary": "Draft, sign, and keep joint-product and membership agreements.",
+      "features": [
+        {
+          "name": "Partnership contracts",
+          "slug": "partnership-contract-builder",
+          "route": "/partnership-contracts",
+          "nav_path": "Affiliates > Partnership Contracts; Network > Partnership Contracts",
+          "description": "Add partners by Pay email, record duties, set revenue shares to 100%, add terms, then send for signatures.",
+          "feature": "Sending locks the terms; each party signs in their own account; download a record or verification JSON with checksum.",
+          "advantage": "Joint ventures get written down before money moves.",
+          "benefit": "No more handshake-deal fights.",
+          "promised_land": "Which means you can partner with a friend and still be friends when the money comes in.",
+          "tags": [
+            "contracts",
+            "joint venture",
+            "revenue share",
+            "signature",
+            "agreement"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A contract with parties, shares, and signature status is a distinctive trust visual.",
+            "data_needed": "A sent contract with 2-3 partners, shares totaling 100%, one signed and one pending.",
+            "url_hint": "/partnership-contracts/:id"
+          },
+          "children": [
+            {
+              "name": "Contract record download",
+              "slug": "contract-record",
+              "route": "/partnership-contracts/:id",
+              "nav_path": "Contract > Download record / Verification JSON",
+              "description": "Printable record or JSON with the terms checksum.",
+              "feature": "A tamper-evident copy of what everyone signed.",
+              "advantage": "Proof when you need it.",
+              "benefit": "Peace of mind.",
+              "promised_land": "Which means a memory disagreement is settled by one file.",
+              "tags": [
+                "record",
+                "pdf",
+                "checksum",
+                "verification"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Page Tracking",
+      "slug": "page-tracking",
+      "nav_path": "Campaigns > Page Tracking",
+      "summary": "View counters for pages that live outside Pay.",
+      "features": [
+        {
+          "name": "Page view beacons",
+          "slug": "page-view-beacons",
+          "route": "/vendor/page-tracking",
+          "nav_path": "Campaigns > Page Tracking",
+          "description": "Named 1x1 pixel or async script beacons with views, uniques, and optional estimated value.",
+          "feature": "Track any external page with one snippet; IPs are stored hashed.",
+          "advantage": "You know which pages get seen.",
+          "benefit": "No heavy analytics setup.",
+          "promised_land": "Which means you can finally tell if anyone reads that bridge page.",
+          "tags": [
+            "page tracking",
+            "pixel",
+            "beacon",
+            "views"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Marketplace",
+      "slug": "marketplace",
+      "nav_path": "Sidebar > Marketplace; Public site > Marketplace",
+      "summary": "Public marketplace where affiliates find Live offers to promote. Anyone can browse it without signing in.",
+      "features": [
+        {
+          "name": "Offer marketplace",
+          "slug": "offer-marketplace",
+          "route": "/marketplace",
+          "nav_path": "Rail > Marketplace; Public site > Marketplace",
+          "description": "Browse Live listed campaigns with gravity, commission, price, categories, and billing-type filters. Visitors can browse without signing in and join free to promote one.",
+          "feature": "Gravity ranks offers by how many affiliates are actually making sales, weighted to recent activity.",
+          "advantage": "Affiliates find offers that are already selling.",
+          "benefit": "Vendors get discovered.",
+          "promised_land": "Which means affiliates pick winners on data, and good products find their sales force.",
+          "tags": [
+            "marketplace",
+            "gravity",
+            "clickbank",
+            "find offers",
+            "categories"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A listing grid with gravity scores and filters is the public face of the product.",
+            "data_needed": "12+ Live listed campaigns across categories with real gravity, EPC, and commission numbers.",
+            "url_hint": "/marketplace"
+          },
+          "children": [
+            {
+              "name": "Offer detail",
+              "slug": "offer-detail",
+              "route": "/marketplace",
+              "nav_path": "Marketplace > listing",
+              "description": "Description, price, commission, gravity, avg price/sale, avg monthly EPC, conversion, refund rate, billing type, trial.",
+              "feature": "Performance numbers up front before you apply.",
+              "advantage": "No blind promotions.",
+              "benefit": "You promote with confidence.",
+              "promised_land": "Which means you stop wasting a mailing on an offer that doesn't convert.",
+              "tags": [
+                "offer detail",
+                "epc",
+                "conversion",
+                "refund rate"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Sort and filter",
+              "slug": "marketplace-sort-filter",
+              "route": "/marketplace",
+              "nav_path": "Marketplace > sort / filters",
+              "description": "Sort by gravity, commission, newest, or price; filter by category and billing type.",
+              "feature": "Narrow to your niche and payout style.",
+              "advantage": "Find a fit in minutes.",
+              "benefit": "Less scrolling.",
+              "promised_land": "Which means your next promo is picked before your coffee cools.",
+              "tags": [
+                "sort",
+                "filter",
+                "billing type"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Apply or join",
+              "slug": "apply-to-program",
+              "route": "/marketplace",
+              "nav_path": "Marketplace > listing > Apply",
+              "description": "Join instantly or submit the vendor's application form and terms.",
+              "feature": "Clear status tracked on Promotions.",
+              "advantage": "You know where every application stands.",
+              "benefit": "No chasing vendors for a link.",
+              "promised_land": "Which means you get approved and promoting without a pile of emails.",
+              "tags": [
+                "apply",
+                "join program"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Affiliate Workspace",
+      "slug": "affiliate-workspace",
+      "nav_path": "Affiliate sidebar",
+      "summary": "Everything an affiliate needs: dashboard, links, promo assets, reports, vendors, and sub-affiliates.",
+      "features": [
+        {
+          "name": "Affiliate dashboard",
+          "slug": "affiliate-dashboard",
+          "route": "/affiliate/dashboard",
+          "nav_path": "Affiliate sidebar > Dashboard",
+          "description": "Opens on what you earned in the range. Clicks, Sales, Conversion rate, EPC, and Refunds each show their change, plus commission held for refunds, the next release, your last 10 sales, and your top offers.",
+          "feature": "Commissions and what each vendor owes you on the same screen.",
+          "advantage": "You know what you earned, who owes it, and when it is due.",
+          "benefit": "Your side income feels real.",
+          "promised_land": "Which means you check one screen in the morning and know your day is paid.",
+          "tags": [
+            "affiliate dashboard",
+            "commissions",
+            "earnings"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Earnings figures plus money owed by vendor read instantly.",
+            "data_needed": "An affiliate with commissions across several vendors, some due and some paid.",
+            "url_hint": "/affiliate/dashboard"
+          },
+          "children": []
+        },
+        {
+          "name": "My Promotions",
+          "slug": "my-promotions",
+          "route": "/affiliate/promotions",
+          "nav_path": "Affiliate menu > Promotions",
+          "description": "Totals, status filters, sorting, your share link per campaign, and each vendor's partner policy and bonus progress.",
+          "feature": "Friendly links like /go/yourname/campaign plus live bonus progress.",
+          "advantage": "Your links, terms, and bonus progress in one list.",
+          "benefit": "You know what to push next.",
+          "promised_land": "Which means you spend your promo time on the offer closest to paying a bonus.",
+          "tags": [
+            "promotions",
+            "share link",
+            "friendly link",
+            "bonus progress"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Username for links",
+              "slug": "affiliate-username",
+              "route": "/affiliate/promotions",
+              "nav_path": "Promotions > Set username",
+              "description": "Pick a unique, permanent username that starts every friendly link.",
+              "feature": "Readable links with your name in them.",
+              "advantage": "Links look trustworthy.",
+              "benefit": "Your brand travels with every click.",
+              "promised_land": "Which means people click a link that looks like you, not a string of junk.",
+              "tags": [
+                "username",
+                "vanity link"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Share & track",
+              "slug": "share-and-track",
+              "route": "/affiliate/promotions",
+              "nav_path": "Promotions > campaign > Share & track",
+              "description": "Add a label, share to Email, WhatsApp, Facebook, or X, download a QR PNG, and test the link.",
+              "feature": "Labels flow into click, opt-in, and sale reports on the same 60-day last-click tracking.",
+              "advantage": "You see which channel sold.",
+              "benefit": "You post smarter.",
+              "promised_land": "Which means you stop guessing whether YouTube or email pays your bills.",
+              "tags": [
+                "share",
+                "qr",
+                "labels",
+                "social share"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Share sheet with channels and QR is a friendly, visual moment.",
+                "data_needed": "An approved campaign with a label typed in and the QR preview showing.",
+                "url_hint": "/affiliate/promotions"
+              },
+              "children": []
+            },
+            {
+              "name": "Affiliate bonuses",
+              "slug": "affiliate-bonuses",
+              "route": "/affiliate/bonuses",
+              "nav_path": "Promotions > Bonuses; campaign card > Add bonuses",
+              "description": "Give buyers your own extras for buying through your link. Pick which bonuses come with each product and price point. After a referred buyer's first purchase, Pay emails the bonuses and adds them to the receipt. Deliver them as links, files, Courses plans, webhooks, or automation apps.",
+              "feature": "Bonuses that deliver themselves to your referred buyers.",
+              "advantage": "No chasing receipts or sending files by hand.",
+              "benefit": "Your offer beats every other affiliate's, and you never lift a finger to deliver it.",
+              "promised_land": "Which means buyers pick your link, and you spend your time promoting instead of doing admin.",
+              "tags": [
+                "bonuses",
+                "affiliate",
+                "delivery",
+                "automatic"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Saved tracking links",
+          "slug": "saved-tracking-links",
+          "route": "/affiliate/links",
+          "nav_path": "Affiliate menu > Tools > Tracking Links",
+          "description": "Saved links with UTM tags and stats for clicks, uniques, opt-ins, opt-in rate, sales, and link health.",
+          "feature": "Check now tests the link, your approval, the program, and whether the campaign is Live.",
+          "advantage": "You catch broken links before you send traffic.",
+          "benefit": "No wasted clicks.",
+          "promised_land": "Which means your paid ad never points at a dead offer.",
+          "tags": [
+            "tracking links",
+            "utm",
+            "link health",
+            "opt-ins"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Link list with health badges is useful but table-heavy.",
+            "data_needed": "5+ saved links with clicks, opt-ins, and sales; one with a health warning.",
+            "url_hint": "/affiliate/links"
+          },
+          "children": [
+            {
+              "name": "Link Analytics Detail",
+              "slug": "link-analytics-detail",
+              "route": "/affiliate/links",
+              "nav_path": "Tracking Links > link",
+              "description": "Drill-down stats for one saved link.",
+              "feature": "Per-link view of the funnel from click to sale.",
+              "advantage": "You see where a link leaks.",
+              "benefit": "Fix the right thing.",
+              "promised_land": "Which means small tweaks turn into bigger checks.",
+              "tags": [
+                "link analytics"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Affiliate portal (public view)",
+          "slug": "affiliate-portal-public",
+          "route": "/portal/:permalink",
+          "nav_path": "Portal URL; Promotions > portal",
+          "description": "Affiliates see their link at the top with Copy and Open, a Start here section, a menu of every section, stats for any date range, and a tile for each kind of promo material.",
+          "feature": "Copy fills your link and name into every swipe automatically.",
+          "advantage": "Promoting takes a copy and paste.",
+          "benefit": "Launch prep drops to minutes.",
+          "promised_land": "Which means you can promote three launches in the time one used to take.",
+          "tags": [
+            "portal",
+            "promo assets",
+            "copy swipe",
+            "jv page"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "The enrolled portal view with stats and asset tabs shows the affiliate's side.",
+            "data_needed": "An enrolled affiliate with hops, sales, and a vendor portal full of swipes and banners.",
+            "url_hint": "/portal/:permalink"
+          },
+          "children": []
+        },
+        {
+          "name": "Affiliate reports",
+          "slug": "affiliate-reports",
+          "route": "/affiliate/reports",
+          "nav_path": "Affiliate menu > Sales and Reporting",
+          "description": "Transactions with date filter and CSV, plus analytics with earnings trends, top programs, and traffic.",
+          "feature": "Ledger and charts in one place.",
+          "advantage": "You know your best programs.",
+          "benefit": "Clear picture of your income.",
+          "promised_land": "Which means you double down on what pays and drop what doesn't.",
+          "tags": [
+            "reports",
+            "earnings",
+            "analytics",
+            "csv"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Earnings trend charts are visual.",
+            "data_needed": "90 days of commissions across several programs.",
+            "url_hint": "/affiliate/reports?tab=analytics"
+          },
+          "children": []
+        },
+        {
+          "name": "My Vendors",
+          "slug": "my-vendors",
+          "route": "/affiliate/vendors",
+          "nav_path": "Affiliate menu > Network > My Vendors",
+          "description": "Each vendor you promote with your sales, earnings, and campaigns, plus invitations from vendors you can join or turn down.",
+          "feature": "Your relationships grouped by vendor.",
+          "advantage": "You know who your best partners are.",
+          "benefit": "Stronger relationships.",
+          "promised_land": "Which means you know who to call first when you want a bigger deal.",
+          "tags": [
+            "vendors",
+            "relationships"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Sub-Affiliates",
+          "slug": "sub-affiliates",
+          "route": "/affiliate/sub-affiliates",
+          "nav_path": "Affiliate menu > Network > Sub-Affiliates",
+          "description": "Affiliates you recruited on two-tier campaigns, with sales, net sales, and override earnings.",
+          "feature": "Recruitment link records your recruits permanently for that campaign.",
+          "advantage": "You earn on your network's sales.",
+          "benefit": "Income beyond your own clicks.",
+          "promised_land": "Which means the affiliates you mentor keep paying you long after you introduce them.",
+          "tags": [
+            "sub-affiliates",
+            "two-tier",
+            "recruit",
+            "override"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Affiliate Programs (legacy)",
+          "slug": "affiliate-programs-legacy",
+          "route": "/affiliate/programs",
+          "nav_path": "Direct URL (not in sidebar)",
+          "description": "Older list of My Programs and Available Programs with your link.",
+          "feature": "Keeps old bookmarks working.",
+          "advantage": "No broken pages.",
+          "benefit": "Continuity.",
+          "promised_land": "Which means nothing you saved breaks.",
+          "tags": [
+            "programs",
+            "legacy"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Commissions & Payouts",
+      "slug": "wallet-payouts",
+      "nav_path": "Rail > Money",
+      "summary": "Affiliates see every dollar they are owed, by vendor and by sale. Vendors pay their own affiliates from one payout ledger.",
+      "features": [
+        {
+          "name": "Earnings",
+          "slug": "earnings",
+          "route": "/earnings",
+          "nav_path": "Money > Earnings; Top bar > Earnings",
+          "description": "One total of everything you are owed, with tabs for Owed, Coming due, and Payments. Each vendor opens in a side drawer with their balance, the sales behind it, the payments they sent, and how they pay you.",
+          "feature": "The 30,000-foot total and the single sale behind it, a click apart.",
+          "advantage": "No spreadsheet to work out who still has to pay you.",
+          "benefit": "You chase the right vendor with the facts in hand.",
+          "promised_land": "Which means you know what is coming, from whom, and when.",
+          "tags": [
+            "owed",
+            "commissions",
+            "vendors",
+            "balance"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Owed by vendor",
+              "slug": "owed-by-vendor",
+              "route": "/earnings",
+              "nav_path": "Earnings > Owed",
+              "description": "Each vendor you promote on one row: what they owe you, what is due now, what is still inside its refund buffer, and what they have already paid.",
+              "feature": "Every vendor's balance side by side.",
+              "advantage": "You see at a glance who is current and who is late.",
+              "benefit": "Your partnerships stay honest.",
+              "promised_land": "Which means a late payment never slips by unnoticed.",
+              "tags": [
+                "vendors",
+                "owed",
+                "due"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Coming due",
+              "slug": "coming-due",
+              "route": "/earnings?tab=coming",
+              "nav_path": "Earnings > Coming due",
+              "description": "Every commission still waiting out its refund buffer, with the sale, rate, tier, and the date it comes due.",
+              "feature": "Every cent explained, down to the due date.",
+              "advantage": "No mystery deductions.",
+              "benefit": "Total trust in your numbers.",
+              "promised_land": "Which means you never have to email a vendor asking where a commission went.",
+              "tags": [
+                "ledger",
+                "commission",
+                "due date",
+                "status"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Payouts received",
+              "slug": "payouts-received",
+              "route": "/earnings?tab=payments",
+              "nav_path": "Earnings > Payments",
+              "description": "Each payment a vendor sent you, with the commissions it covered and how it was paid.",
+              "feature": "A receipt for every payout.",
+              "advantage": "Easy to match against your bank.",
+              "benefit": "Clean books.",
+              "promised_land": "Which means tax time is a download, not a hunt.",
+              "tags": [
+                "payouts",
+                "history",
+                "receipts"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Pay your affiliates",
+          "slug": "affiliate-payouts",
+          "route": "/vendor/affiliates/payouts",
+          "nav_path": "Affiliates > Pay affiliates",
+          "description": "Your payout ledger: what you owe each affiliate, what is due now, and what is still waiting out its refund buffer. Pay in one click from your own PayPal (or turn on autopay), run a mass payout, download ACH, wire, or check files, or mark a payment made another way with its transaction ID and receipt.",
+          "feature": "One list of every commission you owe, ready to pay.",
+          "advantage": "No exporting sales to work out commissions by hand.",
+          "benefit": "Affiliates are paid on time, every time.",
+          "promised_land": "Which means your best partners keep promoting you because you pay like clockwork.",
+          "tags": [
+            "payouts",
+            "pay affiliates",
+            "ledger",
+            "paypal",
+            "ach",
+            "mass pay"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Due dates and refund buffer",
+              "slug": "due-dates-refund-buffer",
+              "route": "/vendor/affiliates/settings",
+              "nav_path": "Affiliates > Program settings",
+              "description": "Choose how many days a commission waits before it is due, so refunds land before you pay.",
+              "feature": "Refunds are settled before money goes out.",
+              "advantage": "You stop paying commission on sales that get refunded.",
+              "benefit": "Fewer clawbacks to chase.",
+              "promised_land": "Which means you never pay twice for the same refunded sale.",
+              "tags": [
+                "due date",
+                "refund buffer",
+                "hold"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Payment history",
+              "slug": "payment-history",
+              "route": "/vendor/affiliates/payments",
+              "nav_path": "Affiliates > Payment history",
+              "description": "Every payout you sent, with what it paid off, how it was sent, and the mass-pay or bank files behind it.",
+              "feature": "A record of every payment to every affiliate.",
+              "advantage": "No digging through PayPal or bank statements.",
+              "benefit": "Disputes end with a receipt.",
+              "promised_land": "Which means \"I never got paid\" is answered in one click.",
+              "tags": [
+                "payment history",
+                "payouts",
+                "receipts"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Tax form before payout",
+              "slug": "tax-gated-payouts",
+              "route": "/vendor/affiliates/tax",
+              "nav_path": "Affiliates > Tax forms",
+              "description": "An affiliate's commissions can't be paid until their tax profile (W-9 or W-8) is on file. The ledger shows who is waiting on one.",
+              "feature": "No payout goes to someone without a tax form.",
+              "advantage": "You stay on the right side of year-end reporting.",
+              "benefit": "Compliance without a checklist.",
+              "promised_land": "Which means January doesn't start with chasing forms.",
+              "tags": [
+                "tax",
+                "w-9",
+                "w-8",
+                "compliance"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Advances",
+              "slug": "commission-advances",
+              "route": "/vendor/affiliates/payouts",
+              "nav_path": "Affiliates > Pay affiliates > Advance",
+              "description": "Pay a trusted affiliate before their commissions are due. The advance is recorded in the ledger and any later refund comes out of their next payout.",
+              "feature": "Reward a top partner early without losing track.",
+              "advantage": "Advances never get forgotten.",
+              "benefit": "Your best people feel looked after.",
+              "promised_land": "Which means a big launch partner gets paid fast and your books still balance.",
+              "tags": [
+                "advance",
+                "early payout"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Refunds and chargebacks",
+              "slug": "refunds-chargebacks",
+              "route": "/vendor/affiliates/payouts",
+              "nav_path": "Affiliates > Pay affiliates",
+              "description": "A refund or chargeback reverses the commission. If it was already paid, the amount is owed back and comes out of the affiliate's next payout.",
+              "feature": "Reversals are automatic and explained.",
+              "advantage": "No manual clawback maths.",
+              "benefit": "Your numbers always match your processor.",
+              "promised_land": "Which means a chargeback costs you the sale, not the commission too.",
+              "tags": [
+                "refund",
+                "chargeback",
+                "clawback"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Year-end tax documents",
+              "slug": "year-end-tax-docs",
+              "route": "/vendor/affiliates/tax",
+              "nav_path": "Affiliates > Tax forms",
+              "description": "Yearly totals per affiliate, ready for 1099s, built from the payouts you recorded.",
+              "feature": "The numbers your accountant asks for, in one export.",
+              "advantage": "No adding up a year of payouts.",
+              "benefit": "Tax season is quiet.",
+              "promised_land": "Which means your 1099s are done in an afternoon.",
+              "tags": [
+                "1099",
+                "tax",
+                "year end"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Account setup",
+          "slug": "payout-information",
+          "route": "/account-setup",
+          "nav_path": "Money > Account setup",
+          "description": "One page with tabs for business details, how you get paid by the vendors you promote, your tax form, and Pay's fees. A status at the top lists only what is left, each with Fix this. Your Stripe or PayPal connection lives in Settings > Payment Gateways.",
+          "feature": "Everything you need to sell and get paid, in one place, with green checks as you finish each part.",
+          "advantage": "Your details are asked once and filled in for you where they repeat.",
+          "benefit": "Selling and getting paid without the hassle.",
+          "promised_land": "Which means you connect your processor once and every campaign is ready to take money.",
+          "tags": [
+            "account setup",
+            "payout",
+            "tax",
+            "w-9",
+            "fees"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Account & Integrations",
+      "slug": "account-integrations",
+      "nav_path": "Rail > Settings",
+      "summary": "Profile, preferences, customer emails, notifications, and integrations through The CRM Platform.",
+      "features": [
+        {
+          "name": "Profile",
+          "slug": "profile",
+          "route": "/profile",
+          "nav_path": "Settings > Profile",
+          "description": "Photo, username, name, email, phone, time zone, account type, and status.",
+          "feature": "Your identity in one place with unsaved-change warnings.",
+          "advantage": "Keep details right.",
+          "benefit": "Everything stays tidy.",
+          "promised_land": "Which means buyers and partners always see the right name.",
+          "tags": [
+            "profile",
+            "account"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Preferences",
+          "slug": "settings",
+          "route": "/settings",
+          "nav_path": "Settings > Preferences",
+          "description": "Notification switches that save at once, Dark mode, sign-in security through your The CRM Platform account, and account deletion.",
+          "feature": "Notifications, appearance, and security in one clean column.",
+          "advantage": "Your account is locked down and in your language.",
+          "benefit": "Comfort and safety.",
+          "promised_land": "Which means you work in the language you think in, with your earnings protected.",
+          "tags": [
+            "preferences",
+            "notifications",
+            "dark mode",
+            "security",
+            "delete account"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Customer emails",
+          "slug": "customer-emails",
+          "route": "/settings/buyer-emails",
+          "nav_path": "Settings > Customer emails",
+          "description": "Pay writes every receipt, welcome, refund, cancellation, and cart reminder email. Turn on a note from you at the bottom of any of them, with Personalize details and Write with AI, and see a live preview.",
+          "feature": "Ready-made customer emails with room for your own note.",
+          "advantage": "Every buyer email is correct and on time, and still sounds a little like you.",
+          "benefit": "No email setup before your first sale.",
+          "promised_land": "Which means your customers hear from you the moment they buy, without you writing a word.",
+          "tags": [
+            "customer emails",
+            "receipts",
+            "cart recovery",
+            "note"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Integrations and team",
+          "slug": "integrations",
+          "route": "/integrations",
+          "nav_path": "Settings > Integrations; Settings > Team",
+          "description": "Integrations, webhooks, automations, and team workspaces are set up once in The CRM Platform for every app. Pay sends every sale, renewal, refund, chargeback, cancellation, and abandoned cart there. Webhooks you added in Pay before keep working.",
+          "feature": "Every Pay event already flows into The CRM Platform automations, with nothing to connect.",
+          "advantage": "Sales and new affiliates can trigger your other tools.",
+          "benefit": "Your stack works together.",
+          "promised_land": "Which means a sale can tag the buyer, ping your team, and update your CRM without you touching it.",
+          "tags": [
+            "webhooks",
+            "zapier",
+            "integrations",
+            "automation"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Vendor notifications",
+          "slug": "vendor-notifications",
+          "route": "/vendor/notifications",
+          "nav_path": "Top bar > Bell",
+          "description": "Notification feed with an unread count on the bell; refund requests offer Save Sale (send a response) or Accept Refund.",
+          "feature": "You get a chance to talk to the buyer before a refund goes through.",
+          "advantage": "Some refunds turn back into happy customers.",
+          "benefit": "Less money walks out the door.",
+          "promised_land": "Which means one kind reply can keep a sale you thought was lost.",
+          "tags": [
+            "notifications",
+            "refund request",
+            "save the sale"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Pay Agent",
+      "slug": "pay-agent",
+      "nav_path": "Top bar > Agent",
+      "summary": "An account-scoped AI assistant that answers questions and proposes changes you approve.",
+      "features": [
+        {
+          "name": "Agent chat",
+          "slug": "agent-chat",
+          "route": "/vendor/dashboard",
+          "nav_path": "Top bar > Agent > Chat",
+          "description": "Ask questions like 'How did my campaigns do last week?'",
+          "feature": "It only sees your own data, so answers are about your business.",
+          "advantage": "Get answers without building a report.",
+          "benefit": "Data feels conversational.",
+          "promised_land": "Which means you get the answer while the question is still on your mind.",
+          "tags": [
+            "ai",
+            "agent",
+            "chat",
+            "assistant"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Chat panel over the dashboard shows AI help in context.",
+            "data_needed": "A real question with an answer citing the user's campaign numbers.",
+            "url_hint": "/vendor/dashboard"
+          },
+          "children": []
+        },
+        {
+          "name": "Agent approvals",
+          "slug": "agent-approvals",
+          "route": "/vendor/dashboard",
+          "nav_path": "Top bar > Agent > Approvals",
+          "description": "Proposed live changes wait in Approvals; a badge counts pending items.",
+          "feature": "Nothing changes until you approve.",
+          "advantage": "AI help without AI surprises.",
+          "benefit": "You stay in charge.",
+          "promised_land": "Which means you can let the agent do the busywork and still sleep at night.",
+          "tags": [
+            "approvals",
+            "human in the loop",
+            "ai"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Customer Billing Portal",
+      "slug": "billing-portal",
+      "nav_path": "Receipt > Access Billing Portal",
+      "summary": "Buyer self-service with no Pay account: purchases and subscriptions behind a 6-digit email code.",
+      "features": [
+        {
+          "name": "Billing portal login",
+          "slug": "billing-portal-login",
+          "route": "/billing-portal-login",
+          "nav_path": "Receipt > Access Billing Portal",
+          "description": "Buyer enters email and a 6-digit code.",
+          "feature": "No password for buyers to forget.",
+          "advantage": "Buyers help themselves.",
+          "benefit": "Fewer support emails.",
+          "promised_land": "Which means your inbox isn't a billing help desk.",
+          "tags": [
+            "billing portal",
+            "otp",
+            "customer login"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Billing dashboard",
+          "slug": "billing-dashboard",
+          "route": "/billing-dashboard",
+          "nav_path": "Billing portal > after code",
+          "description": "Purchase History and Subscriptions with period, status, and next billing date.",
+          "feature": "Buyers see every charge and renewal on their own.",
+          "advantage": "No 'what's this charge?' disputes.",
+          "benefit": "Fewer chargebacks.",
+          "promised_land": "Which means buyers feel respected and stay subscribed.",
+          "tags": [
+            "subscriptions",
+            "purchase history",
+            "self-service"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Admin Panel",
+      "slug": "admin-panel",
+      "nav_path": "Settings > Admin shield (staff only)",
+      "summary": "Staff tools for users, money, risk, and support. Not a customer feature.",
+      "features": [
+        {
+          "name": "Admin dashboard and users",
+          "slug": "admin-dashboard-users",
+          "route": "/admin/dashboard",
+          "nav_path": "Settings > Admin shield (staff only)",
+          "description": "To-do and Business home pages, an Accounts list with tabs and a quick-look side panel, step-by-step application reviews, and admin roles.",
+          "feature": "One console for the whole marketplace.",
+          "advantage": "Staff can help customers fast.",
+          "benefit": "A well-run platform.",
+          "promised_land": "Which means sellers get quick, informed support when they need it.",
+          "tags": [
+            "admin",
+            "users",
+            "roles"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Money operations",
+          "slug": "admin-money",
+          "route": "/admin/money/revenue",
+          "nav_path": "Admin > Money > Revenue / Transactions / Payment connections",
+          "description": "Transactions, connected payment accounts, revenue, and super-admin sale lookup with the commission breakdown.",
+          "feature": "Every sale traceable end to end.",
+          "advantage": "Support questions get solved with facts.",
+          "benefit": "Trust in the money.",
+          "promised_land": "Which means sellers and affiliates get paid right, on time.",
+          "tags": [
+            "admin",
+            "payouts",
+            "operations"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Refunds, chargebacks, and risk",
+          "slug": "admin-risk",
+          "route": "/admin/risk",
+          "nav_path": "Admin > Refund Queue / Chargebacks / Risk Management",
+          "description": "Refund queue, chargeback handling, and risk flags, rules, and log.",
+          "feature": "Fraud and refund abuse are watched centrally.",
+          "advantage": "Honest sellers are protected.",
+          "benefit": "A cleaner marketplace.",
+          "promised_land": "Which means your offer sits next to trustworthy ones, not scams.",
+          "tags": [
+            "refunds",
+            "chargebacks",
+            "risk",
+            "fraud"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Support, AI insights, and payment integrations",
+          "slug": "admin-support-ai",
+          "route": "/admin/support",
+          "nav_path": "Admin > Support Requests / AI Insights / Payment Integrations",
+          "description": "Support request queue, the Pay Agent for staff, and each vendor's connected Stripe or PayPal account at a glance.",
+          "feature": "Staff can see which processor a vendor sells through when helping them.",
+          "advantage": "Checkout stays up.",
+          "benefit": "Reliable selling.",
+          "promised_land": "Which means your buy button works even when one processor has a bad day.",
+          "tags": [
+            "support",
+            "ai insights",
+            "payment gateways"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "sales-flow-canvas",
+    "campaign-dashboard",
+    "draft-test-live",
+    "checkout-designer",
+    "portal-editor",
+    "offer-marketplace",
+    "vendor-analytics",
+    "earnings",
+    "leaderboards",
+    "affiliate-portal-public",
+    "sales-proof-widget",
+    "partnership-contract-builder"
+  ],
+  "motion_moments": [
+    {
+      "slug": "sales-flow-canvas",
+      "title": "Build a funnel by dragging cards",
+      "steps": [
+        "Open a sales flow canvas with a main product card",
+        "Drag an upsell card onto the canvas",
+        "Watch the connection line snap from main product to upsell",
+        "Drop a downsell under the upsell"
+      ],
+      "duration_s": 6,
+      "route": "/vendor/sales-flow/:id"
+    },
+    {
+      "slug": "draft-test-live",
+      "title": "Test the whole funnel, no card",
+      "steps": [
+        "Flip the campaign switch from Draft to Test",
+        "Click copy test checkout link",
+        "Open the checkout and complete a Test Mode order",
+        "Return and see the TEST order, then Clear test orders"
+      ],
+      "duration_s": 7,
+      "route": "/vendor/campaign/:id"
+    },
+    {
+      "slug": "merge-tokens",
+      "title": "Swipe that writes itself for every affiliate",
+      "steps": [
+        "Open Portal Editor > Swipes",
+        "Click the {{affiliate_link}} token chip",
+        "Live preview fills in a sample affiliate link and name"
+      ],
+      "duration_s": 5,
+      "route": "/vendor/portal/:funnelId/:flowId"
+    },
+    {
+      "slug": "share-and-track",
+      "title": "Label, share, and QR a link",
+      "steps": [
+        "Click Share & track on a campaign",
+        "Type 'YouTube launch' as the label",
+        "See /youtube-launch appear on the link",
+        "Download the QR code"
+      ],
+      "duration_s": 5,
+      "route": "/affiliate/promotions"
+    }
+  ],
+  "navigation_note": "User asked to link the Feature Atlas in the the crm platform footer; main nav/dropdown placement is at the builder's discretion (not a feature of this app).",
+  "feature_count": 126
+}

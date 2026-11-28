@@ -1,0 +1,916 @@
+{
+  "app": "Apps",
+  "slug": "apps",
+  "site_page": "/apps/",
+  "tagline": "Describe the app you need. Get a working one, with sign-in and a database.",
+  "elevator_pitch": "Apps turns a plain-English description into a working web application. Every app starts with sign-in, its own database, email, file uploads and payments already built, so the AI assistant spends its time on your idea. You click through the real app as it is built, change anything by chat, by clicking or in the code, then publish it to its own address. Keep a copy of the code in your code library.",
+  "in_app_guide_route": "/guide",
+  "scope_note": "Mapped from the Apps code in the Pages repository (AppDashboard, the app editor layout, the Files, Data, History, Deployments, Secrets and GitHub tabs, and the starter kits) as shipped on 2026-10-11. Importing an app from GitHub was removed on that date: every app starts from New app. Working in branches other than the repository's main one, and storage limits, are not built and are left out.",
+  "areas": [
+    {
+      "name": "Dashboard & Apps",
+      "slug": "dashboard",
+      "nav_path": "Dashboard (Your apps)",
+      "summary": "Home screen after sign-in. Every app you are building, each a working application with its own logins and data.",
+      "features": [
+        {
+          "name": "Your apps",
+          "slug": "your-apps",
+          "route": "/",
+          "nav_path": "Dashboard > Your apps",
+          "description": "Every app as a card with a picture of its first screen and when it was last changed.",
+          "feature": "One screen that lists every app you are building.",
+          "advantage": "Each card shows a real picture of the app, taken from the running app.",
+          "benefit": "You find the app you want and open it in one click.",
+          "promised_land": "Which means your client portal, your booking tool and your internal tracker sit side by side, ready to open.",
+          "tags": [
+            "dashboard",
+            "apps",
+            "thumbnails"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "New app",
+          "slug": "new-app",
+          "route": "/",
+          "nav_path": "Dashboard > New app",
+          "description": "Give the app a name and, if you like, one or two sentences about what it should do. It opens in the editor with the assistant ready.",
+          "feature": "A new app from a name and a sentence.",
+          "advantage": "The app starts with a database, sign-in, email, file uploads and payments already in place, so the assistant builds on tested parts.",
+          "benefit": "You skip the weeks of setup every application normally needs.",
+          "promised_land": "Which means you are describing your actual idea in the first minute, not wiring up logins.",
+          "tags": [
+            "create",
+            "new app",
+            "starter"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Delete an app",
+          "slug": "delete-app",
+          "route": "/",
+          "nav_path": "Dashboard > App card > ••• > Delete",
+          "description": "Remove an app you no longer need, after a confirmation.",
+          "feature": "A delete action on every app card.",
+          "advantage": "It asks first, so nothing is removed by a slip of the mouse.",
+          "benefit": "Your dashboard stays tidy.",
+          "promised_land": "Which means the experiments you abandoned do not crowd the apps you run your business on.",
+          "tags": [
+            "delete",
+            "housekeeping"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Building with the Assistant",
+      "slug": "assistant",
+      "nav_path": "Editor > Chat",
+      "summary": "Describe what the app should do in plain English. The assistant writes the screens, the database tables and the logic, and you watch the app change.",
+      "features": [
+        {
+          "name": "Build by chat",
+          "slug": "build-by-chat",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Chat",
+          "description": "Tell the assistant what you want: a screen, a form, a rule, a report. It writes the code, adds any database tables it needs and updates the running app.",
+          "feature": "An AI assistant that builds a working application from your description.",
+          "advantage": "It builds real screens backed by a real database, not a mock-up. What you see is the app your users will use.",
+          "benefit": "You get software made for the way your business works, without hiring a developer.",
+          "promised_land": "Which means the tool you have been describing to people for a year exists by this afternoon.",
+          "tags": [
+            "ai",
+            "chat",
+            "assistant",
+            "build",
+            "no code"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Screens only signed-in people can see",
+          "slug": "protected-screens",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Chat",
+          "description": "Ask for a screen that needs sign-in and the assistant uses the built-in login. Each person sees their own records.",
+          "feature": "Private screens that use the app's own accounts.",
+          "advantage": "The assistant builds on the tested sign-in that ships with every app. It never invents its own.",
+          "benefit": "Your customers' data stays behind a login from day one.",
+          "promised_land": "Which means you can hand a client the address and trust that they only see what is theirs.",
+          "tags": [
+            "sign-in",
+            "private",
+            "accounts",
+            "security"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Attach pictures to a message",
+          "slug": "chat-images",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Chat > +",
+          "description": "Add a screenshot or sketch to your message and the assistant uses it as a reference.",
+          "feature": "Images in the chat.",
+          "advantage": "Show the assistant the layout you want. No need to describe it.",
+          "benefit": "You get closer to what you pictured on the first try.",
+          "promised_land": "Which means a photo of a whiteboard sketch can become a working screen.",
+          "tags": [
+            "images",
+            "reference",
+            "screenshot"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Conversations",
+          "slug": "conversations",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Chat > History",
+          "description": "Keep separate conversations for separate pieces of work and go back to any of them.",
+          "feature": "Saved chat threads per app.",
+          "advantage": "Each piece of work keeps its own thread, so one job does not bury another.",
+          "benefit": "You can pick up last week's work without scrolling.",
+          "promised_land": "Which means the reasoning behind every change is still there when you need it.",
+          "tags": [
+            "chat history",
+            "sessions"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Fix this",
+          "slug": "fix-this",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Browser View > Fix this",
+          "description": "When a screen throws an error, a bar shows the message with a Fix this button. One click sends the error and the screen to the assistant.",
+          "feature": "A one-click repair for errors in the running app.",
+          "advantage": "The assistant gets the exact error and where it happened. You do not have to copy anything.",
+          "benefit": "A broken screen is a ten-second detour, not a dead end.",
+          "promised_land": "Which means you never have to read an error message to keep building.",
+          "tags": [
+            "errors",
+            "debugging",
+            "repair"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Browser View",
+      "slug": "browser-view",
+      "nav_path": "Editor > Browser View",
+      "summary": "The real, running app, beside the chat. Click through it the way your users will.",
+      "features": [
+        {
+          "name": "The running app",
+          "slug": "running-app",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Browser View",
+          "description": "The first tab is always the live app. Links, forms and sign-in all work, with a back button, a reload button and the current address.",
+          "feature": "A working preview that is the app itself.",
+          "advantage": "You test real behaviour as you build: sign up, add a record, see it saved.",
+          "benefit": "You know it works because you just used it.",
+          "promised_land": "Which means there is no gap between the demo and the product.",
+          "tags": [
+            "preview",
+            "live app",
+            "testing"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Device sizes",
+          "slug": "device-sizes",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Top bar > Desktop / Tablet / Phone",
+          "description": "See the app at desktop, tablet and phone width.",
+          "feature": "Three screen sizes in one click.",
+          "advantage": "Check the phone layout without picking up a phone.",
+          "benefit": "Your app is usable wherever your customers open it.",
+          "promised_land": "Which means the person checking an order on the train has as good a time as the one at a desk.",
+          "tags": [
+            "responsive",
+            "mobile",
+            "tablet"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Edit on canvas",
+          "slug": "edit-on-canvas",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Browser View > Edit on canvas",
+          "description": "Turn the switch on to click any element and change it directly, then turn it off to use the app again.",
+          "feature": "A switch between using the app and editing it by hand.",
+          "advantage": "Small changes take a click. You do not need to write a message for them.",
+          "benefit": "You polish wording and looks yourself, at once.",
+          "promised_land": "Which means the last ten percent of fit and finish is yours to control.",
+          "tags": [
+            "visual editing",
+            "select",
+            "canvas"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Style Editor",
+              "slug": "style-editor",
+              "route": "/editor/:id",
+              "nav_path": "Edit on canvas > Select an element > Pencil",
+              "description": "Change text, colour, size, spacing, borders and more for the selected element.",
+              "feature": "Visual style controls for any element.",
+              "advantage": "The change shows at once and is saved into the app's code.",
+              "benefit": "You adjust the look without describing it.",
+              "promised_land": "Which means the button is exactly the shade you wanted.",
+              "tags": [
+                "styles",
+                "design",
+                "colour",
+                "spacing"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Edit text in place",
+              "slug": "edit-text",
+              "route": "/editor/:id",
+              "nav_path": "Edit on canvas > Double-click text",
+              "description": "Double-click a heading or label and type the new wording.",
+              "feature": "Direct text editing on the page.",
+              "advantage": "No message to the assistant, no waiting.",
+              "benefit": "Fixing a typo takes two seconds.",
+              "promised_land": "Which means your wording is always your own.",
+              "tags": [
+                "text",
+                "copy",
+                "wording"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Ask the assistant about an element",
+              "slug": "ask-about-element",
+              "route": "/editor/:id",
+              "nav_path": "Edit on canvas > Select an element > Bolt",
+              "description": "Select an element and send it to the chat, so your request is about exactly that thing.",
+              "feature": "A selected element as the subject of your message.",
+              "advantage": "The assistant knows which part you mean without a description.",
+              "benefit": "Requests land on the right spot the first time.",
+              "promised_land": "Which means \"make this bigger\" does what you meant.",
+              "tags": [
+                "select",
+                "assistant",
+                "context"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Undo and redo",
+          "slug": "undo-redo",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Top bar > Undo / Redo",
+          "description": "Step back or forward through every saved change, whether you or the assistant made it.",
+          "feature": "Undo and redo for the whole app.",
+          "advantage": "Every change is a step you can take back, including a whole chat turn.",
+          "benefit": "You can try an idea without fear.",
+          "promised_land": "Which means a wrong turn costs one click.",
+          "tags": [
+            "undo",
+            "redo",
+            "safety"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Sign-in, Data and Built-in Kits",
+      "slug": "kits",
+      "nav_path": "Every new app",
+      "summary": "The parts every application needs, already built and tested in each new app: accounts, a database, email, file uploads and payments.",
+      "features": [
+        {
+          "name": "Built-in sign-in",
+          "slug": "sign-in",
+          "route": "/editor/:id",
+          "nav_path": "Your app > Sign in / Create an account",
+          "description": "Every app has sign up, sign in, sign out and forgot-password screens. Accounts are stored in the app's own database, with passwords hashed.",
+          "feature": "A complete login system in every app.",
+          "advantage": "It is the same tested code in every app, so you never depend on a login the AI made up.",
+          "benefit": "Your users can create accounts the day you publish.",
+          "promised_land": "Which means you can charge for access, keep records per customer and know who did what.",
+          "tags": [
+            "authentication",
+            "login",
+            "accounts",
+            "passwords",
+            "sign up"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Your app's own database",
+          "slug": "database",
+          "route": "/editor/:id",
+          "nav_path": "Your app > Data",
+          "description": "Each app gets its own PostgreSQL database. The assistant adds tables as the app grows.",
+          "feature": "A private database for every app.",
+          "advantage": "No other app can read it, and you never set up or manage a server.",
+          "benefit": "What your users enter is saved and is there tomorrow.",
+          "promised_land": "Which means you are building real software, not a form that forgets.",
+          "tags": [
+            "database",
+            "postgresql",
+            "storage",
+            "tables"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Separate test and live data",
+          "slug": "test-and-live-data",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Data > Test data / Live data",
+          "description": "What you enter while building goes to a test database. The published app has its own live database.",
+          "feature": "Two databases per app: one for building, one for real use.",
+          "advantage": "Your experiments never touch your customers' records.",
+          "benefit": "You can try anything while building.",
+          "promised_land": "Which means the fake invoice you made at midnight never reaches a real customer.",
+          "tags": [
+            "test data",
+            "live data",
+            "preview",
+            "production"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Email",
+          "slug": "email",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Secrets > RESEND_API_KEY",
+          "description": "Apps can send email, such as password resets and notices, once you add your email-sending key and sender address in Secrets.",
+          "feature": "Email sending, ready to switch on.",
+          "advantage": "The code is already there. You add one key and it works.",
+          "benefit": "Your app can write to its users.",
+          "promised_land": "Which means reset links, receipts and reminders go out under your name.",
+          "tags": [
+            "email",
+            "resend",
+            "notifications",
+            "password reset"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "File uploads",
+          "slug": "file-uploads",
+          "route": "/editor/:id",
+          "nav_path": "Your app",
+          "description": "Apps can accept and serve uploaded files. A published app keeps them in permanent storage.",
+          "feature": "Uploads and downloads inside your app.",
+          "advantage": "Storage is provided, so there is nothing to connect.",
+          "benefit": "Customers can send you documents and get them back.",
+          "promised_land": "Which means contracts, photos and reports live in the app they belong to.",
+          "tags": [
+            "files",
+            "uploads",
+            "storage",
+            "documents"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Payments with Stripe",
+          "slug": "payments",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Secrets > STRIPE_SECRET_KEY",
+          "description": "Apps can take payments through Stripe checkout once you add your Stripe key in Secrets.",
+          "feature": "Stripe payments, ready to switch on.",
+          "advantage": "The money goes straight to your own Stripe account.",
+          "benefit": "Your app can charge for what it does.",
+          "promised_land": "Which means the tool you built can be the product you sell.",
+          "tags": [
+            "payments",
+            "stripe",
+            "checkout",
+            "billing"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Files",
+      "slug": "files",
+      "nav_path": "Editor > + > Files",
+      "summary": "The app's code as a file tree with an editor, for people who want to look inside or change something by hand.",
+      "features": [
+        {
+          "name": "File tree and code editor",
+          "slug": "file-tree",
+          "route": "/editor/:id",
+          "nav_path": "Editor > + > Files",
+          "description": "Browse every file in the app and open any of them in a code editor. Save writes the change to the running app.",
+          "feature": "The full source code, in a tree with an editor.",
+          "advantage": "Nothing is hidden. It is a standard web application you can read line by line.",
+          "benefit": "A developer can step in at any point.",
+          "promised_land": "Which means you are never locked out of your own software.",
+          "tags": [
+            "code",
+            "files",
+            "editor",
+            "next.js",
+            "source"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Create, rename, copy, move and delete",
+          "slug": "file-operations",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Files > Right-click a file",
+          "description": "New file, rename, make a copy, delete, and drag a file onto a folder to move it.",
+          "feature": "Everyday file actions, as in a code editor.",
+          "advantage": "Every action is one undo step, and the files the app needs to run are protected from deletion.",
+          "benefit": "You can reorganise without breaking the app.",
+          "promised_land": "Which means hands-on changes are safe to try.",
+          "tags": [
+            "rename",
+            "copy",
+            "move",
+            "delete",
+            "drag and drop"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Add files from your computer",
+          "slug": "add-files",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Files > Drop a file",
+          "description": "Drop a text file into the tree, or a picture, which goes to your image library and is listed for the app to use.",
+          "feature": "Drag files in from your computer.",
+          "advantage": "Pictures are stored for you and named so the assistant can use them.",
+          "benefit": "Your logo and your content get into the app in seconds.",
+          "promised_land": "Which means the app looks like your business from the start.",
+          "tags": [
+            "upload",
+            "images",
+            "assets",
+            "logo"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Download the code",
+          "slug": "download-code",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Top bar > Download",
+          "description": "Download the whole app as a ZIP file. To keep a live copy in your code library, use the Code library tab.",
+          "feature": "A full export of your application's code.",
+          "advantage": "It is ordinary code that runs on any standard web host.",
+          "benefit": "You own what you build.",
+          "promised_land": "Which means you can take it elsewhere whenever you choose.",
+          "tags": [
+            "export",
+            "zip",
+            "ownership",
+            "download"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Data",
+      "slug": "data",
+      "nav_path": "Editor > + > Data",
+      "summary": "A look at what the app has stored. View only: it cannot change anything.",
+      "features": [
+        {
+          "name": "Browse tables",
+          "slug": "browse-tables",
+          "route": "/editor/:id",
+          "nav_path": "Editor > + > Data",
+          "description": "See every table and its rows, page by page, for the test data or the live data.",
+          "feature": "A viewer for your app's database.",
+          "advantage": "It is read only, so looking can never break anything.",
+          "benefit": "You can check that the app saved what it should.",
+          "promised_land": "Which means you see your customers' sign-ups arrive without asking a developer.",
+          "tags": [
+            "database viewer",
+            "tables",
+            "rows",
+            "read only"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Search a table",
+          "slug": "search-table",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Data > Search this table",
+          "description": "Type to find rows in the table you are viewing.",
+          "feature": "Search across a table's rows.",
+          "advantage": "Find one record among thousands without writing a query.",
+          "benefit": "Answering a customer's question takes seconds.",
+          "promised_land": "Which means \"did my order go through?\" has a quick answer.",
+          "tags": [
+            "search",
+            "find",
+            "records"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Export to a spreadsheet",
+          "slug": "export-csv",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Data > Export",
+          "description": "Download a table as a CSV file.",
+          "feature": "One-click export of any table.",
+          "advantage": "It opens in Excel or Google Sheets as is.",
+          "benefit": "Your data is yours to analyse.",
+          "promised_land": "Which means month-end numbers come straight out of the app.",
+          "tags": [
+            "csv",
+            "export",
+            "spreadsheet",
+            "report"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Secrets stay hidden",
+          "slug": "hidden-secrets",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Data",
+          "description": "Columns that hold passwords, tokens and keys are shown and exported as dots.",
+          "feature": "Automatic masking of sensitive columns.",
+          "advantage": "Even you cannot read a user's stored password hash by accident.",
+          "benefit": "Looking at your data does not expose it.",
+          "promised_land": "Which means you can share your screen while the Data tab is open.",
+          "tags": [
+            "privacy",
+            "masking",
+            "security"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "History",
+      "slug": "history",
+      "nav_path": "Editor > + > History",
+      "summary": "Every saved change to the app's code, newest first, with a way back to any of them.",
+      "features": [
+        {
+          "name": "Go back to an earlier point",
+          "slug": "go-back",
+          "route": "/editor/:id",
+          "nav_path": "Editor > History > Go back to here",
+          "description": "Pick any earlier change and return the app's code to that point.",
+          "feature": "A timeline of the app with a return button on every entry.",
+          "advantage": "The changes after that point are kept, so you can come forward again.",
+          "benefit": "A bad afternoon of changes is not permanent.",
+          "promised_land": "Which means you can always get back to the version that worked.",
+          "tags": [
+            "history",
+            "versions",
+            "restore",
+            "rollback"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Bring a change back",
+          "slug": "bring-back",
+          "route": "/editor/:id",
+          "nav_path": "Editor > History > Bring back",
+          "description": "After going back, bring any undone change back.",
+          "feature": "Redo from the timeline.",
+          "advantage": "Nothing is thrown away by going back.",
+          "benefit": "Going back is a way to look, with no risk of losing work.",
+          "promised_land": "Which means you can compare two versions and keep the better one.",
+          "tags": [
+            "redo",
+            "history",
+            "versions"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Secrets",
+      "slug": "secrets",
+      "nav_path": "Editor > + > Secrets",
+      "summary": "The keys and passwords your app needs for outside services, kept out of the chat and out of the code.",
+      "features": [
+        {
+          "name": "Add a key",
+          "slug": "add-secret",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Secrets > New secret",
+          "description": "Click New secret, give it a name and paste the value. The names the built-in email and payments use are one click away. Once saved it is never shown again.",
+          "feature": "A safe place for your app's keys.",
+          "advantage": "The assistant never sees or asks for a secret in chat. It names the variable and you add it here.",
+          "benefit": "Your keys stay private.",
+          "promised_land": "Which means connecting Stripe or an email service does not put your account at risk.",
+          "tags": [
+            "environment variables",
+            "api keys",
+            "secrets",
+            "security"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Separate keys for testing and for real",
+          "slug": "preview-production-secrets",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Secrets > Preview / Production",
+          "description": "Keep one set of values for building and another for the published app.",
+          "feature": "Two sets of keys: Preview and Production.",
+          "advantage": "Use a service's test key while building and its live key when published.",
+          "benefit": "Testing never charges a real card or emails a real customer.",
+          "promised_land": "Which means you can rehearse a payment without taking one.",
+          "tags": [
+            "test keys",
+            "live keys",
+            "preview",
+            "production"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Edit, find and delete secrets",
+          "slug": "manage-secrets",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Secrets > ••• on a row",
+          "description": "Each secret is a row with a menu: Edit saves a new value, Find usages shows the lines of your app's code that read it, and Delete removes it after a confirmation.",
+          "feature": "A list of your app's secrets with a menu on each one.",
+          "advantage": "Find usages tells you whether a key is actually being used, and where, without reading the code yourself.",
+          "benefit": "You can tidy up keys with confidence.",
+          "promised_land": "Which means you never delete the one key your checkout depends on by mistake.",
+          "tags": [
+            "secrets",
+            "edit",
+            "find usages",
+            "delete",
+            "api keys"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Code library",
+      "slug": "github",
+      "nav_path": "Editor > + > Code library",
+      "summary": "Keep a copy of your app's code in your code library, and bring changes made there back into the app.",
+      "features": [
+        {
+          "name": "Connect code hosting",
+          "slug": "connect-github",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Code library > Connect code hosting",
+          "description": "Connect your code-hosting account once, in a window that opens beside Apps, then click Verify connection. A green check shows your account name.",
+          "feature": "A one-time link between Apps and your code-hosting account.",
+          "advantage": "Your code-hosting sign-in is kept outside the app builder and is never shown to the assistant or stored with your app.",
+          "benefit": "You connect once and every app you build can use it.",
+          "promised_land": "Which means saving your work to your code library is two clicks, not a setup project.",
+          "tags": [
+            "github",
+            "connect",
+            "account",
+            "verify"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Create or choose a repository",
+          "slug": "choose-repository",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Code library > Create a new repository",
+          "description": "Create a new private repository for the app in one click, or pick one you already have from a searchable list.",
+          "feature": "A home in your code library for each app's code.",
+          "advantage": "A new repository is private unless you switch that off, and a repository that already has files asks you before anything changes.",
+          "benefit": "Your code has a place of its own, under your account.",
+          "promised_land": "Which means the app you built is yours to keep, hand to a developer or host elsewhere.",
+          "tags": [
+            "repository",
+            "private",
+            "create",
+            "github"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Push",
+          "slug": "push",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Code library > Push",
+          "description": "Sends the app's current code to your code library as one commit. The message is filled in from your History and you can change it.",
+          "feature": "One-click save of your app's code to your code library.",
+          "advantage": "Pictures and other files that live only in your code library are never deleted by a push, and a push never overwrites your code library's history.",
+          "benefit": "There is always an up-to-date copy of your work outside Apps.",
+          "promised_land": "Which means a developer can pick up exactly where the assistant left off.",
+          "tags": [
+            "push",
+            "commit",
+            "save",
+            "backup",
+            "github"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Pull",
+          "slug": "pull",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Code library > Pull",
+          "description": "Brings changes made in your code library into the app. It arrives as one step in History.",
+          "feature": "A way to bring a developer's changes back into the app.",
+          "advantage": "Because a pull is one History step, Undo takes the whole thing back.",
+          "benefit": "You and a developer can work on the same app without emailing files.",
+          "promised_land": "Which means hiring help does not mean leaving the tool you build in.",
+          "tags": [
+            "pull",
+            "sync",
+            "collaborate",
+            "developer",
+            "github"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Sync and status",
+          "slug": "sync-status",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Code library > Sync",
+          "description": "The tab says in plain words whether the app and your code library match, which side has changes, and when they last synced. Sync does whichever of Push or Pull is needed.",
+          "feature": "A plain-language status and one button that does the right thing.",
+          "advantage": "You do not need to know git to know where you stand.",
+          "benefit": "Keeping the two in step takes one click.",
+          "promised_land": "Which means version control stops being something only developers understand.",
+          "tags": [
+            "sync",
+            "status",
+            "version control"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "When both sides changed",
+          "slug": "both-changed",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Code library > Keep this app's version / Use your code library's version",
+          "description": "If the app and your code library have both changed since the last sync, nothing is merged automatically. You choose which side wins.",
+          "feature": "A clear choice when the app and your code library disagree.",
+          "advantage": "Neither choice erases your code library's history, and using your code library's version is one History step that Undo takes back.",
+          "benefit": "A clash cannot quietly break your app.",
+          "promised_land": "Which means you stay in control at the one moment version control usually gets scary.",
+          "tags": [
+            "conflict",
+            "merge",
+            "version control",
+            "safety"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Recent commits",
+          "slug": "recent-commits",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Code library",
+          "description": "The newest commits on the repository, with who made them and when, each linking to your code library.",
+          "feature": "A history of what was saved to your code library.",
+          "advantage": "It shows the developer's commits beside your own.",
+          "benefit": "You can see what changed and who changed it.",
+          "promised_land": "Which means there is a record when you need to know what happened last Tuesday.",
+          "tags": [
+            "commits",
+            "history",
+            "github"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Publishing",
+      "slug": "publishing",
+      "nav_path": "Editor > Publish",
+      "summary": "Put the app online at its own address, with its own live database, and see every publish you have made.",
+      "features": [
+        {
+          "name": "Publish",
+          "slug": "publish",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Top bar > Publish",
+          "description": "One button builds the app and puts it online. Visitors keep using the previous version until the new one is ready, and a failed publish never replaces the live app.",
+          "feature": "One-click publishing with hosting included.",
+          "advantage": "The new version is checked before it takes over, so a publish never takes your app down.",
+          "benefit": "Going live is a button, with no deployment project to run.",
+          "promised_land": "Which means you can ship an improvement on a Tuesday afternoon without holding your breath.",
+          "tags": [
+            "publish",
+            "hosting",
+            "go live",
+            "deploy"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Your own address",
+          "slug": "own-address",
+          "route": "/editor/:id",
+          "nav_path": "Editor > Settings > Domains",
+          "description": "Each app gets a web address when it is published, and you can connect a domain you own.",
+          "feature": "A hosted address for every app, plus custom domains.",
+          "advantage": "No hosting account, server or certificate to set up.",
+          "benefit": "Your app lives at an address that carries your name.",
+          "promised_land": "Which means customers sign in at your domain, not someone else's.",
+          "tags": [
+            "domain",
+            "custom domain",
+            "address",
+            "url"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Deployments",
+          "slug": "deployments",
+          "route": "/editor/:id",
+          "nav_path": "Editor > + > Deployments",
+          "description": "A list of every publish: when it happened, whether it worked and, if it failed, why.",
+          "feature": "A record of every publish.",
+          "advantage": "A failure shows its reason in plain words.",
+          "benefit": "You always know what is live and what happened to the last attempt.",
+          "promised_land": "Which means there is no mystery about which version your customers are using.",
+          "tags": [
+            "deployments",
+            "releases",
+            "publish history",
+            "status"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

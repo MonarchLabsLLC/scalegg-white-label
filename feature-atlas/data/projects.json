@@ -1,0 +1,1728 @@
+{
+  "app": "Projects",
+  "slug": "projects",
+  "site_page": "/projects/",
+  "tagline": "Boards for the work that follows the sale.",
+  "elevator_pitch": "Projects gives every project a Kanban board of lists and cards. Each card holds the owner, due date, checklist, files, meetings and conversation, and a calendar and dashboard show what is due and who is carrying what. It lives beside CRM, so a won deal can become a delivery card without re-typing anything. Workflows guard deadlines and hand won deals to a board, and an agent answers questions and prepares card changes you approve.",
+  "in_app_guide_route": "/guide (also /user-guide)",
+  "areas": [
+    {
+      "name": "Getting Started",
+      "slug": "getting-started",
+      "nav_path": "Sign in > Sidebar",
+      "summary": "One The CRM Platform login, a private demo workspace, and a project-management project that turns the sidebar into Projects.",
+      "features": [
+        {
+          "name": "Sign in with The CRM Platform",
+          "slug": "platform-sign-in",
+          "route": "/",
+          "nav_path": "Sign-in page > Continue with The CRM Platform",
+          "description": "One The CRM Platform login, including a legacy account, opens Projects.",
+          "feature": "A Continue with The CRM Platform button. You can also open Projects straight from The CRM Platform app list.",
+          "advantage": "No new password. No reset flow. Same account as the rest of the suite.",
+          "benefit": "You are on your boards in one click.",
+          "promised_land": "Which means you stop juggling logins and start moving work the minute you sit down.",
+          "tags": [
+            "sign in",
+            "sso",
+            "the crm platform",
+            "login"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Private demo workspace",
+          "slug": "demo-data",
+          "route": "/dashboard",
+          "nav_path": "Avatar menu > Demo data > Show demo data",
+          "description": "A full sample workspace with boards and cards that only you can see.",
+          "feature": "A switch that moves you into your own demo workspace: boards, lists, cards and more. Reset demo data rebuilds it with dates moved to today.",
+          "advantage": "It is a separate workspace, not a filter. Nothing you do there touches real work or a teammate.",
+          "benefit": "Every screen has something in it on day one. You can drag, rename and delete freely.",
+          "promised_land": "Which means you learn the tool by playing with it, with zero fear of wrecking a real project.",
+          "tags": [
+            "demo",
+            "sample data",
+            "reset",
+            "sandbox",
+            "onboarding"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Start with my own data",
+              "slug": "start-own-data",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Welcome card > Start with my own data",
+              "description": "One button on the welcome card switches the demo off.",
+              "feature": "A one-time welcome card with a Start with my own data button.",
+              "advantage": "Leave the demo in one click, no settings hunt.",
+              "benefit": "You land in a clean, empty workspace ready for real boards.",
+              "promised_land": "Which means the day you are ready, you start fresh without cleanup.",
+              "tags": [
+                "demo",
+                "welcome card"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Reset demo data",
+              "slug": "reset-demo-data",
+              "route": "/dashboard",
+              "nav_path": "Avatar menu > Demo data > Reset demo data",
+              "description": "Throws away the demo and writes a fresh copy dated today.",
+              "feature": "A confirm-first reset that rebuilds every sample record with current dates.",
+              "advantage": "Due dates never go stale in a demo.",
+              "benefit": "Your walkthroughs and screen recordings always look current.",
+              "promised_land": "Which means every demo you give looks like a live, busy team, not last month's leftovers.",
+              "tags": [
+                "demo",
+                "reset",
+                "screen recording"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Project-management projects",
+          "slug": "pm-projects",
+          "route": "/projects/new",
+          "nav_path": "Project switcher > Create project",
+          "description": "A project holds your boards; pick the project-management type and the sidebar becomes Projects.",
+          "feature": "Create a project with a type, name and optional description. A project-management project starts empty, ready for its first board.",
+          "advantage": "Client work, launches and internal ops live in separate projects, yet contacts and tags stay in one workspace.",
+          "benefit": "Each body of work has its own clean space.",
+          "promised_land": "Which means you open the client's project and see only that client's work, not a pile of everything.",
+          "tags": [
+            "project",
+            "create project",
+            "workspace",
+            "organize"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Project switcher",
+              "slug": "project-switcher",
+              "route": "/dashboard",
+              "nav_path": "Sidebar > Project switcher",
+              "description": "Pick the active project; each one is tagged CRM or PB.",
+              "feature": "A switcher at the top of the sidebar, with Create project and Import from legacy at its foot.",
+              "advantage": "Jump between projects without leaving the page you are on.",
+              "benefit": "Your sidebar always matches the work in front of you.",
+              "promised_land": "Which means switching from one client to the next takes one click, not a context reset.",
+              "tags": [
+                "switcher",
+                "projects",
+                "navigation"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Client Services Suite switcher",
+          "slug": "suite-switcher",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Client Services Suite",
+          "description": "One band in the sidebar lists CRM, Lead Finder, Projects, Calendar, Invoices and Documents.",
+          "feature": "Projects and CRM switch in place; the other apps open through The CRM Platform. A dot marks where you are. The band folds away.",
+          "advantage": "Sales and delivery sit one click apart in the same app.",
+          "benefit": "You move from a won deal to the delivery board without a new tab or login.",
+          "promised_land": "Which means the hand-off from sale to delivery feels like one motion, not a relay race.",
+          "tags": [
+            "suite",
+            "app switcher",
+            "crm",
+            "navigation"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Sidebar and header",
+          "slug": "app-shell",
+          "route": "/pm/boards",
+          "nav_path": "Sidebar > Projects > Dashboard / Boards / Calendar",
+          "description": "In a PB project the sidebar shows Dashboard, Boards and Calendar, plus Automation.",
+          "feature": "Collapsible sidebar (Cmd/Ctrl+B), breadcrumb, search, Apps launcher, notification bell, light/dark toggle and avatar menu.",
+          "advantage": "Three core screens, nothing buried.",
+          "benefit": "You always know where your boards, dates and numbers are.",
+          "promised_land": "Which means new teammates find their way on day one without a tour.",
+          "tags": [
+            "sidebar",
+            "header",
+            "navigation",
+            "dark mode",
+            "theme"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Boards",
+      "slug": "boards",
+      "nav_path": "Sidebar > Projects > Boards",
+      "summary": "The gallery of every board in the active project: create, favourite, reorder, search, archive and restore.",
+      "features": [
+        {
+          "name": "Boards gallery",
+          "slug": "boards-gallery",
+          "route": "/pm/boards",
+          "nav_path": "Sidebar > Boards",
+          "description": "Colour-topped tiles for every board, with list count, card count and last update.",
+          "feature": "Each tile shows its colour, description, number of lists and cards, and how long ago it changed.",
+          "advantage": "You see the size and freshness of every board at a glance.",
+          "benefit": "You pick the right board without opening five of them.",
+          "promised_land": "Which means your Monday starts with a clear picture of every project, not a hunt.",
+          "tags": [
+            "boards",
+            "gallery",
+            "tiles",
+            "overview",
+            "kanban"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Grid of coloured tiles with counts reads instantly as 'organised'.",
+            "data_needed": "6-9 boards with distinct colours, real names (Client onboarding, Website launch, Content calendar), a few starred, varied card counts.",
+            "url_hint": "/pm/boards"
+          },
+          "children": [
+            {
+              "name": "Create a board",
+              "slug": "create-board",
+              "route": "/pm/boards",
+              "nav_path": "Boards > New board",
+              "description": "Name, optional description and a colour. Starts with Backlog, To Do, In Progress, Review and Done.",
+              "feature": "A New board dialog that sets name, purpose and colour, and builds five ready lists.",
+              "advantage": "No blank-page setup. The workflow most teams use is already there.",
+              "benefit": "You can add your first card seconds after naming the board.",
+              "promised_land": "Which means a new client project is ready to run before the kickoff call ends.",
+              "tags": [
+                "new board",
+                "create",
+                "lists",
+                "backlog",
+                "kanban"
+              ],
+              "screenshot": {
+                "priority": 3,
+                "why": "Dialog with colour swatches is simple but clean.",
+                "data_needed": "Board name typed in, description, a colour picked.",
+                "url_hint": "/pm/boards"
+              },
+              "children": []
+            },
+            {
+              "name": "Favourite boards",
+              "slug": "star-boards",
+              "route": "/pm/boards",
+              "nav_path": "Boards > Tile > Star",
+              "description": "Star a board to lift it into your favourites group.",
+              "feature": "Tiles split into favourites and the rest; one click on the star moves a board between them.",
+              "advantage": "Your hot projects sit on top, no matter how many boards exist.",
+              "benefit": "The work you touch daily is always first.",
+              "promised_land": "Which means you open the app and are one click from what matters today.",
+              "tags": [
+                "favorites",
+                "star",
+                "pin",
+                "boards"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Reorder boards",
+              "slug": "reorder-boards",
+              "route": "/pm/boards",
+              "nav_path": "Boards > Tile > Drag grip, or Tile menu > Move earlier / Move later",
+              "description": "Drag tiles by the grip, or use Move earlier / Move later from the menu.",
+              "feature": "Drag-to-reorder with a keyboard-friendly menu path.",
+              "advantage": "Your order, not the alphabet's.",
+              "benefit": "Boards sit in the order you work them.",
+              "promised_land": "Which means the screen matches how your week actually runs.",
+              "tags": [
+                "reorder",
+                "drag",
+                "sort",
+                "keyboard"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Search boards",
+              "slug": "search-boards",
+              "route": "/pm/boards",
+              "nav_path": "Boards > Search boards...",
+              "description": "Filter the gallery by board name.",
+              "feature": "A search box on the boards page.",
+              "advantage": "Find one board among dozens by typing a few letters.",
+              "benefit": "No scrolling through tiles.",
+              "promised_land": "Which means even a busy team finds the right client board in a second.",
+              "tags": [
+                "search",
+                "filter",
+                "boards"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Edit a board",
+              "slug": "edit-board",
+              "route": "/pm/boards",
+              "nav_path": "Boards > Tile menu > Edit board",
+              "description": "Change a board's name, description and colour.",
+              "feature": "An Edit board dialog from the tile menu or the board's own header.",
+              "advantage": "Rename or recolour without rebuilding.",
+              "benefit": "Boards stay accurate as projects change.",
+              "promised_land": "Which means the board you see always matches the project you are running.",
+              "tags": [
+                "edit",
+                "rename",
+                "colour"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Archive, restore and delete boards",
+              "slug": "archive-boards",
+              "route": "/pm/boards",
+              "nav_path": "Boards > Active / Archived tabs",
+              "description": "Archive a board to clear it away; restore it or delete it for good from the Archived tab.",
+              "feature": "An Active and an Archived tab. Archive keeps everything; Restore brings it back; Delete permanently is for admins only.",
+              "advantage": "Finished projects leave the view without losing their history.",
+              "benefit": "Your gallery shows only live work.",
+              "promised_land": "Which means you can close a project with a clean conscience and still pull it back when the client calls again.",
+              "tags": [
+                "archive",
+                "restore",
+                "delete",
+                "cleanup",
+                "permissions"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Board view",
+      "slug": "board-view",
+      "nav_path": "Sidebar > Boards > Open a board",
+      "summary": "The Kanban board itself: lists of cards you drag, filter and tidy.",
+      "features": [
+        {
+          "name": "Cards on the board",
+          "slug": "board-cards",
+          "route": "/pm/boards/:id",
+          "nav_path": "Board > Card",
+          "description": "Drag cards between lists, reorder them, or move them by menu.",
+          "feature": "Drag to another list or up and down; drop on a card to take its exact spot. Card menu > Move to... puts it at the top or bottom of any list, no mouse needed.",
+          "advantage": "Moving work is one gesture, and it works by keyboard too.",
+          "benefit": "Status updates happen by moving the card, not writing a report.",
+          "promised_land": "Which means the board is always current, so nobody has to ask 'where are we on this?'",
+          "tags": [
+            "drag and drop",
+            "move card",
+            "kanban",
+            "keyboard",
+            "reorder"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Drag-and-drop kanban is the signature motion of the product.",
+            "data_needed": "A 5-list board (Backlog to Done) with 3-6 cards per list, labels, due chips in mixed colours, member avatars, checklist counts, a paperclip.",
+            "url_hint": "/pm/boards/:id"
+          },
+          "children": [
+            {
+              "name": "Card face badges",
+              "slug": "card-badges",
+              "route": "/pm/boards/:id",
+              "nav_path": "Board > Card",
+              "description": "Labels, due date chip, description icon, comment count, checklist progress, attachments and member avatars on each card.",
+              "feature": "Due chips colour-code: grey upcoming, amber due soon, red overdue, green complete.",
+              "advantage": "You read a card's state without opening it.",
+              "benefit": "Problems jump out from across the board.",
+              "promised_land": "Which means a single glance tells you which fire to put out first.",
+              "tags": [
+                "labels",
+                "due date",
+                "badges",
+                "checklist",
+                "attachments",
+                "avatars"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Quick complete",
+              "slug": "quick-complete",
+              "route": "/pm/boards/:id",
+              "nav_path": "Board > Card > Completion circle",
+              "description": "Tick the circle on a card to mark it done without opening it.",
+              "feature": "A completion circle on each card face.",
+              "advantage": "One click, no window.",
+              "benefit": "Finishing work feels instant.",
+              "promised_land": "Which means you clear your list in a satisfying run of clicks at the end of the day.",
+              "tags": [
+                "complete",
+                "done",
+                "quick action"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Card menu",
+              "slug": "card-menu",
+              "route": "/pm/boards/:id",
+              "nav_path": "Board > Card > ... menu",
+              "description": "Open card, Move to..., Archive card.",
+              "feature": "A per-card menu with a Move to... submenu listing every list's top and bottom.",
+              "advantage": "Full control without dragging.",
+              "benefit": "Works on a trackpad, a keyboard, or a crowded board.",
+              "promised_land": "Which means everyone on the team can move work, however they like to work.",
+              "tags": [
+                "menu",
+                "move to",
+                "archive",
+                "accessibility"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Lists",
+          "slug": "lists",
+          "route": "/pm/boards/:id",
+          "nav_path": "Board > List header",
+          "description": "Columns on a board: rename, add, move, archive and delete.",
+          "feature": "Click a list name to rename it. Add another list at the right end. Drag a list by its grip to reorder.",
+          "advantage": "The board bends to your process, not the other way round.",
+          "benefit": "Your stages match how work really moves.",
+          "promised_land": "Which means the board tells the truth about where each job stands.",
+          "tags": [
+            "lists",
+            "columns",
+            "stages",
+            "rename",
+            "kanban"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Add cards fast",
+              "slug": "quick-add-card",
+              "route": "/pm/boards/:id",
+              "nav_path": "Board > List > Add a card",
+              "description": "A composer at the foot of each list that stays open for the next card.",
+              "feature": "Type a title, press Enter, type the next. Escape closes. Only a title is needed.",
+              "advantage": "Brain-dump a whole checklist of tasks in one go.",
+              "benefit": "Capturing work takes seconds, not forms.",
+              "promised_land": "Which means nothing said in a meeting gets lost before you write it down.",
+              "tags": [
+                "add card",
+                "quick capture",
+                "composer",
+                "keyboard"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "List menu",
+              "slug": "list-menu",
+              "route": "/pm/boards/:id",
+              "nav_path": "Board > List > ... menu",
+              "description": "Add card, Rename list, Move list left/right, Archive list, Delete list.",
+              "feature": "Every list action in one menu, including keyboard-friendly moves.",
+              "advantage": "No hunting for hidden controls.",
+              "benefit": "You reshape the board in a few clicks.",
+              "promised_land": "Which means changing your process takes a minute, not a rebuild.",
+              "tags": [
+                "list menu",
+                "move list",
+                "archive list"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Safe list delete",
+              "slug": "delete-list",
+              "route": "/pm/boards/:id",
+              "nav_path": "Board > List menu > Delete list",
+              "description": "A delete dialog that asks what happens to the cards first.",
+              "feature": "Choose to move the list's cards to another list or delete them too; archived cards are filed under the list you pick.",
+              "advantage": "No card vanishes by accident when a column goes.",
+              "benefit": "You tidy the board without losing work.",
+              "promised_land": "Which means you can restructure boldly, knowing nothing important falls through the floor.",
+              "tags": [
+                "delete list",
+                "safety",
+                "move cards"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Board filter bar",
+          "slug": "board-filters",
+          "route": "/pm/boards/:id",
+          "nav_path": "Board > Filter bar",
+          "description": "Search cards and filter by member, label and due state; Only my cards; Clear.",
+          "feature": "Search titles and descriptions; filter by member, label, and due state (overdue, due soon, no date, completed). Only my cards narrows to yours. Filters live in the page address.",
+          "advantage": "Bookmark or send a filtered view. The link opens the same filter for anyone.",
+          "benefit": "You see only the cards that need you right now.",
+          "promised_land": "Which means you walk into stand-up knowing exactly what is late and whose it is.",
+          "tags": [
+            "filter",
+            "search",
+            "overdue",
+            "due soon",
+            "my cards",
+            "labels",
+            "members",
+            "share link"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Filtered board shows the tool thinking for you.",
+            "data_needed": "A board with 20+ cards, several overdue (red chips), filter set to Overdue or Only my cards.",
+            "url_hint": "/pm/boards/:id?due=overdue"
+          },
+          "children": []
+        },
+        {
+          "name": "Archived items",
+          "slug": "archived-items",
+          "route": "/pm/boards/:id",
+          "nav_path": "Board > Board menu > Archived items",
+          "description": "A side panel of cards and lists taken off this board.",
+          "feature": "Restore any archived list or card; delete a card permanently after a confirm.",
+          "advantage": "Archive is a safe shelf, not a shredder.",
+          "benefit": "You clear clutter today and still have it tomorrow.",
+          "promised_land": "Which means 'we might need that later' never keeps a dead card on your live board again.",
+          "tags": [
+            "archive",
+            "restore",
+            "undo",
+            "cleanup"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Board header menu",
+          "slug": "board-header",
+          "route": "/pm/boards/:id",
+          "nav_path": "Board > Board actions",
+          "description": "Edit board, Archived items, Archive board, and a Calendar switch.",
+          "feature": "Board-level actions plus a one-click jump to the calendar view.",
+          "advantage": "Everything about the board lives on the board.",
+          "benefit": "Less navigating, more doing.",
+          "promised_land": "Which means you manage the project from inside the project.",
+          "tags": [
+            "board settings",
+            "edit",
+            "calendar"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Card details",
+      "slug": "card-details",
+      "nav_path": "Board > Click a card",
+      "summary": "The window over the board where a card's people, dates, checklists, files, meetings and conversation live.",
+      "features": [
+        {
+          "name": "Card window",
+          "slug": "card-window",
+          "route": "/pm/boards/:id?card=:cardId",
+          "nav_path": "Board > Click a card",
+          "description": "Everything about one task in one window over the board.",
+          "feature": "Title, list, members, labels, due date, description, custom fields, checklists, files, meetings, comments and history, all in one place.",
+          "advantage": "One home per task. Nothing scattered across email, chat and folders.",
+          "benefit": "You open one card and have the whole story.",
+          "promised_land": "Which means anyone can pick up a task mid-flight without a handover meeting.",
+          "tags": [
+            "card",
+            "task",
+            "details",
+            "modal"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The card window is the richest single screen.",
+            "data_needed": "A card with 2 members, 2-3 labels, a due date, a description, a half-done checklist, 2 attachments, a booked meeting, 3-4 comments with a reply.",
+            "url_hint": "/pm/boards/:id?card=:cardId"
+          },
+          "children": [
+            {
+              "name": "Rename, move and complete",
+              "slug": "card-basics",
+              "route": "/pm/boards/:id?card=:cardId",
+              "nav_path": "Card window > Title / in list / circle",
+              "description": "Click the title to rename; pick a list from 'in list'; tick the circle to complete.",
+              "feature": "Title, list and done-state editable right at the top of the window.",
+              "advantage": "The three most common edits need no extra clicks.",
+              "benefit": "Quick fixes stay quick.",
+              "promised_land": "Which means updating a task takes less time than talking about it.",
+              "tags": [
+                "rename",
+                "move",
+                "complete"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Members",
+              "slug": "card-members",
+              "route": "/pm/boards/:id?card=:cardId",
+              "nav_path": "Card window > Members",
+              "description": "Assign or remove people on the card.",
+              "feature": "A member picker. Assigned people are notified.",
+              "advantage": "Ownership is on the card, in writing.",
+              "benefit": "Everyone knows who has it.",
+              "promised_land": "Which means no job dies in the gap between 'I thought you had it' and 'I thought you did'.",
+              "tags": [
+                "assign",
+                "members",
+                "owner",
+                "responsibility"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Labels",
+              "slug": "card-labels",
+              "route": "/pm/boards/:id?card=:cardId",
+              "nav_path": "Card window > Labels",
+              "description": "Add colour labels; search, create, rename, recolour or delete labels.",
+              "feature": "A label picker with Manage labels: create, rename, change colour from the theme palette, or delete from every card at once.",
+              "advantage": "Your own categories, like 'Blocked' or 'Bug', in colour.",
+              "benefit": "You sort work by type at a glance.",
+              "promised_land": "Which means blockers light up before they cost you a deadline.",
+              "tags": [
+                "labels",
+                "tags",
+                "colour",
+                "categories"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Due date",
+              "slug": "card-due-date",
+              "route": "/pm/boards/:id?card=:cardId",
+              "nav_path": "Card window > Due date",
+              "description": "Set, change or remove a due date.",
+              "feature": "A date picker; the date drives card chip colours, filters, the calendar and the dashboard.",
+              "advantage": "One date feeds every view.",
+              "benefit": "Deadlines are visible everywhere they matter.",
+              "promised_land": "Which means dates stop living in someone's head and start showing up on the calendar.",
+              "tags": [
+                "due date",
+                "deadline",
+                "schedule"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Description",
+              "slug": "card-description",
+              "route": "/pm/boards/:id?card=:cardId",
+              "nav_path": "Card window > Description",
+              "description": "A plain-text description of the work.",
+              "feature": "A description box; cards with one show a lines icon on the board.",
+              "advantage": "The brief lives with the task.",
+              "benefit": "Nobody asks 'what did we mean by this?'",
+              "promised_land": "Which means anyone can pick up the card and finish it.",
+              "tags": [
+                "description",
+                "notes",
+                "brief"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Custom fields on cards",
+              "slug": "card-custom-fields",
+              "route": "/pm/boards/:id?card=:cardId",
+              "nav_path": "Card window > Custom fields > Save custom fields",
+              "description": "Your own fields on cards: text, number, currency, dates, dropdowns, checkbox, URL, email, phone.",
+              "feature": "Fields defined in Settings appear in the card window with their own save button. Quick add still only asks for a title.",
+              "advantage": "Track the details your team needs, not a generic set.",
+              "benefit": "Every card carries the facts your process depends on.",
+              "promised_land": "Which means the board fits your business instead of forcing your business to fit the board.",
+              "tags": [
+                "custom fields",
+                "properties",
+                "data"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Checklists",
+              "slug": "card-checklists",
+              "route": "/pm/boards/:id?card=:cardId",
+              "nav_path": "Card window > Checklists > Add checklist",
+              "description": "Checklists with a progress bar; items can be added, ticked, edited, deleted and reordered.",
+              "feature": "Several checklists per card, drag or button reordering, and progress shown on the board as done of total.",
+              "advantage": "Big tasks break into small steps you can tick off.",
+              "benefit": "You see exactly how far along a card is.",
+              "promised_land": "Which means 'almost done' becomes a number you can trust.",
+              "tags": [
+                "checklist",
+                "subtasks",
+                "progress",
+                "todo"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Progress bar and ticked items show detail and momentum.",
+                "data_needed": "A card with 2 checklists, 8 items, about half ticked.",
+                "url_hint": "/pm/boards/:id?card=:cardId"
+              },
+              "children": []
+            },
+            {
+              "name": "Attachments",
+              "slug": "card-attachments",
+              "route": "/pm/boards/:id?card=:cardId",
+              "nav_path": "Card window > Attachments",
+              "description": "Drop files on a card; preview, download, rename, delete with Undo.",
+              "feature": "Multi-file drag and drop with per-file progress, cancel and retry. Images and PDFs preview in place. Private links expire after a few minutes.",
+              "advantage": "The contract, mockup or screenshot sits on the task it belongs to.",
+              "benefit": "No digging through email for the latest file.",
+              "promised_land": "Which means the right version of the file is always one click from the work.",
+              "tags": [
+                "files",
+                "attachments",
+                "upload",
+                "preview",
+                "documents"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Meetings and activity",
+              "slug": "card-meetings",
+              "route": "/pm/boards/:id?card=:cardId",
+              "nav_path": "Card window > Meetings and activity > Schedule meeting / Log activity",
+              "description": "Book, share or log a meeting on a card, and log other activity.",
+              "feature": "Schedule meeting offers Book in Calendar, Share my link, and Log a meeting. Bookings made in Calendar come back onto the card.",
+              "advantage": "The call about the work is on the work.",
+              "benefit": "You book the review without leaving the card.",
+              "promised_land": "Which means every client call is tied to the exact deliverable it was about.",
+              "tags": [
+                "meeting",
+                "calendar",
+                "booking",
+                "activity",
+                "schedule"
+              ],
+              "screenshot": null,
+              "children": [
+                {
+                  "name": "Book in Calendar",
+                  "slug": "book-calendar",
+                  "route": "/pm/boards/:id?card=:cardId",
+                  "nav_path": "Card window > Schedule meeting > Book in Calendar",
+                  "description": "Pick a meeting type, a day and a time; Calendar sends the invite.",
+                  "feature": "Open times show in your time zone; a double click books only once.",
+                  "advantage": "No tab switching to schedule.",
+                  "benefit": "The meeting lands on your calendar and on the card.",
+                  "promised_land": "Which means booking the next step takes ten seconds while the idea is still fresh.",
+                  "tags": [
+                    "calendar",
+                    "book",
+                    "invite"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Share my link",
+                  "slug": "share-booking-link",
+                  "route": "/pm/boards/:id?card=:cardId",
+                  "nav_path": "Card window > Schedule meeting > Share my link",
+                  "description": "Copy a booking link or a ready-written message, or send it by email.",
+                  "feature": "Message pre-filled with the contact's first name; a note records that the link went out.",
+                  "advantage": "No typing the same invite text again.",
+                  "benefit": "Clients book themselves.",
+                  "promised_land": "Which means the back-and-forth over times is gone.",
+                  "tags": [
+                    "booking link",
+                    "share",
+                    "email"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Log a meeting",
+                  "slug": "log-meeting",
+                  "route": "/pm/boards/:id?card=:cardId",
+                  "nav_path": "Card window > Schedule meeting > Log a meeting",
+                  "description": "Record a meeting agreed elsewhere with start, end, location and notes.",
+                  "feature": "A form for meetings made on a call or by email.",
+                  "advantage": "Every meeting counts, even off-app ones.",
+                  "benefit": "The card shows the full story.",
+                  "promised_land": "Which means nobody has to remember what was agreed and when.",
+                  "tags": [
+                    "log",
+                    "meeting",
+                    "notes"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Comments",
+              "slug": "card-comments",
+              "route": "/pm/boards/:id?card=:cardId",
+              "nav_path": "Card window > Comments",
+              "description": "Comment on a card with one level of replies; edit or delete your own.",
+              "feature": "Threaded comments; assignees and the card's creator are notified.",
+              "advantage": "The conversation lives with the task.",
+              "benefit": "Decisions are written where the work is.",
+              "promised_land": "Which means you stop scrolling a group chat to find out what was decided.",
+              "tags": [
+                "comments",
+                "replies",
+                "discussion",
+                "collaboration"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Card history",
+              "slug": "card-history",
+              "route": "/pm/boards/:id?card=:cardId",
+              "nav_path": "Card window > Activity history",
+              "description": "A log of what changed on the card and when.",
+              "feature": "Entries like created, moved, assigned, commented, archived and restored, with who and when.",
+              "advantage": "A record you did not have to write.",
+              "benefit": "You can see how a card got here.",
+              "promised_land": "Which means 'who moved this?' has an answer in seconds, without blame.",
+              "tags": [
+                "history",
+                "audit",
+                "log",
+                "activity"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Automation runs on a card",
+              "slug": "card-automation",
+              "route": "/pm/boards/:id?card=:cardId",
+              "nav_path": "Card window > Automation",
+              "description": "Shows the workflows that have run on this card.",
+              "feature": "A runs panel that appears once any workflow touches the card.",
+              "advantage": "See what the robots did, step by step.",
+              "benefit": "You trust automation because you can check it.",
+              "promised_land": "Which means you let automations do the busywork without wondering what they changed.",
+              "tags": [
+                "automation",
+                "workflow",
+                "runs"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Copy link and archive",
+              "slug": "card-link-archive",
+              "route": "/pm/boards/:id?card=:cardId",
+              "nav_path": "Card window > Copy link / Archive card",
+              "description": "Copy a direct link to the card; archive it with an undo.",
+              "feature": "Each card has its own address; Back returns to the board. Archive asks once and offers undo.",
+              "advantage": "Point a teammate at exactly one task.",
+              "benefit": "No 'which card do you mean?'",
+              "promised_land": "Which means one pasted link replaces a paragraph of explanation.",
+              "tags": [
+                "link",
+                "share",
+                "archive",
+                "deep link"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Calendar",
+      "slug": "calendar",
+      "nav_path": "Sidebar > Projects > Calendar",
+      "summary": "A month grid of every card with a due date, with your meetings beside them.",
+      "features": [
+        {
+          "name": "Month calendar",
+          "slug": "month-calendar",
+          "route": "/pm/calendar",
+          "nav_path": "Sidebar > Calendar",
+          "description": "Cards with due dates and your meetings on a month grid.",
+          "feature": "Colours mark upcoming, overdue and completed. Click a card to open it on its board. Meetings show start time and a blue edge.",
+          "advantage": "Deadlines and calls in one view, across boards.",
+          "benefit": "You spot a crowded week before it happens.",
+          "promised_land": "Which means you move a deadline on Monday instead of apologising for it on Friday.",
+          "tags": [
+            "calendar",
+            "month",
+            "due dates",
+            "meetings",
+            "schedule"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A filled month grid reads instantly and shows timing across projects.",
+            "data_needed": "A month with 15-25 due cards across 3 boards, a few overdue, several completed, 4-6 meetings.",
+            "url_hint": "/pm/calendar"
+          },
+          "children": [
+            {
+              "name": "Filter by board",
+              "slug": "calendar-board-filter",
+              "route": "/pm/calendar",
+              "nav_path": "Calendar > Filter by board",
+              "description": "Show one board or all boards.",
+              "feature": "A board picker on the calendar.",
+              "advantage": "Zoom in on one project's timeline.",
+              "benefit": "You plan one client without noise from the rest.",
+              "promised_land": "Which means you can give a client a date with confidence.",
+              "tags": [
+                "filter",
+                "board",
+                "calendar"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Meetings filter",
+              "slug": "calendar-meetings-filter",
+              "route": "/pm/calendar",
+              "nav_path": "Calendar > Which meetings to show",
+              "description": "My meetings, Everyone's meetings, or No meetings.",
+              "feature": "Meetings, including Calendar bookings, shown in your time zone.",
+              "advantage": "See the team's calls next to the work, or hide them.",
+              "benefit": "Workload and meetings in one picture.",
+              "promised_land": "Which means you stop booking a client call on the day a big deliverable is due.",
+              "tags": [
+                "meetings",
+                "calendar",
+                "filter"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Month navigation",
+              "slug": "calendar-navigation",
+              "route": "/pm/calendar",
+              "nav_path": "Calendar > Previous / Next / Today",
+              "description": "Arrows move months; Today jumps back.",
+              "feature": "Simple month stepping kept in the page address.",
+              "advantage": "Look ahead without losing your place.",
+              "benefit": "Plan next month in seconds.",
+              "promised_land": "Which means next month stops being a surprise.",
+              "tags": [
+                "navigation",
+                "today",
+                "month"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Phone-friendly list",
+              "slug": "calendar-mobile",
+              "route": "/pm/calendar",
+              "nav_path": "Calendar (narrow screen)",
+              "description": "On a narrow screen the grid becomes a list of days with cards.",
+              "feature": "A responsive agenda list.",
+              "advantage": "Readable on a phone.",
+              "benefit": "Check deadlines from anywhere.",
+              "promised_land": "Which means you can answer 'when is it due?' from the coffee line.",
+              "tags": [
+                "mobile",
+                "responsive",
+                "agenda"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Projects dashboard",
+      "slug": "projects-dashboard",
+      "nav_path": "Sidebar > Projects > Dashboard > Projects tab",
+      "summary": "Numbers calculated from your boards: what needs attention, what got done, and who is carrying what.",
+      "features": [
+        {
+          "name": "Projects dashboard",
+          "slug": "projects-dashboard",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Dashboard > Projects tab (opens here in a PB project)",
+          "description": "Attention strip, headline tiles and charts for your boards.",
+          "feature": "Date range (7, 30, 90 days, quarter, 12 months) and scope (this project or all projects), both kept in the link.",
+          "advantage": "Real numbers from real cards, not a status report someone typed.",
+          "benefit": "You know how delivery is going in one screen.",
+          "promised_land": "Which means you answer 'how are we doing?' with facts, in seconds, without chasing anyone.",
+          "tags": [
+            "dashboard",
+            "reports",
+            "analytics",
+            "kpi",
+            "charts"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Charts, tiles and workload bars are the most 'management' visual.",
+            "data_needed": "3-4 boards, 60+ cards over 90 days with completions, several assignees, some overdue.",
+            "url_hint": "/dashboard"
+          },
+          "children": [
+            {
+              "name": "Needs your attention",
+              "slug": "pb-attention-strip",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Projects > Needs your attention",
+              "description": "Overdue cards, due this week, unassigned cards, in-progress cards with no date.",
+              "feature": "Each count links to those cards; a zero shows a green tick.",
+              "advantage": "The dashboard tells you what to do, not just what happened.",
+              "benefit": "Problems surface before they hurt.",
+              "promised_land": "Which means nothing slips quietly past its date again.",
+              "tags": [
+                "attention",
+                "overdue",
+                "unassigned",
+                "alerts"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Headline tiles",
+              "slug": "pb-kpi-tiles",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Projects > Tiles",
+              "description": "Completed this period, open cards, overdue, average cycle time, throughput, due this week.",
+              "feature": "Each tile compares to the matching earlier window.",
+              "advantage": "See the trend, not just the number.",
+              "benefit": "You know if the team is speeding up or slowing down.",
+              "promised_land": "Which means you spot a slowdown while there is still time to fix it.",
+              "tags": [
+                "kpi",
+                "cycle time",
+                "throughput",
+                "trend"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Created against completed",
+              "slug": "pb-created-completed",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Projects > Created against completed",
+              "description": "A chart of cards created versus finished per week.",
+              "feature": "Weekly bars over the chosen range.",
+              "advantage": "Shows if work comes in faster than it goes out.",
+              "benefit": "You see a growing backlog early.",
+              "promised_land": "Which means you hire help or cut scope before the team burns out.",
+              "tags": [
+                "chart",
+                "backlog",
+                "capacity"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Work by board",
+              "slug": "pb-work-by-board",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Projects > Work by board",
+              "description": "Where every card sits on each board and how much is done.",
+              "feature": "Cards by status for each board.",
+              "advantage": "Compare projects side by side.",
+              "benefit": "You know which project is behind.",
+              "promised_land": "Which means the lagging project gets attention before the client notices.",
+              "tags": [
+                "boards",
+                "progress",
+                "status"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "My cards",
+              "slug": "pb-my-cards",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Projects > My cards",
+              "description": "Your open cards in this scope.",
+              "feature": "A personal queue on the dashboard.",
+              "advantage": "Your work, without filtering.",
+              "benefit": "You know what to do next.",
+              "promised_land": "Which means you start the day on the right task instead of the loudest one.",
+              "tags": [
+                "my work",
+                "queue",
+                "personal"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Workload by member",
+              "slug": "pb-workload",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Projects > Workload by member",
+              "description": "Open cards per person, overdue portion in red.",
+              "feature": "A bar per assignee.",
+              "advantage": "See who is overloaded and who has room.",
+              "benefit": "Balance the load fairly.",
+              "promised_land": "Which means your best people stop drowning while others wait for work.",
+              "tags": [
+                "workload",
+                "team",
+                "capacity",
+                "assignees"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automation and the agent",
+      "slug": "automation",
+      "nav_path": "Sidebar > Automation",
+      "summary": "Workflows that hand won deals to a board, guard deadlines and notify people, plus an agent that answers questions, prepares card changes you approve and drafts workflows from one sentence.",
+      "features": [
+        {
+          "name": "Card workflows",
+          "slug": "card-workflows",
+          "route": "/workflows/builder",
+          "nav_path": "Sidebar > Automation > Workflows",
+          "description": "Workflows that start on card, deal, meeting and message events and act on boards, with a visual builder, test runs and run history.",
+          "feature": "27 triggers, If/else, Wait and Wait until, and actions that create, move, assign and comment on cards, send email and texts through Mail, or call a webhook.",
+          "advantage": "Repeat work runs itself, with a step-by-step Runs history.",
+          "benefit": "The board keeps moving while you do real work.",
+          "promised_land": "Which means the boring follow-ups happen every time, even on your busiest week.",
+          "tags": [
+            "workflow",
+            "automation",
+            "triggers",
+            "actions",
+            "cards"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Visual canvas builder with card triggers is striking.",
+            "data_needed": "A workflow: Card moved to list 'Review' then Send notification then Add comment, switched on.",
+            "url_hint": "/workflows/builder"
+          },
+          "children": [
+            {
+              "name": "Sale-to-delivery hand-off",
+              "slug": "deal-to-card",
+              "route": "/workflows",
+              "nav_path": "Workflows > Templates > Deal won: onboarding card and notification",
+              "description": "When a deal is won, a card is created on a project board.",
+              "feature": "A ready template and a Create card action that hands the CRM record to a board.",
+              "advantage": "Sales and delivery share one app, so no one re-types the job.",
+              "benefit": "Onboarding starts the moment the deal closes.",
+              "promised_land": "Which means the new client feels looked after from minute one, not after a dropped hand-off.",
+              "tags": [
+                "hand-off",
+                "onboarding",
+                "deal won",
+                "crm",
+                "template"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Card reaches Review template",
+              "slug": "template-card-review",
+              "route": "/workflows",
+              "nav_path": "Workflows > Templates > Card reaches Review",
+              "description": "Tells the owner as soon as a card lands in Review.",
+              "feature": "A one-click template you copy and switch on.",
+              "advantage": "No waiting for someone to notice.",
+              "benefit": "Reviews happen faster.",
+              "promised_land": "Which means work stops sitting in Review for days.",
+              "tags": [
+                "template",
+                "review",
+                "notification"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Triggers for delivery work",
+              "slug": "pb-workflow-triggers",
+              "route": "/workflows/builder",
+              "nav_path": "Builder > Trigger",
+              "description": "Card created, moved to a list, completed or due soon, and comment added; deal won or stage changed; meeting booked, rescheduled or canceled; email reply or text received; tag added; on a schedule; webhook received; something happens in Mail.",
+              "feature": "The moments that matter to delivery can each start a workflow.",
+              "advantage": "Work starts when the event happens, not when someone notices it.",
+              "benefit": "Kickoffs, reviews and hand-offs begin on time.",
+              "promised_land": "Which means projects start moving the minute there is something to do.",
+              "tags": [
+                "triggers",
+                "events",
+                "cards",
+                "meetings",
+                "schedule"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Due-date guard",
+              "slug": "pb-deadline-guard",
+              "route": "/workflows/builder",
+              "nav_path": "Builder > Trigger > Card due date approaching",
+              "description": "Start a workflow a set number of days before a card is due, then check its list and nudge the owner or add a comment.",
+              "feature": "A due date that watches itself.",
+              "advantage": "Nobody has to remember to chase a deadline.",
+              "benefit": "Late work gets flagged while there is still time to fix it.",
+              "promised_land": "Which means deadlines stop sneaking up on the team.",
+              "tags": [
+                "due date",
+                "deadline",
+                "reminder",
+                "notification"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "If/else, Wait and Wait until",
+              "slug": "pb-workflow-logic",
+              "route": "/workflows/builder",
+              "nav_path": "Builder > Logic",
+              "description": "Branch on up to five checks, wait minutes to weeks, or wait until a date field or a condition, with a timeout; waits survive restarts.",
+              "feature": "Real delivery cadences, not one-shot rules.",
+              "advantage": "A check-in two days later really happens two days later.",
+              "benefit": "Each card gets the right follow-up at the right time.",
+              "promised_land": "Which means the routine runs with the patience of a good project manager.",
+              "tags": [
+                "if else",
+                "wait",
+                "branching",
+                "delay"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Card actions",
+              "slug": "pb-card-actions",
+              "route": "/workflows/builder",
+              "nav_path": "Builder > Actions",
+              "description": "Create a card, move a card to a list, add a comment, assign an owner (a person, the record owner or round-robin), update a field, add or remove a tag, send a notification or create a task.",
+              "feature": "The busywork of running a board, done by the workflow.",
+              "advantage": "Owners get assigned and cards get moved without anyone clicking.",
+              "benefit": "The board stays current on its own.",
+              "promised_land": "Which means your team spends its time on the work, not on updating the board.",
+              "tags": [
+                "actions",
+                "assign",
+                "round robin",
+                "cards"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Email, text and Mail steps",
+              "slug": "pb-workflow-messaging",
+              "route": "/workflows/builder",
+              "nav_path": "Builder > Actions",
+              "description": "Send an email from a template or a text through Mail, enroll a contact in a Mail sequence, list or tag, send Mail a named event, or call a signed https webhook.",
+              "feature": "Client updates go out from the same workflow that moves the card.",
+              "advantage": "No copying a status into an email by hand.",
+              "benefit": "Clients hear about progress without anyone writing to them.",
+              "promised_land": "Which means clients feel looked after while the team keeps working.",
+              "tags": [
+                "email",
+                "sms",
+                "mail",
+                "webhook"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Test run",
+          "slug": "workflow-test-run",
+          "route": "/workflows/builder",
+          "nav_path": "Builder > Test run",
+          "description": "Runs the saved workflow for real with every write switched off, showing the path it takes.",
+          "feature": "A dry run on real cards before anything is live.",
+          "advantage": "You see what would happen, safely.",
+          "benefit": "No surprise cards or messages while you are still building.",
+          "promised_land": "Which means you switch automations on with confidence.",
+          "tags": [
+            "test",
+            "dry run",
+            "workflow"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Run history",
+          "slug": "workflow-runs",
+          "route": "/workflows/builder",
+          "nav_path": "Builder > Runs; Workflows > View runs",
+          "description": "Every run with a step-by-step timeline of inputs, outputs and errors; cancel waiting runs and retry from the failed step. Runs also show on each card that a workflow touched.",
+          "feature": "Full visibility for every step, and a retry keeps what already worked.",
+          "advantage": "You see why something happened.",
+          "benefit": "Fixing a failed automation takes minutes.",
+          "promised_land": "Which means you always know what your automations did and why.",
+          "tags": [
+            "runs",
+            "logs",
+            "retry",
+            "history"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Self-pausing safety",
+          "slug": "workflow-auto-pause",
+          "route": "/workflows/builder",
+          "nav_path": "Automatic",
+          "description": "A workflow that fails twenty times in a row or runs away pauses itself and tells its creator; a run finishes on the version it started with and never re-triggers itself.",
+          "feature": "Guardrails stop runaway automations.",
+          "advantage": "A bad rule cannot flood a board or a client inbox.",
+          "benefit": "Mistakes stay small.",
+          "promised_land": "Which means one wrong setting never becomes a hundred wrong cards.",
+          "tags": [
+            "safety",
+            "guardrails",
+            "versioning"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Agent for boards",
+          "slug": "agent-boards",
+          "route": "/agent",
+          "nav_path": "Sidebar > Automation > Agent; Header > Agent",
+          "description": "Ask about boards, cards and due dates in plain words; answers link every card they mention. Suggested prompts include What's overdue on my boards? and Summarize where each board stands.",
+          "feature": "Answers come from your real boards, and the header Agent button knows which card you have open.",
+          "advantage": "Plain-English questions instead of clicking through filters.",
+          "benefit": "You get answers and prepared changes in seconds, and you stay in control.",
+          "promised_land": "Which means you can ask 'what is overdue on the launch board?' and get the answer, with any fixes ready to approve, in one step.",
+          "tags": [
+            "agent",
+            "ai",
+            "approvals",
+            "everything plan",
+            "assistant"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Chat with approval card is modern, but data-dependent.",
+            "data_needed": "A question about a board and an approval card listing card moves.",
+            "url_hint": "/agent"
+          },
+          "children": []
+        },
+        {
+          "name": "Approve card changes",
+          "slug": "agent-approvals",
+          "route": "/agent",
+          "nav_path": "Agent > proposal card / Approvals tab",
+          "description": "The agent prepares card creates, moves and comments as a proposal that lists exactly what will change; it is frozen once prepared and expires after 30 minutes. Archiving a card needs an owner or admin.",
+          "feature": "AI speed with a person signing off on every change.",
+          "advantage": "No rogue edits to a client's board.",
+          "benefit": "Tedious board updates done in one approval.",
+          "promised_land": "Which means you get an assistant's speed without losing control of the work.",
+          "tags": [
+            "approval",
+            "ai safety",
+            "cards"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Clarifying questions",
+          "slug": "agent-clarifying-questions",
+          "route": "/agent",
+          "nav_path": "Agent > question buttons",
+          "description": "When a request is ambiguous, the agent asks one question with two to four tap-to-answer buttons.",
+          "feature": "It checks with you instead of guessing.",
+          "advantage": "No card lands on the wrong board.",
+          "benefit": "Changes are right the first time.",
+          "promised_land": "Which means you can hand it a quick request and still trust the result.",
+          "tags": [
+            "ai",
+            "agent",
+            "questions"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Agent drafts workflows",
+          "slug": "agent-drafts-workflows",
+          "route": "/agent",
+          "nav_path": "Agent > describe the automation",
+          "description": "Describe an automation in one sentence; the agent builds it from your real boards, lists, people, templates and Mail senders, checks it with the builder's own rules and creates it switched off, with an Open in workflow builder button.",
+          "feature": "It never switches a workflow on or edits an existing one.",
+          "advantage": "Automation without learning a builder.",
+          "benefit": "Your idea becomes a working draft in a minute.",
+          "promised_land": "Which means the automations you kept meaning to build finally exist.",
+          "tags": [
+            "ai",
+            "workflow",
+            "automation",
+            "draft"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Use it from your own AI assistant",
+          "slug": "agent-superpowers",
+          "route": "/agent",
+          "nav_path": "Campaigns Superpowers > Projects",
+          "description": "List boards, read cards, find what is due, and prepare card creates, moves and comments from your own AI assistant through Campaigns Superpowers; nothing runs without your approval.",
+          "feature": "Update the board from the AI assistant you already work in.",
+          "advantage": "No switching tabs to move a card in the middle of a task.",
+          "benefit": "The board stays current wherever you are working.",
+          "promised_land": "Which means your project board works where you do, and still asks before it acts.",
+          "tags": [
+            "ai",
+            "mcp",
+            "codex",
+            "cursor",
+            "superpowers"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Notifications",
+      "slug": "notifications",
+      "nav_path": "Header > Bell",
+      "summary": "The bell and Notifications page tell people when cards are assigned, finished or commented on.",
+      "features": [
+        {
+          "name": "Card notifications",
+          "slug": "card-notifications",
+          "route": "/notifications",
+          "nav_path": "Header > Bell / Notifications page",
+          "description": "Told when a card is assigned to you, reaches a Done list, or gets a comment.",
+          "feature": "A bell with unread badge, Unread/All tabs, quick actions, Mark all read, and a full page with search, category filter and bulk actions. You are never told about your own actions.",
+          "advantage": "The right people hear about the right cards, and only those.",
+          "benefit": "You react to changes without watching the board all day.",
+          "promised_land": "Which means you can close the board and trust it to tap you on the shoulder.",
+          "tags": [
+            "notifications",
+            "bell",
+            "alerts",
+            "assigned",
+            "comments",
+            "done"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Notification preferences",
+          "slug": "notification-prefs",
+          "route": "/settings/notifications",
+          "nav_path": "Avatar menu > Settings > Notifications",
+          "description": "Switch categories like cards and comments on or off, and set quiet hours.",
+          "feature": "Per-category switches stop notices being written at all; quiet hours hold the badge overnight.",
+          "advantage": "Tune the noise to your taste.",
+          "benefit": "Fewer interruptions, nothing missed.",
+          "promised_land": "Which means your evenings stay quiet while work keeps moving.",
+          "tags": [
+            "preferences",
+            "quiet hours",
+            "settings"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Import from Legacy Projects",
+      "slug": "legacy-import",
+      "nav_path": "Project switcher > Import from legacy…",
+      "summary": "A four-step wizard that brings version 1.0 boards, cards, checklists and comments across, safely and repeatably.",
+      "features": [
+        {
+          "name": "Legacy Projects import",
+          "slug": "legacy-import",
+          "route": "/import/legacy",
+          "nav_path": "Project switcher > Import from legacy…",
+          "description": "Bring old boards, cards, checklists, comments and labels into the new app.",
+          "feature": "Choose source, preview what would change, run in resumable batches, read a summary with a CSV of anything skipped. Owners and admins only.",
+          "advantage": "Run it twice and it updates, never duplicates, and keeps edits you made here.",
+          "benefit": "Your history comes with you and version 1.0 stays untouched.",
+          "promised_land": "Which means upgrading costs you an afternoon, not the years of work already on your boards.",
+          "tags": [
+            "import",
+            "migration",
+            "legacy",
+            "upgrade",
+            "projects 1.0"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Wizard steps with counts show a safe migration.",
+            "data_needed": "A connected legacy account with several boards and a few hundred cards.",
+            "url_hint": "/import/legacy"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Search, shortcuts and settings",
+      "slug": "search-settings",
+      "nav_path": "Header > Search / Avatar menu",
+      "summary": "Find any board or card, move by keyboard, and set up teams, custom fields and profile.",
+      "features": [
+        {
+          "name": "Command palette",
+          "slug": "command-palette",
+          "route": "/pm/boards",
+          "nav_path": "Header > Search, or Cmd/Ctrl+K",
+          "description": "Search boards and cards, create, go to any page, switch theme.",
+          "feature": "Type two letters and matching boards and cards rise to the top.",
+          "advantage": "One box finds anything.",
+          "benefit": "Jump straight to the card you are thinking of.",
+          "promised_land": "Which means you never lose a task in a sea of boards.",
+          "tags": [
+            "search",
+            "command palette",
+            "keyboard",
+            "find"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Keyboard shortcuts",
+          "slug": "keyboard-shortcuts",
+          "route": "/pm/boards",
+          "nav_path": "Avatar menu > Keyboard shortcuts, or ?",
+          "description": "G then B opens boards; Cmd/Ctrl+B toggles the sidebar.",
+          "feature": "A shortcuts dialog and two-key jumps.",
+          "advantage": "Hands stay on the keyboard.",
+          "benefit": "Faster moves for power users.",
+          "promised_land": "Which means the tool keeps up with how fast you think.",
+          "tags": [
+            "shortcuts",
+            "keyboard",
+            "power user"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Teams and guest workspaces",
+          "slug": "teams",
+          "route": "/dashboard",
+          "nav_path": "Avatar menu > Workspace > Switch workspace",
+          "description": "Work inside a teammate's workspace from The CRM Platform, with roles.",
+          "feature": "Members create, edit, move and comment; admins can also delete boards and change custom fields. An amber Guest in label shows where you are.",
+          "advantage": "One team, one set of boards, clear permissions.",
+          "benefit": "Everyone works on the same board, not copies.",
+          "promised_land": "Which means there is one version of the plan, and everybody is looking at it.",
+          "tags": [
+            "team",
+            "workspace",
+            "roles",
+            "permissions",
+            "collaboration"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Custom fields setup",
+          "slug": "custom-fields-settings",
+          "route": "/settings/custom-fields",
+          "nav_path": "Avatar menu > Settings > Custom fields",
+          "description": "Define fields for cards: twelve types, required flags, options and limits.",
+          "feature": "Archive instead of delete, so stored values are never lost.",
+          "advantage": "Shape cards to your process safely.",
+          "benefit": "Your cards hold exactly the data you track.",
+          "promised_land": "Which means your board becomes your system, not a generic to-do app.",
+          "tags": [
+            "custom fields",
+            "settings",
+            "properties"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Profile and landing page",
+          "slug": "profile-settings",
+          "route": "/settings/profile",
+          "nav_path": "Avatar menu > Settings > Profile",
+          "description": "Display name, avatar colour, theme, time zone and landing page.",
+          "feature": "Set Boards or Calendar as the page the app opens on.",
+          "advantage": "Open straight to where you work.",
+          "benefit": "Less clicking every morning.",
+          "promised_land": "Which means the app opens on your work, not on a screen you always leave.",
+          "tags": [
+            "profile",
+            "theme",
+            "time zone",
+            "landing page"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "In-app user guide",
+          "slug": "user-guide",
+          "route": "/guide",
+          "nav_path": "Avatar menu > User guide",
+          "description": "A searchable guide inside the app.",
+          "feature": "Search box, section list, Back to Dashboard and Support buttons.",
+          "advantage": "Help without leaving the app.",
+          "benefit": "Answers in seconds.",
+          "promised_land": "Which means you get unstuck on your own, at 11pm, without waiting on support.",
+          "tags": [
+            "help",
+            "guide",
+            "docs",
+            "support"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "board-cards",
+    "card-window",
+    "month-calendar",
+    "projects-dashboard",
+    "boards-gallery",
+    "board-filters",
+    "card-checklists",
+    "card-workflows"
+  ],
+  "motion_moments": [
+    {
+      "slug": "drag-card-to-done",
+      "title": "Drag a card to Done",
+      "steps": [
+        "Open a board with five lists",
+        "Grab a card in Review",
+        "Drag it across to Done",
+        "Drop it and watch the due chip turn green"
+      ],
+      "duration_s": 5,
+      "route": "/pm/boards/:id"
+    },
+    {
+      "slug": "open-card-tick-checklist",
+      "title": "Open a card and tick its checklist",
+      "steps": [
+        "Click a card on the board",
+        "Card window opens over the board",
+        "Tick two checklist items",
+        "Progress bar fills"
+      ],
+      "duration_s": 6,
+      "route": "/pm/boards/:id?card=:cardId"
+    },
+    {
+      "slug": "filter-overdue",
+      "title": "Find what is late in one click",
+      "steps": [
+        "On a busy board, open the due filter",
+        "Pick Overdue",
+        "Board narrows to red-chip cards",
+        "Click Only my cards"
+      ],
+      "duration_s": 5,
+      "route": "/pm/boards/:id"
+    },
+    {
+      "slug": "calendar-open-card",
+      "title": "From calendar to card",
+      "steps": [
+        "Open Calendar",
+        "Step to next month with the arrow",
+        "Click a due card",
+        "It opens on its board"
+      ],
+      "duration_s": 6,
+      "route": "/pm/calendar"
+    }
+  ]
+}

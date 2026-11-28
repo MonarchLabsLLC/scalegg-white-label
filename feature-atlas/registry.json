@@ -1,0 +1,708 @@
+{
+  "_note": "Feature Atlas app registry. One entry per public The CRM Platform app; the Atlas takes its app count from this list. Categories mirror the Products menu. Edit here; scripts/build-feature-atlas.mjs reads it.",
+  "pricingUrl": "/pricing/",
+  "copyRewrites": [],
+  "categories": [
+    {
+      "id": "core",
+      "title": "Core applications",
+      "subtitle": "Sales and Marketing",
+      "helper": "Plan, publish, sell, and teach",
+      "tone": "coral",
+      "icon": "campaign"
+    },
+    {
+      "id": "crm",
+      "title": "CRM & client services",
+      "helper": "Find and serve customers",
+      "tone": "peach",
+      "icon": "leads"
+    },
+    {
+      "id": "ai",
+      "title": "AI tools & branding",
+      "helper": "Create with brand context",
+      "tone": "lilac",
+      "icon": "media"
+    },
+    {
+      "id": "sales",
+      "title": "Additional sales tools",
+      "helper": "Build more ways to convert",
+      "tone": "lime",
+      "icon": "funnel"
+    },
+    {
+      "id": "ops",
+      "title": "Help desk & ops",
+      "helper": "Keep support moving",
+      "tone": "mint",
+      "icon": "operations"
+    },
+    {
+      "id": "plugins",
+      "title": "Plugins & developers",
+      "helper": "Extend every app",
+      "tone": "lilac",
+      "icon": "websites"
+    }
+  ],
+  "apps": [
+    {
+      "slug": "campaigns",
+      "name": "Campaigns",
+      "code": "CC",
+      "category": "core",
+      "route": "/campaigns/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/api/login?returnTo=%2Fwelcome",
+      "icon": "campaigns",
+      "theme": "lime",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Give one brief to an AI campaign team that keeps the whole launch connected.",
+      "description": "Alex—the AI Campaign Marketing Strategist built into Campaigns—coordinates 20+ software specialist roles inside one editable, versioned campaign workspace.",
+      "highlights": [
+        "AI Campaign Manager plus 20+ specialist roles",
+        "Campaign Wizard and conversational CoWork",
+        "Editable, versioned campaign artifacts"
+      ]
+    },
+    {
+      "slug": "pages",
+      "name": "Pages",
+      "code": "PB",
+      "category": "core",
+      "route": "/pages/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/",
+      "icon": "page",
+      "theme": "cream",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Build a brand-aware website with AI—then keep the files.",
+      "description": "Choose an art-directed design system, apply your brand and offer, edit by chat, visual controls, or code, then export the finished files.",
+      "highlights": [
+        "75 bundled design systems",
+        "108 blocks across 18 categories",
+        "Visual, conversational, and code editing"
+      ]
+    },
+    {
+      "slug": "apps",
+      "name": "Apps",
+      "code": "AX",
+      "category": "core",
+      "route": "/apps/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/",
+      "icon": "appbuilder",
+      "theme": "lilac",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Describe the app you need. Get a working one, with sign-in and a database.",
+      "description": "Describe an app in plain English and an AI assistant builds a working web application with sign-in, its own database, email, file uploads, and payments already in place.",
+      "highlights": [
+        "Sign-in and a database in every new app",
+        "The preview is the real running app",
+        "One-button publishing with hosting included"
+      ]
+    },
+    {
+      "slug": "store",
+      "name": "Store Pro",
+      "code": "MS",
+      "category": "core",
+      "route": "/store/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/admin",
+      "icon": "store",
+      "theme": "lime",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Open the store. Run the business behind it.",
+      "description": "Launch a designed storefront, build the catalog, take configured payments, manage orders, recover carts, and connect available fulfillment providers.",
+      "highlights": [
+        "Six storefront templates and 17 themes",
+        "Products, promotions, checkout, and orders",
+        "Analytics, recovery, and fulfillment workflows"
+      ]
+    },
+    {
+      "slug": "courses",
+      "name": "Courses Pro",
+      "code": "CG",
+      "category": "core",
+      "route": "/courses/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/dashboard",
+      "icon": "courses",
+      "theme": "coral",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Turn your source material into an editable course with AI.",
+      "description": "Use the Courses AI builder to organize approved source material into a curriculum, edit every layer, then teach through courses, community, quizzes, certificates, and live sessions.",
+      "highlights": [
+        "AI-assisted curriculum structure",
+        "Courses, community, and live sessions",
+        "Quizzes, certificates, and progress"
+      ]
+    },
+    {
+      "slug": "pay",
+      "name": "Pay",
+      "code": "SG",
+      "category": "core",
+      "route": "/pay",
+      "site": "https://app.example.com",
+      "appUrl": "https://app.example.com",
+      "icon": "commerce",
+      "theme": "lime",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Sell on your own Stripe or PayPal. Build an army of affiliates.",
+      "description": "Build products, sales funnels, and checkouts that charge through your own Stripe or PayPal—then give approved affiliates tracked links and promo assets, and pay them from one payout ledger.",
+      "highlights": [
+        "Products, sales funnels, checkout, and order bumps on your own Stripe or PayPal",
+        "Affiliate portals, tracking links, promo assets, and commissions",
+        "Vendor and affiliate dashboards with marketplace discovery"
+      ]
+    },
+    {
+      "slug": "mail",
+      "name": "Mail",
+      "code": "MB",
+      "category": "core",
+      "route": "/mail/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/login",
+      "icon": "mail",
+      "theme": "mint",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Write it. Send it. Automate what happens next.",
+      "description": "Build broadcasts, forms, audience segments, sequences, and visual automations in one email-marketing workspace.",
+      "highlights": [
+        "Broadcasts, templates, and a visual email builder",
+        "Contacts, lists, tags, and live audience segments",
+        "Sequences, automations, forms, and analytics"
+      ]
+    },
+    {
+      "slug": "blog",
+      "name": "Blog",
+      "code": "BB",
+      "category": "core",
+      "route": "/blog/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/",
+      "icon": "blog",
+      "theme": "cream",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Turn real source material into an AI-assisted publishing system.",
+      "description": "Research, draft, schedule, and publish with reusable Voice DNA, Affiliate Writer, evergreen and news automation, plus the complete Local SEO module.",
+      "highlights": [
+        "Research campaigns and reusable Voice DNA",
+        "Affiliate and automated editorial workflows",
+        "Local SEO inside Blog"
+      ]
+    },
+    {
+      "slug": "video",
+      "name": "Video",
+      "code": "VP",
+      "category": "core",
+      "route": "/video/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/",
+      "icon": "video",
+      "theme": "navy",
+      "tier": "included",
+      "parent": null,
+      "tagline": "The video is the content. The player is the campaign.",
+      "description": "Wrap a YouTube video in your own branded player, then add timed calls to action, lead capture, embeds, playback controls, and viewing analytics.",
+      "highlights": [
+        "Branded, responsive YouTube player",
+        "Timed conversion and lead-capture layers",
+        "Views, plays, completions, and watch time"
+      ]
+    },
+    {
+      "slug": "webinar",
+      "name": "Webinar",
+      "code": "WB",
+      "category": "core",
+      "route": "/webinar/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/login",
+      "icon": "webinar",
+      "theme": "coral",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Turn one presentation into a complete webinar campaign.",
+      "description": "Build registration pages, schedule automated or simulated-live sessions, configure audience moments, send reminders and follow-up, publish replays, and review engagement.",
+      "highlights": [
+        "Automated, simulated-live, and replay webinar experiences",
+        "Registration, reminders, polls, offers, and presenter controls",
+        "Watch-time, attendance, engagement, and replay analytics"
+      ]
+    },
+    {
+      "slug": "local-seo",
+      "name": "Local SEO",
+      "code": "LS",
+      "category": "core",
+      "route": "/local-seo/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/",
+      "icon": "local",
+      "theme": "peach",
+      "tier": "included",
+      "parent": "blog",
+      "tagline": "Turn one business profile into a full set of reviewed local pages.",
+      "description": "Set up the business once. Local SEO researches local keyword clusters, drafts a page for each one you approve, scores every draft for thin or duplicate content, and schedules the pages you trust.",
+      "highlights": [
+        "Five-step business setup and AI keyword clusters",
+        "Complete local pages with FAQs, local signals, and schema",
+        "Quality scoring, a 30% publishing gate, and drip scheduling"
+      ]
+    },
+    {
+      "slug": "leadfinder",
+      "name": "LeadFinder",
+      "code": "LF",
+      "category": "crm",
+      "route": "/leadfinder/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/lead-search/new-search",
+      "icon": "leads",
+      "theme": "navy",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Find, enrich, and score the prospects your offer was built to serve.",
+      "description": "Search people, local businesses, companies, domains, or influencers. Enrich selected records, score fit against your business context, and organize the list for human review.",
+      "highlights": [
+        "Five prospecting search modes",
+        "Knowledge-based lead scoring and AI actions",
+        "Saved lists, labels, enrichment, agents, and CSV"
+      ]
+    },
+    {
+      "slug": "outreach-agent",
+      "name": "Outreach Agent",
+      "code": "OA",
+      "category": "crm",
+      "route": "/outreach-agent/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/",
+      "icon": "sequence",
+      "theme": "peach",
+      "tier": "included",
+      "parent": null,
+      "tagline": "An AI sales rep that writes, sends and follows up on your cold email.",
+      "description": "Writes each lead a short personal email sequence from real findings, sends it from your own mailbox after you approve it, handles the replies, and hands interested people to CRM.",
+      "highlights": [
+        "Every email waits for your approval unless you turn on autopilot",
+        "Sends from your own mailbox, inside daily limits and office hours",
+        "Interested replies handed to CRM"
+      ]
+    },
+    {
+      "slug": "crm",
+      "name": "CRM",
+      "code": "PL",
+      "category": "crm",
+      "route": "/crm/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/",
+      "icon": "pipeline",
+      "theme": "mint",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Move companies, contacts, activities, and deals through one visual pipeline.",
+      "description": "A pipeline CRM that follows up for you: workflows on 27 triggers, two-way email and texts, Calendar booking, and an AI agent that prepares changes you approve.",
+      "highlights": [
+        "A pipeline board with your own stages, win odds and stale-deal flags",
+        "Workflows with 27 triggers, waits, email, texts and Mail steps",
+        "An AI agent that answers questions and prepares changes you approve"
+      ]
+    },
+    {
+      "slug": "calendar",
+      "name": "Calendar",
+      "code": "CB",
+      "category": "crm",
+      "route": "/calendar/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/dashboard",
+      "icon": "calendar",
+      "theme": "coral",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Make the calendar sell the meeting.",
+      "description": "Create meeting types, protect your availability, share branded booking pages, manage appointments, and review scheduling activity.",
+      "highlights": [
+        "Purpose-built meeting types and share links",
+        "Branded public booking experience",
+        "Availability, appointment management, and analytics"
+      ]
+    },
+    {
+      "slug": "invoices",
+      "name": "Invoices",
+      "code": "IN",
+      "category": "crm",
+      "route": "/invoices/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/app",
+      "icon": "invoice",
+      "theme": "cream",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Send the bill. Take the payment. Reconcile what happened.",
+      "description": "Create and send invoices, accept configured online payments, reuse customer and item records, track transactions, and organize recurring billing.",
+      "highlights": [
+        "Customer, item, invoice, PDF, and email workflows",
+        "Online payment and transaction records",
+        "Recurring invoice templates"
+      ]
+    },
+    {
+      "slug": "documents",
+      "name": "Documents",
+      "code": "DS",
+      "category": "crm",
+      "route": "/documents/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/dashboard",
+      "icon": "signer",
+      "theme": "cream",
+      "tier": "included",
+      "parent": null,
+      "tagline": "From ‘we need an agreement’ to ‘everyone signed.’",
+      "description": "Use AI-assisted discovery or 50+ templates, prepare or upload the document, assign fields and signer order, then send, track, and retain the completion record.",
+      "highlights": [
+        "AI Discovery, guided interview, and 50+ templates",
+        "Company autofill, signer fields, and sequential or parallel order",
+        "Mobile signing, tracking, certificate, and audit trail"
+      ]
+    },
+    {
+      "slug": "studio",
+      "name": "Studio",
+      "code": "CS",
+      "category": "ai",
+      "route": "/studio/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/",
+      "icon": "studio",
+      "theme": "pink",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Create seven campaign-ready media formats without starting over.",
+      "description": "Create AI video, UGC ads, storyboards, YouTube thumbnails, infographics, mind maps, and process maps in seven focused studios with one shared gallery.",
+      "highlights": [
+        "Seven purpose-built production studios",
+        "Model-aware AI video workflows",
+        "Studio and Images asset handoff"
+      ]
+    },
+    {
+      "slug": "images",
+      "name": "Images",
+      "code": "IM",
+      "category": "ai",
+      "route": "/images/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/dashboard",
+      "icon": "image",
+      "theme": "navy",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Create, edit, compare, and finish campaign images in one AI workspace.",
+      "description": "Use 10 focused tools to generate, edit, compare, package, mock up, and upscale campaign images without rebuilding the job across separate apps.",
+      "highlights": [
+        "10 native visual tools",
+        "34 styles and 64 presets",
+        "Mockups, upscaling, and handoff"
+      ]
+    },
+    {
+      "slug": "brands",
+      "name": "Brands",
+      "code": "BR",
+      "category": "ai",
+      "route": "/brands/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/dashboard",
+      "icon": "brand",
+      "theme": "lilac",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Answer 27 questions once. Give every campaign the same brand truth.",
+      "description": "Turn your voice, offers, audience, and visual direction into one reusable source of truth you can review before any campaign uses it.",
+      "highlights": [
+        "27-question brand knowledgebase",
+        "Ideal client profiles and positioning",
+        "Reusable brand kits for connected workflows"
+      ]
+    },
+    {
+      "slug": "gpts",
+      "name": "GPTs",
+      "code": "GP",
+      "category": "ai",
+      "route": "/gpts/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/",
+      "icon": "gpts",
+      "theme": "navy",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Give every repeatable job a focused AI tool.",
+      "description": "Use 40+ official GPTs across 14 categories, modify trusted starting points, or build private AI tools with your own instructions, knowledge, and enabled capabilities.",
+      "highlights": [
+        "40+ official GPTs across 14 categories",
+        "Custom and modified GPTs with files, instructions, tools, and starters",
+        "Streaming chat, voice, documents, images, code, web, and community discovery"
+      ]
+    },
+    {
+      "slug": "high-ticket-offers",
+      "name": "High Ticket Offers",
+      "code": "HT",
+      "category": "ai",
+      "route": "/high-ticket-offers/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/dashboard",
+      "icon": "copy",
+      "theme": "pink",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Build the sales argument with the offer in the room.",
+      "description": "Build a high-ticket VSL through a guided AI workflow or adapt an existing sales script from your brand intake while preserving its source structure.",
+      "highlights": [
+        "Focused VSL Generator and Sales Script workflows",
+        "PDF, DOC, DOCX, TXT, CSV, and JSON context files",
+        "Persistent, organized conversations for iterative copy development"
+      ]
+    },
+    {
+      "slug": "terms-docs",
+      "name": "Terms Docs",
+      "code": "TD",
+      "category": "ai",
+      "route": "/terms-docs/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/dashboard",
+      "icon": "legal",
+      "theme": "mint",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Keep the business details connected to the documents.",
+      "description": "Create website profiles, generate and edit nine template-driven document types, export six formats, embed documents, and configure cookie banners from 10+ templates.",
+      "highlights": [
+        "Nine template-driven document types and rich editing",
+        "HTML, PDF, DOCX, RTF, Markdown, and Plain Text export",
+        "Multiple website profiles, document embeds, and 10+ cookie banner templates"
+      ]
+    },
+    {
+      "slug": "quiz",
+      "name": "Quiz",
+      "code": "QF",
+      "category": "sales",
+      "route": "/quiz/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/dashboard",
+      "icon": "quiz",
+      "theme": "coral",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Ask the question that changes the next step.",
+      "description": "Build branching quizzes and surveys with 12 question types, three outcome systems, tailored result pages, lead capture, embeds, webhooks, and funnel analytics.",
+      "highlights": [
+        "12 question types and conditional paths",
+        "Points, category, and rule-based outcomes",
+        "Result pages, lead capture, embeds, webhooks, and analytics"
+      ]
+    },
+    {
+      "slug": "funnel-mapping",
+      "name": "Funnel Mapping",
+      "code": "FM",
+      "category": "sales",
+      "route": "/funnel-mapping/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/dashboard",
+      "icon": "funnel",
+      "theme": "cream",
+      "tier": "included",
+      "parent": null,
+      "tagline": "See the campaign before you pay to build it.",
+      "description": "Map 69 funnel components, test traffic and conversion assumptions, then share or export the complete customer journey before anyone builds it.",
+      "highlights": [
+        "69 visual components in 10 categories",
+        "Traffic, conversion, cost, pricing, and LTV simulation",
+        "Whiteboard, 14+ templates, sharing, import, and PDF export"
+      ]
+    },
+    {
+      "slug": "affiliate-pages",
+      "name": "Affiliate Pages",
+      "code": "AP",
+      "category": "sales",
+      "route": "/affiliate-pages/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/scaleplus",
+      "icon": "affiliate",
+      "theme": "lime",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Build an affiliate recommendation page from real product knowledge.",
+      "description": "Train the product source, choose a page structure, generate through 14 focused section workflows, keep affiliate links attached, and save the assembled page.",
+      "highlights": [
+        "Brand Directory with five knowledge-source types",
+        "Fourteen focused section-generation workflows",
+        "Template, section order, compilation, preview, and saved pages"
+      ]
+    },
+    {
+      "slug": "testing",
+      "name": "Testing",
+      "code": "AB",
+      "category": "sales",
+      "route": "/testing/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/login",
+      "icon": "split",
+      "theme": "lilac",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Stop guessing which page, link, or idea works better.",
+      "description": "Compare full pages, individual page elements, tracked links, and traffic routes with lift, confidence, attribution health, and a plain-English recommendation.",
+      "highlights": [
+        "Full-page split tests across two or more URLs",
+        "Headline, button, color, font, and image experiments",
+        "Tracked links, rotators, conversion pixels, and plain-English results"
+      ]
+    },
+    {
+      "slug": "chatagent",
+      "name": "ChatAgent",
+      "code": "CH",
+      "category": "ops",
+      "route": "/chatagent/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/dashboard",
+      "icon": "chat",
+      "theme": "mint",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Build an AI agent that answers from your approved knowledge.",
+      "description": "Give an AI agent one job, approved files or text, clear instructions, and a defined identity. Test it in the playground, then improve it from chat logs and analytics.",
+      "highlights": [
+        "Agent purpose, instructions, personality, and appearance",
+        "File and direct-text knowledge management",
+        "Playground, persistent conversations, logs, analytics, and export"
+      ]
+    },
+    {
+      "slug": "helpdesk",
+      "name": "HelpDesk",
+      "code": "HD",
+      "category": "ops",
+      "route": "/helpdesk/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/my-helpdesks",
+      "icon": "help",
+      "theme": "lilac",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Route every support request to a clear owner and next step.",
+      "description": "Run branded helpdesks with ticket assignment, real-time chat, customer portals, team roles, canned responses, audit trails, and performance analytics.",
+      "highlights": [
+        "Ticket lifecycle, priority, assignment, tags, notes, and audit trail",
+        "Real-time live chat and branded customer portals",
+        "Team roles, canned responses, 15 themes, and support analytics"
+      ]
+    },
+    {
+      "slug": "projects",
+      "name": "Projects",
+      "code": "PJ",
+      "category": "ops",
+      "route": "/projects/",
+      "site": "https://app.example.com/pm/boards",
+      "appUrl": "https://app.example.com/pm/boards",
+      "icon": "project",
+      "theme": "lilac",
+      "tier": "included",
+      "parent": null,
+      "tagline": "Turn the work into a board everyone can see.",
+      "description": "Boards, cards, a calendar and a dashboard for delivery work, with workflows that start the job when a deal is won and an AI agent that prepares card changes you approve.",
+      "highlights": [
+        "Boards and cards with checklists, files, custom fields and meetings",
+        "Workflows that hand won deals to a board and guard due dates",
+        "An AI agent that answers questions and prepares card changes you approve"
+      ]
+    }
+  ],
+  "platform": [
+    {
+      "slug": "plugin-store",
+      "name": "Plugin Store",
+      "code": "PS",
+      "category": "plugins",
+      "route": "/plugins/",
+      "icon": "plugin",
+      "theme": "lilac",
+      "status": "preview",
+      "statusNote": "The Plugin Store is built and in preview. No plugins are listed yet, and developer access is by invitation for now.",
+      "tagline": "In preview: add plugins to your apps, and see what each one can do before you install it.",
+      "description": "An extension platform for the apps in The CRM Platform: plugins built by outside developers and agencies, installed by a workspace owner who approves the permissions first.",
+      "highlights": [
+        "Permissions shown before install",
+        "Approval for consequential actions",
+        "Instant uninstall"
+      ]
+    },
+    {
+      "slug": "developer-platform",
+      "name": "Developer Platform",
+      "code": "DP",
+      "category": "plugins",
+      "route": "/plugins/developers/",
+      "icon": "developer",
+      "theme": "navy",
+      "status": "preview",
+      "statusNote": "The Developer Platform is built and in preview. Developer access is by invitation for now. The developer docs are open to read.",
+      "tagline": "In preview: build plugins for 16 apps in The CRM Platform with the platform SDK. Developer access is by invitation for now.",
+      "description": "The platform SDK, starter plugin, developer docs and developer console for building plugins across 16 apps, 253 actions and 106 events.",
+      "highlights": [
+        "One platform API across 16 apps",
+        "Platform SDK and starter plugin",
+        "Free plugins are free to list"
+      ]
+    },
+    {
+      "slug": "ads",
+      "name": "Ads",
+      "code": "CA",
+      "category": "core",
+      "route": "/ads/",
+      "site": "https://app.example.com/ads",
+      "icon": "clickads",
+      "theme": "magenta",
+      "parent": "campaigns",
+      "tagline": "Answer a few friendly questions. Walk away with a Facebook ad campaign that fits together.",
+      "description": "A guided wizard inside Campaigns that builds a Facebook ad campaign step by step: brand, product, Ideal Client Profile, offer, lead magnet, headlines, ad copy, ad pictures, landing page and follow-up emails.",
+      "highlights": [
+        "A guided wizard with green checks",
+        "263 ready-made ad picture designs",
+        "Launch through your own AI assistant, all paused"
+      ]
+    }
+  ]
+}

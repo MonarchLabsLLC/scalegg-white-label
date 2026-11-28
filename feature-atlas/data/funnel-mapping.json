@@ -1,0 +1,1689 @@
+{
+  "app": "Funnel Mapping",
+  "slug": "funnel-mapping",
+  "site_page": "/funnel-mapping/",
+  "tagline": "See the campaign before you pay to build it.",
+  "elevator_pitch": "Funnel Mapping is a visual funnel canvas. Drag traffic, pages, emails, calls, and offers onto a map, connect them, and type in your numbers. It projects visitors, leads, sales, revenue, costs, and profit from your assumptions, so you can find the weak step before you build a single page.",
+  "in_app_guide_route": "/user-guide",
+  "areas": [
+    {
+      "name": "Getting Started & Access",
+      "slug": "getting-started",
+      "nav_path": "funnelmapper.io > Login",
+      "summary": "Sign in with The CRM Platform, switch apps, take the tour, and read the built-in guide.",
+      "features": [
+        {
+          "name": "The CRM Platform Single Sign-On",
+          "slug": "scale-plus-sso",
+          "route": "/",
+          "nav_path": "funnelmapper.io > Login",
+          "description": "One The CRM Platform login opens Funnel Mapping and every other The CRM Platform app.",
+          "feature": "Click Login and sign in with your The CRM Platform account. Already signed in? You land on the Dashboard.",
+          "advantage": "No new password. No separate Funnel Mapping account.",
+          "benefit": "You start mapping in seconds.",
+          "promised_land": "Which means you open the planner the moment the idea hits, not after a hunt for another password.",
+          "tags": [
+            "login",
+            "sso",
+            "the crm platform",
+            "sign in"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform App Launcher",
+          "slug": "app-launcher",
+          "route": "/dashboard",
+          "nav_path": "Header > App launcher (next to logo)",
+          "description": "Jump to any other The CRM Platform app you can use.",
+          "feature": "A launcher icon beside the Funnel Mapping logo lists your The CRM Platform apps.",
+          "advantage": "Map the funnel here, then open the page builder or email app in one click.",
+          "benefit": "Planning and building sit side by side.",
+          "promised_land": "Which means the plan you drew this morning turns into real pages this afternoon.",
+          "tags": [
+            "launcher",
+            "apps",
+            "switch",
+            "the crm platform"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Welcome Tour",
+          "slug": "welcome-tour",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > first visit",
+          "description": "A short guided tour the first time you open the editor.",
+          "feature": "Seven steps cover canvas modes, drag and drop, node settings, connections, zoom, and analytics.",
+          "advantage": "You learn the canvas by using it, not by reading a manual.",
+          "benefit": "Your first funnel gets built on day one.",
+          "promised_land": "Which means you never stare at an empty canvas wondering what to click.",
+          "tags": [
+            "onboarding",
+            "tour",
+            "tutorial"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Built-in User Guide",
+          "slug": "user-guide",
+          "route": "/user-guide",
+          "nav_path": "Dashboard header > User Guide / Avatar > User Guide",
+          "description": "Searchable help for every screen, open to anyone.",
+          "feature": "A public guide at /user-guide with search, a What's New log, and a tutorial video.",
+          "advantage": "Answers live one click from the canvas. No sign-in needed.",
+          "benefit": "You fix your own questions fast.",
+          "promised_land": "Which means a stuck moment costs you a minute, not a support ticket.",
+          "tags": [
+            "help",
+            "guide",
+            "docs",
+            "faq",
+            "search"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Dashboard",
+      "slug": "dashboard",
+      "nav_path": "Header > Dashboard",
+      "summary": "Home base. Projects, funnels, search, sort, and card actions.",
+      "features": [
+        {
+          "name": "Projects",
+          "slug": "projects",
+          "route": "/dashboard",
+          "nav_path": "Dashboard > Your Projects",
+          "description": "Folders that group related funnels, one per client or launch.",
+          "feature": "Make a project, drop funnels in it, open it to see only those funnels.",
+          "advantage": "Client A never mixes with Client B.",
+          "benefit": "Every funnel has a home.",
+          "promised_land": "Which means when a client calls, their whole funnel set is on screen before they finish saying hello.",
+          "tags": [
+            "projects",
+            "folders",
+            "organize",
+            "clients"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Project cards with names read as an organized client workspace.",
+            "data_needed": "4-6 projects (Client: Acme Coaching, Black Friday 2026, Webinar Launch) with several funnels each.",
+            "url_hint": "/dashboard"
+          },
+          "children": [
+            {
+              "name": "New Project",
+              "slug": "new-project",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > New Project",
+              "description": "Create a project by name.",
+              "feature": "Type a name, click Create Project.",
+              "advantage": "Two clicks, no setup.",
+              "benefit": "You organize as you go.",
+              "promised_land": "Which means order never becomes a weekend chore.",
+              "tags": [
+                "create",
+                "project"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Rename / Delete Project",
+              "slug": "project-actions",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Project card > Rename / Delete",
+              "description": "Rename a project, or delete it without losing its funnels.",
+              "feature": "Deleting a project moves its funnels to Default. Nothing is lost.",
+              "advantage": "Clean up folders with zero risk to your work.",
+              "benefit": "Your map stays tidy.",
+              "promised_land": "Which means you can reorganize fearlessly and never lose a funnel you forgot about.",
+              "tags": [
+                "rename",
+                "delete",
+                "project"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Default Project",
+              "slug": "default-project",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Projects > Default",
+              "description": "Built-in home for funnels not in any project.",
+              "feature": "Unfiled funnels always land somewhere safe.",
+              "advantage": "Nothing goes missing.",
+              "benefit": "Every funnel stays findable.",
+              "promised_land": "Which means a quick sketch from last month is still there when you need it.",
+              "tags": [
+                "default",
+                "unorganized"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "New Funnel",
+          "slug": "new-funnel",
+          "route": "/dashboard",
+          "nav_path": "Dashboard > New Funnel",
+          "description": "Name a funnel, pick an optional project, and open a blank canvas.",
+          "feature": "One dialog: name, optional project, Create Funnel. The editor opens.",
+          "advantage": "Inside a project, new funnels file there automatically.",
+          "benefit": "You go from idea to canvas in seconds.",
+          "promised_land": "Which means the funnel in your head gets out of your head before it fades.",
+          "tags": [
+            "create",
+            "funnel",
+            "new"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Find Funnels",
+          "slug": "find-funnels",
+          "route": "/dashboard",
+          "nav_path": "Dashboard > Recent / All / Search / Sort",
+          "description": "Recent and All tabs, search, sort, and grid or list view.",
+          "feature": "Recent shows your last 8. All loads 16 at a time. Search names and descriptions. Sort by last opened, created, or A-Z.",
+          "advantage": "Big libraries stay fast to browse.",
+          "benefit": "You find the right funnel in a few keystrokes.",
+          "promised_land": "Which means your 50th funnel is as easy to reach as your first.",
+          "tags": [
+            "search",
+            "sort",
+            "filter",
+            "grid",
+            "list",
+            "recent"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Grid / List View",
+              "slug": "grid-list-view",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Grid / List toggle",
+              "description": "Switch between visual cards and a compact list.",
+              "feature": "Cards show mini maps. List shows more rows.",
+              "advantage": "Pick the view that fits the job.",
+              "benefit": "Scan fast or look closely.",
+              "promised_land": "Which means the screen works the way your brain does today.",
+              "tags": [
+                "grid",
+                "list",
+                "view"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Funnel Cards",
+          "slug": "funnel-cards",
+          "route": "/dashboard",
+          "nav_path": "Dashboard > Funnel card",
+          "description": "Each card shows a clear preview of your steps, a step count, last edit, and a rate status.",
+          "feature": "A tiny preview of the real canvas sits on every card.",
+          "advantage": "You spot the right funnel by its shape, not its name.",
+          "benefit": "Less clicking around to find work.",
+          "promised_land": "Which means you recognize last quarter's launch funnel on sight.",
+          "tags": [
+            "cards",
+            "mini map",
+            "preview"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Cards with live mini maps of real funnels are the most striking non-editor screen.",
+            "data_needed": "8+ funnels built from templates with filled data so health badges read 'complete'.",
+            "url_hint": "/dashboard"
+          },
+          "children": [
+            {
+              "name": "Funnel Health Badge",
+              "slug": "funnel-health",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Funnel card > Health badge",
+              "description": "Rates set, Partly set, or Needs rates: does this funnel have the numbers it needs?",
+              "feature": "Checks every node for its numbers and grades the funnel.",
+              "advantage": "You see gaps before you trust the math.",
+              "benefit": "No half-filled funnel fools you.",
+              "promised_land": "Which means you never walk into a meeting quoting numbers from a funnel with holes in it.",
+              "tags": [
+                "health",
+                "status",
+                "complete",
+                "validation"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Card Analytics",
+              "slug": "card-analytics",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Funnel card > Analytics",
+              "description": "Open the full Analytics panel without opening the editor.",
+              "feature": "Numbers straight from the Dashboard.",
+              "advantage": "Check profit in one click.",
+              "benefit": "Fast answers for quick questions.",
+              "promised_land": "Which means 'what did that launch project?' takes five seconds, not five minutes.",
+              "tags": [
+                "analytics",
+                "quick view"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Edit Funnel Details",
+              "slug": "edit-funnel",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Funnel card > Edit",
+              "description": "Rename a funnel and move it to another project.",
+              "feature": "Rename and refile in one dialog.",
+              "advantage": "Keep names and folders right.",
+              "benefit": "A clean library.",
+              "promised_land": "Which means your team finds 'Webinar v3 Final' without asking you.",
+              "tags": [
+                "rename",
+                "move",
+                "edit"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Duplicate Funnel",
+              "slug": "duplicate-funnel",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Funnel card > Duplicate",
+              "description": "Full copy with all nodes, connections, and whiteboard notes.",
+              "feature": "Clone a proven funnel, then change the copy.",
+              "advantage": "Test a new idea without touching the original.",
+              "benefit": "Safe experiments.",
+              "promised_land": "Which means you can try the bold version and still keep the one that works.",
+              "tags": [
+                "duplicate",
+                "copy",
+                "clone"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Delete Funnel",
+              "slug": "delete-funnel",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Funnel card > Delete",
+              "description": "Delete a funnel after you confirm.",
+              "feature": "A confirm step guards every delete.",
+              "advantage": "Old drafts go, by choice only.",
+              "benefit": "A clutter-free Dashboard.",
+              "promised_land": "Which means your workspace shows only funnels that matter.",
+              "tags": [
+                "delete",
+                "remove"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Templates Library",
+      "slug": "templates-library",
+      "nav_path": "Dashboard > Templates Library",
+      "summary": "24 ready-made funnels across 9 categories, filled with sample numbers.",
+      "features": [
+        {
+          "name": "Funnel Templates",
+          "slug": "funnel-templates",
+          "route": "/dashboard",
+          "nav_path": "Dashboard > Templates Library",
+          "description": "Start from 24 funnel templates instead of a blank canvas.",
+          "feature": "Pick a template, name it, choose a project. The canvas opens with pages, connections, and starting numbers in place.",
+          "advantage": "The structure is done. You only swap in your numbers.",
+          "benefit": "A complete funnel map in minutes.",
+          "promised_land": "Which means you walk into Monday's strategy call with a full launch map instead of a blank whiteboard.",
+          "tags": [
+            "templates",
+            "gallery",
+            "launch",
+            "webinar",
+            "vsl",
+            "starter"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Template gallery with category tabs is a classic 'look how much is ready' shot.",
+            "data_needed": "Full library visible with category tabs; hover on Live Webinar or Product Launch (PLF).",
+            "url_hint": "/dashboard?tab=templates"
+          },
+          "children": [
+            {
+              "name": "Search & Category Filter",
+              "slug": "template-search",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Templates Library > Search / Category tabs",
+              "description": "Search templates or filter by category.",
+              "feature": "Nine category tabs: Product Launch, Lead Gen, Sales, Webinar, High Ticket, SaaS, Growth, E-commerce, Events.",
+              "advantage": "Find the right model for your business fast.",
+              "benefit": "Less browsing.",
+              "promised_land": "Which means a coach finds a coaching funnel and an ecom brand finds a store funnel, first try.",
+              "tags": [
+                "search",
+                "category",
+                "filter"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Launch & Sales Templates",
+              "slug": "launch-templates",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Templates Library > Product Launch / Sales",
+              "description": "PLF, Shock & Awe, Evergreen Launch, Paid Book, VSL Hybrid, Flash Offer, Case Study.",
+              "feature": "Classic launch and sales flows pre-wired.",
+              "advantage": "Borrow the shape of launches that already work.",
+              "benefit": "A ready skeleton.",
+              "promised_land": "Which means your next launch starts from a known playbook, not a guess.",
+              "tags": [
+                "product launch",
+                "plf",
+                "vsl",
+                "flash sale",
+                "book funnel"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Lead Gen & Webinar Templates",
+              "slug": "leadgen-templates",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Templates Library > Lead Generation / Webinar",
+              "description": "Book, Tripwire, Quiz, Challenge, Waitlist, Live and Automated Webinar.",
+              "feature": "List-building and webinar paths ready to edit.",
+              "advantage": "Map the front end of your business in minutes.",
+              "benefit": "A clear path from stranger to lead.",
+              "promised_land": "Which means you can finally see where your leads come from and where they stall.",
+              "tags": [
+                "lead generation",
+                "webinar",
+                "quiz",
+                "challenge",
+                "tripwire"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "High Ticket, SaaS, Growth, Ecom & Events Templates",
+              "slug": "more-templates",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Templates Library > High Ticket / SaaS / Growth / E-commerce / Events",
+              "description": "Discovery Call, VSL to Appointment, Free Trial, Membership, Referral, Affiliate Recruitment, Ecom Catalog, One-Page, Event Registration.",
+              "feature": "Models for calls, subscriptions, referrals, stores, and events.",
+              "advantage": "Whatever you sell, a starting map exists.",
+              "benefit": "Less time drawing boxes.",
+              "promised_land": "Which means your time goes into better offers, not arranging shapes.",
+              "tags": [
+                "high ticket",
+                "saas",
+                "membership",
+                "ecommerce",
+                "referral",
+                "event"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Funnel Editor",
+      "slug": "funnel-editor",
+      "nav_path": "Dashboard > Open Funnel",
+      "summary": "The canvas, toolbar, component sidebar, canvas controls, saving, and shortcuts.",
+      "features": [
+        {
+          "name": "Visual Funnel Canvas",
+          "slug": "funnel-canvas",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Canvas",
+          "description": "Drag steps onto a grid canvas and connect them in the order customers move.",
+          "feature": "Every page, email, call, and offer lives on one map. Nodes snap to a grid.",
+          "advantage": "The whole customer journey fits on one screen.",
+          "benefit": "Your team sees the same plan.",
+          "promised_land": "Which means the missing step shows up on the map, not after you've paid to build the funnel.",
+          "tags": [
+            "canvas",
+            "builder",
+            "drag and drop",
+            "map",
+            "visual"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The hero of the product: a connected multi-step funnel with images and metrics on nodes.",
+            "data_needed": "A full launch funnel: Paid Ads + YouTube to Opt-In, Email Sequence, VSL, Order Page, Upsell, Downsell, Thank You, with hero images and URLs shown.",
+            "url_hint": "/editor/:projectId"
+          },
+          "children": [
+            {
+              "name": "Component Sidebar",
+              "slug": "component-sidebar",
+              "route": "/editor/:projectId",
+              "nav_path": "Funnel Editor > Left sidebar",
+              "description": "Search, expand categories, then drag or click to add a step.",
+              "feature": "Drag to place it exactly, or click to drop it in the middle of your view. Collapse the sidebar for more room.",
+              "advantage": "Adding a step takes one move.",
+              "benefit": "You build as fast as you think.",
+              "promised_land": "Which means a full funnel sketch fits inside a coffee break.",
+              "tags": [
+                "sidebar",
+                "components",
+                "search",
+                "add node"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Select & Hand Modes",
+              "slug": "canvas-modes",
+              "route": "/editor/:projectId",
+              "nav_path": "Funnel Editor > Bottom-left controls",
+              "description": "Select mode to move and box-select nodes; Hand mode to pan.",
+              "feature": "Two clear modes, one click apart.",
+              "advantage": "No fighting the canvas.",
+              "benefit": "Smooth editing on big maps.",
+              "promised_land": "Which means a 40-step funnel feels as easy to handle as a 4-step one.",
+              "tags": [
+                "select",
+                "pan",
+                "hand tool",
+                "box select"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Zoom & Scroll Controls",
+              "slug": "zoom-controls",
+              "route": "/editor/:projectId",
+              "nav_path": "Funnel Editor > Bottom-left controls",
+              "description": "Zoom in and out, reset to 100%, and choose scroll-to-zoom or scroll-to-pan.",
+              "feature": "Pick how your mouse or trackpad behaves.",
+              "advantage": "The canvas moves the way you expect.",
+              "benefit": "Less frustration.",
+              "promised_land": "Which means you stay in flow instead of fighting your trackpad.",
+              "tags": [
+                "zoom",
+                "scroll",
+                "trackpad"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Auto-Arrange",
+              "slug": "auto-arrange",
+              "route": "/editor/:projectId",
+              "nav_path": "Funnel Editor > Bottom-left controls > Auto-arrange",
+              "description": "Lines up every node left to right by how they connect.",
+              "feature": "One click turns a messy sketch into a clean diagram.",
+              "advantage": "No manual tidying.",
+              "benefit": "A map you can present.",
+              "promised_land": "Which means the scribble from your brainstorm is client-ready in one click.",
+              "tags": [
+                "auto layout",
+                "arrange",
+                "tidy"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Before/after of a messy canvas snapping into a clean left-to-right layout.",
+                "data_needed": "A 10+ node funnel dropped in random positions.",
+                "url_hint": "/editor/:projectId"
+              },
+              "children": []
+            },
+            {
+              "name": "Mini Map",
+              "slug": "mini-map",
+              "route": "/editor/:projectId",
+              "nav_path": "Funnel Editor > Bottom-right",
+              "description": "A small overview of the whole funnel.",
+              "feature": "See where you are on a big canvas.",
+              "advantage": "Never get lost.",
+              "benefit": "Fast navigation.",
+              "promised_land": "Which means big funnels never feel like a maze.",
+              "tags": [
+                "minimap",
+                "overview",
+                "navigation"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Editor Toolbar",
+          "slug": "editor-toolbar",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Top toolbar",
+          "description": "Rename, move to project, undo, redo, analytics, simulation, draw, save, share, PDF.",
+          "feature": "Every main action sits in one bar across the top.",
+          "advantage": "No hunting in menus.",
+          "benefit": "Less time clicking, more time planning.",
+          "promised_land": "Which means the tool fades into the background and the strategy stays in front.",
+          "tags": [
+            "toolbar",
+            "rename",
+            "project picker",
+            "undo",
+            "redo"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Inline Rename",
+              "slug": "inline-rename",
+              "route": "/editor/:projectId",
+              "nav_path": "Toolbar > Funnel title > pencil",
+              "description": "Hover the title, click the pencil, type, press Enter.",
+              "feature": "Rename without leaving the canvas; saves right away.",
+              "advantage": "Names stay accurate.",
+              "benefit": "Clean library.",
+              "promised_land": "Which means 'Untitled Funnel 7' never shows up in a client folder.",
+              "tags": [
+                "rename",
+                "title"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Project Picker",
+              "slug": "project-picker",
+              "route": "/editor/:projectId",
+              "nav_path": "Toolbar > Folder button",
+              "description": "Move this funnel into a project from inside the editor.",
+              "feature": "Refile without going back to the Dashboard.",
+              "advantage": "Organize in the moment.",
+              "benefit": "Nothing gets lost.",
+              "promised_land": "Which means filing takes one click, so it actually happens.",
+              "tags": [
+                "project",
+                "move",
+                "folder"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Undo / Redo",
+              "slug": "undo-redo",
+              "route": "/editor/:projectId",
+              "nav_path": "Toolbar > Undo / Redo",
+              "description": "Step back and forward through canvas changes.",
+              "feature": "Every move can be reversed.",
+              "advantage": "Experiment freely.",
+              "benefit": "No fear of breaking the map.",
+              "promised_land": "Which means you try the wild idea, and one keystroke puts things back if it flops.",
+              "tags": [
+                "undo",
+                "redo",
+                "history"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Auto-Save & Save",
+          "slug": "auto-save",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Toolbar > Save",
+          "description": "Saves about 30 seconds after your last change; Ctrl/Cmd+S saves now.",
+          "feature": "Save icon turns green when saved, red with unsaved changes. The browser warns before you leave with unsaved work.",
+          "advantage": "You don't have to remember to save.",
+          "benefit": "Your work is safe.",
+          "promised_land": "Which means a closed tab or a dead battery never erases an afternoon of planning.",
+          "tags": [
+            "save",
+            "autosave",
+            "ctrl+s"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Keyboard Shortcuts",
+          "slug": "keyboard-shortcuts",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor",
+          "description": "Save, undo, redo, delete, and double-click to edit.",
+          "feature": "Common moves work from the keyboard.",
+          "advantage": "Power users go fast.",
+          "benefit": "Fewer clicks.",
+          "promised_land": "Which means your hands stay on the keys and your head stays on the funnel.",
+          "tags": [
+            "shortcuts",
+            "keyboard",
+            "hotkeys"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Components",
+      "slug": "components",
+      "nav_path": "Funnel Editor > Component sidebar",
+      "summary": "Around 69 visual building blocks across 10 categories, each with its own simulation behavior.",
+      "features": [
+        {
+          "name": "Pages",
+          "slug": "pages-components",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Component sidebar > Pages",
+          "description": "Opt-In, Landing, Sales, VSL, Order, Upsell, Downsell, Order Bump, Cross Sell, Order Confirmation, Thank You, Exit Pop, Pop Up.",
+          "feature": "Thirteen page types, from opt-in to thank-you.",
+          "advantage": "Every page in a real funnel has a matching block.",
+          "benefit": "Your map matches what you'll build.",
+          "promised_land": "Which means your page builder gets a clear blueprint, not a vague brief.",
+          "tags": [
+            "pages",
+            "opt-in",
+            "sales page",
+            "upsell",
+            "order bump"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Traffic Sources",
+          "slug": "traffic-components",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Component sidebar > Traffic Sources",
+          "description": "Paid Ads, Organic Search, Email Campaigns, Direct, YouTube Ads, Affiliates, Solo Ads, Direct Mail, Print, High Ticket, Pay by Phone, Wire, Payment Plan.",
+          "feature": "Traffic nodes start the flow with visitors and cost per click.",
+          "advantage": "See where attention begins and what it costs.",
+          "benefit": "Know your real front-end spend.",
+          "promised_land": "Which means you know what a visitor costs before you hand over your credit card to an ad platform.",
+          "tags": [
+            "traffic",
+            "ads",
+            "affiliates",
+            "solo ads"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Social Media",
+          "slug": "social-components",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Component sidebar > Social Media",
+          "description": "YouTube, Facebook, Instagram, X, TikTok, LinkedIn, Pinterest, Snapchat, Other.",
+          "feature": "Branded blocks for each major network.",
+          "advantage": "Organic social gets its own spot on the map.",
+          "benefit": "See which platform feeds the funnel.",
+          "promised_land": "Which means you stop posting everywhere and start posting where the map says it counts.",
+          "tags": [
+            "social",
+            "youtube",
+            "tiktok",
+            "instagram",
+            "facebook"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Email & Communication",
+          "slug": "email-components",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Component sidebar > Email & Communication",
+          "description": "Single Email, Email Sequence, SMS, Phone Call, Automated Call, iPhone, Messenger, Telegram, WhatsApp, Call Setter, Call Closer.",
+          "feature": "Follow-up messages with open, click, deliverability, and cost, or show rate for calls.",
+          "advantage": "The follow-up is part of the math, not an afterthought.",
+          "benefit": "See what follow-up earns.",
+          "promised_land": "Which means you know if that 7-email sequence pays for itself before you write a single email.",
+          "tags": [
+            "email",
+            "sms",
+            "whatsapp",
+            "call setter",
+            "closer"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Funnel Logic & Flow",
+          "slug": "logic-components",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Component sidebar > Funnel Logic & Flow",
+          "description": "Decision Split, A/B Test, Delay Timer.",
+          "feature": "Forks, split tests, and waits on the map. A/B splits 50/50 by default.",
+          "advantage": "Show branching paths, not just straight lines.",
+          "benefit": "Plan tests before you run them.",
+          "promised_land": "Which means you know what you're testing and why before you spend a dime on traffic.",
+          "tags": [
+            "logic",
+            "ab test",
+            "split",
+            "delay"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Actions & Events",
+          "slug": "action-components",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Component sidebar > Actions & Events",
+          "description": "Button Click, Form Submission, Video.",
+          "feature": "Micro-steps that pass visitors on by a rate.",
+          "advantage": "Model the small moments that lose people.",
+          "benefit": "Find the leaky step.",
+          "promised_land": "Which means you fix the one button that's bleeding buyers instead of rebuilding the whole funnel.",
+          "tags": [
+            "events",
+            "button",
+            "form",
+            "video"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "AI Calling",
+          "slug": "ai-calling-components",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Component sidebar > AI Calling",
+          "description": "AI Call Incoming, AI Call Outgoing, AI Call Setter, AI Closer.",
+          "feature": "Voice AI steps sit in the map beside human calls.",
+          "advantage": "Plan AI sales calls like any other step.",
+          "benefit": "Compare AI and human paths.",
+          "promised_land": "Which means you can see if an AI setter frees your nights before you sign up for one.",
+          "tags": [
+            "ai",
+            "voice",
+            "calling",
+            "setter"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "AI Automation",
+          "slug": "ai-automation-components",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Component sidebar > AI Automation",
+          "description": "AI Chat, AI Writing, Voice-to-Text, Text-to-Speech, Image and Video Generation, Data Analytics, Write Code.",
+          "feature": "Show where AI tools touch the journey.",
+          "advantage": "Your modern stack is on the map.",
+          "benefit": "The team sees every moving part.",
+          "promised_land": "Which means nobody asks 'wait, where does the AI step happen?' in the launch meeting.",
+          "tags": [
+            "ai",
+            "automation"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Communities",
+          "slug": "community-components",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Component sidebar > Communities",
+          "description": "Facebook Group, WhatsApp Group, Telegram, Skool, Courses, other course platforms, and a general Membership Site.",
+          "feature": "Communities and course platforms can charge, so they count as offers.",
+          "advantage": "Map what happens after the sale.",
+          "benefit": "See the full customer lifetime.",
+          "promised_land": "Which means your membership revenue shows up in the plan, not just the first sale.",
+          "tags": [
+            "community",
+            "course",
+            "skool",
+            "kajabi",
+            "membership"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Text Block",
+          "slug": "text-block",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Component sidebar > Text Block",
+          "description": "A free text label on the canvas.",
+          "feature": "Add headings and notes right on the map.",
+          "advantage": "The diagram explains itself.",
+          "benefit": "Anyone can read the map cold.",
+          "promised_land": "Which means a new teammate understands the funnel without a 30-minute walkthrough.",
+          "tags": [
+            "text",
+            "label",
+            "annotation"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Node Settings",
+      "slug": "node-settings",
+      "nav_path": "Funnel Editor > Node > gear / double-click",
+      "summary": "Enter traffic, rates, prices, content, and images for each step across three tabs.",
+      "features": [
+        {
+          "name": "Metrics Tab",
+          "slug": "metrics-tab",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Node > gear / double-click > Metrics",
+          "description": "Numbers that change with the node type: visitors and CPC, conversion rate, open and click rates, show rate.",
+          "feature": "Each node asks only for the numbers that matter for it. A green gear means it's complete.",
+          "advantage": "No giant form. No guessing which field matters.",
+          "benefit": "Fast, accurate setup.",
+          "promised_land": "Which means you fill in a funnel in minutes and trust every number it spits out.",
+          "tags": [
+            "metrics",
+            "conversion rate",
+            "cpc",
+            "open rate",
+            "show rate"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Settings dialog shows how rich each step's model is.",
+            "data_needed": "A Paid Ads node with 10,000 visitors and $1.20 CPC, or an Email Sequence with open/click rates.",
+            "url_hint": "/editor/:projectId"
+          },
+          "children": [
+            {
+              "name": "Enable Checkout on Page",
+              "slug": "checkout-on-page",
+              "route": "/editor/:projectId",
+              "nav_path": "Funnel Editor > Node > gear / double-click > Metrics > Enable Checkout on Page",
+              "description": "Turn a Sales or VSL page into an offer with its own pricing.",
+              "feature": "Off, it passes visitors through. On, it sells.",
+              "advantage": "Model one-page checkouts correctly.",
+              "benefit": "Revenue lands where it really happens.",
+              "promised_land": "Which means your numbers match how your funnel actually takes money.",
+              "tags": [
+                "sales page",
+                "vsl",
+                "checkout"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Price Options",
+          "slug": "price-options",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Node > gear / double-click > Metrics > Add Price Option",
+          "description": "One-time, installments, or recurring plans with trials, retention, churn, and refunds.",
+          "feature": "Stack several plans and set what share of buyers pick each. Splits must total 100%.",
+          "advantage": "Payment plans and subscriptions get modeled right, not averaged away.",
+          "benefit": "You see day-one cash and lifetime value.",
+          "promised_land": "Which means you know if the payment plan or the pay-in-full offer really pays your bills.",
+          "tags": [
+            "pricing",
+            "installments",
+            "recurring",
+            "subscription",
+            "churn",
+            "refund",
+            "trial"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Multi-plan pricing with split allocation is visually rich and unique.",
+            "data_needed": "Offer with 3 options: $997 one-time (50%), 3x $397 (30%), $97/mo recurring with 6-month retention (20%).",
+            "url_hint": "/editor/:projectId"
+          },
+          "children": []
+        },
+        {
+          "name": "Content Tab",
+          "slug": "content-tab",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Node > gear / double-click > Content",
+          "description": "URL, copy (text, Markdown, or HTML with preview), and private notes.",
+          "feature": "Keep the real URL, the copy, and team notes inside the step.",
+          "advantage": "The plan and the words live together.",
+          "benefit": "One source of truth.",
+          "promised_land": "Which means your copywriter, designer, and media buyer all read the same page and nobody works from an old doc.",
+          "tags": [
+            "content",
+            "copy",
+            "url",
+            "notes",
+            "html",
+            "markdown"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Display URL on Canvas",
+              "slug": "display-url",
+              "route": "/editor/:projectId",
+              "nav_path": "Funnel Editor > Node > gear / double-click > Content > Display URL on canvas",
+              "description": "Show the page address on the node.",
+              "feature": "The map doubles as a link list.",
+              "advantage": "Click-ready documentation.",
+              "benefit": "Less asking 'what's the link?'.",
+              "promised_land": "Which means launch-day checks go fast because every URL is on the map.",
+              "tags": [
+                "url",
+                "link"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Node Images",
+          "slug": "node-images",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Node > gear / double-click > Content > Images",
+          "description": "Up to 3 images per node; the hero image shows on the canvas.",
+          "feature": "Attach page screenshots or mockups. Hover to see them larger.",
+          "advantage": "The map shows what the page looks like, not just its name.",
+          "benefit": "Instant visual context.",
+          "promised_land": "Which means a client sees their funnel and says 'yes, that's it' on the first call.",
+          "tags": [
+            "images",
+            "screenshots",
+            "hero",
+            "upload"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Nodes with page screenshots make the canvas look like a real funnel.",
+            "data_needed": "Hero images on 4-5 page nodes (opt-in, VSL, order, upsell).",
+            "url_hint": "/editor/:projectId"
+          },
+          "children": []
+        },
+        {
+          "name": "Node Data Tab",
+          "slug": "node-data-tab",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Node > gear / double-click > Node Data",
+          "description": "This node's simulated visitors in, conversions, and visitors out.",
+          "feature": "Per-step numbers right inside the step. Tells you what to connect if it's empty.",
+          "advantage": "Check one step without opening a report.",
+          "benefit": "Quick sanity checks.",
+          "promised_land": "Which means you catch a wrong conversion rate the second you type it.",
+          "tags": [
+            "node data",
+            "visitors",
+            "conversions"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Connections & Simulation",
+      "slug": "connections-simulation",
+      "nav_path": "Funnel Editor > Canvas / Toolbar > Sim",
+      "summary": "Connect steps, let visitors flow, delete safely, and watch the animated simulation.",
+      "features": [
+        {
+          "name": "Smart Connections",
+          "slug": "smart-connections",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Node > connection dot",
+          "description": "Drag from a dot, drop near the next node; it snaps to the closest point.",
+          "feature": "No pixel-perfect aiming. Connect from any side.",
+          "advantage": "Wiring a funnel is fast and forgiving.",
+          "benefit": "Build maps without frustration.",
+          "promised_land": "Which means you spend your energy on the offer, not on lining up arrows.",
+          "tags": [
+            "connections",
+            "edges",
+            "arrows",
+            "snap"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Visitor Flow Engine",
+          "slug": "visitor-flow",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Canvas",
+          "description": "Visitors start at traffic nodes and pass along each connection by conversion rate.",
+          "feature": "Deterministic math: branches split evenly, templates and A/B tests can use their own split. Unconnected nodes get a warning.",
+          "advantage": "Same inputs, same answer, every time. No black-box AI guesses.",
+          "benefit": "Projections you can explain.",
+          "promised_land": "Which means you can defend every number when your partner asks 'where did that come from?'.",
+          "tags": [
+            "simulation",
+            "flow",
+            "math",
+            "projection"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Simulation Animation",
+          "slug": "simulation-animation",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Toolbar > Sim On",
+          "description": "Animated dots travel along connections to show visitors moving.",
+          "feature": "Turn the static diagram into a moving picture of your funnel.",
+          "advantage": "Anyone gets the flow at a glance.",
+          "benefit": "Easy to present.",
+          "promised_land": "Which means a skeptical client watches the dots and finally gets why the upsell matters.",
+          "tags": [
+            "simulation",
+            "animation",
+            "sim on",
+            "flow"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Moving dots along connections is the most eye-catching thing in the app.",
+            "data_needed": "A connected 8-10 node funnel with traffic; Sim On.",
+            "url_hint": "/editor/:projectId"
+          },
+          "children": [
+            {
+              "name": "Live Step Numbers",
+              "slug": "live-step-numbers",
+              "route": "/editor/:projectId",
+              "nav_path": "Funnel Editor > Toolbar > Sim On",
+              "description": "With Sim On, every step shows live numbers and each connection says who travels it, like 1.0K leads or 19 buyers.",
+              "feature": "Live counts on every step and every arrow, matching Analytics exactly.",
+              "advantage": "You read the whole funnel right on the canvas, no report needed.",
+              "benefit": "You see where people drop off at a glance.",
+              "promised_land": "Which means you fix the leaky step first, because you can see it.",
+              "tags": [
+                "simulation",
+                "live numbers",
+                "flow labels",
+                "sim on"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Hold-to-Delete",
+          "slug": "hold-to-delete",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Node or connection > delete button",
+          "description": "Press and hold one second to delete a node or line.",
+          "feature": "A filling ring prevents slips. Delete key works too, with an optional confirm.",
+          "advantage": "No accidental wipe-outs.",
+          "benefit": "Safe editing.",
+          "promised_land": "Which means one stray click never costs you a step you spent twenty minutes on.",
+          "tags": [
+            "delete",
+            "safety",
+            "confirm"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Analytics",
+      "slug": "analytics",
+      "nav_path": "Funnel Editor > Toolbar > Analytics",
+      "summary": "Projected revenue, profit, ROI, per-source and per-node results, time periods, what-if scenarios, and export.",
+      "features": [
+        {
+          "name": "Overview Tab",
+          "slug": "analytics-overview",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Toolbar > Analytics > Overview",
+          "description": "Net profit, Day 1 vs Lifetime revenue, AOV/LTV, ROI, ROAS, MER, EPC, CPA, CPL, margin, and a step funnel.",
+          "feature": "One screen holds the whole economic picture, from traffic to profit.",
+          "advantage": "Every metric a marketer asks about, already calculated.",
+          "benefit": "You know if the funnel makes money.",
+          "promised_land": "Which means you know before launch whether this funnel pays you or eats your ad budget.",
+          "tags": [
+            "analytics",
+            "roi",
+            "roas",
+            "profit",
+            "ltv",
+            "aov",
+            "dashboard"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "KPI dashboard with profit, ROI, and a conversion funnel chart is highly visual.",
+            "data_needed": "A fully filled template funnel with traffic, prices, and installment/recurring offers so Day 1 and Lifetime differ.",
+            "url_hint": "/editor/:projectId"
+          },
+          "children": [
+            {
+              "name": "Time Period Selector",
+              "slug": "time-periods",
+              "route": "/editor/:projectId",
+              "nav_path": "Funnel Editor > Toolbar > Analytics > Overview > Time period",
+              "description": "Day 1, 30, 60, 90 days, 6 months, or 1 year.",
+              "feature": "Installments and recurring payments add up over time.",
+              "advantage": "See cash today and cash later.",
+              "benefit": "Plan cash flow, not just totals.",
+              "promised_land": "Which means you know when the money actually lands, so payroll never surprises you.",
+              "tags": [
+                "time",
+                "ltv",
+                "cash flow",
+                "recurring"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Traffic Sources Tab",
+          "slug": "analytics-traffic",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Toolbar > Analytics > Traffic Sources",
+          "description": "Visitors, cost, CPC, revenue, profit, ROI, and CPA per source, with best performer called out.",
+          "feature": "Every source ranked side by side.",
+          "advantage": "See which channel earns and which one burns.",
+          "benefit": "Smarter ad spend.",
+          "promised_land": "Which means you move money to the winner and stop feeding the ad that loses.",
+          "tags": [
+            "traffic",
+            "sources",
+            "cpa",
+            "channels"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Per-source comparison with a revenue chart.",
+            "data_needed": "3+ traffic sources with different CPCs and volumes.",
+            "url_hint": "/editor/:projectId"
+          },
+          "children": []
+        },
+        {
+          "name": "Node Performance Tab",
+          "slug": "analytics-nodes",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Toolbar > Analytics > Node Performance",
+          "description": "Every step's visitors, conversions, revenue, costs, profit, and status, with filters and validation issues.",
+          "feature": "A row per step. Filter to pages, traffic, email, or upsells.",
+          "advantage": "Find the weak step fast.",
+          "benefit": "Fix the right thing first.",
+          "promised_land": "Which means you fix the one page that matters and skip the ten that don't.",
+          "tags": [
+            "nodes",
+            "table",
+            "performance",
+            "validation"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "What-If Scenarios",
+          "slug": "what-if",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Toolbar > Analytics > What-If",
+          "description": "Pick a node and a setting, type the exact value to test (or use the By % slider), and compare Current vs Projected.",
+          "feature": "Type the number you want to test, like a 2.27% conversion rate, a new price, a cost per click, or a traffic volume. Apply to Canvas when you like it.",
+          "advantage": "Answer 'what if we raise the price?' in seconds.",
+          "benefit": "Decisions backed by math, not gut.",
+          "promised_land": "Which means you walk into the pricing debate with the answer already on screen.",
+          "tags": [
+            "what-if",
+            "scenario",
+            "exact value",
+            "slider",
+            "forecast",
+            "pricing"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Typing one exact number and watching Current vs Projected change is an instant 'aha'.",
+            "data_needed": "A funnel with an Order Page priced $497; What-If set to an exact new price.",
+            "url_hint": "/editor/:projectId"
+          },
+          "children": []
+        },
+        {
+          "name": "Export Numbers",
+          "slug": "analytics-export",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Toolbar > Analytics > Export",
+          "description": "Export as CSV, Excel, or PDF.",
+          "feature": "Every node's results plus a traffic-source summary.",
+          "advantage": "Take the numbers into your spreadsheet or deck.",
+          "benefit": "Share results with anyone.",
+          "promised_land": "Which means your investor or client gets a clean report without you rebuilding it by hand.",
+          "tags": [
+            "export",
+            "csv",
+            "excel",
+            "pdf",
+            "report"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Whiteboard",
+      "slug": "whiteboard",
+      "nav_path": "Funnel Editor > Toolbar > Draw On",
+      "summary": "Draw, annotate, and add sticky notes on top of the funnel.",
+      "features": [
+        {
+          "name": "Whiteboard Mode",
+          "slug": "whiteboard",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Toolbar > Draw On",
+          "description": "A drawing layer over your funnel that saves with it.",
+          "feature": "Pen, text, arrows, boxes, circles, and sticky notes in five colors, with color and stroke width.",
+          "advantage": "Mark up the plan without breaking the plan.",
+          "benefit": "Brainstorm and diagram in one place.",
+          "promised_land": "Which means the ideas from the strategy call stay on the map instead of dying in someone's notebook.",
+          "tags": [
+            "whiteboard",
+            "draw",
+            "annotate",
+            "sticky notes",
+            "markup"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Hand-drawn arrows and sticky notes over a real funnel look collaborative and alive.",
+            "data_needed": "A funnel with 3-4 colored sticky notes, a red arrow, and a circled weak step.",
+            "url_hint": "/editor/:projectId"
+          },
+          "children": [
+            {
+              "name": "Drawing Tools",
+              "slug": "whiteboard-tools",
+              "route": "/editor/:projectId",
+              "nav_path": "Funnel Editor > Toolbar > Draw On > Tools",
+              "description": "Select (V), Draw (D), Text (T), Arrow (A), Rectangle (R), Circle (C), Sticky Note (S).",
+              "feature": "One-key shortcuts for each tool.",
+              "advantage": "Draw as fast as you talk.",
+              "benefit": "Live markup in meetings.",
+              "promised_land": "Which means you circle the problem while everyone's still on the call.",
+              "tags": [
+                "tools",
+                "pen",
+                "arrow",
+                "shapes"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Sticky Notes",
+              "slug": "sticky-notes",
+              "route": "/editor/:projectId",
+              "nav_path": "Funnel Editor > Toolbar > Draw On > Sticky Note",
+              "description": "Colored notes in yellow, pink, green, blue, or purple.",
+              "feature": "Color-code ideas, tasks, and questions.",
+              "advantage": "Feedback sits right on the step it's about.",
+              "benefit": "Clear action items.",
+              "promised_land": "Which means your team knows exactly what to fix and where.",
+              "tags": [
+                "sticky",
+                "notes",
+                "feedback"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Whiteboard Undo & Clear All",
+              "slug": "whiteboard-clear",
+              "route": "/editor/:projectId",
+              "nav_path": "Funnel Editor > Toolbar > Draw On > Undo / Redo / Clear All",
+              "description": "Undo and redo drawings, or clear the whole board.",
+              "feature": "A fresh slate in one click.",
+              "advantage": "Reuse the canvas for the next session.",
+              "benefit": "Clean markup.",
+              "promised_land": "Which means last week's scribbles never clutter this week's meeting.",
+              "tags": [
+                "undo",
+                "clear",
+                "reset"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Share, Import & Export",
+      "slug": "share-import-export",
+      "nav_path": "Funnel Editor > Toolbar",
+      "summary": "View-only links, importing shared funnels, the Project Manager, JSON import, and PDF export.",
+      "features": [
+        {
+          "name": "View-Only Share Link",
+          "slug": "share-link",
+          "route": "/shared/:token",
+          "nav_path": "Funnel Editor > Toolbar > Share",
+          "description": "Generate a link anyone can open to view the funnel.",
+          "feature": "Opens full screen with a View Only badge, whiteboard included. Nobody can change your copy.",
+          "advantage": "Show the plan without sending files or logins.",
+          "benefit": "Easy client and team reviews.",
+          "promised_land": "Which means your client reviews the funnel from their phone and replies 'approved' the same day.",
+          "tags": [
+            "share",
+            "link",
+            "view only",
+            "client"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Full-screen shared view with the View Only badge shows the client-facing experience.",
+            "data_needed": "A polished funnel with images and whiteboard notes, opened via its share link.",
+            "url_hint": "/shared/:token"
+          },
+          "children": [
+            {
+              "name": "Allow Import",
+              "slug": "allow-import",
+              "route": "/shared/:token",
+              "nav_path": "Funnel Editor > Toolbar > Share > Allow users to import",
+              "description": "Let signed-in viewers copy the funnel into their own account.",
+              "feature": "Viewers click Import to My Account; signed-out viewers see Login to Import.",
+              "advantage": "Hand off a template to students or clients.",
+              "benefit": "Your map becomes their starting point.",
+              "promised_land": "Which means your best funnel becomes a gift your audience actually uses.",
+              "tags": [
+                "import",
+                "copy",
+                "template sharing"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Project Manager",
+          "slug": "project-manager",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Toolbar > Project Manager",
+          "description": "Switch, create, duplicate, delete, or import funnels without leaving the editor.",
+          "feature": "All funnel housekeeping in one panel.",
+          "advantage": "Hop between funnels mid-flow.",
+          "benefit": "Fewer trips to the Dashboard.",
+          "promised_land": "Which means you compare two versions of a funnel back to back without losing your place.",
+          "tags": [
+            "project manager",
+            "switch",
+            "create",
+            "duplicate"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "JSON Import",
+              "slug": "json-import",
+              "route": "/editor/:projectId",
+              "nav_path": "Project Manager > Import Funnel > Choose File",
+              "description": "Load a funnel .json file as a new funnel.",
+              "feature": "Nodes, connections, and whiteboard come in together. Bad files are rejected safely.",
+              "advantage": "Move funnels between accounts or back them up.",
+              "benefit": "Portable plans.",
+              "promised_land": "Which means a funnel you built once can live on in any account you choose.",
+              "tags": [
+                "import",
+                "json",
+                "backup",
+                "migrate"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Canvas PDF Export",
+          "slug": "pdf-export",
+          "route": "/editor/:projectId",
+          "nav_path": "Funnel Editor > Toolbar > PDF",
+          "description": "Download a high-quality PDF of the canvas.",
+          "feature": "One click turns the map into a document.",
+          "advantage": "Drop it in a deck, proposal, or email.",
+          "benefit": "Professional hand-offs.",
+          "promised_land": "Which means your proposal shows the client exactly what you'll build, and it looks like you mean business.",
+          "tags": [
+            "pdf",
+            "export",
+            "download",
+            "print",
+            "proposal"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Profile & Settings",
+      "slug": "profile-settings",
+      "nav_path": "Avatar menu",
+      "summary": "Profile photo, account info, and canvas preferences.",
+      "features": [
+        {
+          "name": "Edit Profile",
+          "slug": "edit-profile",
+          "route": "/edit-profile",
+          "nav_path": "Avatar > Edit Profile",
+          "description": "Upload a profile photo and see account details.",
+          "feature": "Name and email come from The CRM Platform; photo updates everywhere at once.",
+          "advantage": "One identity across the suite.",
+          "benefit": "No duplicate profiles to maintain.",
+          "promised_land": "Which means you set yourself up once and never think about it again.",
+          "tags": [
+            "profile",
+            "photo",
+            "account"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Canvas Settings",
+          "slug": "canvas-settings",
+          "route": "/settings",
+          "nav_path": "Avatar > Settings",
+          "description": "Confirm Delete, Snap to Grid, and connection-line style preferences with live preview.",
+          "feature": "Turn delete confirmation on or off and set your line look. Saved in this browser.",
+          "advantage": "The editor behaves the way you like.",
+          "benefit": "Fewer interruptions.",
+          "promised_land": "Which means the tool fits your habits, not the other way around.",
+          "tags": [
+            "settings",
+            "preferences",
+            "confirm delete",
+            "grid",
+            "lines"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "The CRM Platform Integrations",
+      "slug": "scale-plus-integrations",
+      "nav_path": "The CRM Platform",
+      "summary": "Pay funnel import, automations, and team workspaces through The CRM Platform family.",
+      "features": [
+        {
+          "name": "Pay Funnel Import",
+          "slug": "pay-funnel-import",
+          "route": "/import/scalepay",
+          "nav_path": "Pay > Funnel Performance > Send to Funnel Mapping",
+          "description": "Send a Pay sales funnel to Funnel Mapping. It arrives as a canvas with every step, price, payment option, and real take rate, plus a Real-time data or Simulation switch.",
+          "feature": "One click in Pay builds the map: traffic, main offer, every upsell and downsell, with real prices and buyer numbers.",
+          "advantage": "Real-time data keeps the numbers in step with Pay. Simulation lets you change any number and keeps your edits.",
+          "benefit": "You plan with what buyers really did, not guesses.",
+          "promised_land": "Which means you test your next price or upsell on top of real sales, before you spend a dime.",
+          "tags": [
+            "pay",
+            "import",
+            "real-time data",
+            "simulation",
+            "pricing options",
+            "integration"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform Automations",
+          "slug": "scale-plus-automations",
+          "route": "/dashboard",
+          "nav_path": "The CRM Platform > Automations",
+          "description": "Funnel created or updated can start an automation; an automation can rename a funnel.",
+          "feature": "Where enabled, triggers and a rename action connect Funnel Mapping to your other apps. Only the funnel name and ID are shared.",
+          "advantage": "Plans kick off real work without copy-paste.",
+          "benefit": "Your suite moves together.",
+          "promised_land": "Which means creating a funnel can start the next task automatically, and your canvas data stays private.",
+          "tags": [
+            "automations",
+            "triggers",
+            "workflow",
+            "integration"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Team Workspaces",
+          "slug": "team-workspaces",
+          "route": "/dashboard",
+          "nav_path": "The CRM Platform > Workspace",
+          "description": "Invited teammates work inside the owner's funnels when the owner enables it.",
+          "feature": "Guests see the owner's funnels, not their own empty account.",
+          "advantage": "One shared set of maps for the whole team.",
+          "benefit": "Real collaboration.",
+          "promised_land": "Which means your VA, designer, and media buyer all work off the same map without swapping logins.",
+          "tags": [
+            "team",
+            "workspace",
+            "collaboration",
+            "guests"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "funnel-canvas",
+    "funnel-templates",
+    "analytics-overview",
+    "what-if",
+    "simulation-animation",
+    "price-options",
+    "whiteboard",
+    "funnel-cards"
+  ],
+  "motion_moments": [
+    {
+      "slug": "build-and-connect",
+      "title": "Drag, drop, connect",
+      "steps": [
+        "Drag Paid Ads from the sidebar onto the canvas",
+        "Drag an Opt-In Page next to it",
+        "Drag from the Paid Ads connection dot to the Opt-In Page",
+        "Line snaps into place"
+      ],
+      "duration_s": 6,
+      "route": "/editor/:projectId"
+    },
+    {
+      "slug": "sim-on",
+      "title": "Watch visitors flow",
+      "steps": [
+        "Open a filled launch funnel",
+        "Click Sim Off to switch to Sim On",
+        "Animated dots travel through every connection"
+      ],
+      "duration_s": 5,
+      "route": "/editor/:projectId"
+    },
+    {
+      "slug": "what-if-slider",
+      "title": "What if we raise the price?",
+      "steps": [
+        "Click Analytics",
+        "Open the What-If tab",
+        "Pick the Order Page and Product Price",
+        "Drag the slider right",
+        "Projected profit climbs next to Current"
+      ],
+      "duration_s": 7,
+      "route": "/editor/:projectId"
+    },
+    {
+      "slug": "template-to-canvas",
+      "title": "Template to full funnel",
+      "steps": [
+        "Open Templates Library",
+        "Click the Live Webinar template",
+        "Click Create Funnel",
+        "Full webinar funnel appears on the canvas"
+      ],
+      "duration_s": 5,
+      "route": "/dashboard"
+    }
+  ],
+  "notes": "Every projection comes from user-entered assumptions; Funnel Mapping does not pull live campaign data or use AI to predict. Split percentages exist in the data model (templates, A/B Test) but there is no user-facing per-connection split editor, so copy avoids claiming one. Snap to Grid and Connection Line settings are saved but the editor currently uses its standard grid and line style. /all-elements is an internal component gallery (protected, unlinked) and is excluded. Marketing page cites 69 components and 14+ templates; the in-app library has 24 templates."
+}

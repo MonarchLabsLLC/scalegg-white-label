@@ -1,0 +1,53 @@
+/* Pricing, checkout and thank-you pages for the white-label site. Uses the flagship tokens. */
+.wl-commerce-page main { padding-top: 120px; }
+.wl-hero { padding: 48px 0 24px; text-align: center; }
+.wl-hero-tight { padding-bottom: 8px; }
+.wl-eyebrow { font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted, #555); margin: 0 0 12px; }
+.wl-hero h1 { font-size: clamp(2.2rem, 6vw, 4.2rem); line-height: 1.02; letter-spacing: -.035em; margin: 0 auto 16px; max-width: 16ch; }
+.wl-hero h1 span { -webkit-box-decoration-break: clone; box-decoration-break: clone; background: var(--lime, #dceeb1); padding: 0 .15em; border-radius: .2em; }
+.wl-lede { font-size: 1.15rem; color: var(--muted, #555); max-width: 560px; margin: 0 auto; }
+.wl-plan-wrap { padding: 32px 0 56px; }
+.wl-plan-wrap .site-wrap { display: grid; gap: 32px; justify-items: center; }
+.wl-plan { width: 100%; max-width: 760px; border: 1px solid var(--line, #e6e6e6); border-radius: 28px; background: #fff; overflow: hidden; display: grid; grid-template-columns: 1fr 1.2fr; }
+.wl-plan-top { background: var(--lilac, #c5b0f4); padding: 36px 32px; display: flex; flex-direction: column; gap: 8px; }
+.wl-plan-top h2 { margin: 0; font-size: 1.4rem; }
+.wl-price { margin: 8px 0 0; display: flex; align-items: baseline; gap: 6px; }
+.wl-price strong { font-size: 4rem; letter-spacing: -.04em; line-height: 1; }
+.wl-price span { font-size: 1.1rem; font-weight: 600; }
+.wl-note { margin: 0; color: rgba(0,0,0,.7); font-size: .95rem; }
+.wl-cta { margin-top: auto; align-self: flex-start; }
+.wl-includes { list-style: none; margin: 0; padding: 32px; display: grid; gap: 14px; }
+.wl-includes li { display: flex; gap: 10px; align-items: flex-start; line-height: 1.4; }
+.wl-includes svg { width: 20px; height: 20px; flex: none; margin-top: 1px; background: var(--lime, #dceeb1); border-radius: 50%; padding: 2px; }
+.wl-apps { max-width: 760px; text-align: center; }
+.wl-apps h3 { margin: 0 0 14px; }
+.wl-app-chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 16px; }
+.wl-app-chips span { border: 1px solid var(--line, #e6e6e6); border-radius: 999px; padding: 6px 12px; font-size: .9rem; background: #fff; }
+.wl-faq { padding: 24px 0 80px; }
+.wl-faq h2 { text-align: center; }
+.wl-faq-list { max-width: 720px; margin: 0 auto; display: grid; gap: 10px; }
+.wl-faq details { border: 1px solid var(--line, #e6e6e6); border-radius: 16px; padding: 16px 20px; background: #fff; }
+.wl-faq summary { font-weight: 650; cursor: pointer; }
+.wl-faq p { margin: 10px 0 0; color: var(--muted, #555); }
+.wl-checkout { padding: 24px 0 80px; }
+.wl-checkout-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 28px; align-items: start; max-width: 1040px; margin: 0 auto; }
+.wl-placeholder { border: 3px dashed #ff6f61; border-radius: 24px; padding: 48px 28px; text-align: center; background: repeating-linear-gradient(45deg, #fff, #fff 12px, #fff5f3 12px, #fff5f3 24px); min-height: 360px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 12px; }
+.wl-placeholder strong { font-size: 1.4rem; }
+.wl-placeholder p { max-width: 440px; margin: 0; color: var(--muted, #555); }
+.wl-placeholder code { background: #f1f1f1; padding: 1px 5px; border-radius: 4px; }
+.wl-summary { border: 1px solid var(--line, #e6e6e6); border-radius: 24px; padding: 28px; background: var(--cream, #f4ecd6); }
+.wl-summary h2 { margin: 0 0 16px; font-size: 1.2rem; }
+.wl-summary-row { display: flex; justify-content: space-between; font-size: 1.1rem; padding-bottom: 10px; border-bottom: 1px solid rgba(0,0,0,.12); margin-bottom: 8px; }
+.wl-includes-compact { padding: 18px 0; gap: 10px; font-size: .95rem; }
+.wl-legal { font-size: .85rem; color: var(--muted, #555); margin: 0; }
+.wl-legal a { text-decoration: underline; }
+.wl-thanks { padding-bottom: 96px; }
+.wl-thanks-badge { width: 72px; height: 72px; margin: 0 auto 20px; border-radius: 50%; background: var(--lime, #dceeb1); display: grid; place-items: center; }
+.wl-thanks-badge svg { width: 40px; height: 40px; }
+.wl-steps { text-align: left; max-width: 480px; margin: 32px auto; display: grid; gap: 12px; padding-left: 1.2em; }
+.wl-thanks .wl-cta { align-self: center; }
+@media (max-width: 760px) {
+  .wl-plan, .wl-checkout-grid { grid-template-columns: 1fr; }
+  .wl-price strong { font-size: 3.2rem; }
+  .wl-commerce-page main { padding-top: 96px; }
+}

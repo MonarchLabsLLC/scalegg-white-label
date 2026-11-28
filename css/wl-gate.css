@@ -1,0 +1,26 @@
+/* White Label video gate (Mike, 2026-11-27: "We need to make people watch this video").
+   html.wl-gated is set by the inline script in <head> before first paint, only for a visitor who
+   has not opened the full offer before. Without JavaScript the class never appears and the whole
+   page shows. js/wl-gate.js adds the hidden attribute to everything behind the gate and opens it. */
+.wl-gate { display: none; }
+.wl-gated .wl-gate { display: block; }
+.wl-gated .wl-page > .wl-gate ~ *, .wl-gated .wl-mobile-bar { display: none !important; }
+/* Mike, 2026-11-27, second pass: the thin black bar "looks like it's the start of a footer... It needs to be
+   bigger, slightly more conspicuous." So: an inset yellow alert bar the width of the "In this video" box,
+   black text, a dark raised pill at the end, and a wide gap before the footer. The whole bar is the link. */
+.wl-gate { padding: 0 0 clamp(96px, 9vw, 120px); background: #08080f; }
+.wl-gate-wrap { box-sizing: border-box; width: min(1100px, calc(100% - 32px)); margin-inline: auto; }
+.wl-gate-bar { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 12px 22px; box-sizing: border-box; min-height: 68px; padding: 12px 18px 12px 26px; border: 2px solid #050505; border-radius: 16px; background: var(--wl-dr, #ffe500); color: #050505; text-align: center; text-decoration: none; box-shadow: 0 18px 44px rgba(0, 0, 0, .45); transition: transform .12s ease; }
+.wl-gate-bar b { font-size: clamp(17px, 1.45vw, 20px); font-weight: 800; letter-spacing: -0.01em; line-height: 1.25; }
+.wl-gate-pill { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 20px; border-radius: 999px; background: #050505; color: var(--wl-dr, #ffe500); font-size: 16px; font-weight: 800; white-space: nowrap; box-shadow: inset 0 -3px 0 rgba(255, 255, 255, .12), 0 4px 0 rgba(0, 0, 0, .35); transition: transform .12s ease; }
+.wl-gate-bar:hover { transform: translateY(-1px); }
+.wl-gate-bar:hover .wl-gate-pill { transform: translateX(2px); }
+.wl-gate-bar:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+.wl-gated .wl-foot { border-top: 1px solid rgba(255, 255, 255, .14); }
+@media (max-width: 600px) {
+  .wl-gate { padding-bottom: 112px; }
+  .wl-gate-bar { flex-direction: column; gap: 12px; padding: 16px; }
+  .wl-gate-bar b { font-size: 17px; }
+  .wl-gate-pill { width: 100%; box-sizing: border-box; padding: 12px 20px; }
+}
+@media (prefers-reduced-motion: reduce) { .wl-gate-bar, .wl-gate-pill { transition: none; } .wl-gate-bar:hover, .wl-gate-bar:hover .wl-gate-pill { transform: none; } }

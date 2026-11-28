@@ -1,0 +1,363 @@
+{
+  "_fixture": true,
+  "_fixture_note": "Design fixture written from the public Campaigns page. The generator ignores this file once a real campaigns.json map is synced in. Fixture pages are rendered noindex and kept out of the sitemap.",
+  "app": "Campaigns",
+  "slug": "campaigns",
+  "site_page": "/campaigns/",
+  "tagline": "Give one brief to an AI campaign team that keeps the whole launch connected.",
+  "elevator_pitch": "Campaigns turns one campaign objective into a plan, a team of 20+ AI specialist roles, and editable, versioned deliverables, all in one workspace where you approve what leaves.",
+  "in_app_guide_route": "/user-guide",
+  "areas": [
+    {
+      "name": "CoWork",
+      "slug": "cowork",
+      "nav_path": [
+        "CoWork"
+      ],
+      "summary": "Talk the campaign through with Alex, the AI Campaign Marketing Strategist, and watch the team work beside the chat.",
+      "features": [
+        {
+          "name": "Alex, the AI Campaign Marketing Strategist",
+          "slug": "alex-ai-strategist",
+          "route": "/cowork",
+          "nav_path": [
+            "CoWork",
+            "New campaign"
+          ],
+          "description": "Alex gathers the brief, builds the plan, and assigns work to the right specialist roles.",
+          "feature": "Alex turns your objective into a campaign plan and hands each task to a specialist role.",
+          "advantage": "You brief once instead of briefing a copywriter, designer, and media buyer separately.",
+          "benefit": "Every page, email, and ad follows the same strategy from day one.",
+          "promised_land": "Which means you run a full launch with the focus of a solo founder.",
+          "tags": [
+            "ai",
+            "strategist",
+            "planning",
+            "agent",
+            "alex"
+          ],
+          "screenshot": {
+            "priority": "high",
+            "why": "Chat plus artifact panel is the signature screen.",
+            "data_needed": "A campaign conversation with 3 specialists working.",
+            "url_hint": "/cowork/:id"
+          },
+          "children": [
+            {
+              "name": "Live task progress",
+              "slug": "live-task-progress",
+              "route": "/cowork/:id",
+              "nav_path": [
+                "CoWork",
+                "Campaign",
+                "Progress"
+              ],
+              "description": "See which tasks are complete, working, or pending while the team builds.",
+              "feature": "A live board shows each task as complete, working, or pending.",
+              "advantage": "You always know what is done and what is next without asking.",
+              "benefit": "You review work as it lands instead of waiting for a big reveal.",
+              "promised_land": "Which means launches stop slipping because nobody knew where things stood.",
+              "tags": [
+                "progress",
+                "status",
+                "tasks"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Attach documents and images",
+              "slug": "attach-context",
+              "route": "/cowork/:id",
+              "nav_path": [
+                "CoWork",
+                "Campaign",
+                "Attach"
+              ],
+              "description": "Add documents and images so the whole team works from your real material.",
+              "feature": "Drop in documents and images and they become campaign context.",
+              "advantage": "The specialists write from your facts, not from guesses.",
+              "benefit": "Drafts need fewer rounds of correction.",
+              "promised_land": "Which means the first draft already sounds like your business.",
+              "tags": [
+                "uploads",
+                "context",
+                "documents"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Quick Task mode",
+          "slug": "quick-task",
+          "route": "/cowork/quick",
+          "nav_path": [
+            "CoWork",
+            "Quick Task"
+          ],
+          "description": "Ask for one focused deliverable without starting a full campaign.",
+          "feature": "Request a single deliverable, like one email or one ad, in a quick session.",
+          "advantage": "Small jobs don't need the full campaign setup.",
+          "benefit": "You get one polished asset in minutes.",
+          "promised_land": "Which means no marketing task is too small to do well.",
+          "tags": [
+            "quick",
+            "single task",
+            "deliverable"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Campaign Wizard",
+      "slug": "campaign-wizard",
+      "nav_path": [
+        "Create",
+        "Campaign Wizard"
+      ],
+      "summary": "A six-step structured build for multi-asset campaigns.",
+      "features": [
+        {
+          "name": "Six-step Campaign Wizard",
+          "slug": "six-step-wizard",
+          "route": "/create",
+          "nav_path": [
+            "Create",
+            "Campaign Wizard"
+          ],
+          "description": "Choose the offer, audience, traffic, and deliverables in six guided steps.",
+          "feature": "Six guided steps collect the offer, audience, traffic, and the work you need.",
+          "advantage": "Nothing important gets left out of the brief.",
+          "benefit": "The plan Alex builds fits the campaign you actually want to run.",
+          "promised_land": "Which means you launch with a complete campaign, not a pile of fragments.",
+          "tags": [
+            "wizard",
+            "brief",
+            "campaign setup"
+          ],
+          "screenshot": {
+            "priority": "high",
+            "why": "Step flow is easy to understand at a glance.",
+            "data_needed": "Wizard on step 3 with an offer filled in.",
+            "url_hint": "/create"
+          },
+          "children": [
+            {
+              "name": "Task catalog",
+              "slug": "task-catalog",
+              "route": "/create/tasks",
+              "nav_path": [
+                "Create",
+                "Campaign Wizard",
+                "Tasks"
+              ],
+              "description": "Pick from 225+ funnel and marketing task codes to shape the build.",
+              "feature": "Choose from more than 225 funnel and marketing task types.",
+              "advantage": "The plan covers the whole funnel, not just the parts you remembered.",
+              "benefit": "Every asset the campaign needs gets made in one pass.",
+              "promised_land": "Which means you stop discovering missing pieces the week of launch.",
+              "tags": [
+                "tasks",
+                "funnel",
+                "catalog"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Specialists",
+      "slug": "specialists",
+      "nav_path": [
+        "Agents"
+      ],
+      "summary": "20+ AI marketing specialist roles that work from the same approved brief.",
+      "features": [
+        {
+          "name": "20+ specialist roles",
+          "slug": "specialist-roles",
+          "route": "/agents",
+          "nav_path": [
+            "Agents"
+          ],
+          "description": "Copy, email, funnel, design, paid media, video, social, and SEO roles in one team.",
+          "feature": "More than 20 AI specialist roles cover copy, email, funnels, design, ads, video, social, and SEO.",
+          "advantage": "Each deliverable is made by a role built for that job.",
+          "benefit": "You get specialist-quality work without hiring a specialist for each channel.",
+          "promised_land": "Which means you compete with companies that have a full marketing department.",
+          "tags": [
+            "agents",
+            "specialists",
+            "copywriting",
+            "design",
+            "ads",
+            "seo"
+          ],
+          "screenshot": {
+            "priority": "medium",
+            "why": "Roster of roles shows breadth.",
+            "data_needed": "Agents page with all roles listed.",
+            "url_hint": "/agents"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Artifacts",
+      "slug": "artifacts",
+      "nav_path": [
+        "Campaigns",
+        "Artifacts"
+      ],
+      "summary": "Every deliverable is an editable, versioned artifact you approve before it leaves.",
+      "features": [
+        {
+          "name": "Editable, versioned artifacts",
+          "slug": "versioned-artifacts",
+          "route": "/campaigns/:id/artifacts",
+          "nav_path": [
+            "Campaigns",
+            "Artifacts"
+          ],
+          "description": "Open any deliverable, edit it, request another pass, and keep every prior version.",
+          "feature": "Every deliverable can be edited, revised, and restored from its version history.",
+          "advantage": "Nothing good is lost when you ask for a change.",
+          "benefit": "You improve work with confidence and roll back in one click.",
+          "promised_land": "Which means you stay the editor-in-chief of everything that goes out.",
+          "tags": [
+            "artifacts",
+            "versions",
+            "editing",
+            "review"
+          ],
+          "screenshot": {
+            "priority": "high",
+            "why": "Artifact with version history is distinctive.",
+            "data_needed": "A sales page artifact at draft v3.",
+            "url_hint": "/campaigns/:id/artifacts/:artifactId"
+          },
+          "children": [
+            {
+              "name": "Exports",
+              "slug": "exports",
+              "route": "/campaigns/:id/export",
+              "nav_path": [
+                "Campaigns",
+                "Artifacts",
+                "Export"
+              ],
+              "description": "Move approved work to Google Docs, PDF, PPTX, or HTML.",
+              "feature": "Export approved artifacts to Google Docs, PDF, PPTX, or HTML.",
+              "advantage": "Work leaves the workspace in the format your team already uses.",
+              "benefit": "Clients, editors, and developers can pick it up immediately.",
+              "promised_land": "Which means finished work moves straight into the world.",
+              "tags": [
+                "export",
+                "google docs",
+                "pdf",
+                "pptx",
+                "html"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Buyer Intelligence",
+      "slug": "buyer-intelligence",
+      "nav_path": [
+        "ICP"
+      ],
+      "summary": "Turn your source material into saved customer profiles, angles, and campaign concepts.",
+      "features": [
+        {
+          "name": "Ideal Client Profile",
+          "slug": "ideal-client-profiles",
+          "route": "/ideal-client-profiles",
+          "nav_path": [
+            "ICP",
+            "Profiles"
+          ],
+          "description": "Editable customer-profile hypotheses built from the material you provide.",
+          "feature": "Turn your notes and material into editable ideal client profiles.",
+          "advantage": "Your campaigns start from a written picture of the buyer.",
+          "benefit": "Messages speak to real pains and desires instead of everyone at once.",
+          "promised_land": "Which means the right people feel the offer was made for them.",
+          "tags": [
+            "icp",
+            "buyer persona",
+            "audience research"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "32 reusable 4P angles",
+              "slug": "4p-angles",
+              "route": "/ideal-client-profiles/:id/angles",
+              "nav_path": [
+                "ICP",
+                "Profiles",
+                "Angles"
+              ],
+              "description": "A completed profile set yields 32 reusable angles for campaign concepts.",
+              "feature": "Each completed profile set produces 32 reusable marketing angles.",
+              "advantage": "You never start a campaign from a blank page.",
+              "benefit": "Testing new hooks takes minutes, not a brainstorm meeting.",
+              "promised_land": "Which means you always have the next winning angle ready.",
+              "tags": [
+                "angles",
+                "hooks",
+                "messaging"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Brand Kits",
+          "slug": "brand-kits",
+          "route": "/brand-kits",
+          "nav_path": [
+            "Brand Kits"
+          ],
+          "description": "Attach saved brand context so every specialist follows your voice and visuals.",
+          "feature": "Attach a Brand Kit and every specialist works from your voice, colors, and offers.",
+          "advantage": "Brand rules travel with the campaign automatically.",
+          "benefit": "Everything the team makes looks and sounds like you.",
+          "promised_land": "Which means customers recognize your brand everywhere they meet it.",
+          "tags": [
+            "brand",
+            "voice",
+            "brands",
+            "consistency"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "alex-ai-strategist",
+    "six-step-wizard",
+    "versioned-artifacts"
+  ],
+  "motion_moments": [
+    {
+      "slug": "alex-ai-strategist",
+      "moment": "Send a brief and watch specialists light up as they start work."
+    }
+  ]
+}

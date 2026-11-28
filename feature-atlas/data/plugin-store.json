@@ -1,0 +1,412 @@
+{
+  "app": "Plugin Store",
+  "slug": "plugin-store",
+  "site_page": "/plugins/",
+  "tagline": "In preview: add plugins to your apps, and see what each one can do before you install it.",
+  "elevator_pitch": "The Plugin Store is an extension platform for The CRM Platform apps. Outside developers and agencies build plugins, and members install them into their workspace after approving a plain-language list of permissions. The store is in preview: no plugins are listed yet.",
+  "areas": [
+    {
+      "name": "The store",
+      "slug": "the-store",
+      "nav_path": "Plugin Store",
+      "summary": "Where members find plugins: featured plugins, collections, and search by category and by app.",
+      "features": [
+        {
+          "name": "Plugin Store",
+          "slug": "store",
+          "nav_path": "Plugin Store",
+          "description": "The store where members find plugins for their The CRM Platform apps. In preview, with no plugins listed yet.",
+          "feature": "One store that lists plugins built by outside developers and agencies for The CRM Platform apps.",
+          "advantage": "You look in one place instead of hunting for add-ons app by app.",
+          "benefit": "You find add-ons for all your apps in one place.",
+          "promised_land": "Which means you can add what an app is missing without leaving your account.",
+          "tags": [
+            "plugin store",
+            "plugins",
+            "add-ons",
+            "extensions",
+            "in preview"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Featured plugins and collections",
+          "slug": "featured-and-collections",
+          "nav_path": "Plugin Store > Home",
+          "description": "Featured plugins and collections on the store's home page.",
+          "feature": "The store's home page shows featured plugins and collections of plugins grouped together.",
+          "advantage": "You start from a short list picked for you, not from an endless grid.",
+          "benefit": "You see the plugins worth a look first.",
+          "promised_land": "Which means you spend minutes choosing, not an afternoon scrolling.",
+          "tags": [
+            "featured",
+            "collections",
+            "plugin store",
+            "browse"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Search by category and by app",
+          "slug": "search",
+          "nav_path": "Plugin Store > Search",
+          "description": "Search the store, and narrow results by category and by the app a plugin works with.",
+          "feature": "Search plugins by name, by category, or by the app they work with.",
+          "advantage": "You can ask for plugins that work with the one app you care about.",
+          "benefit": "You find plugins for the app you are working in.",
+          "promised_land": "Which means you go from a need to a short list in a few clicks.",
+          "tags": [
+            "search",
+            "category",
+            "filter",
+            "by app",
+            "plugin store"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Free and paid plugins",
+          "slug": "free-and-paid",
+          "nav_path": "Plugin Store > Listing",
+          "description": "Plugins can be free or paid, and each listing shows which.",
+          "feature": "Every listing says whether the plugin is free or paid.",
+          "advantage": "You know the cost before you read anything else.",
+          "benefit": "You know what a plugin costs before you install it.",
+          "promised_land": "Which means you never approve a plugin and then find a bill.",
+          "tags": [
+            "free",
+            "paid",
+            "pricing",
+            "plugin store"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Listings",
+      "slug": "listings",
+      "nav_path": "Plugin Store > Plugin",
+      "summary": "Each plugin's own page: screenshots, reviews, questions and answers, version history and the developer's profile.",
+      "features": [
+        {
+          "name": "Plugin listing page",
+          "slug": "listing-page",
+          "nav_path": "Plugin Store > Plugin",
+          "description": "A page for each plugin with what it does, what it asks for and what other workspaces say.",
+          "feature": "Each plugin has its own page with a description, screenshots, permissions, reviews, questions and version history.",
+          "advantage": "Everything you need to judge a plugin sits on one page.",
+          "benefit": "You can decide on a plugin from a single page.",
+          "promised_land": "Which means you install with your eyes open.",
+          "tags": [
+            "listing",
+            "plugin page",
+            "plugin store"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Screenshots",
+          "slug": "screenshots",
+          "nav_path": "Plugin Store > Plugin > Screenshots",
+          "description": "Screenshots on a plugin's listing.",
+          "feature": "A listing can show screenshots of the plugin at work.",
+          "advantage": "You see the plugin before it touches your workspace.",
+          "benefit": "You see what a plugin looks like before you install it.",
+          "promised_land": "Which means you know what you are getting.",
+          "tags": [
+            "screenshots",
+            "listing",
+            "preview images"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Ratings and reviews",
+          "slug": "ratings-and-reviews",
+          "nav_path": "Plugin Store > Plugin > Reviews",
+          "description": "Ratings and reviews from workspaces that installed the plugin.",
+          "feature": "Workspaces that installed a plugin can rate it and write a review.",
+          "advantage": "Reviews come from workspaces that installed the plugin, so they speak from use.",
+          "benefit": "You hear from workspaces that have used the plugin.",
+          "promised_land": "Which means you can trust the stars you see.",
+          "tags": [
+            "ratings",
+            "reviews",
+            "stars",
+            "social proof"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Questions and answers",
+          "slug": "questions-and-answers",
+          "nav_path": "Plugin Store > Plugin > Questions",
+          "description": "Questions and answers on a plugin's listing.",
+          "feature": "Members can ask a question on a plugin's listing and read the answers there.",
+          "advantage": "The answer is on the page for the next person, too.",
+          "benefit": "You can ask before you install.",
+          "promised_land": "Which means you clear up a doubt without installing first.",
+          "tags": [
+            "questions",
+            "answers",
+            "q&a",
+            "listing"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Version history",
+          "slug": "version-history",
+          "nav_path": "Plugin Store > Plugin > What's new",
+          "description": "A dated record of each release of a plugin.",
+          "feature": "A listing shows the plugin's version history.",
+          "advantage": "You can see whether a plugin is kept up to date.",
+          "benefit": "You see what changed in each release.",
+          "promised_land": "Which means you know what you are running.",
+          "tags": [
+            "version history",
+            "releases",
+            "changelog",
+            "what's new"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Developer profiles",
+          "slug": "developer-profiles",
+          "nav_path": "Plugin Store > Developer",
+          "description": "A profile page for each plugin developer.",
+          "feature": "Each developer has a profile in the store.",
+          "advantage": "You can see who is behind a plugin before you trust it with your workspace.",
+          "benefit": "You know who built the plugin.",
+          "promised_land": "Which means you choose a developer, not only a plugin.",
+          "tags": [
+            "developer profile",
+            "publisher",
+            "trust"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Installing and permissions",
+      "slug": "installing-and-permissions",
+      "nav_path": "Plugin Store > Plugin > Install",
+      "summary": "How a workspace owner installs a plugin, what each permission level means, and how to remove a plugin.",
+      "features": [
+        {
+          "name": "Permissions shown before install",
+          "slug": "permission-screen",
+          "nav_path": "Plugin Store > Plugin > Install",
+          "description": "A plain-language list of permissions the workspace owner approves before a plugin is installed.",
+          "feature": "Before a plugin is installed, the workspace owner sees a plain-language list of what it will be able to do, and approves it.",
+          "advantage": "Each permission is a sentence you can read, not a code you have to look up.",
+          "benefit": "You know exactly what a plugin can do before you say yes.",
+          "promised_land": "Which means no plugin does something you did not agree to.",
+          "tags": [
+            "permissions",
+            "install",
+            "consent",
+            "approval",
+            "security"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Read permission",
+          "slug": "read-permission",
+          "nav_path": "Plugin Store > Plugin > Install",
+          "description": "The permission level that lets a plugin read part of an app.",
+          "feature": "The read level lets a plugin look at a part of an app.",
+          "advantage": "Reading is kept separate from changing, so you can allow one without the other.",
+          "benefit": "A plugin can look without being able to change anything.",
+          "promised_land": "Which means you can let a plugin report on your data safely.",
+          "tags": [
+            "read",
+            "permission level",
+            "permissions"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Write permission",
+          "slug": "write-permission",
+          "nav_path": "Plugin Store > Plugin > Install",
+          "description": "The permission level that lets a plugin create and edit things.",
+          "feature": "The write level lets a plugin create and edit things in an app.",
+          "advantage": "Writing is its own level, shown as its own sentence.",
+          "benefit": "A plugin can prepare work for you inside your apps.",
+          "promised_land": "Which means the busywork is done when you sit down.",
+          "tags": [
+            "write",
+            "permission level",
+            "drafts",
+            "permissions"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Act permission with approval each time",
+          "slug": "act-with-approval",
+          "nav_path": "App > Approvals",
+          "description": "The act level: a consequential action needs a person's approval each time, inside the app.",
+          "feature": "The act level lets a plugin ask to do something consequential. A person approves each request inside the app.",
+          "advantage": "The plugin does the preparing. You keep the final say.",
+          "benefit": "Nothing that matters happens until a person approves it.",
+          "promised_land": "Which means a plugin can save you time without taking your judgment away.",
+          "tags": [
+            "act",
+            "approval",
+            "human in the loop",
+            "permission level"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Act without asking warning",
+          "slug": "act-without-asking",
+          "nav_path": "Plugin Store > Plugin > Install",
+          "description": "The highest permission level, called out with a warning at install.",
+          "feature": "A plugin that asks to act without asking is called out with a warning on the install screen.",
+          "advantage": "The permission that needs the most trust is the hardest one to miss.",
+          "benefit": "You cannot approve the riskiest permission by accident.",
+          "promised_land": "Which means you give that trust on purpose, or not at all.",
+          "tags": [
+            "act without asking",
+            "warning",
+            "permission level",
+            "security"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Instant uninstall",
+          "slug": "uninstall",
+          "nav_path": "Plugins > Uninstall",
+          "description": "An owner can uninstall a plugin at any time, and its access ends at once.",
+          "feature": "A workspace owner can uninstall a plugin at any time. The plugin's access ends at once.",
+          "advantage": "There is no waiting period and no request to send.",
+          "benefit": "You can cut off a plugin the moment you want to.",
+          "promised_land": "Which means trying a plugin is a small decision, not a commitment.",
+          "tags": [
+            "uninstall",
+            "remove",
+            "revoke access",
+            "security"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Trust and review",
+      "slug": "trust-and-review",
+      "nav_path": "Plugin Store",
+      "summary": "Who runs a plugin, which plugins are reviewed, and which are private.",
+      "features": [
+        {
+          "name": "Developer-hosted plugins",
+          "slug": "developer-hosted",
+          "nav_path": "Plugin Store > Plugin",
+          "description": "Each plugin is hosted by its developer. The CRM Platform never runs the developer's code.",
+          "feature": "A plugin is hosted by its developer. The CRM Platform never runs the developer's code.",
+          "advantage": "A plugin reaches your apps only through the permissions you approved.",
+          "benefit": "A plugin can only reach what you approved.",
+          "promised_land": "Which means your apps stay yours, with a clear line around every plugin.",
+          "tags": [
+            "hosting",
+            "security",
+            "developer",
+            "architecture"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Review before listing",
+          "slug": "review-before-listing",
+          "nav_path": "Plugin Store",
+          "description": "Public plugins are reviewed by the platform team before they are listed.",
+          "feature": "Public plugins are reviewed by the platform team before they are listed in the store.",
+          "advantage": "A person at The CRM Platform looks at a public plugin before members can find it.",
+          "benefit": "Public plugins are checked before you ever see them.",
+          "promised_land": "Which means you browse a store that has been looked over.",
+          "tags": [
+            "review",
+            "approval",
+            "public plugins",
+            "quality"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Private plugins",
+          "slug": "private-plugins",
+          "nav_path": "Plugins",
+          "description": "Plugins for a developer's own team, their clients, or invited workspaces. Not reviewed.",
+          "feature": "A private plugin is for a developer's own team, their clients, or people they invite. Private plugins are not reviewed.",
+          "advantage": "A team can build what it needs without publishing it to everyone.",
+          "benefit": "Your team can use a plugin made only for you.",
+          "promised_land": "Which means you get a tool built for the way you work.",
+          "tags": [
+            "private plugins",
+            "clients",
+            "invite-only",
+            "team"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Paid plugins",
+      "slug": "paid-plugins",
+      "nav_path": "Plugin Store > Plugin > Buy",
+      "summary": "How buying a paid plugin works and who you buy it from.",
+      "features": [
+        {
+          "name": "Buying a paid plugin",
+          "slug": "buying",
+          "nav_path": "Plugin Store > Plugin > Buy",
+          "description": "For a paid plugin, the developer is the seller of record and is paid through their own Stripe account.",
+          "feature": "When a plugin is paid, the developer is the seller of record and is paid through their own Stripe account.",
+          "advantage": "You buy from the people who built the plugin and support it.",
+          "benefit": "You know who you are buying from.",
+          "promised_land": "Which means questions about a purchase go to the people who made the plugin.",
+          "tags": [
+            "paid plugins",
+            "stripe",
+            "seller of record",
+            "billing"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "permission-screen"
+  ],
+  "motion_moments": []
+}

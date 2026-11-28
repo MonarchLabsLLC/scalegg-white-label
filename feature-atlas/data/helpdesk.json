@@ -1,0 +1,2004 @@
+{
+  "app": "HelpDesk",
+  "slug": "helpdesk",
+  "site_page": "/helpdesk/",
+  "tagline": "Tickets, live chat, and a branded customer portal. Every question gets an owner.",
+  "elevator_pitch": "HelpDesk is a helpdesk that turns every customer question into a ticket with an owner, a priority, and a full history. Your team answers from one inbox with live chat, private notes, premade answers, and AI drafts that a person always approves. Customers get a branded portal with passwordless sign-in, live status, and self-help articles.",
+  "in_app_guide_route": "/user-guide",
+  "positioning_note": "Marketing page stresses human-owned support. AI helpers here draft, summarize, and prepare; people send replies and approve Help Desk Agent actions. The Workspace Tools area is internal to The CRM Platform's own support desk and should not be marketed as customer features.",
+  "areas": [
+    {
+      "name": "My Helpdesks and Sign-In",
+      "slug": "my-helpdesks",
+      "nav_path": "Avatar menu > All Helpdesks (/my-helpdesks)",
+      "summary": "Where owners sign in, create helpdesks, and jump between brands. Team members and customers each get their own door.",
+      "features": [
+        {
+          "name": "Multiple helpdesks, one account",
+          "slug": "multiple-helpdesks",
+          "route": "/my-helpdesks",
+          "nav_path": "My Helpdesks",
+          "description": "Run a separate helpdesk for each brand or business, with no cap on how many.",
+          "feature": "Each helpdesk has its own tickets, team, settings, and customer portal.",
+          "advantage": "Brands never mix. One login runs them all.",
+          "benefit": "You support every business from one place and never send a customer the wrong brand's answer.",
+          "promised_land": "Which means you can launch a new brand this afternoon and have its support desk ready before the first customer writes in.",
+          "tags": [
+            "multi-tenant",
+            "brands",
+            "workspaces",
+            "helpdesks"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Grid of branded helpdesk cards reads instantly as 'one account, many desks'.",
+            "data_needed": "3-5 helpdesks with real logos, names, Team Access and created dates.",
+            "url_hint": "/my-helpdesks"
+          },
+          "children": [
+            {
+              "name": "Create Helpdesk",
+              "slug": "create-helpdesk",
+              "route": "/my-helpdesks",
+              "nav_path": "My Helpdesks > Create Helpdesk",
+              "description": "Name a helpdesk and get a portal address in one dialog.",
+              "feature": "Type a name. The subdomain fills in for you, like acme.hdhelpdesk.com.",
+              "advantage": "No setup project, no DNS, no developer.",
+              "benefit": "You go from idea to a live support address in under a minute.",
+              "promised_land": "Which means your new product launches with a real support desk, not a Gmail address you'll regret.",
+              "tags": [
+                "create",
+                "subdomain",
+                "onboarding"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Helpdesk cards and search",
+              "slug": "helpdesk-cards",
+              "route": "/my-helpdesks",
+              "nav_path": "My Helpdesks > Search helpdesks",
+              "description": "Find a helpdesk by name and see its team access, status, and age.",
+              "feature": "Every desk shows as a card with Open Dashboard, Manage Helpdesk, View Customer Portal, and Delete.",
+              "advantage": "The right desk is one click away.",
+              "benefit": "You spend no time hunting for which brand a question belongs to.",
+              "promised_land": "Which means switching between businesses feels like switching tabs, not switching jobs.",
+              "tags": [
+                "search",
+                "cards",
+                "manage",
+                "delete"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Helpdesk switcher",
+              "slug": "workspace-switcher",
+              "route": "/dashboard",
+              "nav_path": "Sidebar > Helpdesk name (top)",
+              "description": "Jump to another helpdesk or back to All Helpdesks from the sidebar.",
+              "feature": "The switcher lives at the top of every screen.",
+              "advantage": "You never log out to change brands.",
+              "benefit": "Work for five brands flows like work for one.",
+              "promised_land": "Which means you can clear every brand's queue in one sitting before lunch.",
+              "tags": [
+                "switch",
+                "workspace",
+                "navigation"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Three sign-in paths",
+          "slug": "sign-in-paths",
+          "route": "/my-helpdesks",
+          "nav_path": "Public > /my-helpdesks, /team-login, portal",
+          "description": "Owners use The CRM Platform SSO, team members use workspace + email + password, customers use a magic link.",
+          "feature": "Each kind of person gets the door built for them. Customers never need a password.",
+          "advantage": "Nobody gets confused about how to get in, and nobody sees what they shouldn't.",
+          "benefit": "Access stays simple for customers and locked down for your business.",
+          "promised_land": "Which means you stop resetting passwords for customers and stop worrying who can see what.",
+          "tags": [
+            "login",
+            "sso",
+            "team login",
+            "magic link",
+            "security"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Owner SSO sign-in",
+              "slug": "owner-sso",
+              "route": "/my-helpdesks",
+              "nav_path": "Public > Sign in with The CRM Platform SSO",
+              "description": "Account owners sign in with their The CRM Platform login.",
+              "feature": "One The CRM Platform identity opens every family app.",
+              "advantage": "No extra password to remember.",
+              "benefit": "Your whole The CRM Platform toolkit feels like one product.",
+              "promised_land": "Which means you move from email to CRM to helpdesk without typing a password again.",
+              "tags": [
+                "sso",
+                "the crm platform",
+                "keycloak"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Team login",
+              "slug": "team-login",
+              "route": "/team-login",
+              "nav_path": "Public > Team Login",
+              "description": "Team members sign in with Workspace, Email, and Password.",
+              "feature": "Staff get their own login scoped to one helpdesk.",
+              "advantage": "Hire help without sharing your owner account.",
+              "benefit": "Your team works the queue while your keys stay in your pocket.",
+              "promised_land": "Which means you can hand off support tonight and still sleep knowing your account is yours.",
+              "tags": [
+                "team",
+                "login",
+                "staff"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Accept invitation",
+              "slug": "accept-invitation",
+              "route": "/accept-invitation/:token",
+              "nav_path": "Invite link > Set Your Password",
+              "description": "Invitees open a link, confirm their details, and set a password.",
+              "feature": "No account setup by you. The link does the work.",
+              "advantage": "New hires are answering tickets within minutes.",
+              "benefit": "Onboarding a helper takes one copied link.",
+              "promised_land": "Which means you can add a weekend helper on Friday afternoon without a training call.",
+              "tags": [
+                "invite",
+                "onboarding",
+                "password"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "The CRM Platform Team Workspaces access",
+              "slug": "team-workspaces",
+              "route": "/dashboard",
+              "nav_path": "The CRM Platform app selector > HelpDesk",
+              "description": "Grant HelpDesk to The CRM Platform team member and they work inside your support workspace.",
+              "feature": "Access is checked continuously. Owner-only controls stay with the owner.",
+              "advantage": "Share the work, not the keys.",
+              "benefit": "Remove a grant and access ends right away.",
+              "promised_land": "Which means letting a contractor go is one click, not a password-change scramble.",
+              "tags": [
+                "team workspaces",
+                "permissions",
+                "the crm platform"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Inbox (Dashboard)",
+      "slug": "inbox",
+      "nav_path": "Sidebar > Inbox",
+      "summary": "The home screen. Live counts, a 'waiting on us' alert, and a filterable ticket list.",
+      "features": [
+        {
+          "name": "Stat cards",
+          "slug": "inbox-stat-cards",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Inbox",
+          "description": "Five cards: Open, Pending, Sent to Dev, Resolved, Unassigned. Click one to see that list.",
+          "feature": "Your whole queue in one glance, and each number is a shortcut.",
+          "advantage": "You know where you stand the second you log in.",
+          "benefit": "No guessing what needs you first.",
+          "promised_land": "Which means you start the day with a plan instead of a knot in your stomach.",
+          "tags": [
+            "dashboard",
+            "stats",
+            "counts",
+            "overview"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Colorful number cards over a live ticket list is the hero shot of any helpdesk.",
+            "data_needed": "Realistic counts (e.g. 20+ open, some pending, a few unassigned) and 10+ varied tickets below.",
+            "url_hint": "/dashboard"
+          },
+          "children": []
+        },
+        {
+          "name": "Waiting-on-us banner",
+          "slug": "waiting-on-us-banner",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Inbox > banner",
+          "description": "A banner appears when customers are waiting for your reply. Click View filtered tickets.",
+          "feature": "The app watches who spoke last and tells you when the ball is in your court.",
+          "advantage": "No customer sits ignored because their ticket looked 'open' like every other one.",
+          "benefit": "You answer the people who are actually waiting.",
+          "promised_land": "Which means fewer 'hello?? anyone there?' follow-ups and fewer angry refund requests.",
+          "tags": [
+            "waiting on us",
+            "sla",
+            "alert",
+            "needs reply"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Inbox filters and sort",
+          "slug": "inbox-filters",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Inbox > filter bar",
+          "description": "Filter by Status, Priority, Application, and Waiting on. Sort by last customer interaction, newest, oldest, or priority.",
+          "feature": "Default sort puts the customer who wrote most recently on top.",
+          "advantage": "You work the queue in the order that matters.",
+          "benefit": "Urgent and waiting tickets rise; noise sinks.",
+          "promised_land": "Which means your best hour goes to the tickets that save customers, not the ones that were simply first.",
+          "tags": [
+            "filter",
+            "sort",
+            "priority",
+            "application",
+            "status"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Ticket Views, Search and Filters",
+      "slug": "ticket-views",
+      "nav_path": "Sidebar > ticket views / Header",
+      "summary": "Saved sidebar views with live counts, instant search, a full filter panel, manual ticket creation, and merging.",
+      "features": [
+        {
+          "name": "Sidebar ticket views",
+          "slug": "sidebar-views",
+          "route": "/tickets?filter=assigned",
+          "nav_path": "Sidebar > My Tickets / Active / Waiting on Us / Unassigned / Open / Pending / Sent to Dev / Resolved / All Tickets",
+          "description": "Ten views with live counts: Inbox, My Tickets, Active, Waiting on Us, Unassigned, Open, Pending, Sent to Dev, Resolved, and All Tickets.",
+          "feature": "Each view is a one-click answer to a common question, like 'what's mine?' or 'who's waiting?'.",
+          "advantage": "You never build the same filter twice.",
+          "benefit": "Every agent sees their own work and the gaps in the team's.",
+          "promised_land": "Which means nothing slips through the cracks between two people who each thought the other had it.",
+          "tags": [
+            "views",
+            "my tickets",
+            "unassigned",
+            "counts"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Active (starred) tickets",
+              "slug": "active-starred",
+              "route": "/tickets?filter=active",
+              "nav_path": "Sidebar > Active",
+              "description": "Star a ticket to pin it to your Active list.",
+              "feature": "Your personal short list sits above the whole queue.",
+              "advantage": "The tricky cases you're chasing stay in front of you.",
+              "benefit": "You stop losing track of the one ticket you promised to follow up on.",
+              "promised_land": "Which means you keep your word to customers without sticky notes on your monitor.",
+              "tags": [
+                "star",
+                "active",
+                "follow up"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Waiting on Us view",
+              "slug": "waiting-on-us-view",
+              "route": "/tickets?filter=waiting-on-us",
+              "nav_path": "Sidebar > Waiting on Us",
+              "description": "Every ticket where the customer replied last.",
+              "feature": "Built from the real conversation, not a status someone forgot to change.",
+              "advantage": "Your true backlog, in one list.",
+              "benefit": "You know exactly who is waiting on you right now.",
+              "promised_land": "Which means you can go home knowing nobody is staring at an empty inbox wondering if you care.",
+              "tags": [
+                "waiting",
+                "needs reply",
+                "backlog"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Instant ticket search",
+          "slug": "ticket-search",
+          "route": "/tickets",
+          "nav_path": "Header > Search tickets…",
+          "description": "Search names, emails, subjects, and message text as you type, across every status, including closed and merged tickets. Clear the search to return to your view.",
+          "feature": "Searches inside the conversation, not just the subject line.",
+          "advantage": "Find any past ticket in seconds.",
+          "benefit": "You answer 'didn't I already tell you this?' before the customer has to ask.",
+          "promised_land": "Which means you look sharp and prepared on every reply.",
+          "tags": [
+            "search",
+            "find",
+            "full text"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Filter panel",
+          "slug": "filter-panel",
+          "route": "/tickets",
+          "nav_path": "Header > Filter (funnel)",
+          "description": "Combine Status, Priority, Assignee, Application, Waiting on, and Tags. Active filters show as removable chips.",
+          "feature": "Stack filters to slice the queue any way you need.",
+          "advantage": "Build the exact list for the job in front of you.",
+          "benefit": "You can clear 'all high-priority billing tickets for App X' in one pass.",
+          "promised_land": "Which means you fix a whole problem at once instead of rediscovering it ticket by ticket.",
+          "tags": [
+            "filter",
+            "tags",
+            "assignee",
+            "chips"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Create a ticket for a customer",
+          "slug": "create-ticket",
+          "route": "/dashboard",
+          "nav_path": "Header > + New",
+          "description": "Log a phone call or email as a ticket with email, name, subject, message, priority, category, and tags.",
+          "feature": "Every request lands in the same queue, however it arrived.",
+          "advantage": "No request lives only in someone's memory.",
+          "benefit": "Phone promises get the same tracking as portal requests.",
+          "promised_land": "Which means the customer who called on Tuesday gets their answer on Wednesday, not never.",
+          "tags": [
+            "new ticket",
+            "create",
+            "manual",
+            "phone"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "A clean create form shows how fast intake is.",
+            "data_needed": "Filled-in example with name, subject, message, priority and tags.",
+            "url_hint": "/dashboard"
+          },
+          "children": []
+        },
+        {
+          "name": "Merge duplicate tickets",
+          "slug": "merge-tickets",
+          "route": "/tickets",
+          "nav_path": "Ticket list > Merge Tickets",
+          "description": "Tick two or more tickets, pick the primary, and merge. Messages and attachments move over.",
+          "feature": "Every merged ticket keeps a history entry, so nothing is lost.",
+          "advantage": "One customer, one problem, one thread.",
+          "benefit": "No two agents answer the same question in different ways.",
+          "promised_land": "Which means the customer hears one clear voice instead of three conflicting ones.",
+          "tags": [
+            "merge",
+            "duplicates",
+            "cleanup"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Shareable ticket links",
+          "slug": "ticket-links",
+          "route": "/tickets?ticketNumber=",
+          "nav_path": "Ticket > address bar",
+          "description": "Opening a ticket updates the URL so you can send it to a teammate.",
+          "feature": "A link lands your teammate on the exact ticket.",
+          "advantage": "No 'which ticket?' back-and-forth.",
+          "benefit": "Handoffs take one paste.",
+          "promised_land": "Which means you can loop in help in five seconds, right when you need it.",
+          "tags": [
+            "link",
+            "share",
+            "handoff"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Customer reply notifications bell",
+          "slug": "notifications-bell",
+          "route": "/dashboard",
+          "nav_path": "Header > Bell",
+          "description": "The bell shows customer replies that need attention.",
+          "feature": "New replies find you on any screen.",
+          "advantage": "You see a customer respond without refreshing lists.",
+          "benefit": "Fast replies stay fast.",
+          "promised_land": "Which means the customer who just answered your question gets the fix while they're still at their desk.",
+          "tags": [
+            "notifications",
+            "bell",
+            "alerts"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Working a Ticket",
+      "slug": "ticket-detail",
+      "nav_path": "Any ticket list > click a ticket",
+      "summary": "A slide-in panel with everything about one ticket: header controls, conversation, private notes, previous tickets, and a full history.",
+      "features": [
+        {
+          "name": "Ticket header controls",
+          "slug": "ticket-header",
+          "route": "/tickets?ticketNumber=",
+          "nav_path": "Ticket > header",
+          "description": "Set Status, assignee, Priority, and application, add Tags, star it, and copy the customer email.",
+          "feature": "Every routing control sits at the top of the ticket.",
+          "advantage": "Route a ticket in three clicks without leaving it.",
+          "benefit": "Every ticket has an owner and an urgency.",
+          "promised_land": "Which means 'I thought you had it' disappears from your team's vocabulary.",
+          "tags": [
+            "status",
+            "assign",
+            "priority",
+            "tags",
+            "owner"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Full ticket panel with header pills, conversation, and reply box is the core product view.",
+            "data_needed": "A realistic multi-message conversation, assigned agent, High priority, 2-3 colored tags.",
+            "url_hint": "/tickets?ticketNumber=<id>"
+          },
+          "children": [
+            {
+              "name": "Ticket statuses",
+              "slug": "ticket-statuses",
+              "route": "/tickets",
+              "nav_path": "Ticket > Status",
+              "description": "Open, Pending, Sent to Dev, Resolved, Closed, Merged. Customers see a friendly version of each.",
+              "feature": "Sent to Dev flips back to Open by itself if the customer replies.",
+              "advantage": "Everyone knows whose move it is.",
+              "benefit": "Customers see progress, not silence.",
+              "promised_land": "Which means fewer 'any update?' emails and more customers who trust you're on it.",
+              "tags": [
+                "status",
+                "lifecycle",
+                "sent to dev"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Tags",
+              "slug": "ticket-tags",
+              "route": "/tickets",
+              "nav_path": "Ticket > + Add Tag",
+              "description": "Search, pick, or create a colored tag right on the ticket.",
+              "feature": "Tags are shared across the helpdesk and filterable everywhere.",
+              "advantage": "Spot patterns across hundreds of tickets.",
+              "benefit": "You see which problem keeps coming back.",
+              "promised_land": "Which means you fix the root cause once instead of answering it forty times.",
+              "tags": [
+                "tags",
+                "labels",
+                "categorize"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Conversation tab and reply box",
+          "slug": "reply-box",
+          "route": "/tickets?ticketNumber=",
+          "nav_path": "Ticket > Conversation",
+          "description": "Every message plus a reply box with premade answers, pasted screenshots, emoji, and a resizable editor.",
+          "feature": "Replies go out by email with a secure link back to the portal. Drafts save as you type.",
+          "advantage": "Answer fast without losing a half-written reply.",
+          "benefit": "Customers get a clear answer and a way back to the thread.",
+          "promised_land": "Which means a browser crash at 5 p.m. never costs you a carefully written apology.",
+          "tags": [
+            "reply",
+            "conversation",
+            "drafts",
+            "attachments",
+            "screenshots"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Formatted replies",
+              "slug": "formatted-replies",
+              "route": "/tickets?ticketNumber=",
+              "nav_path": "Ticket > reply box toolbar",
+              "description": "Add bold, italic, strikethrough, lists and links. Pasted text and AI drafts show as clean formatting, not stray symbols.",
+              "feature": "Customers see the same formatting in the portal and in the email.",
+              "advantage": "Long answers are easy to read.",
+              "benefit": "Step-by-step help looks like steps.",
+              "promised_land": "Which means customers follow your instructions the first time.",
+              "tags": [
+                "formatting",
+                "editor",
+                "reply"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Resolve-on-send prompt",
+              "slug": "resolve-on-send",
+              "route": "/tickets",
+              "nav_path": "Ticket > Send Reply",
+              "description": "After sending, choose to mark the ticket resolved or leave it as is.",
+              "feature": "Closing the loop is part of sending, not a separate chore.",
+              "advantage": "Your queue stays honest.",
+              "benefit": "Finished work actually looks finished.",
+              "promised_land": "Which means your open count means something when you glance at it.",
+              "tags": [
+                "resolve",
+                "send",
+                "workflow"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Saved reply drafts",
+              "slug": "reply-drafts",
+              "route": "/tickets",
+              "nav_path": "Ticket > reply box > Discard",
+              "description": "Drafts save as you type. Discard clears one.",
+              "feature": "Walk away mid-sentence and pick up where you left off.",
+              "advantage": "No lost work.",
+              "benefit": "You can write careful answers without racing the clock.",
+              "promised_land": "Which means the hard reply gets the thought it deserves.",
+              "tags": [
+                "draft",
+                "autosave"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Copy and hide replies",
+              "slug": "copy-hide-reply",
+              "route": "/tickets",
+              "nav_path": "Ticket > message menu",
+              "description": "Copy one of your replies, or hide it from the customer's portal thread.",
+              "feature": "Clean up the portal view without deleting your records.",
+              "advantage": "Fix a mistaken reply in the portal.",
+              "benefit": "Your customer-facing thread stays tidy.",
+              "promised_land": "Which means one slip doesn't stay on display.",
+              "tags": [
+                "copy",
+                "hide",
+                "portal"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Private internal notes",
+          "slug": "internal-notes",
+          "route": "/tickets?ticketNumber=",
+          "nav_path": "Ticket > Notes",
+          "description": "Team-only notes on the ticket. Type / for premade answers.",
+          "feature": "Discuss the case right next to it, in a tab customers never see.",
+          "advantage": "No side chats in Slack that vanish.",
+          "benefit": "The next agent reads the whole backstory.",
+          "promised_land": "Which means a customer never has to explain their problem twice.",
+          "tags": [
+            "notes",
+            "internal",
+            "private",
+            "collaboration"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Previous tickets",
+          "slug": "previous-tickets",
+          "route": "/tickets?ticketNumber=",
+          "nav_path": "Ticket > Previous tickets",
+          "description": "See this customer's other tickets and step through them with arrows.",
+          "feature": "Full customer history without leaving the ticket.",
+          "advantage": "You spot repeat problems and loyal customers.",
+          "benefit": "Every reply fits the whole relationship.",
+          "promised_land": "Which means your long-time customer feels known, not like ticket #4,821.",
+          "tags": [
+            "history",
+            "customer",
+            "previous"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "History timeline",
+          "slug": "ticket-history",
+          "route": "/tickets?ticketNumber=",
+          "nav_path": "Ticket > History",
+          "description": "Every change to status, priority, assignment, tags, and messages, with who and when.",
+          "feature": "A built-in audit trail you don't have to maintain.",
+          "advantage": "Settle 'what happened here?' in seconds.",
+          "benefit": "Accountability without micromanaging.",
+          "promised_land": "Which means you can review any complaint with facts instead of finger-pointing.",
+          "tags": [
+            "audit",
+            "history",
+            "timeline",
+            "activity"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Quick TL;DR",
+          "slug": "quick-tldr",
+          "route": "/tickets",
+          "nav_path": "Ticket > Quick TL;DR",
+          "description": "A short AI summary of a long conversation.",
+          "feature": "Read 30 seconds of summary instead of 30 messages.",
+          "advantage": "Jump into any long thread fast.",
+          "benefit": "Handoffs and escalations start informed.",
+          "promised_land": "Which means picking up a colleague's messy ticket stops feeling like homework.",
+          "tags": [
+            "summary",
+            "ai",
+            "tldr"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Split a ticket",
+          "slug": "split-ticket",
+          "route": "/tickets",
+          "nav_path": "Ticket > message > Split",
+          "description": "Turn one customer message into its own new ticket. AI names it and the original resolves.",
+          "feature": "Two problems get two owners instead of one tangled thread.",
+          "advantage": "Each issue is tracked and closed on its own.",
+          "benefit": "Nothing gets forgotten because it was buried in a reply.",
+          "promised_land": "Which means the 'oh, and also…' question gets answered too.",
+          "tags": [
+            "split",
+            "new ticket",
+            "ai"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Force Close",
+          "slug": "force-close",
+          "route": "/tickets",
+          "nav_path": "Ticket > Force Close",
+          "description": "Close a ticket without emailing the customer. Good for spam and duplicates.",
+          "feature": "Clear junk silently and assign it to yourself for the record.",
+          "advantage": "Spam stops clogging the queue.",
+          "benefit": "Your list shows only real customers.",
+          "promised_land": "Which means your team's energy goes to people, not bots.",
+          "tags": [
+            "close",
+            "spam",
+            "duplicates"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Use to train chatbot",
+          "slug": "train-chatbot-toggle",
+          "route": "/tickets",
+          "nav_path": "Ticket > reply box > Use to train chatbot",
+          "description": "Tick the box and reusable answers are privacy-screened and sent to ChatAgent after the ticket resolves.",
+          "feature": "Your best replies teach the bot. Attachments are never sent.",
+          "advantage": "The bot learns from your team's real answers.",
+          "benefit": "Every good reply keeps working after you send it.",
+          "promised_land": "Which means next month the same question gets answered before it ever reaches your team.",
+          "tags": [
+            "chatagent",
+            "training",
+            "ai",
+            "knowledge"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Reopen-or-new choice for closed tickets",
+          "slug": "continue-or-new",
+          "route": "/customer-portal",
+          "nav_path": "Portal > reply on closed ticket",
+          "description": "When a customer replies to a finished ticket, they choose Continue this issue or start a new one.",
+          "feature": "The customer sorts it for you at the moment they reply.",
+          "advantage": "Old context comes back only when it helps.",
+          "benefit": "Threads stay clean and reopened tickets carry their history.",
+          "promised_land": "Which means you never answer a new problem by reading a stale one.",
+          "tags": [
+            "reopen",
+            "portal",
+            "closed"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "AI Helpers",
+      "slug": "ai-helpers",
+      "nav_path": "Ticket reply box / Header > Help Desk Agent",
+      "summary": "AI drafts, polish, Emily answers from ChatAgent, similar-ticket finder, and a Help Desk Agent whose writes need human approval. Your team still owns every answer.",
+      "features": [
+        {
+          "name": "Suggest from similar past replies",
+          "slug": "ai-suggest",
+          "route": "/tickets",
+          "nav_path": "Ticket > reply box > Suggest",
+          "description": "Drafts a reply from how your team answered similar questions in this helpdesk.",
+          "feature": "Learns only from this helpdesk's own conversations.",
+          "advantage": "Start from a draft that already sounds like you.",
+          "benefit": "Common questions take seconds, not minutes.",
+          "promised_land": "Which means your team clears the easy tickets fast and saves its brains for the hard ones.",
+          "tags": [
+            "ai",
+            "suggest",
+            "draft",
+            "reply"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Reply box filling with a suggested draft shows AI help while the human stays in charge.",
+            "data_needed": "A common customer question and a matching past reply in the same helpdesk.",
+            "url_hint": "/tickets?ticketNumber=<id>"
+          },
+          "children": []
+        },
+        {
+          "name": "Improve your draft",
+          "slug": "ai-improve",
+          "route": "/tickets",
+          "nav_path": "Ticket > reply box > Improve",
+          "description": "Polishes spelling and tone while keeping your voice. Undo puts back the original.",
+          "feature": "Only your draft changes, nothing is invented.",
+          "advantage": "Every reply reads clean and calm.",
+          "benefit": "You sound professional even when rushed.",
+          "promised_land": "Which means a tired 11 p.m. reply still makes your brand look good.",
+          "tags": [
+            "ai",
+            "improve",
+            "tone",
+            "grammar",
+            "undo"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Ask Emily",
+          "slug": "ask-emily",
+          "route": "/tickets",
+          "nav_path": "Ticket > reply box > Emily",
+          "description": "Emily drafts an answer from your ChatAgent Knowledge Base.",
+          "feature": "Answers come from your own docs, not the open internet.",
+          "advantage": "Accurate drafts for product questions.",
+          "benefit": "New agents answer like veterans.",
+          "promised_land": "Which means you can hire someone Monday and trust their replies by Wednesday.",
+          "tags": [
+            "emily",
+            "chatagent",
+            "knowledge base",
+            "ai"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Similar unresolved tickets",
+          "slug": "similar-tickets",
+          "route": "/tickets",
+          "nav_path": "Ticket > reply box > Similar unresolved tickets",
+          "description": "Finds open tickets that look like the same problem and says why they matched.",
+          "feature": "Groups a pattern you would only notice by luck.",
+          "advantage": "Answer a batch at once.",
+          "benefit": "Outages and bugs are spotted early.",
+          "promised_land": "Which means you catch a broken checkout after three tickets, not thirty.",
+          "tags": [
+            "similar",
+            "duplicates",
+            "patterns",
+            "ai"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Help Desk Agent",
+          "slug": "help-desk-agent",
+          "route": "/dashboard",
+          "nav_path": "Header > Help Desk Agent",
+          "description": "An AI chat that searches this helpdesk and prepares bulk actions in plain words.",
+          "feature": "Tenant scoped, and nothing changes until a person approves it.",
+          "advantage": "Ask 'find all open login tickets this week' and get the list plus a ready plan.",
+          "benefit": "Big queue chores shrink to a sentence and a click.",
+          "promised_land": "Which means cleaning up after a bad release takes minutes, with you still holding the pen.",
+          "tags": [
+            "agent",
+            "ai",
+            "bulk actions",
+            "approval",
+            "chat"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Chat panel with a plain-English request and a prepared action plan shows AI with a human gate.",
+            "data_needed": "A question like 'open tickets about login errors this week', a result list, and a pending status-change plan.",
+            "url_hint": "/dashboard"
+          },
+          "children": [
+            {
+              "name": "Conversation history",
+              "slug": "agent-history",
+              "route": "/dashboard",
+              "nav_path": "Help Desk Agent > Conversation history",
+              "description": "Earlier agent chats are saved. Click New to start fresh.",
+              "feature": "Pick up yesterday's investigation where you left it.",
+              "advantage": "No re-asking the same question.",
+              "benefit": "Your analysis builds over time.",
+              "promised_land": "Which means you walk into Monday already knowing what went wrong on Friday.",
+              "tags": [
+                "history",
+                "agent"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Approvals tray",
+          "slug": "approvals-tray",
+          "route": "/dashboard",
+          "nav_path": "Header > approvals tray",
+          "description": "Review every action prepared by the Help Desk Agent or an outside AI tool, then approve or reject.",
+          "feature": "You see exactly what will change before it changes. Viewers can look but not run.",
+          "advantage": "AI does the legwork; you keep the final say.",
+          "benefit": "No surprise edits to customer tickets.",
+          "promised_land": "Which means you can let AI help at scale without lying awake about what it did.",
+          "tags": [
+            "approvals",
+            "review",
+            "ai safety",
+            "mcp"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Reports",
+      "slug": "reports",
+      "nav_path": "Sidebar > Reports",
+      "summary": "A full helpdesk report, analytics trends, and per-agent performance, for accounts with reporting access.",
+      "features": [
+        {
+          "name": "Helpdesk Report",
+          "slug": "helpdesk-report",
+          "route": "/reports",
+          "nav_path": "Sidebar > Reports > Report",
+          "description": "Totals, volume and status charts, tickets by app, priority load, agent workload, top customers, oldest unresolved, and top tags for any date range.",
+          "feature": "One page answers 'how is support really going?' for the last 7, 30, or 90 days, this month, or last month.",
+          "advantage": "Make staffing and product calls with real numbers.",
+          "benefit": "You see bottlenecks before customers feel them.",
+          "promised_land": "Which means your next weekly meeting runs on facts, and you walk out knowing exactly what to fix.",
+          "tags": [
+            "report",
+            "charts",
+            "first response",
+            "resolution time",
+            "workload"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Dense chart dashboard with KPIs is highly visual.",
+            "data_needed": "30+ days of ticket history across several apps, agents, priorities, and tags.",
+            "url_hint": "/reports"
+          },
+          "children": []
+        },
+        {
+          "name": "Analytics",
+          "slug": "analytics",
+          "route": "/analytics",
+          "nav_path": "Sidebar > Reports > Analytics",
+          "description": "Total tickets, avg response time, resolution rate, avg resolution time, 7-day trend, priority mix, status overview, monthly comparison.",
+          "feature": "Trends and month-over-month movement at a glance.",
+          "advantage": "Know if support is getting faster or slower.",
+          "benefit": "You can prove improvement.",
+          "promised_land": "Which means you can show your partner or boss the chart that says 'we're getting better'.",
+          "tags": [
+            "analytics",
+            "trends",
+            "kpi",
+            "monthly"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Trend lines and distribution charts photograph well.",
+            "data_needed": "At least two months of tickets for a real monthly comparison.",
+            "url_hint": "/analytics"
+          },
+          "children": []
+        },
+        {
+          "name": "Agent Performance",
+          "slug": "performance",
+          "route": "/performance",
+          "nav_path": "Sidebar > Reports > Performance",
+          "description": "Per-agent tickets handled, resolved, avg response time, and resolution rate.",
+          "feature": "Fair numbers from real assignments.",
+          "advantage": "Coach and reward with facts.",
+          "benefit": "Strong agents get credit; stuck agents get help.",
+          "promised_land": "Which means reviews feel fair and your best people want to stay.",
+          "tags": [
+            "performance",
+            "agents",
+            "team metrics"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Table of agents with metrics.",
+            "data_needed": "3+ agents with assigned and resolved tickets.",
+            "url_hint": "/performance"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Knowledge Base",
+      "slug": "knowledge-base",
+      "nav_path": "Sidebar > Content > Knowledge Base",
+      "summary": "Write help articles in categories and publish them to your customer portal.",
+      "features": [
+        {
+          "name": "Article editor",
+          "slug": "kb-article-editor",
+          "route": "/knowledge-base/new",
+          "nav_path": "Content > Knowledge Base > New article",
+          "description": "Write articles with bold, italic, headings, links, lists, quotes, and code. Save as Draft or Published.",
+          "feature": "Slugs fill in for you. Only published articles reach the portal.",
+          "advantage": "Publish self-help without a website builder.",
+          "benefit": "Customers answer their own questions.",
+          "promised_land": "Which means the 'how do I reset my password' tickets quietly stop arriving.",
+          "tags": [
+            "knowledge base",
+            "articles",
+            "editor",
+            "self-service"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Rich text editor with a real article looks like a real product.",
+            "data_needed": "A well-written article with headings, a list, and a category.",
+            "url_hint": "/knowledge-base/new"
+          },
+          "children": []
+        },
+        {
+          "name": "Categories",
+          "slug": "kb-categories",
+          "route": "/knowledge-base",
+          "nav_path": "Content > Knowledge Base > Categories",
+          "description": "Group articles with a name, slug, and description.",
+          "feature": "Customers browse by topic.",
+          "advantage": "Help is easy to find.",
+          "benefit": "Your docs feel organized, not dumped.",
+          "promised_land": "Which means customers trust your help center enough to use it.",
+          "tags": [
+            "categories",
+            "organize"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Article list and status filter",
+          "slug": "kb-article-list",
+          "route": "/knowledge-base",
+          "nav_path": "Content > Knowledge Base",
+          "description": "Filter articles by All, Draft, or Published. Delete from the menu.",
+          "feature": "See what's live and what's still in progress.",
+          "advantage": "Keep docs current.",
+          "benefit": "No half-finished article leaks to customers.",
+          "promised_land": "Which means your help center always looks finished.",
+          "tags": [
+            "drafts",
+            "published",
+            "list"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Premade Answers",
+      "slug": "premade-answers",
+      "nav_path": "Sidebar > Content > Premade Answers",
+      "summary": "Saved replies with shortcuts, inserted with / in replies, notes, and live chat.",
+      "features": [
+        {
+          "name": "Premade answers with slash shortcuts",
+          "slug": "premade-answers",
+          "route": "/helpdesk-settings?tab=canned-responses",
+          "nav_path": "Content > Premade Answers > Add Response",
+          "description": "Save a Name, optional Shortcut like /hi, and Content. Type / anywhere to insert it.",
+          "feature": "Works in replies, notes, and live chat.",
+          "advantage": "Your best answer is two keystrokes away.",
+          "benefit": "Every agent sends the same correct answer.",
+          "promised_land": "Which means the tenth 'where's my login?' of the day takes five seconds, and still sounds friendly.",
+          "tags": [
+            "canned responses",
+            "templates",
+            "shortcuts",
+            "macros"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Slash menu popping over the reply box is a nice micro-moment.",
+            "data_needed": "5+ premade answers with shortcuts.",
+            "url_hint": "/helpdesk-settings?tab=canned-responses"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Live Chat and Chat History",
+      "slug": "live-chat",
+      "nav_path": "Sidebar > Live Chat",
+      "summary": "Real-time chat on your portal while agents are online, plus searchable history.",
+      "features": [
+        {
+          "name": "Agent live chat panel",
+          "slug": "live-chat-panel",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Live Chat",
+          "description": "Go online, see new chats with a badge, watch typing, reply with Enter, and end chats.",
+          "feature": "The panel follows you around the app. Premade answers work here too.",
+          "advantage": "Answer while the customer is still there.",
+          "benefit": "Questions get solved in one sitting.",
+          "promised_land": "Which means the buyer stuck at checkout finishes the purchase instead of closing the tab.",
+          "tags": [
+            "live chat",
+            "real-time",
+            "typing",
+            "online"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Chat bubbles with typing indicator is instantly understood.",
+            "data_needed": "2-3 active sessions with a short, realistic back-and-forth.",
+            "url_hint": "/dashboard"
+          },
+          "children": []
+        },
+        {
+          "name": "Every chat becomes a ticket",
+          "slug": "chat-to-ticket",
+          "route": "/dashboard",
+          "nav_path": "Live Chat > View ticket",
+          "description": "Each live chat gets a ticket that holds the full chat. Reply on the ticket after the visitor leaves, and they get it by email.",
+          "feature": "Tickets show a From live chat badge. If the visitor is still online, your ticket reply shows in the chat too.",
+          "advantage": "No chat question is lost when the visitor closes the tab.",
+          "benefit": "Every chat gets a real answer, even after hours.",
+          "promised_land": "Which means the buyer who left mid-chat still hears back from you.",
+          "tags": [
+            "live chat",
+            "tickets",
+            "transcript"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Customer chat widget",
+          "slug": "chat-widget",
+          "route": "/customer-portal",
+          "nav_path": "Portal > chat bubble",
+          "description": "A chat bubble on your portal while at least one agent is online. Customers enter name and email to start.",
+          "feature": "It only shows when a human can answer.",
+          "advantage": "No dead chat windows.",
+          "benefit": "Customers never feel ignored.",
+          "promised_land": "Which means 'chat with us' actually means someone chats back.",
+          "tags": [
+            "widget",
+            "portal",
+            "pre-chat"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Chat History",
+          "slug": "chat-history",
+          "route": "/chat-history",
+          "nav_path": "Sidebar > Live Chat > Chat History",
+          "description": "Browse and search finished chats by customer name or email.",
+          "feature": "Every live conversation is kept, not lost when the window closes.",
+          "advantage": "Look up what was promised.",
+          "benefit": "Chat becomes part of the customer record.",
+          "promised_land": "Which means 'but your agent told me…' gets settled from the record, not from memory.",
+          "tags": [
+            "history",
+            "transcripts",
+            "search"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Team",
+      "slug": "team",
+      "nav_path": "Sidebar > Settings > Team",
+      "summary": "See members, invite with a link, and set Admin, Agent, or Viewer roles.",
+      "features": [
+        {
+          "name": "Team members and roles",
+          "slug": "team-roles",
+          "route": "/team",
+          "nav_path": "Sidebar > Team",
+          "description": "See each member's role, status, and joined date. Roles: Admin, Agent, Viewer.",
+          "feature": "Give each person exactly the power they need.",
+          "advantage": "Share the queue without risking settings.",
+          "benefit": "Viewers watch, agents answer, admins run the show.",
+          "promised_land": "Which means you can let a new hire in on day one without handing over the keys.",
+          "tags": [
+            "team",
+            "roles",
+            "permissions",
+            "admin",
+            "agent",
+            "viewer"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Team table with role badges.",
+            "data_needed": "4+ members across all three roles.",
+            "url_hint": "/team"
+          },
+          "children": [
+            {
+              "name": "Invite Team Member",
+              "slug": "invite-member",
+              "route": "/team",
+              "nav_path": "Team > Invite Team Member",
+              "description": "Enter name, email, and role. Copy the invitation link. Resend if lost.",
+              "feature": "No email setup needed; you hold the link.",
+              "advantage": "Add help in under a minute.",
+              "benefit": "Scaling support is a copy and paste.",
+              "promised_land": "Which means a busy launch week never means answering 300 tickets alone.",
+              "tags": [
+                "invite",
+                "onboarding"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Change role or remove",
+              "slug": "change-role",
+              "route": "/team",
+              "nav_path": "Team > role dropdown",
+              "description": "Admins change a member's role or remove them.",
+              "feature": "Access changes take effect right away.",
+              "advantage": "Adjust trust as people grow.",
+              "benefit": "Offboarding is instant.",
+              "promised_land": "Which means a departing helper leaves with nothing but good memories.",
+              "tags": [
+                "roles",
+                "remove",
+                "offboarding"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Helpdesk Settings",
+      "slug": "helpdesk-settings",
+      "nav_path": "Sidebar > Settings > Helpdesk Settings",
+      "summary": "Admin tabs for branding, portal design, email, notifications, AI, ChatAgent, domains, premade answers, and tags.",
+      "features": [
+        {
+          "name": "General settings",
+          "slug": "settings-general",
+          "route": "/helpdesk-settings?tab=general",
+          "nav_path": "Sidebar > Settings > Helpdesk Settings > General",
+          "description": "Helpdesk name, logo upload or icon, Enable Live Chat, Enable Knowledge Base, and Ticket Form Products.",
+          "feature": "Turn features on for customers with a switch. One product hides the product dropdown.",
+          "advantage": "Your portal shows only what you offer.",
+          "benefit": "Customers see a clean, relevant form.",
+          "promised_land": "Which means customers pick the right product on the first try and reach the right person faster.",
+          "tags": [
+            "general",
+            "logo",
+            "branding",
+            "products"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Portal designer",
+          "slug": "portal-designer",
+          "route": "/helpdesk-settings?tab=portal",
+          "nav_path": "Sidebar > Settings > Helpdesk Settings > Portal",
+          "description": "Design your customer portal with a live preview: light or dark, 10 color families or a custom color, and click-to-edit text, links, and feature icons.",
+          "feature": "Edit right on the preview. No code, no guessing.",
+          "advantage": "A branded support site that looks like yours.",
+          "benefit": "Customers trust a portal that matches your brand.",
+          "promised_land": "Which means your support page looks as polished as your sales page, and customers feel they're in good hands.",
+          "tags": [
+            "portal",
+            "branding",
+            "themes",
+            "colors",
+            "live preview"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Live visual editor with color swatches and preview is the most visual setting.",
+            "data_needed": "Real logo, brand color applied, edited subtitle and 3 features.",
+            "url_hint": "/helpdesk-settings?tab=portal"
+          },
+          "children": []
+        },
+        {
+          "name": "Email sending",
+          "slug": "settings-email",
+          "route": "/helpdesk-settings?tab=email",
+          "nav_path": "Sidebar > Settings > Helpdesk Settings > Email",
+          "description": "Send from your own domain with your own email sending provider, or use managed email with no API key. Preview the email header.",
+          "feature": "Pick the delivery route that fits. Saved keys show only the last 4 characters.",
+          "advantage": "Replies arrive from your brand, not a stranger.",
+          "benefit": "Better inbox placement with your own domain.",
+          "promised_land": "Which means customers actually see your answer instead of finding it in spam a week later.",
+          "tags": [
+            "email",
+            "resend",
+            "sendgrid",
+            "deliverability",
+            "from address"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Notifications",
+          "slug": "settings-notifications",
+          "route": "/helpdesk-settings?tab=notifications",
+          "nav_path": "Sidebar > Settings > Helpdesk Settings > Notifications",
+          "description": "Email your team when a customer replies, and email customers when an agent responds, with a secure button back.",
+          "feature": "Blank team address alerts the assigned agent first, then the owner.",
+          "advantage": "Nobody misses a reply.",
+          "benefit": "The conversation keeps moving on both sides.",
+          "promised_land": "Which means tickets close in days, not weeks of silence.",
+          "tags": [
+            "notifications",
+            "email alerts"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "AI Support settings",
+          "slug": "settings-ai-support",
+          "route": "/helpdesk-settings?tab=ai-intake",
+          "nav_path": "Sidebar > Settings > Helpdesk Settings > AI Support",
+          "description": "Turn on AI clarification questions, AI reply suggestions, and Learn from staff replies.",
+          "feature": "Clarification asks customers for the URL, login email, or error message up front. Off by default.",
+          "advantage": "Tickets arrive with the facts you need.",
+          "benefit": "Fewer back-and-forth rounds.",
+          "promised_land": "Which means you solve on the first reply instead of the fourth.",
+          "tags": [
+            "ai",
+            "clarification",
+            "intake",
+            "suggestions"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "ChatAgent and Emily",
+          "slug": "settings-chatagent",
+          "route": "/helpdesk-settings?tab=chatagent",
+          "nav_path": "Sidebar > Settings > Helpdesk Settings > ChatAgent",
+          "description": "Connect ChatAgent, choose up to five knowledge sources for Emily, turn on the ticket interceptor, and schedule training.",
+          "feature": "Emily answers clear questions before a ticket waits in line. Refunds, account access, bugs, and urgent requests always go to people.",
+          "advantage": "Simple questions get answered instantly.",
+          "benefit": "Your team handles only what needs a human.",
+          "promised_land": "Which means routine questions get handled around the clock, and the tough cases still reach a real person.",
+          "tags": [
+            "chatagent",
+            "emily",
+            "interceptor",
+            "ai",
+            "deflection"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Two-column 'Available' vs 'Connected' knowledge picker is visual.",
+            "data_needed": "A connected ChatAgent account with several Help Centers and chatbots.",
+            "url_hint": "/helpdesk-settings?tab=chatagent"
+          },
+          "children": [
+            {
+              "name": "Emily knowledge picker",
+              "slug": "emily-knowledge",
+              "route": "/helpdesk-settings?tab=chatagent",
+              "nav_path": "Sidebar > Settings > Helpdesk Settings > ChatAgent > Assistant",
+              "description": "Move Help Centers or chatbots into Connected to this helpdesk.",
+              "feature": "Emily only uses the sources you pick.",
+              "advantage": "Answers stay on-brand and on-topic.",
+              "benefit": "No random answers from the wrong product.",
+              "promised_land": "Which means you can trust Emily in front of customers.",
+              "tags": [
+                "knowledge",
+                "sources"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Ticket interceptor",
+              "slug": "emily-interceptor",
+              "route": "/helpdesk-settings?tab=chatagent",
+              "nav_path": "Sidebar > Settings > Helpdesk Settings > ChatAgent > Let Emily answer before a ticket waits in line",
+              "description": "Emily checks new questions and offers an answer; customers can close or ask for a person.",
+              "feature": "The customer always has a one-click path to a human.",
+              "advantage": "Instant help without trapping anyone.",
+              "benefit": "Fewer tickets, happier customers.",
+              "promised_land": "Which means simple questions get answered right away, and anyone who wants a person still gets one.",
+              "tags": [
+                "interceptor",
+                "deflection",
+                "self-service"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "ChatAgent training",
+              "slug": "chatagent-training",
+              "route": "/helpdesk-settings?tab=chatagent",
+              "nav_path": "Sidebar > Settings > Helpdesk Settings > ChatAgent > Training",
+              "description": "Send privacy-screened answers from resolved tickets to ChatAgent every 7 or 30 days, after review.",
+              "feature": "The bot learns from your team's real wins.",
+              "advantage": "Emily gets smarter every month.",
+              "benefit": "Your support improves without extra writing.",
+              "promised_land": "Which means the answer your best agent wrote once keeps helping customers for years.",
+              "tags": [
+                "training",
+                "learning"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Help Desk Instructions",
+              "slug": "emily-helpdesk-instructions",
+              "route": "/helpdesk-settings?tab=chatagent",
+              "nav_path": "Sidebar > Settings > Helpdesk Settings > ChatAgent > Emily & knowledge",
+              "description": "Write extra instructions Emily follows in this helpdesk only: tone, sign-off, where to send billing questions, and more.",
+              "feature": "They apply to ticket answers, Ask Emily drafts and portal answers, never to your public help center.",
+              "advantage": "Emily answers the way your team would.",
+              "benefit": "Every answer sounds like your brand.",
+              "promised_land": "Which means customers can't tell where Emily stops and your team starts.",
+              "tags": [
+                "emily",
+                "instructions",
+                "chatagent"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Portal domain",
+          "slug": "settings-domain",
+          "route": "/helpdesk-settings?tab=custom-domain",
+          "nav_path": "Sidebar > Settings > Helpdesk Settings > Domain",
+          "description": "A name.hdhelpdesk.com address, connect your own domain with a CNAME and provider guides, or use Domain Management.",
+          "feature": "Step-by-step guides for the most popular domain providers. Managed protection adds protection and bot blocking.",
+          "advantage": "Support lives at support.yourbrand.com.",
+          "benefit": "Customers see your name in the address bar.",
+          "promised_land": "Which means your support site feels like part of your business, not a borrowed tool.",
+          "tags": [
+            "domain",
+            "cname",
+            "custom domain",
+            "subdomain"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Tags manager",
+          "slug": "settings-tags",
+          "route": "/helpdesk-settings?tab=tags",
+          "nav_path": "Sidebar > Settings > Helpdesk Settings > Tags",
+          "description": "Create, edit, and delete colored tags with a name and description.",
+          "feature": "One shared set of labels for the team.",
+          "advantage": "Consistent tagging everyone understands.",
+          "benefit": "Reports by tag actually mean something.",
+          "promised_land": "Which means you can see at a glance that 'billing' doubled this month and act on it.",
+          "tags": [
+            "tags",
+            "colors",
+            "labels"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Responses tab",
+          "slug": "settings-responses",
+          "route": "/helpdesk-settings?tab=canned-responses",
+          "nav_path": "Sidebar > Settings > Helpdesk Settings > Responses",
+          "description": "The same premade answers list as Content > Premade Answers.",
+          "feature": "Manage saved replies next to other settings.",
+          "advantage": "One source of truth.",
+          "benefit": "No duplicate templates drifting apart.",
+          "promised_land": "Which means every agent sends today's correct answer.",
+          "tags": [
+            "canned responses",
+            "templates"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Customer Portal",
+      "slug": "customer-portal",
+      "nav_path": "Your portal address (name.hdhelpdesk.com or custom domain)",
+      "summary": "The branded site your customers use to open requests, sign in with a magic link, follow their threads, read articles, and chat.",
+      "features": [
+        {
+          "name": "Start a Support Thread",
+          "slug": "portal-submit",
+          "route": "/customer-portal",
+          "nav_path": "Portal > Start a Support Thread",
+          "description": "Customers enter name, email, application, and description, and attach images or videos up to 5MB each.",
+          "feature": "No account needed to ask for help.",
+          "advantage": "Customers reach you in seconds.",
+          "benefit": "Requests arrive complete, with screenshots.",
+          "promised_land": "Which means customers feel heard the moment they hit send.",
+          "tags": [
+            "portal",
+            "submit",
+            "ticket form",
+            "attachments"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Branded portal landing with hero and features is the public face of the product.",
+            "data_needed": "Real logo, brand color, custom subtitle, Quick Links, and features filled in.",
+            "url_hint": "/customer-portal"
+          },
+          "children": []
+        },
+        {
+          "name": "Magic link sign-in",
+          "slug": "portal-magic-link",
+          "route": "/customer-portal",
+          "nav_path": "Portal > Open My Portal",
+          "description": "Customers enter an email and click a secure link. It lasts 15 minutes; they stay signed in 30 days.",
+          "feature": "No password to create or forget.",
+          "advantage": "Customers get in with one click.",
+          "benefit": "No 'I forgot my password' tickets.",
+          "promised_land": "Which means checking on a request is as easy as checking email.",
+          "tags": [
+            "magic link",
+            "passwordless",
+            "login"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "My support threads",
+          "slug": "portal-threads",
+          "route": "/customer-portal",
+          "nav_path": "Portal > threads list",
+          "description": "Customers search and filter their threads by status, read full conversations, and reply. Updates appear live.",
+          "feature": "Customers see progress without emailing you.",
+          "advantage": "Status is always visible.",
+          "benefit": "Customers stop chasing updates.",
+          "promised_land": "Which means your customers relax because they can see you're working on it.",
+          "tags": [
+            "portal",
+            "threads",
+            "status",
+            "real-time"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Customer-side thread view shows the other half of the story.",
+            "data_needed": "A customer with 3-4 threads in different statuses and a live conversation.",
+            "url_hint": "/customer-portal"
+          },
+          "children": []
+        },
+        {
+          "name": "Customers close their own tickets",
+          "slug": "portal-close-ticket",
+          "route": "/customer-portal",
+          "nav_path": "Portal > Thank you — close ticket",
+          "description": "Customers click Thank you — close ticket beside the reply box, or close from the ticket header, and can reopen it later. Reply emails include a secure close link.",
+          "feature": "Closing sends no extra message or email.",
+          "advantage": "Solved tickets close themselves.",
+          "benefit": "Your queue shows only real open work.",
+          "promised_land": "Which means customers tell you they're happy with one click.",
+          "tags": [
+            "portal",
+            "close ticket",
+            "self-service"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Emily in the portal",
+          "slug": "portal-emily",
+          "route": "/customer-portal",
+          "nav_path": "Portal > Emily found something that may help",
+          "description": "When the interceptor is on, Emily suggests an answer. Customers mark it solved or click I still need a human.",
+          "feature": "AI answers first, with a clear path to a person.",
+          "advantage": "Customers get help at 2 a.m.",
+          "benefit": "Your team wakes to fewer tickets.",
+          "promised_land": "Which means customers get unstuck tonight and you still start tomorrow with a lighter queue.",
+          "tags": [
+            "emily",
+            "ai",
+            "self-service"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "AI clarification in the portal",
+          "slug": "portal-clarification",
+          "route": "/customer-portal",
+          "nav_path": "Portal > A few details will help us route this faster",
+          "description": "AI asks for missing details when a thread is opened.",
+          "feature": "Missing facts get collected before an agent looks.",
+          "advantage": "First replies can be real answers.",
+          "benefit": "Less waiting on both sides.",
+          "promised_land": "Which means the customer's problem gets fixed on the first try.",
+          "tags": [
+            "clarification",
+            "intake",
+            "ai"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Portal Knowledge Base",
+          "slug": "portal-kb",
+          "route": "/customer-portal",
+          "nav_path": "Portal > Knowledge Base",
+          "description": "Search, browse by category, and see popular articles.",
+          "feature": "Self-help sits right next to the ticket form.",
+          "advantage": "Customers find answers on their own.",
+          "benefit": "Fewer repeat tickets.",
+          "promised_land": "Which means customers solve it themselves and feel smart doing it.",
+          "tags": [
+            "knowledge base",
+            "self-service",
+            "articles"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Ask Emily in Knowledge Base search",
+          "slug": "portal-kb-emily",
+          "route": "/customer-portal",
+          "nav_path": "Portal > Knowledge Base > Ask Emily",
+          "description": "When ChatAgent is connected, customers type a question and press Enter or Ask Emily. Emily answers from your help content, with matching articles below.",
+          "feature": "If Emily is not sure, she says so and offers Submit a ticket with the question filled in. She never guesses.",
+          "advantage": "Customers get a direct answer, not just a list of articles.",
+          "benefit": "Fewer tickets for questions your help content already answers.",
+          "promised_land": "Which means customers get help at 2 a.m. and your team wakes up to fewer tickets.",
+          "tags": [
+            "portal",
+            "knowledge base",
+            "emily",
+            "self-service"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Connected The CRM Platform Apps",
+      "slug": "integrations",
+      "nav_path": "Settings > ChatAgent / Domain; Mail automations",
+      "summary": "HelpDesk works with Mail automations, ChatAgent, the Domains Manager, and The CRM Platform app launcher.",
+      "features": [
+        {
+          "name": "Mail automations",
+          "slug": "mail-automations",
+          "route": "/dashboard",
+          "nav_path": "Mail > Automations > HelpDesk triggers",
+          "description": "Mail automations can start when a ticket is created or resolved, check a customer's tickets, and add private notes.",
+          "feature": "Support events drive your email follow-ups automatically.",
+          "advantage": "Send a check-in after a ticket resolves without lifting a finger.",
+          "benefit": "Support and marketing finally talk to each other.",
+          "promised_land": "Which means a frustrated customer gets a thoughtful follow-up instead of your next promo email.",
+          "tags": [
+            "mail",
+            "automation",
+            "triggers",
+            "email"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform app launcher",
+          "slug": "app-launcher",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > app launcher (next to logo)",
+          "description": "Jump to any other The CRM Platform app.",
+          "feature": "One family, one click between tools.",
+          "advantage": "No hunting for bookmarks.",
+          "benefit": "Your whole business stack feels connected.",
+          "promised_land": "Which means you fix a customer's issue in the CRM and come back without losing your place.",
+          "tags": [
+            "launcher",
+            "the crm platform",
+            "navigation"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Account and Help",
+      "slug": "account",
+      "nav_path": "Sidebar > Avatar menu",
+      "summary": "Dark mode, User Guide, Change Log, Settings, and Log out.",
+      "features": [
+        {
+          "name": "Dark mode",
+          "slug": "dark-mode",
+          "route": "/dashboard",
+          "nav_path": "Header > moon button / Avatar menu",
+          "description": "Switch light or dark. Remembered on that device.",
+          "feature": "Easy on the eyes during long shifts.",
+          "advantage": "Work late without the glare.",
+          "benefit": "Comfort you choose.",
+          "promised_land": "Which means a late-night queue doesn't end with a headache.",
+          "tags": [
+            "dark mode",
+            "theme"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Built-in User Guide",
+          "slug": "user-guide",
+          "route": "/user-guide",
+          "nav_path": "Avatar menu > User Guide",
+          "description": "A searchable guide to every screen, with a What's New list. Public, no sign-in needed.",
+          "feature": "Answers live inside the product.",
+          "advantage": "New team members teach themselves.",
+          "benefit": "Less time training people.",
+          "promised_land": "Which means you can hand a new hire the link and get back to your own work.",
+          "tags": [
+            "user guide",
+            "help",
+            "docs",
+            "search"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Change Log",
+          "slug": "changelog",
+          "route": "/changelog",
+          "nav_path": "Avatar menu > Change Log",
+          "description": "History of product updates.",
+          "feature": "See what's new without hunting announcements.",
+          "advantage": "Use new features the week they ship.",
+          "benefit": "Your helpdesk keeps getting better and you know it.",
+          "promised_land": "Which means you get the value you're already paying for.",
+          "tags": [
+            "changelog",
+            "updates"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Profile settings",
+          "slug": "profile-settings",
+          "route": "/settings",
+          "nav_path": "Avatar menu > Settings",
+          "description": "Shows your name and email. Profile changes go through your admin or The CRM Platform.",
+          "feature": "One identity managed in one place.",
+          "advantage": "No conflicting logins.",
+          "benefit": "Account security lives with The CRM Platform.",
+          "promised_land": "Which means one password change protects every app you use.",
+          "tags": [
+            "profile",
+            "account"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Workspace Tools (internal)",
+      "slug": "scale-workspace",
+      "nav_path": "Ticket panel / Header / Reports (platform helpdesk only)",
+      "summary": "Tools that appear only in The CRM Platform's own support helpdesk. Listed for completeness. Not sold as customer features.",
+      "features": [
+        {
+          "name": "Copilot tab",
+          "slug": "scale-copilot",
+          "route": "/tickets",
+          "nav_path": "Ticket > Copilot (platform workspace only)",
+          "description": "Reads the ticket and gives customer context, previous tickets, next actions, missing info, a suggested reply, and an escalation packet.",
+          "feature": "A briefing before you type a word.",
+          "advantage": "Faster, safer answers on complex accounts.",
+          "benefit": "Every agent works like a senior.",
+          "promised_land": "Which means hard account issues get solved without a Slack thread to the founder.",
+          "tags": [
+            "copilot",
+            "internal",
+            "ai"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Customer Context",
+          "slug": "scale-customer-context",
+          "route": "/tickets",
+          "nav_path": "Ticket > Customer Context (platform workspace only)",
+          "description": "Purchases as cards with status pills, gateway, recurring and card status, ScaleCredits, The CRM Platform Activity and Notes tabs, and safe account actions, including refund and cancel in one step.",
+          "feature": "Billing truth in the ticket.",
+          "advantage": "Refunds and access fixes without other tools.",
+          "benefit": "One screen, whole customer.",
+          "promised_land": "Which means billing tickets close in one reply.",
+          "tags": [
+            "billing",
+            "purchases",
+            "internal"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Impersonate, Domain protection, Domains Manager, Adjust ScaleCredits",
+          "slug": "scale-account-actions",
+          "route": "/tickets",
+          "nav_path": "Ticket > actions (platform workspace only)",
+          "description": "Open the customer's account, check their domain setup, view domain status, and add or remove credits with a preview.",
+          "feature": "Diagnose from inside the ticket.",
+          "advantage": "Fix, don't forward.",
+          "benefit": "Fewer handoffs.",
+          "promised_land": "Which means the customer gets 'done' instead of 'escalated'.",
+          "tags": [
+            "impersonate",
+            "domains",
+            "credits",
+            "internal"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Customers lookup",
+          "slug": "scale-customers",
+          "route": "/dashboard",
+          "nav_path": "Header > Customers (platform workspace only)",
+          "description": "Look up a customer by email and open their The CRM Platform profile.",
+          "feature": "Find anyone fast.",
+          "advantage": "Answer account questions confidently.",
+          "benefit": "No guessing.",
+          "promised_land": "Which means you check facts before you reply.",
+          "tags": [
+            "customers",
+            "lookup",
+            "internal"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Incidents",
+          "slug": "scale-incidents",
+          "route": "/scale-incidents",
+          "nav_path": "Sidebar > Reports > Incidents (platform workspace only)",
+          "description": "Scan incidents groups unresolved tickets that share a problem, with impact, urgency, a master update, and staged replies.",
+          "feature": "See the outage, not fifty tickets.",
+          "advantage": "Reply to everyone affected at once.",
+          "benefit": "Calm response to bad days.",
+          "promised_land": "Which means an outage costs you an hour, not a weekend.",
+          "tags": [
+            "incidents",
+            "clusters",
+            "internal"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Send to Feedback Portal",
+          "slug": "send-to-feedback-portal",
+          "route": "/tickets",
+          "nav_path": "Ticket > Send to Feedback Portal (platform workspace only)",
+          "description": "Drafts a public bug or feature issue with personal data removed, attaches screenshots, and moves the ticket to Sent to Dev.",
+          "feature": "One click from support to the product team.",
+          "advantage": "Bugs reach developers with evidence.",
+          "benefit": "Customers see 'With our dev team'.",
+          "promised_land": "Which means real bugs get fixed and customers know it.",
+          "tags": [
+            "feedback portal",
+            "bugs",
+            "sent to dev",
+            "internal"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Tickets from Feedback Portal",
+          "slug": "feedback-portal-intake",
+          "route": "/tickets",
+          "nav_path": "Inbox (platform workspace only)",
+          "description": "Issues moved to the Help Desk column arrive as Open, High priority tickets with screenshots and a private link back.",
+          "feature": "No copying between tools.",
+          "advantage": "Nothing lost in handoff.",
+          "benefit": "Support and product stay in sync.",
+          "promised_land": "Which means the customer hears back even when the fix lives elsewhere.",
+          "tags": [
+            "feedback portal",
+            "intake",
+            "internal"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "No Accounts filter and platform portal routes",
+          "slug": "scale-portal-routes",
+          "route": "/customer-portal",
+          "nav_path": "Inbox filter / platform portal (platform workspace only)",
+          "description": "Auto-closed no-account tickets, plus Ask Emily, Presales question, Product Desk, and Account & Billing routes in the platform portal.",
+          "feature": "Each request type goes to the right door.",
+          "advantage": "Less noise in the queue.",
+          "benefit": "Faster routing.",
+          "promised_land": "Which means real customers get priority.",
+          "tags": [
+            "routing",
+            "presales",
+            "internal"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "inbox-stat-cards",
+    "ticket-header",
+    "help-desk-agent",
+    "helpdesk-report",
+    "portal-designer",
+    "live-chat-panel",
+    "portal-submit",
+    "analytics",
+    "ai-suggest",
+    "settings-chatbaser",
+    "portal-threads",
+    "kb-article-editor",
+    "multiple-helpdesks"
+  ],
+  "motion_moments": [
+    {
+      "slug": "triage-a-ticket",
+      "title": "Route a ticket in three clicks",
+      "steps": [
+        "Click a ticket in the Inbox",
+        "Set Priority to High",
+        "Assign to a teammate",
+        "Add a 'billing' tag"
+      ],
+      "duration_s": 6,
+      "route": "/dashboard"
+    },
+    {
+      "slug": "slash-premade-reply",
+      "title": "Reply with a slash shortcut",
+      "steps": [
+        "Click into the reply box",
+        "Type /",
+        "Pick a premade answer",
+        "Click Send Reply",
+        "Choose Mark resolved"
+      ],
+      "duration_s": 6,
+      "route": "/tickets?ticketNumber=<id>"
+    },
+    {
+      "slug": "portal-color-swap",
+      "title": "Rebrand the portal live",
+      "steps": [
+        "Open Helpdesk Settings > Portal",
+        "Click Teal, then Coral",
+        "Toggle Dark",
+        "Click the subtitle and type new text"
+      ],
+      "duration_s": 7,
+      "route": "/helpdesk-settings?tab=portal"
+    },
+    {
+      "slug": "agent-bulk-plan",
+      "title": "Ask the Help Desk Agent",
+      "steps": [
+        "Click Help Desk Agent",
+        "Type 'open tickets about login errors this week'",
+        "Review the prepared plan",
+        "Click Approve"
+      ],
+      "duration_s": 7,
+      "route": "/dashboard"
+    }
+  ]
+}

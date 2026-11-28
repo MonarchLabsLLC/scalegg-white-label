@@ -1,0 +1,112 @@
+/* /white-label-thank-you/: the page a buyer lands on after paying. Builds on white-label.css. */
+.ty-hero { padding: clamp(96px, 12vw, 150px) 0 clamp(64px, 8vw, 100px); text-align: center; }
+.ty-badge { display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 999px; background: #17a35a; color: #fff; font-size: 15px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.ty-badge svg { width: 20px; height: 20px; }
+.ty-hero h1 { max-width: 16ch; margin: 22px auto 0; color: #fff; font-size: clamp(44px, 7vw, 92px); font-weight: 850; letter-spacing: -0.05em; line-height: 1; }
+.ty-hero h1 span { display: block; color: var(--wl-dr, #ffe500); font-size: .62em; letter-spacing: -0.04em; margin-top: 12px; }
+.ty-lede { max-width: 40ch; margin: 26px auto 0; color: #fff; font-size: clamp(20px, 2.2vw, 26px); font-weight: 600; line-height: 1.4; }
+.ty-small { margin: 14px auto 0; color: rgba(244, 244, 248, .7); font-size: 16px; }
+.ty-small a { color: var(--wl-dr, #ffe500); }
+
+.ty-steps { display: grid; gap: 22px; max-width: 980px; margin: clamp(30px, 4vw, 46px) auto 0; padding: 0; list-style: none; }
+.ty-steps > li { display: grid; grid-template-columns: 92px 1fr auto; gap: 24px; align-items: center; padding: 26px 30px 26px 26px; border: 3px solid var(--wl-ink); border-radius: 22px; background: #fff; box-shadow: 8px 8px 0 var(--wl-ink); }
+.ty-step-n { display: grid; place-items: center; width: 92px; height: 92px; border: 3px solid var(--wl-ink); border-radius: 50%; background: var(--wl-dr, #ffe500); color: #050505; font-size: 52px; font-weight: 900; line-height: 1; }
+.ty-step-text h3 { margin: 0; font-size: clamp(22px, 2.3vw, 28px); line-height: 1.15; }
+.ty-step-text p { margin: 8px 0 0; color: #33332f; font-size: 17px; line-height: 1.45; }
+
+.ty-next .wl-road { margin-top: 0; text-align: center; }
+.ty-next .wl-road li > b { margin-top: 8px; color: var(--wl-dr, #ffe500); font-size: 15px; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
+.ty-next .wl-road .wl-road-finish > b, .ty-next .wl-road-finish strong { color: #050505; }
+.ty-next .wl-road-finish strong { display: block; font-size: 23px; font-weight: 850; line-height: 1.2; }
+.ty-got-h { margin: clamp(70px, 9vw, 110px) 0 0; color: #fff; font-size: clamp(32px, 4.6vw, 58px); font-weight: 820; letter-spacing: -0.04em; line-height: 1.05; text-align: center; }
+.ty-got-h span { color: var(--wl-dr, #ffe500); }
+.ty-next .wl-receipt li { grid-template-columns: 1fr auto; }
+.ty-next .wl-receipt li b { display: block; color: #fff; font-size: clamp(18px, 1.9vw, 22px); font-weight: 800; line-height: 1.25; }
+.ty-next .wl-receipt-main b { font-size: clamp(24px, 2.8vw, 34px); }
+
+.ty-help { max-width: 820px; margin: clamp(40px, 5vw, 60px) auto 0; padding: 22px 26px; border: 2px dashed #c9c3a8; border-radius: 14px; background: #fffdf3; text-align: center; }
+.ty-help p { margin: 0; font-size: 18px; line-height: 1.5; }
+.ty-help a { color: var(--coral-dark, #a32c28); font-weight: 750; }
+
+.ty-help a:focus-visible, .ty-small a:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
+
+@media (max-width: 760px) {
+  .ty-steps > li { grid-template-columns: 64px 1fr; gap: 16px; padding: 20px; box-shadow: 5px 5px 0 var(--wl-ink); }
+  .ty-step-n { width: 64px; height: 64px; font-size: 36px; }
+  .ty-steps .wl-big-button { grid-column: 1 / -1; width: 100%; }
+  .ty-next .wl-receipt li { grid-template-columns: 1fr; gap: 6px; }
+}
+
+.ty-mike .wl-whois-text .wl-lede { margin: 0 0 14px; }
+
+/* Step 1 is the biggest: check your email */
+.ty-steps > .ty-step--main { align-items: start; padding: 34px 34px 34px 30px; background: var(--wl-dr, #ffe500); box-shadow: 10px 10px 0 var(--wl-ink); }
+.ty-step--main .ty-step-n { width: 110px; height: 110px; background: var(--wl-ink); color: var(--wl-dr, #ffe500); font-size: 64px; }
+.ty-steps > li.ty-step--main { grid-template-columns: 110px 1fr auto; }
+.ty-step--main .ty-step-text h3 { font-size: clamp(26px, 3vw, 38px); letter-spacing: -0.02em; }
+.ty-step--main .ty-step-text > p { color: #050505; font-size: 19px; font-weight: 560; }
+.ty-step--main .wl-big-button { align-self: end; }
+.ty-step-flag { display: inline-block; margin-bottom: 10px; padding: 5px 12px; border-radius: 6px; background: #c0281c; color: #fff; font-size: 13px; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
+.ty-mail { gap: 10px; margin-top: 16px; }
+.ty-mail .wl-ico { background: var(--wl-ink); color: var(--wl-dr, #ffe500); }
+.ty-mail p { color: #050505; font-size: 17px; }
+.ty-soon { display: flex; align-items: center; gap: 18px; max-width: 980px; margin: 34px auto 0; padding: 22px 26px; border-radius: 18px; background: var(--wl-ink); color: #f4f4f8; }
+.ty-soon svg { flex: 0 0 44px; width: 44px; height: 44px; color: var(--wl-dr, #ffe500); }
+.ty-soon p { margin: 0; font-size: clamp(18px, 1.8vw, 21px); line-height: 1.45; }
+.ty-soon b { color: var(--wl-dr, #ffe500); }
+.ty-support { margin: 18px 0 0; font-size: 18px; text-align: center; }
+.ty-support a { color: var(--coral-dark, #a32c28); font-weight: 750; }
+@media (max-width: 760px) {
+  .ty-steps > li.ty-step--main { grid-template-columns: 1fr; padding: 22px; }
+  .ty-step--main .ty-step-n { width: 72px; height: 72px; font-size: 42px; }
+  .ty-soon { align-items: flex-start; }
+}
+
+/* ===== Reskin (Mike, 2026-11-27: "They break out of the walls"): one container for every block ===== */
+.wl-ty { --ty-max: 1040px; --ty-gut: clamp(16px, 4.5vw, 32px); overflow-x: clip; }
+.ty-wrap { box-sizing: border-box; width: 100%; max-width: calc(var(--ty-max) + 2 * var(--ty-gut)); margin-inline: auto; padding-inline: var(--ty-gut); }
+.ty-sec { padding: clamp(56px, 7vw, 96px) 0; }
+.ty-dark { background: #08080f; }
+.ty-steps-sec, .ty-mike { background: #f4f1e8; }
+
+/* Hero: logo top left inside the container, plain dark */
+.ty-hero { padding: clamp(22px, 3vw, 32px) 0 clamp(60px, 8vw, 96px); }
+.ty-logo { display: inline-flex; margin-bottom: clamp(36px, 6vw, 64px); border-radius: 8px; }
+.ty-logo img { display: block; height: clamp(28px, 3vw, 36px); width: auto; }
+.ty-logo:focus-visible { outline: 3px solid var(--wl-dr, #ffe500); outline-offset: 4px; }
+.ty-hero .ty-wrap { text-align: center; }
+.ty-hero .ty-logo { float: none; }
+.ty-hero .ty-wrap > .ty-logo { display: flex; width: max-content; }
+.ty-hero h1 { overflow-wrap: anywhere; }
+
+/* Every block fills the same container */
+.ty-steps, .ty-soon, .ty-help, .ty-next .wl-receipt, .ty-next .wl-road ol { max-width: none; width: 100%; box-sizing: border-box; }
+.ty-steps-sec .wl-h2, .ty-steps-sec .wl-lede { margin-inline: auto; }
+.ty-steps > li { box-sizing: border-box; min-width: 0; }
+.ty-step-text { min-width: 0; }
+.ty-next .wl-road ol { margin-inline: 0; }
+.ty-next .wl-road ol::before { left: 6%; right: 22%; }
+
+/* Mike's welcome as one card in the container */
+.ty-mike .wl-whois { box-sizing: border-box; grid-template-columns: minmax(180px, 280px) 1fr; padding: clamp(20px, 3vw, 36px); border: 3px solid #050505; border-radius: 22px; background: #fff; box-shadow: 8px 8px 0 #050505; }
+.ty-mike .wl-whois-photo { transform: none; }
+.ty-mike .wl-whois-text { min-width: 0; }
+.ty-mike .wl-h2 { max-width: none; font-size: clamp(30px, 4vw, 48px); }
+
+/* Footer lines up with the same container */
+.wl-ty .wl-foot .ty-wrap { display: grid; gap: 10px; }
+
+@media (max-width: 900px) {
+  .ty-next .wl-road ol::before { left: 37px; right: auto; }
+}
+@media (max-width: 760px) {
+  .ty-mike .wl-whois { grid-template-columns: 1fr; box-shadow: 5px 5px 0 #050505; }
+  .ty-mike .wl-whois-photo { max-width: 220px; margin: 0 auto; }
+  .ty-steps > li, .ty-steps > li.ty-step--main { padding: 18px; }
+  .ty-soon { padding: 18px; }
+}
+@media (max-width: 400px) {
+  .ty-steps > li { grid-template-columns: 52px 1fr; gap: 12px; }
+  .ty-step-n { width: 52px; height: 52px; font-size: 30px; }
+  .ty-step--main .ty-step-n { width: 60px; height: 60px; font-size: 34px; }
+}

@@ -1,0 +1,1557 @@
+{
+  "app": "Affiliate Pages",
+  "slug": "affiliate-pages",
+  "site_page": "/affiliate-pages/",
+  "tagline": "The brand-grounded AI affiliate page builder.",
+  "elevator_pitch": "Affiliate Pages is an AI affiliate page builder that learns each product from its own website, videos, PDFs, and your notes before it writes a word. It generates review sections, comparisons, coupon blocks, and full landing pages with your affiliate link built in, as HTML you paste into WordPress or Blog. You get honest, specific recommendation pages in minutes, and you stay the editor who checks every claim.",
+  "in_app_guide_route": "/user-guide",
+  "areas": [
+    {
+      "name": "Dashboard",
+      "slug": "dashboard",
+      "nav_path": "Sidebar > Dashboard",
+      "summary": "Home base for the WordPress workspace: platform switcher, primary brand, quick-start videos, quick actions, and a card for every generator.",
+      "features": [
+        {
+          "name": "Platform Switcher",
+          "slug": "platform-switcher",
+          "route": "/user",
+          "nav_path": "Sidebar > Dashboard > 'I am creating blocks for:'",
+          "description": "Switch between the WordPress and Blog workspaces.",
+          "feature": "One toggle that swaps the whole app between blog-block HTML and styled HTML for Blog.",
+          "advantage": "Both workspaces share the same brands and research, so nothing is re-entered.",
+          "benefit": "You build for whichever site you run, from one account.",
+          "promised_land": "Which means you never pay for two tools or train the same brand twice.",
+          "tags": [
+            "workspace",
+            "wordpress",
+            "blog",
+            "switch"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Primary Brand Selector",
+          "slug": "primary-brand-selector",
+          "route": "/user",
+          "nav_path": "Sidebar > Dashboard",
+          "description": "Choose which brand every generator selects first.",
+          "feature": "A single setting that pre-picks your main brand across all generators.",
+          "advantage": "No re-selecting the same brand on every screen.",
+          "benefit": "You get to work faster on the offer you are pushing right now.",
+          "promised_land": "Which means your focus stays on the page, not on the dropdowns.",
+          "tags": [
+            "primary brand",
+            "default brand"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Quick Start Videos",
+          "slug": "quick-start-videos",
+          "route": "/user",
+          "nav_path": "Sidebar > Dashboard > Quick Start Videos",
+          "description": "Platform demo and page-creation walkthrough, with View Full Guide.",
+          "feature": "Short videos right on the dashboard.",
+          "advantage": "You learn by watching the real workflow, not by reading docs.",
+          "benefit": "New users get their first page out quickly.",
+          "promised_land": "Which means day one ends with a real page, not a pile of tabs.",
+          "tags": [
+            "videos",
+            "onboarding",
+            "tutorial"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Quick Actions",
+          "slug": "quick-actions",
+          "route": "/user",
+          "nav_path": "Sidebar > Dashboard > Quick Actions",
+          "description": "Shortcuts to Brand Directory, Landing Page Wizard, and Features Generator.",
+          "feature": "One-click jumps to the three most-used tools.",
+          "advantage": "The next step is always one click away.",
+          "benefit": "Less hunting through menus.",
+          "promised_land": "Which means you start building the moment you log in.",
+          "tags": [
+            "shortcuts",
+            "quick start"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "AI Content Generators Grid",
+          "slug": "ai-generators-grid",
+          "route": "/user",
+          "nav_path": "Sidebar > Dashboard > AI Content Generators",
+          "description": "A card for each of the 14 section generators.",
+          "feature": "Every generator visible at a glance with a short description.",
+          "advantage": "You see everything the app can build in one screen.",
+          "benefit": "Pick the section you need without guessing where it lives.",
+          "promised_land": "Which means you always know the next section you can add to make a page stronger.",
+          "tags": [
+            "generators",
+            "overview"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Card grid of all 14 generators shows breadth.",
+            "data_needed": "Normal signed-in paid account.",
+            "url_hint": "/user"
+          },
+          "children": []
+        },
+        {
+          "name": "Live Training Announcement",
+          "slug": "live-training-banner",
+          "route": "/user",
+          "nav_path": "Sidebar > Dashboard",
+          "description": "Banner announcing the next live training session and community link.",
+          "feature": "Upcoming live sessions shown where you already look.",
+          "advantage": "You hear about live training without checking email.",
+          "benefit": "Get live help from the team and other affiliates.",
+          "promised_land": "Which means you are never stuck figuring it out alone.",
+          "tags": [
+            "live training",
+            "community"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform App Launcher",
+          "slug": "platform-app-launcher",
+          "route": "/user",
+          "nav_path": "Top bar > App launcher",
+          "description": "Jump to other The CRM Platform apps from the top bar.",
+          "feature": "Single launcher for every The CRM Platform app your account can use.",
+          "advantage": "Move between tools without new logins.",
+          "benefit": "Your affiliate work connects to the rest of your stack.",
+          "promised_land": "Which means one account runs your whole marketing business, not a drawer of passwords.",
+          "tags": [
+            "the crm platform",
+            "launcher",
+            "sso"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Brand Directory",
+      "slug": "brand-directory",
+      "nav_path": "Sidebar > Brand Directory",
+      "summary": "Every product you promote, with its name, logo, affiliate link, and research kept together and shared by both workspaces.",
+      "features": [
+        {
+          "name": "Create New Brand",
+          "slug": "create-brand",
+          "route": "/user/brand-directory",
+          "nav_path": "Sidebar > Brand Directory > Add New Brand",
+          "description": "Form with name, type, affiliate URL, logo, and Set as Active Brand, with a live preview.",
+          "feature": "One brand record holds the logo, link, and research every generator uses.",
+          "advantage": "Your affiliate link rides along into every call to action automatically.",
+          "benefit": "Set it up once and reuse it in every section.",
+          "promised_land": "Which means you never ship a page with the wrong link or a missing logo again.",
+          "tags": [
+            "brand",
+            "affiliate link",
+            "logo",
+            "create"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Form with live brand preview is visual and explains the core concept.",
+            "data_needed": "Filled brand name, type, logo upload, and affiliate URL with live preview card.",
+            "url_hint": "/user/brand-directory"
+          },
+          "children": []
+        },
+        {
+          "name": "Search from Library",
+          "slug": "brand-library",
+          "route": "/user/brand-directory",
+          "nav_path": "Sidebar > Brand Directory > Add New Brand > Search from Library",
+          "description": "Start from a ready-made brand in the library, with its research sources copied in.",
+          "feature": "Popular brands come pre-filled with name, type, logo, and starter sources.",
+          "advantage": "Skip the setup and research gathering for well-known products.",
+          "benefit": "A library brand is ready to train in seconds; you just add your own affiliate link.",
+          "promised_land": "Which means you can start promoting a popular offer today instead of next week.",
+          "tags": [
+            "library",
+            "brand templates",
+            "prefilled"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Searchable library of brand cards is visual.",
+            "data_needed": "Library search results showing several popular brands with logos and source counts.",
+            "url_hint": "/user/brand-directory"
+          },
+          "children": []
+        },
+        {
+          "name": "Brand List and Filters",
+          "slug": "brand-list-filters",
+          "route": "/user/brand-directory",
+          "nav_path": "Sidebar > Brand Directory > My Brands",
+          "description": "Brand count, AI-ready count, primary brand, search, and All / AI Ready / Need Training filters.",
+          "feature": "Training status shows on every brand.",
+          "advantage": "You see at a glance which brands are ready to generate.",
+          "benefit": "No surprises when you open a generator.",
+          "promised_land": "Which means you always know which offers are ready to make money right now.",
+          "tags": [
+            "filters",
+            "search",
+            "ai ready",
+            "need training"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Brand cards with status badges show the directory well.",
+            "data_needed": "6+ brands with logos, mix of AI Ready and Need Training.",
+            "url_hint": "/user/brand-directory"
+          },
+          "children": []
+        },
+        {
+          "name": "Brand Actions",
+          "slug": "brand-actions",
+          "route": "/user/brand-directory",
+          "nav_path": "Sidebar > Brand Directory > (brand) > actions",
+          "description": "Set as Primary, Edit Brand, Knowledge Base, Delete Brand.",
+          "feature": "Every brand task from one menu.",
+          "advantage": "Update a link or logo once and every future section uses it.",
+          "benefit": "Keep your brands current with seconds of work.",
+          "promised_land": "Which means when a program changes your link, you fix it in one place, not on every page you write next.",
+          "tags": [
+            "edit brand",
+            "delete brand",
+            "set primary"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Knowledge Base",
+      "slug": "knowledge-base",
+      "nav_path": "Sidebar > Brand Directory > (brand) > Knowledge Base",
+      "summary": "The research the AI uses for a brand: official sites, pages, YouTube, PDFs, and raw notes, processed until the brand is AI Ready.",
+      "features": [
+        {
+          "name": "Add Source",
+          "slug": "add-source",
+          "route": "/user/knowledge-base?brand={id}",
+          "nav_path": "Brand Directory > Knowledge Base > Add Source",
+          "description": "Add Official Website, Website URL, YouTube URL, PDF (up to 10 MB), or Raw Text (up to 10,000 characters).",
+          "feature": "Five source types feed the AI the product's own words.",
+          "advantage": "Drafts are grounded in real product material instead of the AI's memory.",
+          "benefit": "More accurate sections and less fact-fixing.",
+          "promised_land": "Which means you publish recommendations you can stand behind, and your readers learn they can trust you.",
+          "tags": [
+            "sources",
+            "youtube",
+            "pdf",
+            "research",
+            "grounding"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Source list with types and status is the heart of the product.",
+            "data_needed": "Brand with 4-5 sources of mixed types (website, YouTube, PDF, text) mostly Ready.",
+            "url_hint": "/user/knowledge-base?brand={id}"
+          },
+          "children": [
+            {
+              "name": "Official Website",
+              "slug": "source-official-website",
+              "route": "/user/knowledge-base?brand={id}",
+              "nav_path": "Add Source > Source Type > Official Website",
+              "description": "The brand's official web address.",
+              "feature": "Starts research at the brand's own positioning.",
+              "advantage": "The AI learns the product the way the maker describes it.",
+              "benefit": "Your copy matches the real offer.",
+              "promised_land": "Which means no embarrassing mismatch between your page and the checkout page.",
+              "tags": [
+                "official site"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Website URL",
+              "slug": "source-website-url",
+              "route": "/user/knowledge-base?brand={id}",
+              "nav_path": "Add Source > Source Type > Website URL",
+              "description": "Any relevant page, like pricing, features, or FAQ.",
+              "feature": "Point the AI at the exact page that matters.",
+              "advantage": "Pricing and feature details come from the source.",
+              "benefit": "Fewer invented details.",
+              "promised_land": "Which means your pricing table is right the first time.",
+              "tags": [
+                "url",
+                "pricing page"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "YouTube URL",
+              "slug": "source-youtube",
+              "route": "/user/knowledge-base?brand={id}",
+              "nav_path": "Add Source > Source Type > YouTube URL",
+              "description": "An approved demo, interview, or walkthrough.",
+              "feature": "Video knowledge becomes usable research.",
+              "advantage": "The AI can use what the product demo explains.",
+              "benefit": "Richer, more specific copy.",
+              "promised_land": "Which means your page describes the product like someone who watched the demo, because the AI did.",
+              "tags": [
+                "youtube",
+                "video"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "PDF Document",
+              "slug": "source-pdf",
+              "route": "/user/knowledge-base?brand={id}",
+              "nav_path": "Add Source > Source Type > PDF Document",
+              "description": "Brochures, manuals, or offer documents up to 10 MB.",
+              "feature": "Upload the file, no copying out text.",
+              "advantage": "Offer documents become research in one upload.",
+              "benefit": "Details from official docs land in your draft.",
+              "promised_land": "Which means the fine print works for you instead of hiding from you.",
+              "tags": [
+                "pdf",
+                "upload"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Raw Text",
+              "slug": "source-raw-text",
+              "route": "/user/knowledge-base?brand={id}",
+              "nav_path": "Add Source > Source Type > Raw Text",
+              "description": "Up to 10,000 characters of your own notes.",
+              "feature": "Add facts only you know.",
+              "advantage": "Your personal experience and approved notes shape the draft.",
+              "benefit": "Pages that sound like you, not like everyone else.",
+              "promised_land": "Which means your page carries the insight competitors cannot copy.",
+              "tags": [
+                "notes",
+                "text"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Process Brand Knowledge",
+          "slug": "process-sources",
+          "route": "/user/knowledge-base?brand={id}",
+          "nav_path": "Brand Directory > Knowledge Base > Process Sources",
+          "description": "Process waiting sources until the brand shows AI Ready.",
+          "feature": "One button turns raw sources into research the generators can use.",
+          "advantage": "The brand becomes ready for every generator in both workspaces.",
+          "benefit": "Train once, generate anywhere.",
+          "promised_land": "Which means one hour of setup pays off on every page you write for that brand.",
+          "tags": [
+            "process",
+            "train",
+            "ai ready"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Source Status and Management",
+          "slug": "source-management",
+          "route": "/user/knowledge-base?brand={id}",
+          "nav_path": "Brand Directory > Knowledge Base > (source) > Process / Edit / Delete",
+          "description": "Ready / Pending / Error status per source, with Process, Edit, and Delete.",
+          "feature": "You see which research the AI can use and retry anything that failed.",
+          "advantage": "Keep research current when prices or offers change.",
+          "benefit": "Your drafts stay in step with the live offer.",
+          "promised_land": "Which means you update a source, not a dozen pages of guesses.",
+          "tags": [
+            "status",
+            "retry",
+            "edit source"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Section Templates (WordPress)",
+      "slug": "section-templates",
+      "nav_path": "Sidebar > Section Templates",
+      "summary": "14 focused generators that each build one page section in three steps: pick a template, configure with a brand and instructions, then preview and copy the HTML.",
+      "features": [
+        {
+          "name": "Three-Step Generator Flow",
+          "slug": "wp-generator-flow",
+          "route": "/user/{generator}",
+          "nav_path": "Sidebar > Section Templates > (any generator)",
+          "description": "Select Template, Configure, Generated: the same flow for all 14 generators.",
+          "feature": "Learn one flow, use it everywhere.",
+          "advantage": "No new interface to learn for each section.",
+          "benefit": "You build any section the same fast way.",
+          "promised_land": "Which means the app gets faster every time you use it.",
+          "tags": [
+            "workflow",
+            "steps",
+            "generator"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Select Template",
+              "slug": "wp-generator-select-template",
+              "route": "/user/{generator}",
+              "nav_path": "Sidebar > Section Templates > (generator) > Step 1",
+              "description": "Pick a section layout from the active templates for that generator.",
+              "feature": "A gallery of ready layouts for each section type.",
+              "advantage": "You choose the design first, so the AI fills a set structure.",
+              "benefit": "Every section looks designed, not improvised.",
+              "promised_land": "Which means your site looks professional even if you have never touched a line of CSS.",
+              "tags": [
+                "template",
+                "layout",
+                "gallery"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Configure",
+              "slug": "wp-generator-configure",
+              "route": "/user/{generator}",
+              "nav_path": "Sidebar > Section Templates > (generator) > Step 2",
+              "description": "Choose a brand (primary suggested) and add extra instructions, then generate.",
+              "feature": "A brand picker plus a free-text box for audience, tone, and must-say facts.",
+              "advantage": "The draft is steered by your direction and your brand's research at once.",
+              "benefit": "You get closer to the final copy on the first try.",
+              "promised_land": "Which means less rewriting and more publishing.",
+              "tags": [
+                "instructions",
+                "brand",
+                "prompt"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Generated and Copy Code",
+              "slug": "wp-generator-copy-code",
+              "route": "/user/{generator}",
+              "nav_path": "Sidebar > Section Templates > (generator) > Step 3",
+              "description": "Preview the section and HTML, then Copy Code (shows 'Copied!').",
+              "feature": "A live preview beside the raw HTML, with one-click copy.",
+              "advantage": "You see exactly what will land on your site before you paste it.",
+              "benefit": "Paste into any WordPress HTML block or page builder.",
+              "promised_land": "Which means going from idea to live section takes one paste, not a developer ticket.",
+              "tags": [
+                "copy HTML",
+                "preview",
+                "export"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Hero",
+          "slug": "wp-hero",
+          "route": "/user/hero",
+          "nav_path": "Sidebar > Section Templates > Hero",
+          "description": "The opening promise and call to action at the top of a page.",
+          "feature": "A hero section written from the brand's own research, with your affiliate link in the button.",
+          "advantage": "The headline comes from real product facts, not a blank page and a guess.",
+          "benefit": "Your page opens with a clear promise and a working call to action in minutes.",
+          "promised_land": "Which means the first thing a reader sees gives them a reason to keep scrolling, and you stop rewriting headlines from scratch.",
+          "tags": [
+            "hero",
+            "headline",
+            "call to action",
+            "above the fold"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Template gallery plus a rendered hero preview is the most visual generator.",
+            "data_needed": "A trained brand with logo and affiliate URL; one generated hero shown in the preview panel.",
+            "url_hint": "/user/hero"
+          },
+          "children": []
+        },
+        {
+          "name": "Features",
+          "slug": "wp-features",
+          "route": "/user/features",
+          "nav_path": "Sidebar > Section Templates > Features",
+          "description": "A benefits or feature grid for one product.",
+          "feature": "A feature grid built from the brand's Knowledge Base.",
+          "advantage": "It pulls the features that the product's own pages describe, so the grid matches the real product.",
+          "benefit": "You get a clean, scannable feature block without copying specs by hand.",
+          "promised_land": "Which means readers see why the product fits them at a glance, and you look like the reviewer who actually did the homework.",
+          "tags": [
+            "features",
+            "benefits",
+            "grid"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Grid layouts with icons render well in the preview.",
+            "data_needed": "Trained brand with 3+ sources; generated grid of 6 features.",
+            "url_hint": "/user/features"
+          },
+          "children": []
+        },
+        {
+          "name": "Introduction Content",
+          "slug": "wp-introduction-content",
+          "route": "/user/introduction-content",
+          "nav_path": "Sidebar > Section Templates > Introduction Content",
+          "description": "The opening of a review or article.",
+          "feature": "An introduction written around the reader's situation and the brand's research.",
+          "advantage": "It starts with the reader's problem instead of generic filler about the product.",
+          "benefit": "Your review gets a real opening in one click.",
+          "promised_land": "Which means you skip the hardest paragraph to write and still sound like a person who understands the reader.",
+          "tags": [
+            "introduction",
+            "review intro",
+            "article opening"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Pros & Cons",
+          "slug": "wp-pros-cons",
+          "route": "/user/pros-cons",
+          "nav_path": "Sidebar > Section Templates > Pros & Cons",
+          "description": "A balanced two-column evaluation.",
+          "feature": "A pros-and-cons block drafted from the brand's sources, with a general fallback when no trained brand exists.",
+          "advantage": "It shows both sides, so the page reads like an honest review instead of an ad.",
+          "benefit": "Readers get a fair verdict they can trust, and you get it without staring at a blank list.",
+          "promised_land": "Which means skeptical buyers relax, trust your recommendation, and click with confidence.",
+          "tags": [
+            "pros and cons",
+            "evaluation",
+            "honest review"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Two-column green/red layout is instantly recognizable.",
+            "data_needed": "Trained brand; 4 pros and 3 cons in the preview.",
+            "url_hint": "/user/pros-cons"
+          },
+          "children": []
+        },
+        {
+          "name": "Pricing",
+          "slug": "wp-pricing",
+          "route": "/user/pricing-generator",
+          "nav_path": "Sidebar > Section Templates > Pricing",
+          "description": "A pricing table for the product's plans.",
+          "feature": "A pricing table generated from the brand's current plan information.",
+          "advantage": "Plans, prices, and inclusions are laid out side by side from your sources.",
+          "benefit": "Readers compare plans fast, and you only have to verify the numbers.",
+          "promised_land": "Which means the buyer knows exactly which plan to pick before they ever leave your page.",
+          "tags": [
+            "pricing",
+            "plans",
+            "pricing table"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Pricing cards are a strong visual on any affiliate page.",
+            "data_needed": "Brand with a processed pricing-page source; 3 plan cards.",
+            "url_hint": "/user/pricing-generator"
+          },
+          "children": []
+        },
+        {
+          "name": "Conclusion Content",
+          "slug": "wp-conclusion-content",
+          "route": "/user/conclusion-content",
+          "nav_path": "Sidebar > Section Templates > Conclusion Content",
+          "description": "A closing summary and final call to action.",
+          "feature": "A conclusion that sums up the review and points to your affiliate link.",
+          "advantage": "It closes the argument the page already made instead of trailing off.",
+          "benefit": "Every page ends with a clear next step.",
+          "promised_land": "Which means readers who made it to the bottom have one obvious thing to do next: click your link.",
+          "tags": [
+            "conclusion",
+            "final CTA",
+            "summary"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Product Grid",
+          "slug": "wp-product-grid",
+          "route": "/user/product-grid",
+          "nav_path": "Sidebar > Section Templates > Product Grid",
+          "description": "Several products side by side, one brand per slot.",
+          "feature": "A multi-brand grid: pick a brand for each slot, choose 1-5 shared bullet points, and optionally add detailed feature text.",
+          "advantage": "It builds a 'best of' roundup from several trained brands at once.",
+          "benefit": "You can publish list-style pages without building each card by hand.",
+          "promised_land": "Which means you can own 'best tools for X' pages that send readers to several offers you earn from.",
+          "tags": [
+            "product grid",
+            "roundup",
+            "best of",
+            "multi-brand"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Multiple branded cards in one layout is a showcase shot.",
+            "data_needed": "3-4 trained brands with logos; generated grid with bullets.",
+            "url_hint": "/user/product-grid"
+          },
+          "children": []
+        },
+        {
+          "name": "Comparison Grid",
+          "slug": "wp-comparison-grid",
+          "route": "/user/comparison-grid",
+          "nav_path": "Sidebar > Section Templates > Comparison Grid",
+          "description": "A detailed side-by-side comparison of several brands.",
+          "feature": "A comparison grid where each slot is a trained brand, with 1-5 common bullet points and optional detailed features.",
+          "advantage": "It compares products on the same points, drawn from each brand's own research.",
+          "benefit": "Readers see the differences in one table instead of five browser tabs.",
+          "promised_land": "Which means the reader makes a decision on your page, through your link, instead of wandering off to a competitor's review.",
+          "tags": [
+            "comparison",
+            "versus",
+            "table",
+            "multi-brand"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Comparison tables with logos are the signature affiliate layout.",
+            "data_needed": "3 trained brands with logos; populated comparison rows.",
+            "url_hint": "/user/comparison-grid"
+          },
+          "children": []
+        },
+        {
+          "name": "Coupon Block",
+          "slug": "wp-coupon-block",
+          "route": "/user/coupon-block",
+          "nav_path": "Sidebar > Section Templates > Coupon Block",
+          "description": "A coupon or offer callout.",
+          "feature": "A coupon callout built around a confirmed code, discount, and deadline you provide.",
+          "advantage": "The offer stands out as its own block instead of hiding in a paragraph.",
+          "benefit": "Readers spot the deal and act on it.",
+          "promised_land": "Which means a ready-to-buy visitor has one more reason to buy today, through your link.",
+          "tags": [
+            "coupon",
+            "discount",
+            "deal",
+            "offer"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Bright offer callout is visual but small.",
+            "data_needed": "Brand with a verified coupon in its sources.",
+            "url_hint": "/user/coupon-block"
+          },
+          "children": []
+        },
+        {
+          "name": "Testimonials",
+          "slug": "wp-testimonials",
+          "route": "/user/testimonials",
+          "nav_path": "Sidebar > Section Templates > Testimonials",
+          "description": "A testimonial layout.",
+          "feature": "A testimonial section laid out from customer evidence you are allowed to use.",
+          "advantage": "Social proof gets its own designed block instead of a quote dropped in text.",
+          "benefit": "Your page shows proof in a format readers recognize.",
+          "promised_land": "Which means hesitant readers see people like them already using the product, and feel safe to follow.",
+          "tags": [
+            "testimonials",
+            "social proof",
+            "reviews"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Coupon Page Header",
+          "slug": "wp-coupon-page-header",
+          "route": "/user/coupon-page-header",
+          "nav_path": "Sidebar > Section Templates > Coupon Page Header",
+          "description": "The top section of a coupon page.",
+          "feature": "A header built for coupon pages: the verified offer and the key benefit up front.",
+          "advantage": "It is shaped for deal-hunters, not for general reviews.",
+          "benefit": "You can launch coupon pages that match what coupon searchers want.",
+          "promised_land": "Which means you can serve the buyers who are closest to the checkout button.",
+          "tags": [
+            "coupon page",
+            "header",
+            "deal page"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Long Content with Sidebar",
+          "slug": "wp-content-with-sidebar",
+          "route": "/user/content-with-sidebar",
+          "nav_path": "Sidebar > Section Templates > Long Content with Sidebar",
+          "description": "Long-form content with a sidebar action.",
+          "feature": "A long-form article layout with a sidebar for your call to action.",
+          "advantage": "The sidebar keeps your offer in view while the reader works through the article.",
+          "benefit": "You publish in-depth content without losing the click.",
+          "promised_land": "Which means your longest, most helpful articles also become your hardest-working sales pages.",
+          "tags": [
+            "long form",
+            "sidebar",
+            "article",
+            "SEO content"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Two-pane article layout reads well in a screenshot.",
+            "data_needed": "Trained brand; generated article with sidebar CTA.",
+            "url_hint": "/user/content-with-sidebar"
+          },
+          "children": []
+        },
+        {
+          "name": "Review Generator",
+          "slug": "wp-review-generator",
+          "route": "/user/review-generator",
+          "nav_path": "Sidebar > Section Templates > Review Generator",
+          "description": "A structured product review section.",
+          "feature": "A structured review drafted from the brand's Knowledge Base, with a neutral placeholder when the brand has no logo.",
+          "advantage": "It follows a review structure instead of a loose blob of praise.",
+          "benefit": "You get a complete review draft to edit, not a page to fill.",
+          "promised_land": "Which means you can publish more honest reviews each week without burning out on the writing.",
+          "tags": [
+            "review",
+            "product review",
+            "evaluation"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A full review card with rating layout is visual.",
+            "data_needed": "Trained brand with logo; generated review in preview.",
+            "url_hint": "/user/review-generator"
+          },
+          "children": []
+        },
+        {
+          "name": "FAQ Generator",
+          "slug": "wp-faq-generator",
+          "route": "/user/faq-generator",
+          "nav_path": "Sidebar > Section Templates > FAQ Generator",
+          "description": "Questions and answers about the product.",
+          "feature": "An FAQ section answering the questions prospects actually ask, from the brand's sources.",
+          "advantage": "Answers come from the product's own material, not made-up guesses.",
+          "benefit": "Objections get handled on the page before they cost you the click.",
+          "promised_land": "Which means the last doubt in a reader's head gets answered right before your buy button.",
+          "tags": [
+            "FAQ",
+            "questions",
+            "objections"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Accordion FAQ layout is recognizable.",
+            "data_needed": "Trained brand; 6 generated Q&As.",
+            "url_hint": "/user/faq-generator"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Landing Pages (WordPress)",
+      "slug": "landing-pages",
+      "nav_path": "Sidebar > Landing Pages",
+      "summary": "The Landing Page Wizard assembles many sections around one brand into a complete review, offer, or product page, then saves it. Paid accounts only.",
+      "features": [
+        {
+          "name": "Landing Page Wizard",
+          "slug": "landing-page-wizard",
+          "route": "/user/landing-page",
+          "nav_path": "Sidebar > Landing Pages > Create Landing Page",
+          "description": "Choose a template, name the page, pick a brand, generate every section, arrange, and save.",
+          "feature": "One wizard builds a whole page from sections that all share the same brand research.",
+          "advantage": "Full affiliate pages in one sitting instead of section by section.",
+          "benefit": "You go from brand to finished page in one flow.",
+          "promised_land": "Which means you can launch a new offer page the same day you find the offer.",
+          "tags": [
+            "landing page",
+            "wizard",
+            "full page",
+            "builder"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Multi-step wizard with section list and live preview is the flagship screen.",
+            "data_needed": "Paid account, trained brand, template with 6-8 sections all generated, preview visible.",
+            "url_hint": "/user/landing-page"
+          },
+          "children": [
+            {
+              "name": "Choose a Landing Page Template",
+              "slug": "lp-template-selection",
+              "route": "/user/landing-page",
+              "nav_path": "Create Landing Page > Step 1",
+              "description": "Pick a page template that sets the starting sections.",
+              "feature": "Start from a ready page structure.",
+              "advantage": "The right sections, in a sensible order, from the start.",
+              "benefit": "No blank-page planning.",
+              "promised_land": "Which means you spend your time on the offer, not on page architecture.",
+              "tags": [
+                "template",
+                "structure"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Template card gallery.",
+                "data_needed": "Several landing page templates visible.",
+                "url_hint": "/user/landing-page"
+              },
+              "children": []
+            },
+            {
+              "name": "Landing Page Details",
+              "slug": "lp-page-details",
+              "route": "/user/landing-page",
+              "nav_path": "Create Landing Page > Step 2",
+              "description": "Enter a Landing Page Name and select the brand.",
+              "feature": "One brand choice powers every section.",
+              "advantage": "Every section uses the same facts and link.",
+              "benefit": "A consistent page top to bottom.",
+              "promised_land": "Which means no section contradicts another and your link is right everywhere.",
+              "tags": [
+                "page name",
+                "brand"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Generate All",
+              "slug": "lp-generate-all",
+              "route": "/user/landing-page",
+              "nav_path": "Create Landing Page > Generate Landing Page Content > Generate All",
+              "description": "Generate every section in one click with live status per section.",
+              "feature": "The whole page drafts at once.",
+              "advantage": "A complete first draft fast.",
+              "benefit": "You edit instead of write.",
+              "promised_land": "Which means your evening goes to promoting pages, not building them.",
+              "tags": [
+                "generate all",
+                "bulk"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Customize and Quick Generate",
+              "slug": "lp-customize-section",
+              "route": "/user/landing-page",
+              "nav_path": "Create Landing Page > (section) > Customize / Quick Generate",
+              "description": "Adjust options and instructions for one section, Generate, then Save and Continue.",
+              "feature": "Steer the sections that matter most.",
+              "advantage": "Key sections get your exact angle.",
+              "benefit": "More control where it counts.",
+              "promised_land": "Which means your hero and verdict say exactly what you want them to say.",
+              "tags": [
+                "customize",
+                "instructions"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Add, Remove, and Reorder Sections",
+              "slug": "lp-reorder-sections",
+              "route": "/user/landing-page",
+              "nav_path": "Create Landing Page > section list",
+              "description": "Add more sections, remove ones that do not fit, and drag to reorder.",
+              "feature": "Change the page structure without starting over.",
+              "advantage": "The page flows the way you want.",
+              "benefit": "Build pages that fit each offer.",
+              "promised_land": "Which means every page tells the story in the order that sells.",
+              "tags": [
+                "reorder",
+                "drag and drop",
+                "add section"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Create Landing Page",
+              "slug": "lp-create",
+              "route": "/user/landing-page",
+              "nav_path": "Create Landing Page > Create Landing Page",
+              "description": "Compile all sections into one saved page with HTML preview.",
+              "feature": "One button stitches everything together.",
+              "advantage": "A finished page, saved and ready to copy.",
+              "benefit": "Nothing gets lost.",
+              "promised_land": "Which means your finished work is waiting for you whenever you need it.",
+              "tags": [
+                "compile",
+                "save"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "My Saved Landing Pages",
+          "slug": "saved-landing-pages",
+          "route": "/user/landing-pages",
+          "nav_path": "Sidebar > Landing Pages > My Saved Landing Pages",
+          "description": "List of saved pages with name, brand, and date; View Content and Copy Content, Edit name, Delete.",
+          "feature": "Every finished page stored in one list.",
+          "advantage": "Copy any past page's HTML again whenever you need it.",
+          "benefit": "Your pages become a reusable library.",
+          "promised_land": "Which means you can rebuild or redeploy a page in seconds if your site ever breaks.",
+          "tags": [
+            "saved pages",
+            "library",
+            "copy content"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Table of saved pages shows output volume.",
+            "data_needed": "5+ saved landing pages across brands.",
+            "url_hint": "/user/landing-pages"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Blog Workspace",
+      "slug": "blog-workspace",
+      "nav_path": "Dashboard switcher > Blog",
+      "summary": "A second workspace that builds ready-styled HTML for Blog pages, using the same brands and Knowledge Base: its own dashboard, 9 generators, landing-page builder, and saved pages.",
+      "features": [
+        {
+          "name": "Blog Dashboard",
+          "slug": "tw-dashboard",
+          "route": "/app",
+          "nav_path": "Blog > Sidebar > Dashboard",
+          "description": "Quick actions and a card for each Blog generator.",
+          "feature": "A home screen tuned for Blog output.",
+          "advantage": "Everything for Blog pages in one place.",
+          "benefit": "No mixing up WordPress and Blog output.",
+          "promised_land": "Which means the HTML you paste always fits the site you are building.",
+          "tags": [
+            "blog",
+            "dashboard"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Blog Section Generators",
+          "slug": "tw-section-generators",
+          "route": "/app/{generator}",
+          "nav_path": "Blog > Sidebar > Section Templates",
+          "description": "Nine generators: hover a template to preview, Generate with AI, describe what you want, then Copy Code.",
+          "feature": "Hover previews and click-to-copy make the loop very fast.",
+          "advantage": "Works with or without a trained brand; uses brand knowledge when available.",
+          "benefit": "Sections for Blog pages in seconds.",
+          "promised_land": "Which means Blog users get the same speed without adapting WordPress code.",
+          "tags": [
+            "blog",
+            "tailwind",
+            "generators"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Template hover preview grid is visual.",
+            "data_needed": "Template gallery with hover preview; one generated section.",
+            "url_hint": "/app/features"
+          },
+          "children": [
+            {
+              "name": "Features",
+              "slug": "tw-features",
+              "route": "/app/features",
+              "nav_path": "Blog > Sidebar > Section Templates > Features",
+              "description": "Ready-styled Features section for a Blog page.",
+              "feature": "A Features generator that outputs ready-styled HTML for Blog.",
+              "advantage": "Same brand research, styled for Blog instead of WordPress.",
+              "benefit": "You get a Features section that drops cleanly into a Blog page.",
+              "promised_land": "Which means your Blog pages get the same research-backed sections without any restyling.",
+              "tags": [
+                "blog",
+                "tailwind",
+                "features"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Pricing",
+              "slug": "tw-pricing",
+              "route": "/app/pricing",
+              "nav_path": "Blog > Sidebar > Section Templates > Pricing",
+              "description": "Ready-styled Pricing section for a Blog page.",
+              "feature": "A Pricing generator that outputs ready-styled HTML for Blog.",
+              "advantage": "Same brand research, styled for Blog instead of WordPress.",
+              "benefit": "You get a Pricing section that drops cleanly into a Blog page.",
+              "promised_land": "Which means your Blog pages get the same research-backed sections without any restyling.",
+              "tags": [
+                "blog",
+                "tailwind",
+                "pricing"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Pros & Cons",
+              "slug": "tw-pros-cons",
+              "route": "/app/pros-cons",
+              "nav_path": "Blog > Sidebar > Section Templates > Pros & Cons",
+              "description": "Ready-styled Pros & Cons section for a Blog page.",
+              "feature": "A Pros & Cons generator that outputs ready-styled HTML for Blog.",
+              "advantage": "Same brand research, styled for Blog instead of WordPress.",
+              "benefit": "You get a Pros & Cons section that drops cleanly into a Blog page.",
+              "promised_land": "Which means your Blog pages get the same research-backed sections without any restyling.",
+              "tags": [
+                "blog",
+                "tailwind",
+                "pros & cons"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Coupons Block",
+              "slug": "tw-coupons",
+              "route": "/app/coupons",
+              "nav_path": "Blog > Sidebar > Section Templates > Coupons Block",
+              "description": "Ready-styled Coupons Block section for a Blog page.",
+              "feature": "A Coupons Block generator that outputs ready-styled HTML for Blog.",
+              "advantage": "Same brand research, styled for Blog instead of WordPress.",
+              "benefit": "You get a Coupons Block section that drops cleanly into a Blog page.",
+              "promised_land": "Which means your Blog pages get the same research-backed sections without any restyling.",
+              "tags": [
+                "blog",
+                "tailwind",
+                "coupons block"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Testimonials",
+              "slug": "tw-testimonials",
+              "route": "/app/testimonials",
+              "nav_path": "Blog > Sidebar > Section Templates > Testimonials",
+              "description": "Ready-styled Testimonials section for a Blog page.",
+              "feature": "A Testimonials generator that outputs ready-styled HTML for Blog.",
+              "advantage": "Same brand research, styled for Blog instead of WordPress.",
+              "benefit": "You get a Testimonials section that drops cleanly into a Blog page.",
+              "promised_land": "Which means your Blog pages get the same research-backed sections without any restyling.",
+              "tags": [
+                "blog",
+                "tailwind",
+                "testimonials"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "FAQ",
+              "slug": "tw-faqs",
+              "route": "/app/faqs",
+              "nav_path": "Blog > Sidebar > Section Templates > FAQ",
+              "description": "Ready-styled FAQ section for a Blog page.",
+              "feature": "A FAQ generator that outputs ready-styled HTML for Blog.",
+              "advantage": "Same brand research, styled for Blog instead of WordPress.",
+              "benefit": "You get a FAQ section that drops cleanly into a Blog page.",
+              "promised_land": "Which means your Blog pages get the same research-backed sections without any restyling.",
+              "tags": [
+                "blog",
+                "tailwind",
+                "faq"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Reviews",
+              "slug": "tw-reviews",
+              "route": "/app/reviews",
+              "nav_path": "Blog > Sidebar > Section Templates > Reviews",
+              "description": "Ready-styled Reviews section for a Blog page.",
+              "feature": "A Reviews generator that outputs ready-styled HTML for Blog.",
+              "advantage": "Same brand research, styled for Blog instead of WordPress.",
+              "benefit": "You get a Reviews section that drops cleanly into a Blog page.",
+              "promised_land": "Which means your Blog pages get the same research-backed sections without any restyling.",
+              "tags": [
+                "blog",
+                "tailwind",
+                "reviews"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Introduction",
+              "slug": "tw-introduction",
+              "route": "/app/introduction",
+              "nav_path": "Blog > Sidebar > Section Templates > Introduction",
+              "description": "Ready-styled Introduction section for a Blog page.",
+              "feature": "An Introduction generator that outputs ready-styled HTML for Blog.",
+              "advantage": "Same brand research, styled for Blog instead of WordPress.",
+              "benefit": "You get a Introduction section that drops cleanly into a Blog page.",
+              "promised_land": "Which means your Blog pages get the same research-backed sections without any restyling.",
+              "tags": [
+                "blog",
+                "tailwind",
+                "introduction"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Conclusion",
+              "slug": "tw-conclusion",
+              "route": "/app/conclusion",
+              "nav_path": "Blog > Sidebar > Section Templates > Conclusion",
+              "description": "Ready-styled Conclusion section for a Blog page.",
+              "feature": "A Conclusion generator that outputs ready-styled HTML for Blog.",
+              "advantage": "Same brand research, styled for Blog instead of WordPress.",
+              "benefit": "You get a Conclusion section that drops cleanly into a Blog page.",
+              "promised_land": "Which means your Blog pages get the same research-backed sections without any restyling.",
+              "tags": [
+                "blog",
+                "tailwind",
+                "conclusion"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Blog Landing Page Builder",
+          "slug": "tw-landing-page-builder",
+          "route": "/app/landing-page",
+          "nav_path": "Blog > Sidebar > Landing Pages > Create Landing Page",
+          "description": "Four steps: Templates, Name & Brand, Content, Preview.",
+          "feature": "Build a page from individual section templates, drag them into order, and save the layout as your own template.",
+          "advantage": "Reuse your best page structure on every new offer.",
+          "benefit": "Full Blog pages with a reusable layout.",
+          "promised_land": "Which means your winning page structure becomes a system you can repeat for every new product.",
+          "tags": [
+            "blog",
+            "landing page",
+            "builder",
+            "templates"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Drag-and-drop section builder with progress bar and preview.",
+            "data_needed": "Trained brand, 6 sections selected, several generated, progress bar visible.",
+            "url_hint": "/app/landing-page"
+          },
+          "children": [
+            {
+              "name": "Choose a Starting Point",
+              "slug": "tw-lp-starting-point",
+              "route": "/app/landing-page",
+              "nav_path": "Create Landing Page > Templates",
+              "description": "Load Template (a saved layout) or Start from Scratch.",
+              "feature": "Start from your own proven layout.",
+              "advantage": "Skip rebuilding the structure every time.",
+              "benefit": "Faster pages that follow your best format.",
+              "promised_land": "Which means page ten takes a fraction of the effort page one did.",
+              "tags": [
+                "load template",
+                "scratch"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Add and Arrange Section Templates",
+              "slug": "tw-lp-arrange-sections",
+              "route": "/app/landing-page",
+              "nav_path": "Create Landing Page > Templates > Add Section Templates",
+              "description": "Pick sections, drag them into order, preview or remove each one.",
+              "feature": "Visual control over the page structure.",
+              "advantage": "Page flow set in seconds.",
+              "benefit": "Pages built your way.",
+              "promised_land": "Which means the page reads the way you would sell it in person.",
+              "tags": [
+                "drag and drop",
+                "sections"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Save Template",
+              "slug": "tw-lp-save-template",
+              "route": "/app/landing-page",
+              "nav_path": "Create Landing Page > Templates > Save Template",
+              "description": "Save the current layout as a reusable page template.",
+              "feature": "Turn a layout into a one-click starting point.",
+              "advantage": "Reuse structures that work.",
+              "benefit": "Consistent pages across offers.",
+              "promised_land": "Which means your site has one strong look instead of a patchwork.",
+              "tags": [
+                "save template",
+                "reuse"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Content Generation",
+              "slug": "tw-lp-content",
+              "route": "/app/landing-page",
+              "nav_path": "Create Landing Page > Content",
+              "description": "Generate All with AI, or Configure one section with instructions; Clear to discard; progress bar shows AI Working / Generated.",
+              "feature": "Bulk or section-by-section, with live progress.",
+              "advantage": "Draft the whole page or perfect one part.",
+              "benefit": "Speed and control together.",
+              "promised_land": "Which means you never have to pick between fast and good.",
+              "tags": [
+                "generate all",
+                "progress",
+                "configure"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Save and Preview / Copy to Blog",
+              "slug": "tw-lp-preview-export",
+              "route": "/app/landing-page",
+              "nav_path": "Create Landing Page > Preview",
+              "description": "Save and Preview, then Copy Code and Head to Blog, or Create Another Page.",
+              "feature": "Saved page plus copy-and-go export.",
+              "advantage": "Paste the finished page into a Blog post right away.",
+              "benefit": "Page done, saved, and on its way to your site.",
+              "promised_land": "Which means the gap between 'finished' and 'live' is one paste.",
+              "tags": [
+                "export",
+                "copy",
+                "preview"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Saved Blog Pages",
+          "slug": "tw-saved-pages",
+          "route": "/app/tw-compiled-pages",
+          "nav_path": "Blog > Sidebar > Landing Pages > My Saved Landing Pages",
+          "description": "Name, brand, date, and size; Filter by Brand; View; Copy HTML; Delete one or many.",
+          "feature": "Filter by brand and bulk delete keep a big library tidy.",
+          "advantage": "Find and re-copy any Blog page fast.",
+          "benefit": "Your pages stay organized as you scale.",
+          "promised_land": "Which means a library of fifty pages feels as easy to manage as five.",
+          "tags": [
+            "saved pages",
+            "filter",
+            "bulk delete",
+            "copy html"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "List view with filter.",
+            "data_needed": "Several saved Blog pages across brands.",
+            "url_hint": "/app/tw-compiled-pages"
+          },
+          "children": []
+        },
+        {
+          "name": "Blog Brand Directory and Knowledge Base",
+          "slug": "tw-brand-directory",
+          "route": "/app/brand-directory",
+          "nav_path": "Blog > Sidebar > Brand Directory",
+          "description": "The same brands and research, reached from the Blog workspace.",
+          "feature": "Shared brands across both workspaces.",
+          "advantage": "Train a brand once, use it in either workspace.",
+          "benefit": "No duplicate setup.",
+          "promised_land": "Which means switching platforms costs you nothing.",
+          "tags": [
+            "brands",
+            "shared",
+            "blog"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Training and How to Use",
+      "slug": "training",
+      "nav_path": "Sidebar > Training / How to Use",
+      "summary": "Recorded training modules, video tutorials, a quick-start summary, and the Affiliate Pages Blocks download.",
+      "features": [
+        {
+          "name": "Training Modules",
+          "slug": "training-modules",
+          "route": "/user/training",
+          "nav_path": "Sidebar > Training",
+          "description": "Module 1 Sourcing Products, Module 2 Advanced Page Strategy, Module 3 SEO Optimization, Module 4 AI SEO & Backlinks.",
+          "feature": "Strategy training lives inside the tool you use to build.",
+          "advantage": "Learn what to promote and how to rank, not just which buttons to press.",
+          "benefit": "You build pages with a plan behind them.",
+          "promised_land": "Which means you stop guessing what works and follow a path others already walked.",
+          "tags": [
+            "training",
+            "SEO",
+            "strategy",
+            "modules"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "How to Use Tutorials",
+          "slug": "how-to-use",
+          "route": "/user/how-to-use",
+          "nav_path": "Sidebar > How to Use",
+          "description": "Platform demo, web host example, blog setup walkthrough, page-creation demo, quick-start summary.",
+          "feature": "Setup videos cover the whole path from host to live page.",
+          "advantage": "You see how a page gets onto a real WordPress site.",
+          "benefit": "No stalling at the last step.",
+          "promised_land": "Which means your first page actually goes live, instead of sitting in a draft folder.",
+          "tags": [
+            "tutorials",
+            "videos",
+            "wordpress setup"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Download Affiliate Pages Blocks",
+          "slug": "download-blocks",
+          "route": "/user/download/affiliate pages-blocks",
+          "nav_path": "Sidebar > How to Use > Download Blocks",
+          "description": "Download the latest Affiliate Pages Blocks ZIP (signed-in only).",
+          "feature": "Get the companion blocks package straight from the app.",
+          "advantage": "Always the latest version, one click.",
+          "benefit": "Your WordPress site is set up to show the sections.",
+          "promised_land": "Which means the sections look on your site the way they looked in the preview.",
+          "tags": [
+            "download",
+            "wordpress blocks",
+            "zip"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "In-App User Guide",
+          "slug": "user-guide",
+          "route": "/user-guide",
+          "nav_path": "Account menu > User Guide",
+          "description": "Searchable user guide built into the product.",
+          "feature": "Answers live one click from any screen.",
+          "advantage": "Find the exact step you need without leaving the app.",
+          "benefit": "Less time stuck.",
+          "promised_land": "Which means a question never turns into a lost afternoon.",
+          "tags": [
+            "help",
+            "docs",
+            "user guide",
+            "search"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Account and Subscription",
+      "slug": "account",
+      "nav_path": "Account menu (top-right avatar)",
+      "summary": "Sign-in (including The CRM Platform single sign-on), plans and checkout, password, community, support, and workspace switching.",
+      "features": [
+        {
+          "name": "Sign In and The CRM Platform SSO",
+          "slug": "sign-in-sso",
+          "route": "/user/login",
+          "nav_path": "Login page",
+          "description": "Email sign-in that detects The CRM Platform accounts and routes them to The CRM Platform sign-in automatically; password reset.",
+          "feature": "The app recognizes your email and picks the right sign-in path for you.",
+          "advantage": "No hunting for the right login button.",
+          "benefit": "Get in fast with the account you already have.",
+          "promised_land": "Which means one The CRM Platform login opens every tool you own.",
+          "tags": [
+            "login",
+            "sso",
+            "the crm platform",
+            "password reset"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Subscription",
+          "slug": "subscription",
+          "route": "/user/subscription",
+          "nav_path": "Account menu > Subscription",
+          "description": "Current plan, price, dates, and Choose Your Plan with Stripe checkout; activates paid features like the Landing Page Wizard.",
+          "feature": "Upgrade from inside the app and unlock features on return.",
+          "advantage": "No support ticket to get paid features turned on.",
+          "benefit": "Upgrade and keep working in the same session.",
+          "promised_land": "Which means the moment you are ready to scale, the tool is ready too.",
+          "tags": [
+            "billing",
+            "plans",
+            "upgrade",
+            "stripe"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Change Password",
+          "slug": "change-password",
+          "route": "/user/change-password",
+          "nav_path": "Account menu > Change Password",
+          "description": "Current, new, and confirm password fields.",
+          "feature": "Self-serve password change.",
+          "advantage": "Keep your account secure on your own schedule.",
+          "benefit": "Control over your account.",
+          "promised_land": "Which means your work stays yours.",
+          "tags": [
+            "password",
+            "security"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Community and Support Links",
+          "slug": "community-support",
+          "route": "/user",
+          "nav_path": "Account menu > Join Community / Help/Support",
+          "description": "Open the community group and the support site in a new tab.",
+          "feature": "Help and peers one click away.",
+          "advantage": "Get answers from support and other affiliates.",
+          "benefit": "You are never building alone.",
+          "promised_land": "Which means every roadblock has someone on the other side who has solved it.",
+          "tags": [
+            "community",
+            "support",
+            "help"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Platform Buttons in Account Menu",
+          "slug": "account-platform-switch",
+          "route": "/user",
+          "nav_path": "Account menu > Platform > WordPress / Blog",
+          "description": "Switch workspaces from any screen.",
+          "feature": "Workspace switch available everywhere, not just on the dashboard.",
+          "advantage": "Jump platforms mid-task.",
+          "benefit": "Less clicking around.",
+          "promised_land": "Which means you move as fast as your ideas do.",
+          "tags": [
+            "workspace",
+            "switch"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "landing-page-wizard",
+    "tw-landing-page-builder",
+    "add-source",
+    "create-brand",
+    "wp-comparison-grid",
+    "wp-product-grid",
+    "wp-hero",
+    "brand-library"
+  ],
+  "motion_moments": [
+    {
+      "slug": "train-brand-knowledge",
+      "title": "Teach the AI the product",
+      "steps": [
+        "Open a brand's Knowledge Base",
+        "Click Add Source, choose YouTube URL, paste a demo link",
+        "Click Submit Source",
+        "Click Process Sources and watch status flip to Ready"
+      ],
+      "duration_s": 6,
+      "route": "/user/knowledge-base?brand={id}"
+    },
+    {
+      "slug": "generate-comparison-grid",
+      "title": "Three brands, one comparison table",
+      "steps": [
+        "Pick a comparison template",
+        "Choose a trained brand for each of 3 slots",
+        "Set 3 bullet points",
+        "Click generate and reveal the table",
+        "Click Copy Code, see 'Copied!'"
+      ],
+      "duration_s": 7,
+      "route": "/user/comparison-grid"
+    },
+    {
+      "slug": "landing-page-generate-all",
+      "title": "A whole affiliate page in one click",
+      "steps": [
+        "Select a landing page template and brand",
+        "Click Generate All",
+        "Watch each section status turn to generated",
+        "Drag a section to a new position",
+        "Click Create Landing Page"
+      ],
+      "duration_s": 7,
+      "route": "/user/landing-page"
+    },
+    {
+      "slug": "blog-drag-build",
+      "title": "Drag sections into a Blog page",
+      "steps": [
+        "Click Add Section Templates",
+        "Drag Pricing above Testimonials",
+        "Click Generate All with AI",
+        "Progress bar fills to Generated",
+        "Click Copy Code and Head to Blog"
+      ],
+      "duration_s": 6,
+      "route": "/app/landing-page"
+    }
+  ]
+}

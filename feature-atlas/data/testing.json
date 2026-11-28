@@ -1,0 +1,1781 @@
+{
+  "app": "Testing",
+  "slug": "testing",
+  "site_page": "/testing/",
+  "tagline": "Stop arguing about the version. Run the test.",
+  "elevator_pitch": "Testing compares full pages, single page elements, tracked links, and traffic rotators. It routes traffic fairly, records one conversion you choose, and tells you in plain English what the data supports. You approve every launch and every winner.",
+  "in_app_guide_route": "/user-guide",
+  "areas": [
+    {
+      "name": "App Shell & Navigation",
+      "slug": "app-shell",
+      "nav_path": "Sidebar / Top bar / Avatar menu",
+      "summary": "The frame around every screen: sidebar, project switcher, Agent button, avatar menu, and page guides.",
+      "features": [
+        {
+          "name": "The CRM Platform single sign-on",
+          "slug": "scale-plus-sign-on",
+          "route": "/login",
+          "nav_path": "Automatic on open",
+          "description": "Signs you in with your The CRM Platform account, no extra login.",
+          "feature": "Testing uses your The CRM Platform login. No separate account.",
+          "advantage": "One login for every The CRM Platform app. No new password to make.",
+          "benefit": "You open the app and start working. No reset-password email.",
+          "promised_land": "Which means your split test starts the minute you think of it, not after a hunt for another login.",
+          "tags": [
+            "login",
+            "sso",
+            "the crm platform",
+            "account"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Sidebar with The CRM Platform app launcher",
+          "slug": "sidebar-app-launcher",
+          "route": "/dashboard",
+          "nav_path": "Sidebar",
+          "description": "Full-height sidebar with the four main areas and The CRM Platform app launcher.",
+          "feature": "Four areas: Dashboard, Projects, Tests, Link Tracking / Rotators. The launcher jumps to your other The CRM Platform apps. Collapses to icons; menu button on phones.",
+          "advantage": "Everything sits one click from anywhere, and your other apps are one more.",
+          "benefit": "You never get lost between test, link, and page builder.",
+          "promised_land": "Which means you move from building the page to testing it without losing your train of thought.",
+          "tags": [
+            "navigation",
+            "sidebar",
+            "app launcher",
+            "mobile"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Project switcher in the page title",
+          "slug": "project-switcher",
+          "route": "/projects/[projectId]",
+          "nav_path": "Top bar > Page title",
+          "description": "The page title doubles as a drop-down to change the active project.",
+          "feature": "Switch funnels from the title bar. No trip back to a list.",
+          "advantage": "You hop between client funnels in one click.",
+          "benefit": "Your tests for each funnel stay in their own lane.",
+          "promised_land": "Which means you run five offers without mixing up whose numbers are whose.",
+          "tags": [
+            "project switcher",
+            "breadcrumb",
+            "workspace"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Avatar menu",
+          "slug": "avatar-menu",
+          "route": "/settings",
+          "nav_path": "Top bar > Avatar",
+          "description": "Profile, Settings, Domains, Chrome extension, User Guide, Testing playbook, Sign out.",
+          "feature": "Setup and help tools sit in one menu, out of the way of daily work.",
+          "advantage": "The sidebar stays clean. Setup is still one click off.",
+          "benefit": "You find the snippet, the extension, or the guide without searching.",
+          "promised_land": "Which means setup chores stop stealing time from the test itself.",
+          "tags": [
+            "menu",
+            "profile",
+            "settings",
+            "sign out"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "\"About this page\" guides",
+          "slug": "page-feature-guides",
+          "route": "(most pages)",
+          "nav_path": "Top of page",
+          "description": "A short, collapsible guide on each page with the next steps. Marks itself done once you act.",
+          "feature": "Help lives on the page you are on. It checks itself off when you finish the first step.",
+          "advantage": "New users know what to do next without reading a manual.",
+          "benefit": "Each screen tells you why it exists and what to click.",
+          "promised_land": "Which means your first test goes live today, not after a week of trial and error.",
+          "tags": [
+            "onboarding",
+            "help",
+            "guide",
+            "checklist"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Role-aware view-only mode",
+          "slug": "role-permissions",
+          "route": "(all pages)",
+          "nav_path": "Settings > Roles and access",
+          "description": "Owner, Admin, Editor, and Viewer roles. Viewers see pages marked view-only with change buttons hidden.",
+          "feature": "Buttons that change things are hidden for viewers, not just blocked after the click.",
+          "advantage": "You can let a client or boss watch results without risk.",
+          "benefit": "Nobody pauses your test by accident.",
+          "promised_land": "Which means you share the numbers freely and sleep fine while the test runs.",
+          "tags": [
+            "roles",
+            "permissions",
+            "viewer",
+            "team"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Dashboard",
+      "slug": "dashboard",
+      "nav_path": "Sidebar > Dashboard",
+      "summary": "Home screen with counts, recent projects, recent tests, and setup warnings.",
+      "features": [
+        {
+          "name": "Dashboard summary cards",
+          "slug": "dashboard-summary",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Dashboard",
+          "description": "Cards for Projects, Domains, Running tests, and Drafts.",
+          "feature": "Four numbers tell you the state of all testing at a glance.",
+          "advantage": "You see what is live and what is stuck in draft the second you log in.",
+          "benefit": "No drafts forgotten for weeks.",
+          "promised_land": "Which means every test you planned actually gets run.",
+          "tags": [
+            "dashboard",
+            "summary",
+            "kpi",
+            "drafts"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Clean card grid plus recent lists makes a strong home shot.",
+            "data_needed": "Several projects, 3+ running tests, a few drafts, 2+ domains.",
+            "url_hint": "/dashboard"
+          },
+          "children": []
+        },
+        {
+          "name": "Recent projects and recent tests",
+          "slug": "dashboard-recent",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Dashboard",
+          "description": "Lists of your latest projects and tests with jump links.",
+          "feature": "Go straight back to the test you touched last.",
+          "advantage": "Less clicking to resume work.",
+          "benefit": "Picking up yesterday's test takes one click.",
+          "promised_land": "Which means short gaps between work sessions never cost you momentum.",
+          "tags": [
+            "recent",
+            "shortcuts",
+            "dashboard"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Workspace setup notice",
+          "slug": "workspace-setup-notice",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Dashboard",
+          "description": "A \"Workspace setup needs attention\" notice when something is missing, plus a prompt to create a first test.",
+          "feature": "The app says what is missing instead of failing silently.",
+          "advantage": "You fix setup gaps before they spoil data.",
+          "benefit": "Your first test is built on a finished setup.",
+          "promised_land": "Which means you trust the numbers from day one.",
+          "tags": [
+            "setup",
+            "empty state",
+            "notice"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Projects",
+      "slug": "projects",
+      "nav_path": "Sidebar > Projects",
+      "summary": "Folders for each funnel, offer, brand, or site, holding its tests, domains, and links.",
+      "features": [
+        {
+          "name": "Projects list",
+          "slug": "projects-list",
+          "route": "/projects",
+          "nav_path": "Sidebar > Projects",
+          "description": "All projects with counts of Domains, Running tests, and Draft tests.",
+          "feature": "One folder per funnel keeps tests, domains, and links together.",
+          "advantage": "You see every funnel's testing status side by side.",
+          "benefit": "Tests for the webinar funnel never mix with the coaching offer.",
+          "promised_land": "Which means you always know which funnel is being improved and which is being ignored.",
+          "tags": [
+            "projects",
+            "funnels",
+            "folders",
+            "list"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Card grid of named funnels with counts.",
+            "data_needed": "5+ projects with realistic funnel names and mixed counts.",
+            "url_hint": "/projects"
+          },
+          "children": []
+        },
+        {
+          "name": "New project",
+          "slug": "new-project",
+          "route": "/projects",
+          "nav_path": "Sidebar > Projects > New project",
+          "description": "Create a project with a name and short description. It becomes the active project.",
+          "feature": "Takes seconds. The new project is selected for you.",
+          "advantage": "You are ready to build the first test right away.",
+          "benefit": "Setup is a name, not a form.",
+          "promised_land": "Which means organizing your work never becomes the reason you put off testing.",
+          "tags": [
+            "create project",
+            "modal",
+            "setup"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Project dashboard",
+          "slug": "project-dashboard",
+          "route": "/projects/[projectId]",
+          "nav_path": "Sidebar > Projects > [project]",
+          "description": "Cards for Tests, Running, Visits, and Conversions, with Tests, Analytics, and Domains tabs.",
+          "feature": "One page shows everything tested in one funnel and how it is doing.",
+          "advantage": "You judge a whole funnel's testing in one view.",
+          "benefit": "You see if this funnel is getting better over time.",
+          "promised_land": "Which means you can tell a client, in one screen, exactly what you tested and what it earned.",
+          "tags": [
+            "project",
+            "dashboard",
+            "analytics",
+            "funnel"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Summary cards plus chart and tabs; the funnel-level view.",
+            "data_needed": "A project with 4+ tests, real visits and conversions, a detected domain.",
+            "url_hint": "/projects/[projectId]"
+          },
+          "children": [
+            {
+              "name": "Tests tab",
+              "slug": "project-tests-tab",
+              "route": "/projects/[projectId]",
+              "nav_path": "Projects > [project] > Tests",
+              "description": "Every test in the project; open one to set it up or read its report.",
+              "feature": "Only this funnel's tests, nothing else.",
+              "advantage": "Less noise when working one funnel.",
+              "benefit": "You focus on one offer at a time.",
+              "promised_land": "Which means your attention goes where the money is.",
+              "tags": [
+                "tests",
+                "project"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Analytics tab",
+              "slug": "project-analytics-tab",
+              "route": "/projects/[projectId]",
+              "nav_path": "Projects > [project] > Analytics",
+              "description": "Total tests, running tests, unique visitors, and conversion rate for the project.",
+              "feature": "Rolls all tests in a funnel into one set of numbers.",
+              "advantage": "You see the funnel's overall traffic and conversion.",
+              "benefit": "You know if testing is moving the needle for this funnel.",
+              "promised_land": "Which means you stop guessing whether all that testing is paying off.",
+              "tags": [
+                "analytics",
+                "conversion rate",
+                "visitors"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Domains tab",
+              "slug": "project-domains-tab",
+              "route": "/projects/[projectId]",
+              "nav_path": "Projects > [project] > Domains",
+              "description": "Sites connected to the project and their snippet status, with a prompt to add one.",
+              "feature": "Shows right away if the snippet is live on each site.",
+              "advantage": "You catch a missing snippet before launch.",
+              "benefit": "Optimization tests do not stall on setup.",
+              "promised_land": "Which means no test quietly runs on a page that was never tracking.",
+              "tags": [
+                "domains",
+                "snippet",
+                "status"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tests",
+      "slug": "tests",
+      "nav_path": "Sidebar > Tests",
+      "summary": "Every page split test and page optimization test: list, create, set up, track, read, and pick winners.",
+      "features": [
+        {
+          "name": "Tests library",
+          "slug": "tests-library",
+          "route": "/tests",
+          "nav_path": "Sidebar > Tests",
+          "description": "All tests across projects with search, filters, sort, and card or list view.",
+          "feature": "Filter by Running, Drafts, Needs attention, Page split, or Optimization. Sort by visits, conversions, or best conversion rate.",
+          "advantage": "You find the test that needs you in seconds.",
+          "benefit": "Stuck tests float up; winners are easy to spot.",
+          "promised_land": "Which means no test sits broken for a week because nobody saw it.",
+          "tags": [
+            "tests",
+            "search",
+            "filter",
+            "sort",
+            "list view",
+            "card view"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Dense grid of tests with status badges and rates.",
+            "data_needed": "10+ tests across projects in mixed states, real conversion rates.",
+            "url_hint": "/tests"
+          },
+          "children": [
+            {
+              "name": "Search, filter, and sort",
+              "slug": "tests-search-filter-sort",
+              "route": "/tests",
+              "nav_path": "Tests > toolbar",
+              "description": "Search by name; filter All, Running, Drafts, Needs attention, Page split, Optimization; sort six ways.",
+              "feature": "Sort by best conversion rate to see winners first.",
+              "advantage": "You go straight to the test that matters.",
+              "benefit": "Your best idea is always at the top.",
+              "promised_land": "Which means you copy what works instead of rediscovering it.",
+              "tags": [
+                "search",
+                "filter",
+                "sort",
+                "needs attention"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Card and list views",
+              "slug": "tests-view-toggle",
+              "route": "/tests",
+              "nav_path": "Tests > toolbar",
+              "description": "Switch between cards and a compact list.",
+              "feature": "Cards for scanning, list for many tests.",
+              "advantage": "Pick the view that fits the job.",
+              "benefit": "Big libraries stay readable.",
+              "promised_land": "Which means a hundred tests still feel manageable.",
+              "tags": [
+                "view toggle",
+                "list",
+                "cards"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Test row actions",
+              "slug": "test-row-actions",
+              "route": "/tests",
+              "nav_path": "Tests > [test] > … menu",
+              "description": "Edit name, Archive, and Delete, each with a confirm dialog.",
+              "feature": "Every destructive action asks first.",
+              "advantage": "Clean up the library without fear.",
+              "benefit": "No test deleted by a slip of the mouse.",
+              "promised_land": "Which means your history of what worked stays safe.",
+              "tags": [
+                "rename",
+                "archive",
+                "delete",
+                "confirm"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Create test chooser",
+          "slug": "create-test-chooser",
+          "route": "/tests/new",
+          "nav_path": "Tests > Create test",
+          "description": "Asks \"What do you want to test?\" and offers Split test pages or Optimize a page.",
+          "feature": "Two plain choices instead of a wall of settings.",
+          "advantage": "You pick the right kind of test without knowing the jargon.",
+          "benefit": "Every test starts as a safe draft that sends no traffic.",
+          "promised_land": "Which means you can plan a test at any hour without risking a live funnel.",
+          "tags": [
+            "create test",
+            "wizard",
+            "draft"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Two big clear choices; explains the product in one frame.",
+            "data_needed": "A project already selected.",
+            "url_hint": "/tests/new"
+          },
+          "children": []
+        },
+        {
+          "name": "Split test pages",
+          "slug": "page-split-test",
+          "route": "/tests/new/page-split",
+          "nav_path": "Tests > Create test > Split test pages",
+          "description": "Send visitors through one tracking link to two or more full page URLs.",
+          "feature": "Works with pages built anywhere. No snippet needed; just a tracking link and the pixel.",
+          "advantage": "You test whole pages from any builder without moving them.",
+          "benefit": "The big swings, like a new offer page, get tested for real.",
+          "promised_land": "Which means you find out which page makes money before you spend the ad budget on the wrong one.",
+          "tags": [
+            "split test",
+            "page split",
+            "url",
+            "redirect test"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Core builder form with page URLs and allocation.",
+            "data_needed": "Two or three real-looking page URLs, 50/50 split, 85% confidence.",
+            "url_hint": "/tests/new/page-split"
+          },
+          "children": [
+            {
+              "name": "Page URLs and variants",
+              "slug": "split-variants",
+              "route": "/tests/new/page-split",
+              "nav_path": "Tests > Create test > Split test pages",
+              "description": "Add Page A and Page B URLs, plus C, D, and more if needed. URLs must differ.",
+              "feature": "Test whole pages, not just one element. Any page builder, any host.",
+              "advantage": "Compare a long page and a short page head to head.",
+              "benefit": "Big questions get a clear answer.",
+              "promised_land": "Which means you settle the long-versus-short argument with data, not a meeting.",
+              "tags": [
+                "page urls",
+                "variants",
+                "multivariate",
+                "a/b/c"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Traffic allocation",
+              "slug": "split-allocation",
+              "route": "/tests/new/page-split",
+              "nav_path": "Tests > Create test > Split test pages",
+              "description": "Set each page's share of traffic. Must total 100%.",
+              "feature": "The app blocks bad splits before launch.",
+              "advantage": "No test launched with 110% or 90% traffic.",
+              "benefit": "Your split is correct every time.",
+              "promised_land": "Which means the result you read is the result that happened.",
+              "tags": [
+                "allocation",
+                "traffic split",
+                "weights"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Confidence, attribution window, and auto-pick",
+              "slug": "split-confidence-settings",
+              "route": "/tests/new/page-split",
+              "nav_path": "Tests > Create test > Split test pages",
+              "description": "Pick confidence (80, 85, 90, or 95%; 85% default), the attribution window, and whether auto-pick may choose a winner.",
+              "feature": "You set how strict the proof must be before the test starts.",
+              "advantage": "Rules are fixed up front, so you cannot move the goalposts later.",
+              "benefit": "The winner is decided by your rules, not your mood.",
+              "promised_land": "Which means you can defend the result to anyone who asks.",
+              "tags": [
+                "confidence",
+                "attribution",
+                "auto-pick",
+                "settings"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Optimize a page",
+          "slug": "page-optimization-test",
+          "route": "/tests/new/page-optimization",
+          "nav_path": "Tests > Create test > Optimize a page",
+          "description": "Test a headline, button copy, colors, fonts, or an image on one live page.",
+          "feature": "Change one element on a live page without cloning it. Original becomes the control; Variation B is created for you.",
+          "advantage": "Small ideas get tested without building a second page.",
+          "benefit": "You learn which words and colors sell.",
+          "promised_land": "Which means your best headline is on the page because it won, not because it sounded nice.",
+          "tags": [
+            "optimization",
+            "headline test",
+            "button test",
+            "element test"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Shows the element-test path; best paired with extension shot.",
+            "data_needed": "A project with a detected domain and a real page URL.",
+            "url_hint": "/tests/new/page-optimization"
+          },
+          "children": [
+            {
+              "name": "Supported element edits",
+              "slug": "supported-edits",
+              "route": "/tests/[experimentId]",
+              "nav_path": "Chrome extension side panel",
+              "description": "Text and button copy, font size, font family, text color, background color, and image swaps (PNG, JPG, GIF, WebP up to 3 MB).",
+              "feature": "Covers the changes that matter most without a full page builder.",
+              "advantage": "You test the usual suspects fast.",
+              "benefit": "Headline, button, color, image: all testable today.",
+              "promised_land": "Which means the tweak you argued about all week is live and measured by lunch.",
+              "tags": [
+                "text",
+                "color",
+                "font",
+                "image swap",
+                "button copy"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "One running optimization per page",
+              "slug": "optimization-page-lock",
+              "route": "/tests/[experimentId]",
+              "nav_path": "Tests > [test] > Tracking",
+              "description": "Blocks a second optimization test on a page that already has one running.",
+              "feature": "Stops two tests from muddying each other.",
+              "advantage": "Clean data on every page.",
+              "benefit": "Results mean what they say.",
+              "promised_land": "Which means you never ship a winner that only won because another test was stepping on it.",
+              "tags": [
+                "guardrail",
+                "conflict",
+                "page lock"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Test page",
+          "slug": "test-page",
+          "route": "/tests/[experimentId]",
+          "nav_path": "Tests > [test]",
+          "description": "Each test has its own page with Overview, Analytics, Setup, Tracking, and Danger Zone tabs.",
+          "feature": "Drafts open on Setup; launched tests open on Analytics. The right tab comes first.",
+          "advantage": "You land where you need to be.",
+          "benefit": "Setup and results live in one place.",
+          "promised_land": "Which means one link tells a teammate everything about the test.",
+          "tags": [
+            "test detail",
+            "tabs",
+            "report"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Main report view with recommendation, lift, and confidence.",
+            "data_needed": "A running test with 2k+ visitors, 100+ conversions, a clear leader.",
+            "url_hint": "/tests/[experimentId]"
+          },
+          "children": [
+            {
+              "name": "Overview tab and launch readiness checklist",
+              "slug": "test-overview-readiness",
+              "route": "/tests/[experimentId]",
+              "nav_path": "Tests > [test] > Overview",
+              "description": "A readiness checklist and a summary of the test's key facts.",
+              "feature": "Launch is blocked until every check is green.",
+              "advantage": "Nothing goes live half-built.",
+              "benefit": "You launch knowing the pixel, snippet, and split are right.",
+              "promised_land": "Which means no week of traffic gets burned on a test that was never recording.",
+              "tags": [
+                "checklist",
+                "readiness",
+                "launch"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Green-check readiness list is visual proof of safe launches.",
+                "data_needed": "A draft with most checks passed and one pending.",
+                "url_hint": "/tests/[experimentId]"
+              },
+              "children": []
+            },
+            {
+              "name": "Analytics tab and plain-English recommendation",
+              "slug": "test-analytics-recommendation",
+              "route": "/tests/[experimentId]",
+              "nav_path": "Tests > [test] > Analytics",
+              "description": "Leads with a verdict: Learning, Promising, Likely Winner, Winner, or Needs More Traffic. Then visitors, conversions, rate, lift, confidence, and visitors still needed.",
+              "feature": "Says what the numbers mean in words, and stays cautious when data is thin.",
+              "advantage": "You read the result without a stats degree.",
+              "benefit": "\"Can I trust this?\" gets a straight answer.",
+              "promised_land": "Which means you stop calling winners on a lucky Tuesday and losing money on Wednesday.",
+              "tags": [
+                "results",
+                "lift",
+                "confidence",
+                "recommendation",
+                "statistics"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Hero feature: verdict badge, lift, confidence, per-variant bars.",
+                "data_needed": "A running test with a Likely Winner state and real counts.",
+                "url_hint": "/tests/[experimentId]"
+              },
+              "children": []
+            },
+            {
+              "name": "Pick a winner or end a test",
+              "slug": "pick-winner",
+              "route": "/tests/[experimentId]",
+              "nav_path": "Tests > [test] > Analytics",
+              "description": "Keep running, pick a winner, end with no winner, or let auto-pick decide. Warns before early picks.",
+              "feature": "Warns you when you pick early or pick a version that is not leading.",
+              "advantage": "You can act fast, with a guardrail.",
+              "benefit": "The winner stays live, the others pause, and the report is kept.",
+              "promised_land": "Which means you lock in a result once it is real, and keep the record of how you got it.",
+              "tags": [
+                "winner",
+                "auto-pick",
+                "end test",
+                "warning"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Setup tab",
+              "slug": "test-setup-tab",
+              "route": "/tests/[experimentId]",
+              "nav_path": "Tests > [test] > Setup",
+              "description": "Edit settings and variants for split tests, or review the variation draft for optimization tests. Drafts only.",
+              "feature": "Settings lock after launch so data stays clean.",
+              "advantage": "No mid-test changes that spoil results.",
+              "benefit": "The test you launch is the test you measure.",
+              "promised_land": "Which means the answer at the end is the answer to the question you asked.",
+              "tags": [
+                "setup",
+                "edit",
+                "variants",
+                "draft"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Tracking tab: URL routing",
+              "slug": "split-routing-panel",
+              "route": "/tests/[experimentId]",
+              "nav_path": "Tests > [test] > Tracking",
+              "description": "The tracking URL plus Start, Pause, and Resume URL routing for split tests.",
+              "feature": "Visitors are assigned, remembered, and sent on with tracking parameters. Returning visitors see the same page.",
+              "advantage": "Fair tests with no flip-flopping pages.",
+              "benefit": "Pause and resume in one click.",
+              "promised_land": "Which means a returning buyer never sees two different prices and your data stays honest.",
+              "tags": [
+                "routing",
+                "tracking url",
+                "sticky",
+                "pause"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Tracking tab: snippet and launch optimization",
+              "slug": "optimization-launch-panel",
+              "route": "/tests/[experimentId]",
+              "nav_path": "Tests > [test] > Tracking",
+              "description": "Snippet code, detection status, and Launch optimization once all checks pass.",
+              "feature": "Shows live whether the snippet has reported in.",
+              "advantage": "You know the page is wired before you launch.",
+              "benefit": "No guessing whether the install worked.",
+              "promised_land": "Which means your developer is not dragged in to prove a script tag exists.",
+              "tags": [
+                "snippet",
+                "install",
+                "detection",
+                "launch"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Conversion pixel panel",
+              "slug": "test-conversion-pixel",
+              "route": "/tests/[experimentId]",
+              "nav_path": "Tests > [test] > Tracking",
+              "description": "Each test's own pixel in script or image form, plus unique conversions, total, repeat, and unattributed fires and recent fires.",
+              "feature": "Counts one visitor once and shows repeat and unattributed fires for troubleshooting. Works across domains.",
+              "advantage": "Clean conversion counts even when your thank-you page is elsewhere.",
+              "benefit": "You see exactly what fired and when.",
+              "promised_land": "Which means you can find a broken pixel in five minutes instead of losing a month of data.",
+              "tags": [
+                "pixel",
+                "conversion",
+                "attribution",
+                "abl_vid"
+              ],
+              "screenshot": {
+                "priority": 3,
+                "why": "Code block plus fire stats; shows attribution health.",
+                "data_needed": "A test with recent fires, some repeats, a few unattributed.",
+                "url_hint": "/tests/[experimentId]"
+              },
+              "children": []
+            },
+            {
+              "name": "Danger Zone",
+              "slug": "draft-danger-zone",
+              "route": "/tests/[experimentId]",
+              "nav_path": "Tests > [test] > Danger Zone",
+              "description": "Archive or delete a draft, with confirmation. Drafts only.",
+              "feature": "Destructive actions are fenced off and confirmed.",
+              "advantage": "Clean up drafts safely.",
+              "benefit": "Live tests are never deleted by mistake.",
+              "promised_land": "Which means your old test history stays around for the next time you need it.",
+              "tags": [
+                "archive",
+                "delete",
+                "draft"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Create another test and Project dashboard buttons",
+              "slug": "test-page-shortcuts",
+              "route": "/tests/[experimentId]",
+              "nav_path": "Tests > [test] > header",
+              "description": "Header buttons to start another test or jump to the project dashboard, plus a breadcrumb project switcher.",
+              "feature": "The next test is one click from the last.",
+              "advantage": "Keep a testing streak going.",
+              "benefit": "Testing becomes a habit.",
+              "promised_land": "Which means your funnel improves every week, not once a year.",
+              "tags": [
+                "shortcuts",
+                "breadcrumb"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Link Tracking / Rotators",
+      "slug": "link-tracking",
+      "nav_path": "Sidebar > Link Tracking / Rotators",
+      "summary": "Tracked direct links and traffic rotators with campaigns, per-destination clicks, and conversions, without a winner calculation.",
+      "features": [
+        {
+          "name": "Link library",
+          "slug": "link-library",
+          "route": "/links",
+          "nav_path": "Sidebar > Link Tracking / Rotators",
+          "description": "All tracked links for a project, with summary cards, search, filters, and a campaign tree.",
+          "feature": "Cards show links, active routes, raw clicks, first-time clicks, and conversions for any date range.",
+          "advantage": "Every campaign link and its results live in one place.",
+          "benefit": "You see which ad, email, or text is sending buyers.",
+          "promised_land": "Which means you put more money behind the link that sells and cut the one that doesn't.",
+          "tags": [
+            "links",
+            "library",
+            "rotators",
+            "campaigns",
+            "clicks"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Dashboard-style library with cards, chart, and campaign tree.",
+            "data_needed": "A project with 10+ links across 2-3 campaigns, real clicks and conversions.",
+            "url_hint": "/links"
+          },
+          "children": [
+            {
+              "name": "Search and filters",
+              "slug": "link-search-filters",
+              "route": "/links",
+              "nav_path": "Link Tracking / Rotators > toolbar",
+              "description": "Search by link, route, campaign, category, subcategory, or destination; filter by type and status.",
+              "feature": "Search reaches destinations too, not just names.",
+              "advantage": "Find any link in seconds.",
+              "benefit": "Big libraries stay usable.",
+              "promised_land": "Which means the link from last spring's launch is still one search away.",
+              "tags": [
+                "search",
+                "filter",
+                "direct",
+                "rotator"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Folders & filters campaign tree",
+              "slug": "link-campaign-tree",
+              "route": "/links",
+              "nav_path": "Link Tracking / Rotators > Folders & filters",
+              "description": "Campaigns, categories, and subcategories as a folder tree; Organize link campaigns to archive or restore.",
+              "feature": "Campaign plus two optional label levels. Hiding labels never stops traffic.",
+              "advantage": "Hundreds of links stay sorted.",
+              "benefit": "You see results per campaign.",
+              "promised_land": "Which means you can answer \"which launch paid off?\" without a spreadsheet.",
+              "tags": [
+                "campaigns",
+                "categories",
+                "folders",
+                "organize"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Date range picker",
+              "slug": "link-date-range",
+              "route": "/links",
+              "nav_path": "Link Tracking / Rotators > date picker",
+              "description": "Today, Yesterday, Last 7 days, Last 30 days, This year, Last year, or a custom range.",
+              "feature": "Day boundaries follow your workspace timezone.",
+              "advantage": "Reports match your business day.",
+              "benefit": "No off-by-one-day confusion.",
+              "promised_land": "Which means your Monday numbers are Monday's numbers.",
+              "tags": [
+                "date range",
+                "timezone",
+                "reporting"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Link row actions",
+              "slug": "link-row-actions",
+              "route": "/links",
+              "nav_path": "Link Tracking / Rotators > [link] > … menu",
+              "description": "Pause routing, Resume routing, and Archive link.",
+              "feature": "Stop traffic on a bad link in one click.",
+              "advantage": "Fast control during a live campaign.",
+              "benefit": "A broken offer gets switched off now.",
+              "promised_land": "Which means a mistake in an ad costs minutes, not a weekend.",
+              "tags": [
+                "pause",
+                "resume",
+                "archive"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Archived links and campaigns",
+              "slug": "links-archived",
+              "route": "/links/archived",
+              "nav_path": "Link Tracking / Rotators > Archived",
+              "description": "Archived links and campaigns, restorable with history intact.",
+              "feature": "Archive keeps every click and conversion.",
+              "advantage": "Tidy library, no data lost.",
+              "benefit": "Old campaigns come back whole.",
+              "promised_land": "Which means you can rerun last year's winner with its proof still attached.",
+              "tags": [
+                "archive",
+                "restore",
+                "history"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Tracked link builder",
+          "slug": "link-builder",
+          "route": "/links/new",
+          "nav_path": "Link Tracking / Rotators > New link",
+          "description": "Name, organize, choose a public address, route traffic, and set the attribution window.",
+          "feature": "One form builds a direct link or a rotator on a hosted or branded address.",
+          "advantage": "Launch a trackable campaign link in a minute.",
+          "benefit": "Every click is counted before it reaches your page.",
+          "promised_land": "Which means you finally know which traffic source pays, not just which one clicks.",
+          "tags": [
+            "link builder",
+            "new link",
+            "tracking link",
+            "utm"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Multi-step builder with address, routing, and weights.",
+            "data_needed": "A rotator with 3 destinations, weights 50/30/20, a branded domain.",
+            "url_hint": "/links/new"
+          },
+          "children": [
+            {
+              "name": "Direct link",
+              "slug": "direct-link",
+              "route": "/links/new",
+              "nav_path": "New link > Route the traffic",
+              "description": "One public URL sends every click to one destination.",
+              "feature": "Tracks clicks and conversions without a test.",
+              "advantage": "Measure any campaign link.",
+              "benefit": "You see what each link earns.",
+              "promised_land": "Which means your email and ad links finally report back.",
+              "tags": [
+                "direct link",
+                "redirect"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Link rotator",
+              "slug": "link-rotator",
+              "route": "/links/new",
+              "nav_path": "New link > Route the traffic",
+              "description": "One public URL spreads traffic across two to five destinations by percentage.",
+              "feature": "Split traffic without building a test; see results per destination.",
+              "advantage": "Spread traffic across offers or pages from one link.",
+              "benefit": "One link in your ad; you steer where it goes.",
+              "promised_land": "Which means you can shift traffic between offers without touching a single live ad.",
+              "tags": [
+                "rotator",
+                "traffic split",
+                "weights"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Sticky or rotate-every-click",
+              "slug": "returning-visitor-behavior",
+              "route": "/links/new",
+              "nav_path": "New link > Route the traffic",
+              "description": "Sticky destination keeps returning visitors on their first page; Rotate every click reapplies weights each time.",
+              "feature": "You choose clean comparisons or pure spreading.",
+              "advantage": "The rotator behaves the way the campaign needs.",
+              "benefit": "Returning visitors are handled on purpose.",
+              "promised_land": "Which means a repeat visitor does not bounce between offers and get confused.",
+              "tags": [
+                "sticky",
+                "returning visitor",
+                "rotation"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Pretty link with slug check",
+              "slug": "pretty-link",
+              "route": "/links/new",
+              "nav_path": "New link > Choose the public address",
+              "description": "A readable slug on the hosted domain or your branded subdomain, with Check slug.",
+              "feature": "Readable, branded URLs; the slug is checked before you save.",
+              "advantage": "Links people trust and remember.",
+              "benefit": "Your brand is in every link.",
+              "promised_land": "Which means more people click, because the link looks like you and not like spam.",
+              "tags": [
+                "pretty link",
+                "slug",
+                "vanity url",
+                "branded"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Short link for SMS",
+              "slug": "sms-short-link",
+              "route": "/links/new",
+              "nav_path": "New link > Choose the public address",
+              "description": "A short generated code on a shared short domain for text messages. Shows Coming soon until enabled.",
+              "feature": "Built for the tight space in a text message.",
+              "advantage": "Trackable links in SMS campaigns.",
+              "benefit": "Text traffic gets measured like email traffic.",
+              "promised_land": "Which means your SMS list stops being a black box.",
+              "tags": [
+                "sms",
+                "short link",
+                "text message",
+                "coming soon"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Attribution window",
+              "slug": "link-attribution-window",
+              "route": "/links/new",
+              "nav_path": "New link > Attribution",
+              "description": "7, 14, 30, 60, or 90 days for crediting conversions to a click.",
+              "feature": "Match the window to how long your buyers take.",
+              "advantage": "Credit lands on the right link.",
+              "benefit": "Slow buyers still count.",
+              "promised_land": "Which means a link that sells over a month gets the credit it earned.",
+              "tags": [
+                "attribution",
+                "window",
+                "credit"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Link detail",
+          "slug": "link-detail",
+          "route": "/links/[linkId]",
+          "nav_path": "Link Tracking / Rotators > [link]",
+          "description": "Type, status (Live, Paused, Archived), primary URL, and Overview, Destinations, Conversion Pixel, and Settings tabs.",
+          "feature": "One page for a link's results, routing, pixel, and settings.",
+          "advantage": "Manage and measure a link without leaving the page.",
+          "benefit": "You see how the link is doing and fix it on the spot.",
+          "promised_land": "Which means you can tune a live campaign in the middle of the day.",
+          "tags": [
+            "link detail",
+            "tabs",
+            "status"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Per-destination performance plus daily trend chart.",
+            "data_needed": "A rotator with 3 destinations, 30 days of clicks and conversions.",
+            "url_hint": "/links/[linkId]"
+          },
+          "children": [
+            {
+              "name": "Overview tab with daily trend",
+              "slug": "link-overview",
+              "route": "/links/[linkId]",
+              "nav_path": "[link] > Overview",
+              "description": "Raw, first-time, and repeat clicks; unique conversions; pixel fires; conversion rate; per-destination performance; recent conversions; daily trend chart.",
+              "feature": "Splits clicks into first-time and repeat, and shows each destination on its own.",
+              "advantage": "You see which destination converts, not just which one clicks.",
+              "benefit": "Trends show up day by day.",
+              "promised_land": "Which means you catch a dying offer the day it drops, not at month end.",
+              "tags": [
+                "overview",
+                "chart",
+                "trend",
+                "clicks",
+                "conversions"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Destinations tab",
+              "slug": "link-destinations",
+              "route": "/links/[linkId]",
+              "nav_path": "[link] > Destinations",
+              "description": "Change destination URLs and rotator weights without changing the public link.",
+              "feature": "Swap the page behind a live link; ads and emails keep working.",
+              "advantage": "No re-sending, no re-approving ads.",
+              "benefit": "The link in the wild stays the same.",
+              "promised_land": "Which means you fix a broken page without touching a single ad or email.",
+              "tags": [
+                "destinations",
+                "weights",
+                "edit"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Link conversion pixel",
+              "slug": "link-conversion-pixel",
+              "route": "/links/[linkId]",
+              "nav_path": "[link] > Conversion Pixel",
+              "description": "One pixel for every destination, with Exact click, Latest click, and Unattributed labels plus attribution health.",
+              "feature": "Labels how each conversion was matched; only the first attributed conversion counts as unique.",
+              "advantage": "Honest conversion counts per link.",
+              "benefit": "You see how solid each credit is.",
+              "promised_land": "Which means you can trust the report enough to move budget on it.",
+              "tags": [
+                "pixel",
+                "attribution",
+                "exact click",
+                "latest click"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Settings tab",
+              "slug": "link-settings",
+              "route": "/links/[linkId]",
+              "nav_path": "[link] > Settings",
+              "description": "Organization, returning-visitor behavior, attribution window, and primary pretty URL.",
+              "feature": "Adjust behavior after launch.",
+              "advantage": "Links grow with the campaign.",
+              "benefit": "No rebuilding links from scratch.",
+              "promised_land": "Which means one link can serve a campaign for years.",
+              "tags": [
+                "settings",
+                "slug",
+                "attribution"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Published route aliases",
+              "slug": "route-aliases",
+              "route": "/links/[linkId]",
+              "nav_path": "[link] > Published route aliases",
+              "description": "Every URL the link has ever published; old slugs and domains keep working.",
+              "feature": "Changing a slug or domain never breaks old links.",
+              "advantage": "Old ads, emails, and posts still land.",
+              "benefit": "Nothing you ever sent goes dead.",
+              "promised_land": "Which means you can rename a link without fear of a single lost click.",
+              "tags": [
+                "aliases",
+                "redirects",
+                "slug change"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Unavailable link page",
+          "slug": "link-unavailable-page",
+          "route": "/go/unavailable",
+          "nav_path": "Public",
+          "description": "A clear page shown when a link, project, or campaign is paused or archived.",
+          "feature": "Visitors see a neutral page, not a raw error.",
+          "advantage": "A paused link does not look broken.",
+          "benefit": "Your brand looks tidy even when a link is off.",
+          "promised_land": "Which means a paused promo never makes you look careless.",
+          "tags": [
+            "unavailable",
+            "error page",
+            "paused link"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Domains",
+      "slug": "domains",
+      "nav_path": "Avatar menu > Domains",
+      "summary": "Branded tracking subdomains for links and project domains that give page tests their context and snippet status.",
+      "features": [
+        {
+          "name": "Branded tracking subdomain",
+          "slug": "tracking-domain",
+          "route": "/domains",
+          "nav_path": "Avatar menu > Domains > Connect a tracking subdomain",
+          "description": "Connect a subdomain like go.example.com with DNS records to add and a Check DNS button.",
+          "feature": "Your links carry your brand. Website and email stay where they are. Hosted /go/ links work during setup.",
+          "advantage": "Branded links with no risk to your main site.",
+          "benefit": "Every tracked link looks like yours.",
+          "promised_land": "Which means people click with confidence because the link matches the brand they know.",
+          "tags": [
+            "branded domain",
+            "subdomain",
+            "dns",
+            "custom domain"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "DNS records table and status badge.",
+            "data_needed": "One active branded subdomain and one in Needs DNS.",
+            "url_hint": "/domains"
+          },
+          "children": []
+        },
+        {
+          "name": "Connect from The CRM Platform Domain Manager",
+          "slug": "domain-manager-connect",
+          "route": "(Domain Manager)",
+          "nav_path": "The CRM Platform Domain Manager > Testing tile",
+          "description": "Pick the Testing tile, a project, and a subdomain. Domain Manager adds the DNS record when it manages your DNS.",
+          "feature": "DNS can be handled for you.",
+          "advantage": "No copy-pasting records.",
+          "benefit": "Branded links in a few clicks.",
+          "promised_land": "Which means you get branded tracking without calling your web person.",
+          "tags": [
+            "domain manager",
+            "dns",
+            "the crm platform"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Tracking domain home page",
+          "slug": "tracking-domain-home",
+          "route": "/tracking-domain-home",
+          "nav_path": "Public",
+          "description": "Visiting a tracking subdomain with no link shows a neutral page.",
+          "feature": "No error page on your own subdomain.",
+          "advantage": "Your subdomain looks finished.",
+          "benefit": "Curious visitors see nothing broken.",
+          "promised_land": "Which means your brand looks solid from every angle.",
+          "tags": [
+            "tracking domain",
+            "landing",
+            "neutral page"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Project domains and snippet status",
+          "slug": "project-domains",
+          "route": "/domains",
+          "nav_path": "Avatar menu > Domains",
+          "description": "Cards for Domains, Projects, Detected, and Needs setup; list of each domain's project, linked tests, and snippet status.",
+          "feature": "See at a glance which sites have the snippet live.",
+          "advantage": "You spot sites that are not ready for page tests.",
+          "benefit": "Setup gaps get fixed early.",
+          "promised_land": "Which means your optimization tests launch on the first try.",
+          "tags": [
+            "project domains",
+            "snippet",
+            "detected",
+            "status"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Card counts and status list.",
+            "data_needed": "3+ domains, mix of Detected and Needs setup.",
+            "url_hint": "/domains"
+          },
+          "children": []
+        },
+        {
+          "name": "Add domain with connected site picker",
+          "slug": "add-domain-site-picker",
+          "route": "/domains",
+          "nav_path": "Avatar menu > Domains > Add domain",
+          "description": "Pick a Pages or Agent Deploy site connected to your The CRM Platform account, or choose Other URL.",
+          "feature": "Pulls in your The CRM Platform sites. Paste a full page URL and it keeps the host.",
+          "advantage": "No typing or mistyping addresses.",
+          "benefit": "Pages you built in The CRM Platform are ready to test.",
+          "promised_land": "Which means the page you just built is under test minutes later.",
+          "tags": [
+            "add domain",
+            "pages",
+            "agent deploy",
+            "site picker"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Testing Agent",
+      "slug": "agent",
+      "nav_path": "Top bar > Agent",
+      "summary": "Built-in assistant (gated rollout, uses credits) that drafts tests, plans variations, reads outcomes, and prepares changes for your approval.",
+      "features": [
+        {
+          "name": "Agent panel",
+          "slug": "agent-panel",
+          "route": "(any page)",
+          "nav_path": "Top bar > Agent",
+          "description": "Chat with the Agent to find projects and tests, create drafts, plan variations, check setup, and read outcomes.",
+          "feature": "Describe the test in plain words; the Agent builds the draft. It never skips your access or approval.",
+          "advantage": "Tests get set up by talking, not by filling forms.",
+          "benefit": "Your idea becomes a draft in one message.",
+          "promised_land": "Which means the test you have been meaning to run for months gets built tonight.",
+          "tags": [
+            "agent",
+            "ai",
+            "assistant",
+            "chat"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Chat panel with tool activity and approval cards is a standout visual.",
+            "data_needed": "A conversation creating a draft test, showing tool steps and an approval card.",
+            "url_hint": "/dashboard"
+          },
+          "children": [
+            {
+              "name": "Workspace, project, and test context",
+              "slug": "agent-context",
+              "route": "(any page)",
+              "nav_path": "Agent > Workspace / Project / Test",
+              "description": "Pick the workspace, project, and test, or let the Agent choose.",
+              "feature": "The Agent works on the right funnel.",
+              "advantage": "No mixing up clients.",
+              "benefit": "Answers are about the test you mean.",
+              "promised_land": "Which means you can trust what the Agent tells you.",
+              "tags": [
+                "context",
+                "workspace",
+                "project"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Conversation history",
+              "slug": "agent-history",
+              "route": "(any page)",
+              "nav_path": "Agent > History / New conversation",
+              "description": "Saved conversations per workspace; New conversation to change context.",
+              "feature": "Past plans are kept.",
+              "advantage": "Pick up a plan later.",
+              "benefit": "Nothing you worked out is lost.",
+              "promised_land": "Which means the Agent remembers the test ideas you do not.",
+              "tags": [
+                "history",
+                "conversations"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Connect to Superpowers",
+              "slug": "agent-superpowers",
+              "route": "(any page)",
+              "nav_path": "Agent > Connect to Superpowers",
+              "description": "Explains using the same tools in your own AI assistant through your Campaigns connection. No separate API key.",
+              "feature": "Same tools from your coding agent.",
+              "advantage": "Run tests from where you already work.",
+              "benefit": "One connection, many places.",
+              "promised_land": "Which means you can plan a split test without leaving the chat you already live in.",
+              "tags": [
+                "superpowers",
+                "codex",
+                "mcp"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Funnel goals",
+          "slug": "funnel-goals",
+          "route": "/tests/[experimentId]",
+          "nav_path": "Agent / Tests > [test] > Analytics",
+          "description": "One primary objective (conversion, registration, attendance, purchase, or revenue) plus supporting goals, attribution window, and maturity period.",
+          "feature": "Judges a test by the goal that pays, not just the first click. Separates browser purchases from payment-verified ones; never mixes currencies.",
+          "advantage": "A test that wins sign-ups but loses sales cannot fool you.",
+          "benefit": "You see revenue results, not just form fills.",
+          "promised_land": "Which means you keep the page that makes money, not the one that just looks busy.",
+          "tags": [
+            "funnel goals",
+            "revenue",
+            "purchase",
+            "registration",
+            "attendance"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Outcome report with exposed, mature, and pending counts per goal.",
+            "data_needed": "A funnel-goal test with registrations, purchases, and revenue data.",
+            "url_hint": "/tests/[experimentId]"
+          },
+          "children": [
+            {
+              "name": "Funnel outcome report",
+              "slug": "funnel-outcome-report",
+              "route": "/tests/[experimentId]",
+              "nav_path": "Tests > [test] > Analytics",
+              "description": "Exposed, mature, and pending visitors, each goal against everyone who saw the test, with flags for unattributed, out-of-window, and currency mismatches.",
+              "feature": "Waits for outcomes to mature before counting them.",
+              "advantage": "No early calls on slow-to-buy traffic.",
+              "benefit": "The report is honest about what is still pending.",
+              "promised_land": "Which means you do not kill a winner just because its buyers take a week.",
+              "tags": [
+                "outcome report",
+                "maturity",
+                "pending"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Human-approved winner selection",
+              "slug": "funnel-winner-approval",
+              "route": "/tests/[experimentId]",
+              "nav_path": "Tests > [test] > Analytics > Review manual selection",
+              "description": "Pause, Review manual selection, Prepare human approval, then Approve selection only.",
+              "feature": "Records your pick without touching traffic or pages; publishing is a separate approval.",
+              "advantage": "You stay in control of every winner.",
+              "benefit": "Nothing changes on your site without your yes.",
+              "promised_land": "Which means no AI agent can swap your sales page without your say-so.",
+              "tags": [
+                "winner",
+                "approval",
+                "human in the loop"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Testing campaigns (champion plus three)",
+          "slug": "testing-campaigns",
+          "route": "(Agent)",
+          "nav_path": "Agent > testing campaign",
+          "description": "Sequential rounds: the current champion against up to three challengers, with a set policy.",
+          "feature": "Plan many rounds up front: visitors per variation, confidence, minimum improvement, guardrails, timing, round limit, deadline.",
+          "advantage": "Keep improving a page round after round.",
+          "benefit": "Each winner becomes the next champion.",
+          "promised_land": "Which means your page keeps getting better while you work on other things.",
+          "tags": [
+            "testing campaign",
+            "champion",
+            "challenger",
+            "rounds"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Approval previews",
+          "slug": "approval-previews",
+          "route": "(Agent)",
+          "nav_path": "Agent > approval card",
+          "description": "Launches, campaign controls (pause, resume, cancel, advance), and changes show a fixed preview to approve.",
+          "feature": "Approval is tied to the exact proposal. A \"yes\" in chat is not approval.",
+          "advantage": "The AI cannot launch or change anything on its own.",
+          "benefit": "You see exactly what will happen before it happens.",
+          "promised_land": "Which means you get AI speed without handing it the keys to your funnel.",
+          "tags": [
+            "approval",
+            "safety",
+            "proposal",
+            "human in the loop"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Approval card makes the safety story visible.",
+            "data_needed": "A pending launch proposal with its preview.",
+            "url_hint": "/tests/[experimentId]"
+          },
+          "children": []
+        },
+        {
+          "name": "External publishers",
+          "slug": "external-publishers",
+          "route": "/settings/external-publishers/[bindingId]",
+          "nav_path": "Settings > External publishers",
+          "description": "Connect an authorized repository the Agent may publish variations to, with a private setup page and a one-time server-side secret.",
+          "feature": "Connects without exposing credentials to the Agent.",
+          "advantage": "Agent-planned variations can reach your own site repo safely.",
+          "benefit": "Your secrets stay on your server.",
+          "promised_land": "Which means you can let the Agent help ship changes without worrying about who holds your keys.",
+          "tags": [
+            "external publisher",
+            "repository",
+            "integration",
+            "secret"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Webinar outcome connection",
+          "slug": "webinar-outcomes",
+          "route": "(Agent)",
+          "nav_path": "Agent",
+          "description": "Connect Webinar so registration and attendance count as test outcomes, after review and verification.",
+          "feature": "Webinar sign-ups and show-ups become test goals.",
+          "advantage": "Judge a registration page by who actually attends.",
+          "benefit": "You optimize for butts in seats, not just emails.",
+          "promised_land": "Which means your webinar room fills with people who show up and buy.",
+          "tags": [
+            "webinar",
+            "attendance",
+            "registration",
+            "integration"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Chrome Extension",
+      "slug": "chrome-extension",
+      "nav_path": "Avatar menu > Chrome extension",
+      "summary": "Side-panel extension for picking live page elements and saving variation changes.",
+      "features": [
+        {
+          "name": "Extension download and install",
+          "slug": "extension-download",
+          "route": "/chrome-extension",
+          "nav_path": "Avatar menu > Chrome extension",
+          "description": "Download the extension ZIP and load it unpacked, with step-by-step install instructions.",
+          "feature": "Clear steps, no store wait.",
+          "advantage": "Start editing live pages today.",
+          "benefit": "Install takes minutes.",
+          "promised_land": "Which means you are not blocked waiting on a store listing.",
+          "tags": [
+            "chrome extension",
+            "download",
+            "install"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Visual element editor side panel",
+          "slug": "extension-side-panel",
+          "route": "(Chrome side panel)",
+          "nav_path": "Chrome toolbar > Testing side panel",
+          "description": "Detects the snippet, matches the page to its draft, lets you select live elements, upload images, save changes, and see visit and conversion counts.",
+          "feature": "Click the real element on your real page and change it. No code, no page clone.",
+          "advantage": "Build a variation in the time it takes to click a headline.",
+          "benefit": "What you see is what gets tested.",
+          "promised_land": "Which means you test your ideas yourself instead of waiting in line for a developer.",
+          "tags": [
+            "visual editor",
+            "side panel",
+            "element picker",
+            "wysiwyg"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Most visual feature: live page with element selected and side panel open.",
+            "data_needed": "A real sales page with snippet installed and a matching draft.",
+            "url_hint": "/chrome-extension"
+          },
+          "children": []
+        },
+        {
+          "name": "Go to current split tests",
+          "slug": "extension-current-tests",
+          "route": "(Chrome side panel)",
+          "nav_path": "Chrome side panel > Go to current split tests",
+          "description": "Finds tests matching the current page and opens the report in a background tab. Never launches or edits.",
+          "feature": "From any page, jump to its test report.",
+          "advantage": "Check results while browsing your own funnel.",
+          "benefit": "One click from page to proof.",
+          "promised_land": "Which means you always know if the page in front of you is winning.",
+          "tags": [
+            "extension",
+            "reports",
+            "shortcut"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Settings & Profile",
+      "slug": "settings",
+      "nav_path": "Avatar menu > Settings / Profile",
+      "summary": "Workspace info, roles, timezone, shortcuts, and your profile.",
+      "features": [
+        {
+          "name": "Workspace card and roles",
+          "slug": "settings-workspace-roles",
+          "route": "/settings",
+          "nav_path": "Avatar menu > Settings",
+          "description": "Organization name, your role, project count, and what each role can do, with your role marked You.",
+          "feature": "Plain list of who can do what.",
+          "advantage": "Give the right access to the right people.",
+          "benefit": "No surprise edits.",
+          "promised_land": "Which means you can bring in help without handing over the whole funnel.",
+          "tags": [
+            "workspace",
+            "roles",
+            "access"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Workspace timezone",
+          "slug": "workspace-timezone",
+          "route": "/settings",
+          "nav_path": "Avatar menu > Settings > Workspace timezone",
+          "description": "Sets day boundaries used by link reports and date ranges.",
+          "feature": "Reports follow your business day.",
+          "advantage": "Daily numbers line up with your calendar.",
+          "benefit": "No midnight-UTC confusion.",
+          "promised_land": "Which means your daily report matches the day you actually had.",
+          "tags": [
+            "timezone",
+            "settings",
+            "reporting"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Settings shortcuts",
+          "slug": "settings-shortcuts",
+          "route": "/settings",
+          "nav_path": "Avatar menu > Settings > Shortcuts",
+          "description": "Links to Projects, Testing playbook, Chrome extension, and User guide.",
+          "feature": "Common destinations one click away.",
+          "advantage": "Faster setup.",
+          "benefit": "Less hunting.",
+          "promised_land": "Which means you spend your time testing, not clicking around.",
+          "tags": [
+            "shortcuts"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Profile",
+          "slug": "profile",
+          "route": "/profile",
+          "nav_path": "Avatar menu > Profile",
+          "description": "Name, email, workspace role, organization, and what your role can do.",
+          "feature": "Your access in one glance.",
+          "advantage": "You know what you can change.",
+          "benefit": "No guessing why a button is missing.",
+          "promised_land": "Which means fewer \"why can't I click this\" messages to your admin.",
+          "tags": [
+            "profile",
+            "account",
+            "role"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Help & Learning",
+      "slug": "help",
+      "nav_path": "Avatar menu > User Guide / Testing playbook",
+      "summary": "Public User Guide and a practical testing playbook.",
+      "features": [
+        {
+          "name": "Testing playbook",
+          "slug": "testing-playbook",
+          "route": "/playbook",
+          "nav_path": "Avatar menu > Testing playbook",
+          "description": "What to test first, how to read confidence and lift, and setup checks before sending traffic.",
+          "feature": "Short, practical, built into the app.",
+          "advantage": "You pick tests that teach you something.",
+          "benefit": "One clear idea per test.",
+          "promised_land": "Which means your first test gives a real answer instead of a shrug.",
+          "tags": [
+            "playbook",
+            "best practices",
+            "what to test"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Public User Guide",
+          "slug": "user-guide",
+          "route": "/user-guide",
+          "nav_path": "Avatar menu > User Guide",
+          "description": "Searchable guide with a What's New feed and a section for every area. Readable without signing in.",
+          "feature": "Shareable before a teammate even logs in.",
+          "advantage": "Answers without a support ticket.",
+          "benefit": "Every screen explained in plain words.",
+          "promised_land": "Which means your new hire runs their first test on day one.",
+          "tags": [
+            "user guide",
+            "help",
+            "docs",
+            "whats new"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "test-analytics-recommendation",
+    "extension-side-panel",
+    "page-split-test",
+    "link-library",
+    "link-builder",
+    "link-detail",
+    "agent-panel",
+    "funnel-goals",
+    "project-dashboard"
+  ],
+  "motion_moments": [
+    {
+      "slug": "build-split-test",
+      "title": "Build a page split test in seconds",
+      "steps": [
+        "Click Create test",
+        "Choose Split test pages",
+        "Paste Page A and Page B URLs",
+        "Leave 50/50 allocation",
+        "Click create draft and land on the test page"
+      ],
+      "duration_s": 6,
+      "route": "/tests/new/page-split"
+    },
+    {
+      "slug": "extension-edit-headline",
+      "title": "Change a headline on the live page",
+      "steps": [
+        "Open the Testing side panel on a live page",
+        "Click the headline",
+        "Type new headline copy",
+        "Save to Variation B"
+      ],
+      "duration_s": 6,
+      "route": "/chrome-extension"
+    },
+    {
+      "slug": "rotator-weights",
+      "title": "Spread one link across three offers",
+      "steps": [
+        "Click New link",
+        "Choose Link rotator",
+        "Add three destination URLs",
+        "Set weights 50/30/20",
+        "Click Create tracked link"
+      ],
+      "duration_s": 6,
+      "route": "/links/new"
+    },
+    {
+      "slug": "agent-drafts-test",
+      "title": "Ask the Agent to draft a test",
+      "steps": [
+        "Click Agent in the top bar",
+        "Type a request to compare two sales pages with purchases as the goal",
+        "Watch tool activity create the draft",
+        "Approval card appears"
+      ],
+      "duration_s": 7,
+      "route": "/dashboard"
+    }
+  ]
+}

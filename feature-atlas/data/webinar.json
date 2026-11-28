@@ -1,0 +1,2203 @@
+{
+  "app": "Webinar",
+  "slug": "webinar",
+  "site_page": "/webinar/",
+  "tagline": "Record your webinar once. It runs itself, and it feels live.",
+  "elevator_pitch": "Webinar is an automated webinar platform that turns one recording into scheduled events that feel live, with timed chat, offers, polls, reminders, and replays. You script the best version of your presentation once, and every session plays it the same way while the app handles registration, follow-up, and tracking. You get a webinar that sells every day without you presenting each time.",
+  "in_app_guide_route": "/user-guide",
+  "areas": [
+    {
+      "name": "Home",
+      "slug": "home",
+      "nav_path": "Sidebar > Home",
+      "summary": "Your workspace at a glance: registrant and visitor totals, activity charts, and one-click paths to every tool.",
+      "features": [
+        {
+          "name": "Dashboard totals",
+          "slug": "dashboard-totals",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Home",
+          "description": "Registrants and unique visitors for the whole workspace.",
+          "feature": "Two headline numbers: total registrants and real, unique registration-page visitors.",
+          "advantage": "Visitors count unique page views, not raw hits, so the number reflects real people.",
+          "benefit": "You know in one look whether your webinars are pulling people in.",
+          "promised_land": "Which means you open the app and know where you stand before your coffee cools.",
+          "tags": [
+            "dashboard",
+            "totals",
+            "registrants",
+            "visitors"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Activity charts",
+              "slug": "activity-charts",
+              "route": "/dashboard",
+              "nav_path": "Sidebar > Home > Activity",
+              "description": "Registrations and page visits over 7, 14, or 30 days.",
+              "feature": "Charts of daily registrations and page visits with a 7, 14, or 30-day switch.",
+              "advantage": "You see the trend, not just the total, and change the window in one click.",
+              "benefit": "You spot a slow week or a spike the day it happens.",
+              "promised_land": "Which means you fix a stalled promotion this week, not after the month is lost.",
+              "tags": [
+                "chart",
+                "trend",
+                "registrations",
+                "visits"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Clean line or bar charts over time read instantly as a working dashboard.",
+                "data_needed": "30 days of steady registrations and visits across several published webinars; nonzero totals.",
+                "url_hint": "/dashboard"
+              },
+              "children": []
+            },
+            {
+              "name": "Quick actions",
+              "slug": "quick-actions",
+              "route": "/dashboard",
+              "nav_path": "Sidebar > Home > Quick actions",
+              "description": "Tiles to My Webinars, Analytics, Surveys, Polls, Presenters, and Settings, plus New Webinar.",
+              "feature": "A row of shortcut tiles and a New Webinar button on the home screen.",
+              "advantage": "Every main tool is one click from where you land.",
+              "benefit": "You start your next task without hunting through menus.",
+              "promised_land": "Which means the tool gets out of your way and your time goes into the webinar itself.",
+              "tags": [
+                "shortcuts",
+                "new webinar",
+                "navigation"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Webinars",
+      "slug": "webinars",
+      "nav_path": "Sidebar > Webinars",
+      "summary": "Every webinar you own or help run: status, registrants, links, cloning, and per-webinar registrant lists.",
+      "features": [
+        {
+          "name": "My Webinars",
+          "slug": "my-webinars",
+          "route": "/webinars",
+          "nav_path": "Sidebar > Webinars > My Webinars",
+          "description": "A card per webinar with status, registrants, and setup completion, plus workspace totals.",
+          "feature": "A list of every webinar you own, with Published or Draft status, registrant count, and a setup-complete check.",
+          "advantage": "Totals for webinars, published, and registrants sit above the cards, so the whole library reads at a glance.",
+          "benefit": "You see which webinars are live, which are unfinished, and which pull registrants.",
+          "promised_land": "Which means you run a whole library of evergreen events without losing track of any of them.",
+          "tags": [
+            "webinars",
+            "list",
+            "status",
+            "draft",
+            "published"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A grid of webinar cards with status badges shows the product runs many events at once.",
+            "data_needed": "5-8 webinars with real titles, featured images, mixed Published/Draft, varied registrant counts.",
+            "url_hint": "/webinars"
+          },
+          "children": [
+            {
+              "name": "Search and sort",
+              "slug": "webinars-search-sort",
+              "route": "/webinars",
+              "nav_path": "Webinars > My Webinars > Search / Sort",
+              "description": "Find by title; sort by created, updated, views, or registrants.",
+              "feature": "A title search plus six sort orders: recently created, recently updated, most or least viewed, most or least registrants.",
+              "advantage": "You can surface your best and worst performers in one click.",
+              "benefit": "You find the webinar you need in seconds, even with dozens of them.",
+              "promised_land": "Which means your winners get more promotion and your duds get fixed or retired.",
+              "tags": [
+                "search",
+                "sort",
+                "filter",
+                "most viewed"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Edit webinar",
+              "slug": "webinar-edit",
+              "route": "/webinars/[id]/edit",
+              "nav_path": "Webinars > My Webinars > Edit",
+              "description": "Reopens the 11-step setup wizard for that webinar.",
+              "feature": "An Edit button that opens the full setup wizard with everything already filled in.",
+              "advantage": "Every change happens in the same guided place you built it.",
+              "benefit": "You update a date, an offer, or a reminder without starting over.",
+              "promised_land": "Which means your evergreen webinar keeps getting better instead of going stale.",
+              "tags": [
+                "edit",
+                "wizard",
+                "update"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Links shortcut",
+              "slug": "webinar-links-shortcut",
+              "route": "/webinars/[id]/edit?step=11",
+              "nav_path": "Webinars > My Webinars > Links",
+              "description": "Jumps straight to the publish switch, share links, and embed codes.",
+              "feature": "A Links button that opens the Links & Publish step directly.",
+              "advantage": "You skip the wizard and land on the exact link you need.",
+              "benefit": "You grab a registration link or embed code in two clicks.",
+              "promised_land": "Which means promoting a webinar never waits on digging for a URL.",
+              "tags": [
+                "links",
+                "share",
+                "embed",
+                "publish"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Clone webinar",
+              "slug": "webinar-clone",
+              "route": "/webinars",
+              "nav_path": "Webinars > My Webinars > ⋮ > Clone",
+              "description": "Copies a webinar with every setting, a fresh link, and Draft status.",
+              "feature": "One click duplicates schedules, scripted chat, offers, and notifications into a new draft.",
+              "advantage": "The copy gets its own link and starts unpublished, so the original keeps running untouched.",
+              "benefit": "You spin up a new version, a test, or a client event from a proven setup.",
+              "promised_land": "Which means your best webinar becomes a template instead of a one-off.",
+              "tags": [
+                "clone",
+                "duplicate",
+                "copy",
+                "template"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Delete webinar",
+              "slug": "webinar-delete",
+              "route": "/webinars",
+              "nav_path": "Webinars > My Webinars > ⋮ > Delete",
+              "description": "Permanently removes a webinar, its schedules, registrants, and analytics after confirmation.",
+              "feature": "A confirmed delete that clears a webinar and all its data.",
+              "advantage": "A confirmation step guards it, and unpublishing is offered as the safe alternative.",
+              "benefit": "You keep your workspace clean with no leftover data.",
+              "promised_land": "Which means your list only holds events that still matter.",
+              "tags": [
+                "delete",
+                "remove",
+                "cleanup"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Webinar registrants",
+          "slug": "webinar-registrants",
+          "route": "/webinars/[id]/registrants",
+          "nav_path": "Webinars > My Webinars > ⋮ > Registrants",
+          "description": "Everyone registered for one webinar, with session, timezone, and joined status.",
+          "feature": "A per-webinar list of name, email, phone, timezone, session, and whether they joined.",
+          "advantage": "It shows each person against their own session, not a single blended list.",
+          "benefit": "You see exactly who signed up for which session and who showed.",
+          "promised_land": "Which means you know your audience by name, not just by count.",
+          "tags": [
+            "registrants",
+            "attendees",
+            "list",
+            "joined"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Add registrant manually",
+              "slug": "add-registrant",
+              "route": "/webinars/[id]/registrants",
+              "nav_path": "Registrants > Add registrant",
+              "description": "Add a person by hand; they get the same confirmation, reminders, and automations.",
+              "feature": "An Add registrant form for signing someone up yourself.",
+              "advantage": "Manual adds flow through the same reminders and automations as a normal sign-up.",
+              "benefit": "You register a VIP, a client, or a phone lead without asking them to fill a form.",
+              "promised_land": "Which means nobody you invite personally slips through the cracks.",
+              "tags": [
+                "add",
+                "manual",
+                "register",
+                "vip"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Invited Webinars",
+          "slug": "invited-webinars",
+          "route": "/webinars/invited",
+          "nav_path": "Sidebar > Webinars > Invited Webinars",
+          "description": "Webinars where you're on someone else's team, with your role and Control Center link.",
+          "feature": "A list of every webinar where your email is on the event team, with role, invite status, and an Open Control Center button.",
+          "advantage": "Team members see all their assignments in one place instead of digging through emails.",
+          "benefit": "You jump into any webinar you help moderate in one click.",
+          "promised_land": "Which means helping a partner run their event is as easy as running your own.",
+          "tags": [
+            "team",
+            "invited",
+            "moderator",
+            "control center"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Setup Wizard",
+      "slug": "setup-wizard",
+      "nav_path": "Webinars > New Webinar / Edit",
+      "summary": "The 11-step builder that turns one recording into a scheduled, scripted, branded automated webinar.",
+      "features": [
+        {
+          "name": "New Webinar",
+          "slug": "new-webinar",
+          "route": "/webinars/new",
+          "nav_path": "Home or Webinars > New Webinar",
+          "description": "Starts the 11-step wizard; saving Step 1 creates the webinar.",
+          "feature": "A guided builder that walks from title to publish in 11 steps.",
+          "advantage": "Only a title, video, schedule, and publish are required; everything else can wait.",
+          "benefit": "You can publish a working webinar in one sitting.",
+          "promised_land": "Which means your presentation starts working for you today, not after a weekend of setup.",
+          "tags": [
+            "new",
+            "create",
+            "wizard",
+            "setup"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Wizard progress and save",
+              "slug": "wizard-shell",
+              "route": "/webinars/[id]/edit?step=1",
+              "nav_path": "Webinars > My Webinars > Edit > Wizard",
+              "description": "Eleven steps listed on the left with checks, current highlight, and red badges for problems.",
+              "feature": "A guided 11-step setup with Save & Next, Back, Save, and Exit, and progress that survives a refresh.",
+              "advantage": "Steps show done, current, or needs-attention, so you always know what's left.",
+              "benefit": "You build a complete webinar in order without missing a piece.",
+              "promised_land": "Which means you launch with confidence instead of wondering what you forgot.",
+              "tags": [
+                "wizard",
+                "setup",
+                "steps",
+                "progress",
+                "autosave"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "The step rail with checks beside a filled form shows the guided build at a glance.",
+                "data_needed": "A webinar with steps 1-6 checked, one step showing a red badge, current step highlighted.",
+                "url_hint": "/webinars/[id]/edit?step=5"
+              },
+              "children": []
+            },
+            {
+              "name": "Step 1 — Details",
+              "slug": "step-details",
+              "route": "/webinars/[id]/edit?step=1",
+              "nav_path": "Webinars > My Webinars > Edit > Step 1 Details",
+              "description": "Title, description, language, and optional featured image.",
+              "feature": "A title (5-70 characters), description (5-150), language, and featured image.",
+              "advantage": "Length limits keep your title and description tight enough for the registration page.",
+              "benefit": "You set what attendees see first in under a minute.",
+              "promised_land": "Which means your event looks sharp before you've even picked a video.",
+              "tags": [
+                "details",
+                "title",
+                "description",
+                "language",
+                "featured image"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Step 2 — Video",
+              "slug": "step-video",
+              "route": "/webinars/[id]/edit?step=2",
+              "nav_path": "Webinars > My Webinars > Edit > Step 2 Video",
+              "description": "Choose your recording from your Video library, the legacy video library on your account, or a YouTube URL.",
+              "feature": "A video picker with three sources: your Video library, your legacy video library, or a YouTube link.",
+              "advantage": "It pulls from the video libraries you already use, with Replace, Refresh from provider, and Remove.",
+              "benefit": "Your best presentation becomes the engine of an event that runs without you.",
+              "promised_land": "Which means you record it once and it can present on a schedule without you live.",
+              "tags": [
+                "video",
+                "recording",
+                "video",
+                "legacy video",
+                "youtube"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "The 'Choose your video source' modal with thumbnails shows how easy attaching a recording is.",
+                "data_needed": "A Video library with 6+ titled videos and thumbnails.",
+                "url_hint": "/webinars/[id]/edit?step=2"
+              },
+              "children": [
+                {
+                  "name": "Video library",
+                  "slug": "video-source-video",
+                  "route": "/webinars/[id]/edit?step=2",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 2 > Choose your video source > Video Library",
+                  "description": "Search your Video videos or upload a new one.",
+                  "feature": "Direct access to your Video library, with a link to upload a new video there.",
+                  "advantage": "No re-uploading; the video you host already is one click away.",
+                  "benefit": "You attach your recording without moving files around.",
+                  "promised_land": "Which means the hard part, the video, is done the moment you pick it.",
+                  "tags": [
+                    "video.gg",
+                    "library",
+                    "upload"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Legacy video library",
+                  "slug": "video-source-legacy-video",
+                  "route": "/webinars/[id]/edit?step=2",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 2 > Choose your video source > Legacy video library",
+                  "description": "Search, filter by category, and page through recordings in the legacy video library on your account.",
+                  "feature": "A searchable browser for your legacy video library, with category and subcategory filters and paging.",
+                  "advantage": "Recordings still processing or unavailable say why, so you never attach a broken video.",
+                  "benefit": "You find the right recording fast, even in a big library.",
+                  "promised_land": "Which means your existing video archive turns into webinars instead of sitting unused.",
+                  "tags": [
+                    "legacy video",
+                    "library",
+                    "filter",
+                    "category"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "YouTube URL import",
+                  "slug": "video-source-youtube",
+                  "route": "/webinars/[id]/edit?step=2",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 2 > Choose your video source > YouTube URL",
+                  "description": "Paste a YouTube link to use as the webinar video.",
+                  "feature": "An import box for any YouTube URL.",
+                  "advantage": "Works with video you already published, no new hosting needed.",
+                  "benefit": "You turn a YouTube presentation into a scheduled event.",
+                  "promised_land": "Which means a video with a few views becomes a webinar that collects registrants.",
+                  "tags": [
+                    "youtube",
+                    "import",
+                    "url"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Video duration",
+                  "slug": "video-duration",
+                  "route": "/webinars/[id]/edit?step=2",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 2 > Video duration",
+                  "description": "Enter the exact length when the source doesn't report it; session times follow it.",
+                  "feature": "A duration field that drives every session's end time.",
+                  "advantage": "Change it later and upcoming session times update themselves.",
+                  "benefit": "Your sessions end when the video ends, not at a guessed time.",
+                  "promised_land": "Which means attendees never hit a dead room or a cut-off pitch.",
+                  "tags": [
+                    "duration",
+                    "length",
+                    "end time"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Step 3 — Presenters",
+              "slug": "step-presenters",
+              "route": "/webinars/[id]/edit?step=3",
+              "nav_path": "Webinars > My Webinars > Edit > Step 3 Presenters",
+              "description": "Attach hosts, presenters, and moderators and send each their invite and Control Center link.",
+              "feature": "Pick people from your Presenters list or create one here, and set each role for this webinar.",
+              "advantage": "Each person gets a personal invite link and a private Control Center link; no account needed.",
+              "benefit": "Your team is set up and invited from inside the webinar setup.",
+              "promised_land": "Which means a moderator can run a session you are not able to attend.",
+              "tags": [
+                "presenters",
+                "team",
+                "moderator",
+                "host",
+                "invite"
+              ],
+              "screenshot": null,
+              "children": [
+                {
+                  "name": "Team invite page",
+                  "slug": "team-invite",
+                  "route": "/invite/[moderatorToken]",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 3 > Invite link",
+                  "description": "A branded page where invitees accept or decline.",
+                  "feature": "A simple accept or decline page for each invited team member.",
+                  "advantage": "No sign-up required, so helpers join in seconds.",
+                  "benefit": "You get a yes from your moderator without a support ticket.",
+                  "promised_land": "Which means building a team never stalls on logins.",
+                  "tags": [
+                    "invite",
+                    "accept",
+                    "decline",
+                    "team"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Step 4 — Schedule",
+              "slug": "step-schedule",
+              "route": "/webinars/[id]/edit?step=4",
+              "nav_path": "Webinars > My Webinars > Edit > Step 4 Schedule",
+              "description": "Recurring schedules, one-time sessions, and schedule rules.",
+              "feature": "Sessions that repeat daily, on weekdays, weekends, or a chosen weekday every 1-4 weeks, plus one-time dates.",
+              "advantage": "Sessions can repeat within the day and never end, generating on a rolling 30-day window.",
+              "benefit": "Your webinar runs on a calendar you set once.",
+              "promised_land": "Which means your best pitch plays to a fresh room every day without you in the chair.",
+              "tags": [
+                "schedule",
+                "recurring",
+                "evergreen",
+                "sessions",
+                "timezone"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Schedule builder with day pickers and a session preview shows the evergreen engine.",
+                "data_needed": "A recurring weekday schedule with two start times, a timezone set, and a preview of upcoming sessions.",
+                "url_hint": "/webinars/[id]/edit?step=4"
+              },
+              "children": [
+                {
+                  "name": "Recurring schedule",
+                  "slug": "recurring-schedule",
+                  "route": "/webinars/[id]/edit?step=4",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 4 > Recurring schedule",
+                  "description": "Pick days, start time, repeats within the day, end date or never-ending.",
+                  "feature": "A repeat rule with every 15, 30, or 60-minute options and a never-ending switch.",
+                  "advantage": "One rule creates every future session for you.",
+                  "benefit": "You never schedule the same webinar twice.",
+                  "promised_land": "Which means your calendar fills itself while you work on the next offer.",
+                  "tags": [
+                    "recurring",
+                    "never-ending",
+                    "repeat",
+                    "evergreen"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "One-time session",
+                  "slug": "one-time-session",
+                  "route": "/webinars/[id]/edit?step=4",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 4 > One-time session",
+                  "description": "Pick an exact date and time.",
+                  "feature": "A single dated session alongside or instead of a recurring rule.",
+                  "advantage": "Launch events and special dates live next to your evergreen sessions.",
+                  "benefit": "You run a big launch-day event from the same webinar.",
+                  "promised_land": "Which means one setup handles both your everyday funnel and your big moments.",
+                  "tags": [
+                    "one-time",
+                    "date",
+                    "launch"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Registrant's own timezone",
+                  "slug": "registrant-timezone",
+                  "route": "/webinars/[id]/edit?step=4",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 4 > Timezone",
+                  "description": "Use a fixed timezone or each registrant's own.",
+                  "feature": "A timezone option that can follow each visitor's local clock.",
+                  "advantage": "Visitors see session times that make sense where they live.",
+                  "benefit": "More people pick a time they can actually attend.",
+                  "promised_land": "Which means a global audience shows up instead of doing time-zone math and giving up.",
+                  "tags": [
+                    "timezone",
+                    "local time",
+                    "global"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Late attendance and insertion point",
+                  "slug": "late-attendance",
+                  "route": "/webinars/[id]/edit?step=4",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 4 > Schedule Settings > Late attendance",
+                  "description": "Late arrivals join up to a max join time and skip to your insertion point.",
+                  "feature": "A late-join window plus an insertion point that fast-forwards latecomers.",
+                  "advantage": "Running sessions stay on the registration page as 'Happening now — join in progress'.",
+                  "benefit": "Late visitors still see your pitch instead of bouncing.",
+                  "promised_land": "Which means the person who clicked five minutes late still becomes a buyer.",
+                  "tags": [
+                    "late attendance",
+                    "insertion point",
+                    "join in progress"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Just-in-time sessions",
+                  "slug": "just-in-time",
+                  "route": "/webinars/[id]/edit?step=4",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 4 > Schedule Settings > Just-in-time",
+                  "description": "Always offers a session starting a few minutes from now.",
+                  "feature": "A rolling session that starts shortly after any visitor arrives.",
+                  "advantage": "Hot visitors never wait days for the next slot.",
+                  "benefit": "You catch people while their interest is highest.",
+                  "promised_land": "Which means fewer registrants go cold before your webinar starts.",
+                  "tags": [
+                    "just-in-time",
+                    "instant",
+                    "on demand"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Session display rules",
+                  "slug": "session-rules",
+                  "route": "/webinars/[id]/edit?step=4",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 4 > Schedule Settings",
+                  "description": "Limit sessions and days shown, block last-minute sign-ups, hide night slots.",
+                  "feature": "Rules that shape which sessions visitors can pick.",
+                  "advantage": "You control the choice so it looks planned and never overwhelming.",
+                  "benefit": "Visitors see a clean short list of good times.",
+                  "promised_land": "Which means your event feels like a real scheduled show, not a video on a loop.",
+                  "tags": [
+                    "rules",
+                    "limit",
+                    "night",
+                    "cutoff"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Block holidays",
+                  "slug": "block-holidays",
+                  "route": "/webinars/[id]/edit?step=4",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 4 > Schedule Settings > Block holidays",
+                  "description": "Add a whole country's public holidays in one click.",
+                  "feature": "A one-click holiday blocker by country, plus custom date ranges.",
+                  "advantage": "No hand-entering dozens of dates each year.",
+                  "benefit": "No sessions run to an empty room on Christmas.",
+                  "promised_land": "Which means your holidays stay yours and your show-up rates stay honest.",
+                  "tags": [
+                    "holidays",
+                    "blackout",
+                    "country"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Reschedule warnings",
+                  "slug": "reschedule-notices",
+                  "route": "/webinars/[id]/edit?step=4",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 4 > Save",
+                  "description": "Changing a schedule with registrants warns you and notifies affected people.",
+                  "feature": "A warning plus automatic rescheduling or cancellation notices.",
+                  "advantage": "Registrants hear about changes without you writing an email.",
+                  "benefit": "You can change your schedule without stranding anyone.",
+                  "promised_land": "Which means you adjust freely and keep your audience's trust.",
+                  "tags": [
+                    "reschedule",
+                    "cancel",
+                    "notice"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Step 5 — Engage",
+              "slug": "step-engage",
+              "route": "/webinars/[id]/edit?step=5",
+              "nav_path": "Webinars > My Webinars > Edit > Step 5 Engage",
+              "description": "Thirteen tabs to script the room: chat, offers, polls, alerts, files, and more.",
+              "feature": "A timeline of scripted moments that play identically in every session.",
+              "advantage": "Late arrivals see the history they would have seen live, so the room always feels busy and real.",
+              "benefit": "Every session gets your best-ever chat, offer timing, and energy.",
+              "promised_land": "Which means your automated webinar sells like your best live night, every night.",
+              "tags": [
+                "engage",
+                "script",
+                "timeline",
+                "interactions"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Tabbed engagement builder with timed chat lines and offers is the heart of the product.",
+                "data_needed": "A webinar with 20+ scripted chat lines at varied timestamps, an offer, and a poll attached.",
+                "url_hint": "/webinars/[id]/edit?step=5"
+              },
+              "children": [
+                {
+                  "name": "View Experience",
+                  "slug": "engage-view-experience",
+                  "route": "/webinars/[id]/edit?step=5",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 5 > View Experience",
+                  "description": "Allow or block pausing, fullscreen, and avatars.",
+                  "feature": "Switches that control what attendees can do with the player.",
+                  "advantage": "Blocking pause keeps the event feeling live.",
+                  "benefit": "The room behaves the way you want, every time.",
+                  "promised_land": "Which means attendees stay in the moment instead of skipping to the end.",
+                  "tags": [
+                    "pause",
+                    "fullscreen",
+                    "avatars",
+                    "player"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Live Chat script",
+                  "slug": "engage-live-chat",
+                  "route": "/webinars/[id]/edit?step=5",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 5 > Live Chat",
+                  "description": "Scripted chat lines with time, name, role, and Chat or Question mode.",
+                  "feature": "A timed chat script with CSV import/export and copy from another webinar.",
+                  "advantage": "Write the chat once and reuse it across webinars in bulk.",
+                  "benefit": "Every session opens with a lively, on-topic chat.",
+                  "promised_land": "Which means nobody walks into a silent room and wonders if they're alone.",
+                  "tags": [
+                    "chat",
+                    "script",
+                    "csv",
+                    "import",
+                    "export"
+                  ],
+                  "screenshot": {
+                    "priority": 2,
+                    "why": "A timeline of chat lines with timestamps and roles shows the scripted-live mechanism.",
+                    "data_needed": "25+ realistic chat lines, mixed Attendee/Host roles and a few Questions.",
+                    "url_hint": "/webinars/[id]/edit?step=5"
+                  },
+                  "children": []
+                },
+                {
+                  "name": "User Chat",
+                  "slug": "engage-user-chat",
+                  "route": "/webinars/[id]/edit?step=5",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 5 > User Chat",
+                  "description": "Turn real attendee chat and Q&A on or off; require moderation.",
+                  "feature": "Controls for live attendee chat, Q&A, and a moderation queue.",
+                  "advantage": "Real messages can wait for approval before anyone sees them.",
+                  "benefit": "Real people can talk while you keep the room clean.",
+                  "promised_land": "Which means you get real engagement without the risk of a troll hijacking your pitch.",
+                  "tags": [
+                    "chat",
+                    "moderation",
+                    "qa",
+                    "attendee chat"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Sticky Messages",
+                  "slug": "engage-sticky",
+                  "route": "/webinars/[id]/edit?step=5",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 5 > Sticky Messages",
+                  "description": "Pinned notes at the top of chat for a time window.",
+                  "feature": "A pinned banner in chat that shows between set times.",
+                  "advantage": "Key info stays visible while chat scrolls past.",
+                  "benefit": "Attendees never miss the link or reminder that matters.",
+                  "promised_land": "Which means your most important message gets read, not buried.",
+                  "tags": [
+                    "pinned",
+                    "sticky",
+                    "chat"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Featured Comments",
+                  "slug": "engage-featured-comments",
+                  "route": "/webinars/[id]/edit?step=5",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 5 > Featured Comments",
+                  "description": "Short announcements shown over the video.",
+                  "feature": "Timed text overlays on top of the player.",
+                  "advantage": "The message appears where every eye already is.",
+                  "benefit": "You call attention to a bonus or deadline at the right second.",
+                  "promised_land": "Which means your big moments land even for attendees who ignore chat.",
+                  "tags": [
+                    "announcement",
+                    "overlay",
+                    "featured"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Offers",
+                  "slug": "engage-offers",
+                  "route": "/webinars/[id]/edit?step=5",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 5 > Offers",
+                  "description": "Timed offer cards with price, image, button, countdown, and in-chat card.",
+                  "feature": "Offers with headline, text, image, price in 26 currencies, and a button, shown for a window or until the end.",
+                  "advantage": "An optional urgency countdown and a sticky or repeating chat card, with every click tracked.",
+                  "benefit": "Your buy button appears at the exact moment of the pitch.",
+                  "promised_land": "Which means sales happen while the excitement is peaking, not after it fades.",
+                  "tags": [
+                    "offer",
+                    "cta",
+                    "buy button",
+                    "countdown",
+                    "currency"
+                  ],
+                  "screenshot": {
+                    "priority": 1,
+                    "why": "An offer card with image, price, and countdown over the video is the money shot.",
+                    "data_needed": "An offer with product image, price, button text, countdown enabled, timed to mid-video.",
+                    "url_hint": "/webinars/[id]/edit?step=5"
+                  },
+                  "children": []
+                },
+                {
+                  "name": "Polls",
+                  "slug": "engage-polls",
+                  "route": "/webinars/[id]/edit?step=5",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 5 > Polls",
+                  "description": "Attach saved polls with open and close times.",
+                  "feature": "Your reusable polls placed on the webinar timeline.",
+                  "advantage": "Build a poll once, drop it into any webinar.",
+                  "benefit": "Attendees answer questions right in the room.",
+                  "promised_land": "Which means passive viewers become active participants who stay longer.",
+                  "tags": [
+                    "polls",
+                    "timeline",
+                    "interaction"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Simulated Alerts",
+                  "slug": "engage-alerts",
+                  "route": "/webinars/[id]/edit?step=5",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 5 > Simulated Alerts",
+                  "description": "'{name} just purchased {product}' pop-ups on a schedule.",
+                  "feature": "Timed purchase-style pop-ups with name and product fields.",
+                  "advantage": "They show the same way in every session, on cue.",
+                  "benefit": "Your offer feels like something others are acting on.",
+                  "promised_land": "Which means hesitant viewers feel safe following the crowd.",
+                  "tags": [
+                    "alerts",
+                    "social proof",
+                    "popup"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Attendee counter",
+                  "slug": "engage-attendees",
+                  "route": "/webinars/[id]/edit?step=5",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 5 > Attendees",
+                  "description": "A dynamic attendee count that climbs to a peak and tapers off, or hidden.",
+                  "feature": "A simulated attendee count with a peak and taper, the same for every viewer.",
+                  "advantage": "It follows a natural curve instead of a static number.",
+                  "benefit": "The room looks like an event people came to.",
+                  "promised_land": "Which means new arrivals feel they've found something worth staying for.",
+                  "tags": [
+                    "attendees",
+                    "count",
+                    "dynamic"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "File Sharing",
+                  "slug": "engage-files",
+                  "route": "/webinars/[id]/edit?step=5",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 5 > File Sharing",
+                  "description": "Handouts that appear in the room's Files tab on schedule.",
+                  "feature": "Timed downloads released during the webinar.",
+                  "advantage": "Files show up when you talk about them, not before.",
+                  "benefit": "Attendees get your worksheet right when they need it.",
+                  "promised_land": "Which means people stay to the end to collect the goods.",
+                  "tags": [
+                    "files",
+                    "handouts",
+                    "downloads"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "External URLs",
+                  "slug": "engage-urls",
+                  "route": "/webinars/[id]/edit?step=5",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 5 > External URLs",
+                  "description": "A link shown at a set moment as a dismissible card.",
+                  "feature": "A timed link card attendees can click or close.",
+                  "advantage": "The link appears at the exact point you mention it.",
+                  "benefit": "You send people to a page mid-webinar without them typing a URL.",
+                  "promised_land": "Which means more of them actually visit the page you care about.",
+                  "tags": [
+                    "url",
+                    "link",
+                    "card"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Embeds",
+                  "slug": "engage-embeds",
+                  "route": "/webinars/[id]/edit?step=5",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 5 > Embeds",
+                  "description": "Sandboxed custom HTML on the registration, confirmation, or live page.",
+                  "feature": "A place for your own HTML snippets on attendee pages.",
+                  "advantage": "Snippets run sandboxed, so they can't break the page.",
+                  "benefit": "You add a tracking pixel or widget without a developer.",
+                  "promised_land": "Which means your webinar pages plug into the rest of your marketing.",
+                  "tags": [
+                    "embed",
+                    "html",
+                    "pixel",
+                    "custom code"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Replay settings",
+                  "slug": "engage-replay",
+                  "route": "/webinars/[id]/edit?step=5",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 5 > Replay",
+                  "description": "Turn on replays: replica of the live show or a different video, with expiry.",
+                  "feature": "Replay options with a full replica or a different video, and expiry Never or after N hours/days.",
+                  "advantage": "Expiry counts from each registrant's own session end, so everyone gets the same fair window.",
+                  "benefit": "No-shows get a second chance to see your pitch.",
+                  "promised_land": "Which means the people who missed it still turn into buyers.",
+                  "tags": [
+                    "replay",
+                    "expiry",
+                    "replica"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Step 6 — Notifications",
+              "slug": "step-notifications",
+              "route": "/webinars/[id]/edit?step=6",
+              "nav_path": "Webinars > My Webinars > Edit > Step 6 Notifications",
+              "description": "Welcome, reminders, live nudges, and replay follow-ups by email or SMS.",
+              "feature": "Up to 4 pre-webinar reminders, a last-minute reminder, a live nudge, and up to 3 replay follow-ups.",
+              "advantage": "Every message is timed from each person's own session and shown in their own timezone.",
+              "benefit": "Registrants get reminded at the right moments without you sending anything.",
+              "promised_land": "Which means more of the people who signed up actually show up.",
+              "tags": [
+                "notifications",
+                "reminders",
+                "email",
+                "sms",
+                "follow-up"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Message cards with timing, channel, and variables show a full reminder sequence.",
+                "data_needed": "Welcome plus 3 reminders and 2 replay follow-ups filled in, with open/click counts on cards.",
+                "url_hint": "/webinars/[id]/edit?step=6"
+              },
+              "children": [
+                {
+                  "name": "Message editor and variables",
+                  "slug": "notification-editor",
+                  "route": "/webinars/[id]/edit?step=6",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 6 > Edit a message",
+                  "description": "Subject, message, Email or SMS, click-to-insert variables, and Send test.",
+                  "feature": "An editor with variables like {first_name}, {date}, {link}, and {replay}, plus an SMS segment counter.",
+                  "advantage": "Send test previews against your next real session with sample data.",
+                  "benefit": "Each reminder feels personal and correct before it goes out.",
+                  "promised_land": "Which means you trust your reminders instead of re-checking them before every event.",
+                  "tags": [
+                    "editor",
+                    "variables",
+                    "sms",
+                    "send test",
+                    "merge tags"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Open and click tracking",
+                  "slug": "notification-tracking",
+                  "route": "/webinars/[id]/edit?step=6",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 6 > Message card",
+                  "description": "Emails track opens and clicks, shown on each card with a reset.",
+                  "feature": "Per-message open and click counts.",
+                  "advantage": "Stats sit right on the message you're editing.",
+                  "benefit": "You see which reminder works and which to rewrite.",
+                  "promised_land": "Which means your show-up rate improves with every tweak.",
+                  "tags": [
+                    "opens",
+                    "clicks",
+                    "tracking"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Use existing email senders",
+                  "slug": "shared-senders",
+                  "route": "/webinars/[id]/edit?step=6",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 6 > Use your existing email senders",
+                  "description": "Send from verified Mail senders, or from the legacy email app on your account.",
+                  "feature": "Borrow a verified sender from a Mail workspace or legacy email app you already run.",
+                  "advantage": "Keys and domain setup stay in the original app; Disconnect holds messages safely until you choose another.",
+                  "benefit": "Reminders come from your own brand domain.",
+                  "promised_land": "Which means your emails land from a name people know, not a stranger.",
+                  "tags": [
+                    "mail",
+                    "sender",
+                    "domain",
+                    "shared senders"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Step 7 — Integrations",
+              "slug": "step-integrations",
+              "route": "/webinars/[id]/edit?step=7",
+              "nav_path": "Webinars > My Webinars > Edit > Step 7 Integrations",
+              "description": "Webhooks, watched-until triggers, Mail actions, and a delivery log.",
+              "feature": "Automations fired by events like registered, attended, no-show, watched to the end, clicked an offer, or chatted.",
+              "advantage": "Each automation fires once per registrant with 3 retries on failure.",
+              "benefit": "Attendees and no-shows each get the right follow-up automatically.",
+              "promised_land": "Which means your follow-up runs itself and no hot lead gets a cold email.",
+              "tags": [
+                "integrations",
+                "automation",
+                "webhooks",
+                "events"
+              ],
+              "screenshot": null,
+              "children": [
+                {
+                  "name": "Webhooks",
+                  "slug": "integrations-webhooks",
+                  "route": "/webinars/[id]/edit?step=7",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 7 > Webhooks",
+                  "description": "Sends the events you pick to your own web address, with the person's name, personal join link, and session date and time in their time zone.",
+                  "feature": "Signed events your system can trust, plus a Send test button that sends every field a real sign-up does.",
+                  "advantage": "Signed payloads let your server trust every event.",
+                  "benefit": "You connect webinar behavior to any system you run.",
+                  "promised_land": "Which means your CRM knows who showed up without anyone exporting a spreadsheet.",
+                  "tags": [
+                    "webhook",
+                    "api",
+                    "hmac",
+                    "signing secret"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Watched-Until triggers",
+                  "slug": "integrations-watched-until",
+                  "route": "/webinars/[id]/edit?step=7",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 7 > Watched-Until",
+                  "description": "Fire when someone is still watching at minute N, live or replay.",
+                  "feature": "A minute-based trigger that fires only for people really there, once each.",
+                  "advantage": "Target viewers who stayed through the pitch, not just who clicked in.",
+                  "benefit": "Your hottest viewers get a message made for them.",
+                  "promised_land": "Which means your sales follow-up goes to people ready to buy.",
+                  "tags": [
+                    "watched until",
+                    "minute",
+                    "engagement trigger"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Mail actions",
+                  "slug": "integrations-mail",
+                  "route": "/webinars/[id]/edit?step=7",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 7 > Mail",
+                  "description": "Bind any event to Add to list or Apply tag in Mail.",
+                  "feature": "Webinar events that add contacts to Mail lists or tags.",
+                  "advantage": "No middleware; it connects directly to your Mail workspace.",
+                  "benefit": "Attendees and no-shows land in the right email sequences.",
+                  "promised_land": "Which means every registrant keeps hearing from you long after the webinar.",
+                  "tags": [
+                    "mail",
+                    "list",
+                    "tag",
+                    "email marketing"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Delivery Log",
+                  "slug": "integrations-delivery-log",
+                  "route": "/webinars/[id]/edit?step=7",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 7 > Delivery Log",
+                  "description": "Every automation delivery and its result.",
+                  "feature": "A log of each delivery attempt and outcome.",
+                  "advantage": "Failures retry 3 times and you can see what happened.",
+                  "benefit": "You find a broken hook without guessing.",
+                  "promised_land": "Which means you trust your automations instead of wondering if they fired.",
+                  "tags": [
+                    "log",
+                    "deliveries",
+                    "retry",
+                    "debug"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Step 8 — Post Webinar",
+              "slug": "step-post-webinar",
+              "route": "/webinars/[id]/edit?step=8",
+              "nav_path": "Webinars > My Webinars > Edit > Step 8 Post Webinar",
+              "description": "Send attendees to a thank-you page, a survey, or an external link at the end.",
+              "feature": "A choice of end destination: hosted or custom thank-you page, a survey, or a redirect URL.",
+              "advantage": "The next step starts the second the video ends.",
+              "benefit": "Attendees move straight to your offer page or feedback form.",
+              "promised_land": "Which means the energy of the webinar carries into the next action, not an empty screen.",
+              "tags": [
+                "post webinar",
+                "redirect",
+                "thank you",
+                "survey"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Step 9 — Pages",
+              "slug": "step-pages",
+              "route": "/webinars/[id]/edit?step=9",
+              "nav_path": "Webinars > My Webinars > Edit > Step 9 Pages",
+              "description": "Hosted or custom URLs for registration, confirmation, and replay, plus an upsell page.",
+              "feature": "Use hosted pages or your own, with the registrant token passed as ?r=.",
+              "advantage": "Your own pages still stay tied to each registrant.",
+              "benefit": "You keep your brand's page design and still get webinar tracking.",
+              "promised_land": "Which means your funnel looks like your business, not like someone else's software.",
+              "tags": [
+                "pages",
+                "custom url",
+                "upsell",
+                "confirmation"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Step 10 — Customizations",
+              "slug": "step-customizations",
+              "route": "/webinars/[id]/edit?step=10",
+              "nav_path": "Webinars > My Webinars > Edit > Step 10 Customizations",
+              "description": "Brand colors, registration form, button embed style, and offer overlay styling.",
+              "feature": "Four tabs: Brand, Form, Button Embed, and Offer Overlay, with a live form preview.",
+              "advantage": "You see every change in the preview before anyone else does.",
+              "benefit": "Every attendee page matches your brand.",
+              "promised_land": "Which means your webinar looks like a polished show from a real company.",
+              "tags": [
+                "branding",
+                "colors",
+                "logo",
+                "form",
+                "customization"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Live preview of the styled registration form shows brand control instantly.",
+                "data_needed": "Brand colors and logo set; a multi-step form with phone field shown in preview.",
+                "url_hint": "/webinars/[id]/edit?step=10"
+              },
+              "children": [
+                {
+                  "name": "Brand",
+                  "slug": "custom-brand",
+                  "route": "/webinars/[id]/edit?step=10",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 10 > Brand",
+                  "description": "Colors, favicon, and logo for every attendee page.",
+                  "feature": "One place to set your brand on all attendee pages.",
+                  "advantage": "Set once, applied everywhere.",
+                  "benefit": "Your pages look like yours.",
+                  "promised_land": "Which means attendees trust what they see.",
+                  "tags": [
+                    "brand",
+                    "logo",
+                    "favicon",
+                    "colors"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Registration form",
+                  "slug": "custom-form",
+                  "route": "/webinars/[id]/edit?step=10",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 10 > Form",
+                  "description": "One-step or multi-step form, optional last name and phone, disclaimer, button text.",
+                  "feature": "A configurable form with a live preview.",
+                  "advantage": "Ask only for what you need, in the layout that converts for you.",
+                  "benefit": "More visitors finish signing up.",
+                  "promised_land": "Which means more seats filled from the same traffic.",
+                  "tags": [
+                    "form",
+                    "multi-step",
+                    "phone",
+                    "disclaimer"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Button embed style",
+                  "slug": "custom-button",
+                  "route": "/webinars/[id]/edit?step=10",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 10 > Button Embed",
+                  "description": "Colors, border, size, and shape of the registration button embed.",
+                  "feature": "A styler for the embeddable register button.",
+                  "advantage": "The button matches the site you drop it into.",
+                  "benefit": "It looks native on your own pages.",
+                  "promised_land": "Which means visitors click it instead of skipping it as an ad.",
+                  "tags": [
+                    "button",
+                    "embed",
+                    "style"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Offer overlay style",
+                  "slug": "custom-offer",
+                  "route": "/webinars/[id]/edit?step=10",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 10 > Offer Overlay",
+                  "description": "Colors and default button text for offers.",
+                  "feature": "A style for every offer card in the room.",
+                  "advantage": "Offers match your brand without styling each one.",
+                  "benefit": "Your buy moment looks professional.",
+                  "promised_land": "Which means buyers feel safe clicking.",
+                  "tags": [
+                    "offer",
+                    "overlay",
+                    "style"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Step 11 — Links & Publish",
+              "slug": "step-links",
+              "route": "/webinars/[id]/edit?step=11",
+              "nav_path": "Webinars > My Webinars > Edit > Step 11 Links & Publish",
+              "description": "Publish switch, registration links, embed codes, and every other link.",
+              "feature": "A Published toggle and tabs for Registration, Embeds, Confirmation & Replay, Control Center, and Custom Pages.",
+              "advantage": "Every link and embed is one copy click away, and unpublishing takes the webinar offline without losing anything.",
+              "benefit": "You go from built to promoted in a minute.",
+              "promised_land": "Which means your webinar starts collecting registrants today.",
+              "tags": [
+                "publish",
+                "links",
+                "embed",
+                "share"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "The links panel with embed codes shows how you take the webinar anywhere.",
+                "data_needed": "A published webinar with registration link, custom page, and all three embed codes visible.",
+                "url_hint": "/webinars/[id]/edit?step=11"
+              },
+              "children": [
+                {
+                  "name": "Registration embeds",
+                  "slug": "registration-embeds",
+                  "route": "/webinars/[id]/edit?step=11",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 11 > Embeds",
+                  "description": "Registration Button, Form, and Widget embed codes for your site.",
+                  "feature": "Three embed codes you paste into any site.",
+                  "advantage": "Embedded forms resize to fit and open the confirmation in the full window.",
+                  "benefit": "People register without leaving your website.",
+                  "promised_land": "Which means your existing traffic fills your webinar.",
+                  "tags": [
+                    "embed",
+                    "form",
+                    "button",
+                    "widget",
+                    "website"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Testing split-test tracking",
+                  "slug": "testing-tracking",
+                  "route": "/webinars/[id]/edit?step=11",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 11 > Embeds",
+                  "description": "Embed codes carry Testing experiment references automatically.",
+                  "feature": "Built-in experiment tags on every embed.",
+                  "advantage": "Split tests track registrations with no extra setup.",
+                  "benefit": "You learn which page version fills more seats.",
+                  "promised_land": "Which means you grow sign-ups with proof, not hunches.",
+                  "tags": [
+                    "testing",
+                    "split test",
+                    "experiment"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Pages listing",
+                  "slug": "pages-listing",
+                  "route": "/webinars/[id]/edit?step=11",
+                  "nav_path": "Webinars > My Webinars > Edit > Step 11 > Published",
+                  "description": "Pages can list your published webinars directly.",
+                  "feature": "Your published webinars show up inside Pages.",
+                  "advantage": "No copying codes between apps.",
+                  "benefit": "Building a registration page takes fewer steps.",
+                  "promised_land": "Which means your landing page and webinar work as one system.",
+                  "tags": [
+                    "pages",
+                    "cross-app",
+                    "landing page"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Attendee Experience",
+      "slug": "attendee-experience",
+      "nav_path": "Public pages (shared links)",
+      "summary": "What your audience sees: registration, confirmation, waiting room, a synchronized room, replay, survey, and thank-you.",
+      "features": [
+        {
+          "name": "Registration page",
+          "slug": "registration-page",
+          "route": "/w/[webinarPermalink]",
+          "nav_path": "Public > Registration link",
+          "description": "Title, description, presenters, countdown, and upcoming sessions in the visitor's timezone.",
+          "feature": "A hosted sign-up page built from your webinar settings.",
+          "advantage": "It shows sessions in the visitor's own time and flags running sessions as join in progress.",
+          "benefit": "Visitors see a real event with a real time they can make.",
+          "promised_land": "Which means more clicks turn into registrations.",
+          "tags": [
+            "registration",
+            "landing page",
+            "sign up"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A branded registration page with presenters and a countdown is the first thing buyers see.",
+            "data_needed": "Published webinar with featured image, 2 presenters with avatars, brand colors, 3+ upcoming sessions.",
+            "url_hint": "/w/[webinarPermalink]"
+          },
+          "children": [
+            {
+              "name": "Registration form",
+              "slug": "registration-form",
+              "route": "/w/[webinarPermalink]",
+              "nav_path": "Registration page > Register",
+              "description": "Name, email, session pick, optional phone for text reminders.",
+              "feature": "A short form that picks the session or the next available one.",
+              "advantage": "Registering twice with the same email returns the existing link.",
+              "benefit": "Signing up takes seconds.",
+              "promised_land": "Which means nobody drops out halfway through a long form.",
+              "tags": [
+                "form",
+                "register",
+                "phone",
+                "session"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Embedded registration",
+              "slug": "embed-pages",
+              "route": "/embed/[webinarPermalink]/form",
+              "nav_path": "Your website > Embed",
+              "description": "Button and form embeds that run on your own site.",
+              "feature": "Hosted embed pages that power the button and form codes.",
+              "advantage": "They resize to fit and hand off to the full window after sign-up.",
+              "benefit": "Your site becomes a registration page.",
+              "promised_land": "Which means you don't need a separate landing page to fill a webinar.",
+              "tags": [
+                "embed",
+                "iframe",
+                "button",
+                "form"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Confirmation page",
+          "slug": "confirmation-page",
+          "route": "/w/[webinarPermalink]/confirmed/[registrantPermalink]",
+          "nav_path": "After registering",
+          "description": "Session time, personal join link, and Google, Apple, and Outlook calendar buttons.",
+          "feature": "A confirmation with a personal link and one-click calendar adds.",
+          "advantage": "The event lands on the attendee's own calendar.",
+          "benefit": "Registrants get a reminder from the app they check every day.",
+          "promised_land": "Which means your webinar sits on their calendar, not buried in their inbox.",
+          "tags": [
+            "confirmation",
+            "calendar",
+            "join link"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Waiting room",
+          "slug": "waiting-room",
+          "route": "/w/[webinarPermalink]/live/...",
+          "nav_path": "Join link > Before start",
+          "description": "A countdown that lets attendees in automatically.",
+          "feature": "A pre-show countdown that opens the room on time.",
+          "advantage": "No refreshing; the door opens by itself.",
+          "benefit": "Early arrivals stay put instead of leaving.",
+          "promised_land": "Which means the people who show up early are still there when you start.",
+          "tags": [
+            "waiting room",
+            "countdown"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Webinar room",
+          "slug": "webinar-room",
+          "route": "/w/[webinarPermalink]/live/[sessionPermalink]/[registrantPermalink]",
+          "nav_path": "Join link > Room",
+          "description": "Synchronized video with Chat, Q&A, Polls, and Files.",
+          "feature": "A room where everyone watches the same moment, with your scripted chat, offers, and alerts on cue.",
+          "advantage": "Refreshing returns to the current moment; no skipping ahead.",
+          "benefit": "Every attendee gets the same event experience.",
+          "promised_land": "Which means your recorded presentation feels like a show people attended together.",
+          "tags": [
+            "room",
+            "live room",
+            "synchronized",
+            "player"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The room with video, chat, and an offer card is the product's hero image.",
+            "data_needed": "A session mid-video with scripted chat flowing, attendee counter, an offer card showing, and sound on.",
+            "url_hint": "/w/[webinarPermalink]/live/[sessionPermalink]/[registrantPermalink]"
+          },
+          "children": [
+            {
+              "name": "Room controls",
+              "slug": "room-controls",
+              "route": "/w/.../live/...",
+              "nav_path": "Room > Top bar",
+              "description": "LIVE badge, title, light/dark toggle, mute, fullscreen, and Leave.",
+              "feature": "A clean top bar; audio starts muted with a Click for sound prompt.",
+              "advantage": "Works on phones and fills the screen in fullscreen.",
+              "benefit": "Attendees watch comfortably on any device.",
+              "promised_land": "Which means the phone viewer on the train gets the same show as the desktop viewer.",
+              "tags": [
+                "controls",
+                "mute",
+                "fullscreen",
+                "dark mode"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Chat tab",
+              "slug": "room-chat",
+              "route": "/w/.../live/...",
+              "nav_path": "Room > Side panel > Chat",
+              "description": "Scripted and real chat in one feed; links auto-removed.",
+              "feature": "A chat feed mixing your script with real messages.",
+              "advantage": "Links in attendee chat are stripped automatically.",
+              "benefit": "The room stays lively and spam-free.",
+              "promised_land": "Which means attendees stay focused on you.",
+              "tags": [
+                "chat",
+                "feed",
+                "spam"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Q&A tab",
+              "slug": "room-qa",
+              "route": "/w/.../live/...",
+              "nav_path": "Room > Side panel > Q&A",
+              "description": "Attendee questions with up and down votes.",
+              "feature": "A question box with voting.",
+              "advantage": "The best questions rise to the top.",
+              "benefit": "You see what the audience cares about most.",
+              "promised_land": "Which means your answers and future webinars hit the real objections.",
+              "tags": [
+                "qa",
+                "questions",
+                "vote"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Polls tab",
+              "slug": "room-polls",
+              "route": "/w/.../live/...",
+              "nav_path": "Room > Side panel > Polls",
+              "description": "Vote in polls; change the vote while the poll is open.",
+              "feature": "In-room polls with optional results display.",
+              "advantage": "Attendees see the poll at the scripted moment.",
+              "benefit": "People interact instead of just watching.",
+              "promised_land": "Which means they stay longer and remember more.",
+              "tags": [
+                "polls",
+                "vote"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Files tab",
+              "slug": "room-files",
+              "route": "/w/.../live/...",
+              "nav_path": "Room > Side panel > Files",
+              "description": "Handouts released on schedule.",
+              "feature": "A downloads tab that fills as the webinar plays.",
+              "advantage": "Files appear on cue.",
+              "benefit": "Attendees get your resources in the room.",
+              "promised_land": "Which means they leave with something useful, and your name on it.",
+              "tags": [
+                "files",
+                "downloads"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Replay room",
+          "slug": "replay-room",
+          "route": "/w/[webinarPermalink]/replay/[sessionPermalink]/[registrantPermalink]",
+          "nav_path": "Join link > Watch the replay",
+          "description": "A replay with full controls, seeking, and chat, offers, and polls following the video.",
+          "feature": "A replay page opened from the same join link after the session ends.",
+          "advantage": "Replay watch time and offer clicks are tracked separately from live; expired links point to upcoming sessions.",
+          "benefit": "Busy registrants still see your full pitch.",
+          "promised_land": "Which means your webinar keeps selling for days after the session ends.",
+          "tags": [
+            "replay",
+            "on demand",
+            "seek"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Post-webinar survey",
+          "slug": "survey-page",
+          "route": "/w/[webinarPermalink]/survey/[registrantPermalink]",
+          "nav_path": "End of webinar > Survey",
+          "description": "Attendees answer your survey when the webinar ends.",
+          "feature": "A hosted survey page tied to each registrant.",
+          "advantage": "Feedback is collected at the moment memory is freshest.",
+          "benefit": "You learn what worked and what didn't.",
+          "promised_land": "Which means every webinar you build next is better than the last.",
+          "tags": [
+            "survey",
+            "feedback"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Thank-you page",
+          "slug": "thank-you-page",
+          "route": "/w/[webinarPermalink]/thanks",
+          "nav_path": "End of webinar > Thank You",
+          "description": "A hosted thank-you page at the end.",
+          "feature": "A default finish page when you don't use your own.",
+          "advantage": "Works with zero setup.",
+          "benefit": "Attendees never hit a dead end.",
+          "promised_land": "Which means the event ends cleanly and professionally.",
+          "tags": [
+            "thank you",
+            "end page"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Control Center",
+      "slug": "control-center",
+      "nav_path": "Step 3 / Step 11 / Invited Webinars > Control Center link",
+      "summary": "A private moderation console for hosts and moderators, no account needed.",
+      "features": [
+        {
+          "name": "Control Center",
+          "slug": "control-center",
+          "route": "/w/[webinarPermalink]/moderate/[moderatorToken]",
+          "nav_path": "Invited Webinars > Open Control Center",
+          "description": "A private moderator link that works before the session starts.",
+          "feature": "A moderation console for real chat and Q&A in each session.",
+          "advantage": "Each team member gets a private link, no account needed.",
+          "benefit": "A helper can run the room while the video presents.",
+          "promised_land": "Which means real people get real answers, and you don't have to be the one online.",
+          "tags": [
+            "moderation",
+            "control center",
+            "host",
+            "team"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A moderation console with queue, replies, and canned responses proves a real team can run the room.",
+            "data_needed": "A session with 10+ real attendee messages, 2 queued for approval, a few questions, and canned responses set.",
+            "url_hint": "/w/[webinarPermalink]/moderate/[moderatorToken]"
+          },
+          "children": [
+            {
+              "name": "Post as host",
+              "slug": "cc-post-as-host",
+              "route": "/w/.../moderate/...",
+              "nav_path": "Control Center > Compose",
+              "description": "Post to everyone or moderators only; reply privately to one attendee.",
+              "feature": "Three ways to speak: public, team-only, or private reply.",
+              "advantage": "Private replies handle personal questions without clutter.",
+              "benefit": "Every attendee feels heard.",
+              "promised_land": "Which means trust builds in the room, and trust is what sells.",
+              "tags": [
+                "reply",
+                "private",
+                "host message"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Manage messages",
+              "slug": "cc-manage-messages",
+              "route": "/w/.../moderate/...",
+              "nav_path": "Control Center > Message actions",
+              "description": "Edit, delete, move between Chat and Q&A, mark questions answered.",
+              "feature": "Full control over every message.",
+              "advantage": "Fix the room in one click.",
+              "benefit": "The chat stays tidy and useful.",
+              "promised_land": "Which means the room looks professional from start to finish.",
+              "tags": [
+                "edit",
+                "delete",
+                "answered"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Moderation queue",
+              "slug": "cc-moderation-queue",
+              "route": "/w/.../moderate/...",
+              "nav_path": "Control Center > Queue",
+              "description": "Approve messages before they appear; save good lines to your script.",
+              "feature": "An approval queue plus save-to-script.",
+              "advantage": "Great attendee lines become part of future sessions.",
+              "benefit": "Only good messages reach the room.",
+              "promised_land": "Which means your script gets better from every real audience.",
+              "tags": [
+                "queue",
+                "approve",
+                "save to script"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Shadow-ban",
+              "slug": "cc-shadow-ban",
+              "route": "/w/.../moderate/...",
+              "nav_path": "Control Center > Attendee actions",
+              "description": "Disruptive attendees see their own messages; nobody else does.",
+              "feature": "A quiet ban that the troll can't detect.",
+              "advantage": "No drama, no retaliation.",
+              "benefit": "Bad actors vanish from the room.",
+              "promised_land": "Which means one bad apple never spoils a session.",
+              "tags": [
+                "ban",
+                "troll",
+                "moderation"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Canned responses",
+              "slug": "cc-canned-responses",
+              "route": "/w/.../moderate/...",
+              "nav_path": "Control Center > Quick replies",
+              "description": "One-click replies set in Settings.",
+              "feature": "Saved replies as buttons.",
+              "advantage": "Common answers go out instantly.",
+              "benefit": "Moderators answer faster.",
+              "promised_land": "Which means no question sits unanswered while a buyer decides.",
+              "tags": [
+                "canned",
+                "quick reply"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Surveys",
+      "slug": "surveys",
+      "nav_path": "Sidebar > Surveys",
+      "summary": "Build post-webinar feedback forms and send attendees to them.",
+      "features": [
+        {
+          "name": "Survey builder",
+          "slug": "survey-builder",
+          "route": "/surveys",
+          "nav_path": "Sidebar > Surveys > Create Survey",
+          "description": "Name, description, and up to 20 questions of four types.",
+          "feature": "One answer, multiple answers, short answer, and long answer questions.",
+          "advantage": "Reusable across webinars; pick one in Step 8.",
+          "benefit": "You collect real feedback without a separate form tool.",
+          "promised_land": "Which means you learn why people bought, or didn't, straight from them.",
+          "tags": [
+            "survey",
+            "feedback",
+            "questions",
+            "form"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "A survey form with mixed question types is visual but secondary.",
+            "data_needed": "A survey with 5 questions of all four types.",
+            "url_hint": "/surveys"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Polls",
+      "slug": "polls",
+      "nav_path": "Sidebar > Polls",
+      "summary": "Reusable polls you drop onto any webinar's timeline.",
+      "features": [
+        {
+          "name": "Poll builder",
+          "slug": "poll-builder",
+          "route": "/polls",
+          "nav_path": "Sidebar > Polls > Create New Poll",
+          "description": "Question, options, optional preset results, and show-results toggle.",
+          "feature": "Reusable polls with optional preset results that total 100%.",
+          "advantage": "Build once, use in any webinar through Engage > Polls.",
+          "benefit": "You add interaction to every webinar without rebuilding.",
+          "promised_land": "Which means every session feels like a two-way conversation.",
+          "tags": [
+            "poll",
+            "question",
+            "preset results",
+            "reusable"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Poll list with bars shows interaction options.",
+            "data_needed": "3-4 polls with options and preset percentages.",
+            "url_hint": "/polls"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Presenters",
+      "slug": "presenters",
+      "nav_path": "Sidebar > Presenters",
+      "summary": "Your roster of hosts, presenters, and moderators.",
+      "features": [
+        {
+          "name": "Presenter roster",
+          "slug": "presenter-roster",
+          "route": "/presenters",
+          "nav_path": "Sidebar > Presenters > Create New Presenter",
+          "description": "Name, email, role, bio, and avatar for each team member.",
+          "feature": "A saved list of people with Moderator, Presenter, or Host roles.",
+          "advantage": "Add once, attach to any webinar in Step 3.",
+          "benefit": "Your team and faces are ready for every event.",
+          "promised_land": "Which means every registration page shows real people your audience can trust.",
+          "tags": [
+            "presenters",
+            "hosts",
+            "moderators",
+            "bio",
+            "avatar"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Analytics",
+      "slug": "analytics",
+      "nav_path": "Sidebar > Analytics",
+      "summary": "Traffic, engagement, revenue, notifications, and registrants filtered by webinar, session, and date.",
+      "features": [
+        {
+          "name": "Analytics explorer",
+          "slug": "analytics-explorer",
+          "route": "/analytics",
+          "nav_path": "Sidebar > Analytics",
+          "description": "Filter by webinar, session, and date range; headline registrations, live, and replay counts.",
+          "feature": "One explorer with five panels and nine date ranges.",
+          "advantage": "Drill from the whole workspace down to one session.",
+          "benefit": "You see exactly where people drop off and where money comes from.",
+          "promised_land": "Which means you fix the weak spot instead of guessing at a rewrite.",
+          "tags": [
+            "analytics",
+            "reports",
+            "filter",
+            "date range"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Gauges, attendance curves, and revenue cards make the strongest data image.",
+            "data_needed": "A webinar with hundreds of registrants, live and replay attendance, offer clicks, and revenue entered.",
+            "url_hint": "/analytics"
+          },
+          "children": [
+            {
+              "name": "Traffic",
+              "slug": "analytics-traffic",
+              "route": "/analytics",
+              "nav_path": "Analytics > Traffic",
+              "description": "Visitors, registrations with sign-up rate, live attendees with show-up rate, replay rate.",
+              "feature": "The funnel from visit to attendance in one panel.",
+              "advantage": "Rates sit beside counts so you see conversion, not just volume.",
+              "benefit": "You know which stage leaks.",
+              "promised_land": "Which means your ad money goes into the stage that actually needs it.",
+              "tags": [
+                "traffic",
+                "funnel",
+                "show-up rate",
+                "conversion"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Insights",
+              "slug": "analytics-insights",
+              "route": "/analytics",
+              "nav_path": "Analytics > Insights",
+              "description": "Full-watch, chat, and offer-click gauges; attendance curve and drop-offs; poll results.",
+              "feature": "Watch-time and engagement charts for your presentation.",
+              "advantage": "The attendance curve shows the minute people leave.",
+              "benefit": "You know exactly which part of your video loses people.",
+              "promised_land": "Which means you cut the boring five minutes and keep them to the pitch.",
+              "tags": [
+                "insights",
+                "watch time",
+                "drop-off",
+                "engagement"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Attendance curve with drop-offs is a striking chart.",
+                "data_needed": "Sessions with realistic watch data; polls answered; offer clicks.",
+                "url_hint": "/analytics"
+              },
+              "children": []
+            },
+            {
+              "name": "Monetization",
+              "slug": "analytics-monetization",
+              "route": "/analytics",
+              "nav_path": "Analytics > Monetization",
+              "description": "Manual revenue or conversion postback; tracked revenue, EPC, EPA, conversion rate.",
+              "feature": "Revenue per click and per attendee for your webinar.",
+              "advantage": "A conversion postback records sales automatically.",
+              "benefit": "You see what each attendee is worth.",
+              "promised_land": "Which means you know exactly how much you can spend to get one more.",
+              "tags": [
+                "revenue",
+                "epc",
+                "epa",
+                "postback",
+                "conversion"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Notifications report",
+              "slug": "analytics-notifications",
+              "route": "/analytics",
+              "nav_path": "Analytics > Notifications",
+              "description": "Held, sent, opens, and clicks per message, with reset.",
+              "feature": "Delivery and engagement for every reminder.",
+              "advantage": "Held messages show you what's stuck and why.",
+              "benefit": "You catch a reminder problem before it costs you attendees.",
+              "promised_land": "Which means your show-up rate never quietly collapses.",
+              "tags": [
+                "notifications",
+                "email stats",
+                "held",
+                "sent"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Registrants report",
+              "slug": "analytics-registrants",
+              "route": "/analytics",
+              "nav_path": "Analytics > Registrants",
+              "description": "Everyone, attended, no-shows, or replay watchers; search, CSV export, edit, unregister, delete.",
+              "feature": "A full registrant table with segments and export.",
+              "advantage": "Unregister cancels reminders but keeps history.",
+              "benefit": "You pull the exact list you need, like every no-show.",
+              "promised_land": "Which means your follow-up goes to the right people with the right message.",
+              "tags": [
+                "registrants",
+                "export",
+                "csv",
+                "no-shows",
+                "segment"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Settings",
+      "slug": "settings",
+      "nav_path": "Sidebar > Settings",
+      "summary": "Canned responses for your moderators.",
+      "features": [
+        {
+          "name": "Canned responses",
+          "slug": "canned-responses",
+          "route": "/settings",
+          "nav_path": "Sidebar > Settings",
+          "description": "Add, edit, and delete quick replies that show in every Control Center.",
+          "feature": "A shared list of saved answers.",
+          "advantage": "Write once; every moderator gets them as buttons.",
+          "benefit": "Your team answers common questions the same, correct way.",
+          "promised_land": "Which means your brand sounds consistent no matter who's on duty.",
+          "tags": [
+            "canned responses",
+            "quick replies",
+            "settings"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Agent",
+      "slug": "pro-max-agent",
+      "nav_path": "Top bar > Agent",
+      "summary": "An AI assistant for workspaces that answers questions about results and drafts copy edits for approval.",
+      "features": [
+        {
+          "name": "Agent",
+          "slug": "pro-max-agent",
+          "route": "/dashboard",
+          "nav_path": "Top bar > Agent",
+          "description": "Ask about registrations, attendance, replays, engagement, revenue, or notifications across selected webinars.",
+          "feature": "A chat panel that reads your webinar results and answers in plain words.",
+          "advantage": "It proposes title and description edits as before/after cards that an owner or admin approves.",
+          "benefit": "You get answers without building a report.",
+          "promised_land": "Which means you can ask 'why did Tuesday flop?' and get an answer in seconds.",
+          "tags": [
+            "ai",
+            "agent",
+            "everything plan",
+            "chat",
+            "insights"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A chat panel answering a results question is a strong AI visual.",
+            "data_needed": "Workspace with a webinar holding real data; a question and an answer plus a before/after draft card.",
+            "url_hint": "/dashboard"
+          },
+          "children": [
+            {
+              "name": "Draft edit approval",
+              "slug": "agent-draft-approval",
+              "route": "/dashboard",
+              "nav_path": "Agent > Draft card",
+              "description": "Before/after card for title or description changes; approve or reject.",
+              "feature": "Proposed edits that never apply without a human yes.",
+              "advantage": "Only an authorized owner or admin can approve.",
+              "benefit": "You get AI help without losing control.",
+              "promised_land": "Which means you can let AI help without worrying it will change something on its own.",
+              "tags": [
+                "approval",
+                "draft",
+                "title",
+                "description"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Conversation history",
+              "slug": "agent-history",
+              "route": "/dashboard",
+              "nav_path": "Agent > History",
+              "description": "Copy messages, browse history, and start a new conversation.",
+              "feature": "Saved threads and a New conversation button.",
+              "advantage": "Past answers stay findable.",
+              "benefit": "You pick up where you left off.",
+              "promised_land": "Which means insights build on each other instead of being lost.",
+              "tags": [
+                "history",
+                "copy",
+                "conversation"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Connect to Superpowers",
+              "slug": "agent-superpowers",
+              "route": "/dashboard",
+              "nav_path": "Agent > Connect to Superpowers",
+              "description": "Link to the AI assistant plugin setup.",
+              "feature": "A path to use Webinar from your AI coding tools.",
+              "advantage": "The same results are available where you already work.",
+              "benefit": "You check webinar numbers without opening the app.",
+              "promised_land": "Which means your data follows you, not the other way around.",
+              "tags": [
+                "superpowers",
+                "codex",
+                "plugin"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Account & Navigation",
+      "slug": "account-navigation",
+      "nav_path": "Sidebar",
+      "summary": "The CRM Platform sign-in, app switcher, User Guide, and mobile navigation.",
+      "features": [
+        {
+          "name": "The CRM Platform sign-in",
+          "slug": "platform-sign-in",
+          "route": "/login",
+          "nav_path": "Homepage > Sign in",
+          "description": "One The CRM Platform account; already signed in elsewhere means straight in.",
+          "feature": "Shared sign-in across The CRM Platform apps.",
+          "advantage": "No new password for another tool.",
+          "benefit": "You're inside in one click.",
+          "promised_land": "Which means your whole toolkit feels like one product.",
+          "tags": [
+            "login",
+            "sso",
+            "account"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "App switcher",
+          "slug": "app-switcher",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > App switcher",
+          "description": "Jump to any other The CRM Platform app your account can use.",
+          "feature": "A launcher near the top of the sidebar.",
+          "advantage": "Your other tools are one click away.",
+          "benefit": "You move from webinar to email to pages without new tabs.",
+          "promised_land": "Which means your marketing stack works like a single machine.",
+          "tags": [
+            "app switcher",
+            "the crm platform",
+            "launcher"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "In-app User Guide",
+          "slug": "user-guide",
+          "route": "/user-guide",
+          "nav_path": "Sidebar > User Guide",
+          "description": "A searchable public guide with a Support button.",
+          "feature": "Help built into the product, no sign-in needed.",
+          "advantage": "Search finds the answer fast.",
+          "benefit": "You solve questions without waiting on support.",
+          "promised_land": "Which means you keep building instead of getting stuck.",
+          "tags": [
+            "help",
+            "guide",
+            "support",
+            "docs"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Mobile navigation",
+          "slug": "mobile-nav",
+          "route": "/dashboard",
+          "nav_path": "Top row (phones)",
+          "description": "On phones the sidebar becomes a scrolling row of buttons.",
+          "feature": "A phone-friendly layout of the whole app.",
+          "advantage": "Everything works on a small screen.",
+          "benefit": "You check results and fix things from your phone.",
+          "promised_land": "Which means you're never stuck waiting to get back to a desk.",
+          "tags": [
+            "mobile",
+            "responsive",
+            "phone"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "webinar-room",
+    "engage-offers",
+    "step-engage",
+    "registration-page",
+    "step-schedule",
+    "analytics-explorer",
+    "analytics-insights",
+    "control-center",
+    "wizard-shell",
+    "engage-live-chat",
+    "activity-charts",
+    "step-video",
+    "pro-max-agent"
+  ],
+  "motion_moments": [
+    {
+      "slug": "engage-offers",
+      "title": "An offer drops at the perfect second",
+      "steps": [
+        "Room video plays with scripted chat scrolling",
+        "Offer card slides in over the video with price and countdown",
+        "Countdown ticks while an in-chat offer card pins",
+        "Cursor clicks the offer button"
+      ],
+      "duration_s": 6,
+      "route": "/w/[webinarPermalink]/live/[sessionPermalink]/[registrantPermalink]"
+    },
+    {
+      "slug": "engage-live-chat",
+      "title": "Script the chat once, every room comes alive",
+      "steps": [
+        "Open Step 5 Engage > Live Chat",
+        "Add a timed line: 00:04:10, Host, Chat",
+        "Click Import CSV and a full chat script fills the list",
+        "Cut to the room where those lines appear on cue"
+      ],
+      "duration_s": 7,
+      "route": "/webinars/[id]/edit?step=5"
+    },
+    {
+      "slug": "step-schedule",
+      "title": "Set it once, sessions forever",
+      "steps": [
+        "Open Step 4 Schedule",
+        "Pick Weekdays and 7:00 PM",
+        "Toggle Never-ending and Each registrant's own timezone",
+        "Upcoming sessions list fills in"
+      ],
+      "duration_s": 5,
+      "route": "/webinars/[id]/edit?step=4"
+    },
+    {
+      "slug": "control-center",
+      "title": "Moderate the room in one click",
+      "steps": [
+        "A question arrives in the Control Center queue",
+        "Click Approve, then a canned response button",
+        "Mark the question answered",
+        "It shows answered in the room's Q&A tab"
+      ],
+      "duration_s": 6,
+      "route": "/w/[webinarPermalink]/moderate/[moderatorToken]"
+    }
+  ]
+}

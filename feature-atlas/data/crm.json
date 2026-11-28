@@ -1,0 +1,2431 @@
+{
+  "app": "CRM",
+  "slug": "crm",
+  "site_page": "/crm/",
+  "tagline": "See every deal. Know the next step. Let the follow-up run itself.",
+  "elevator_pitch": "CRM is a pipeline-first CRM. Your deals sit on a drag-and-drop board with contacts, companies, activities, meetings, email and texts on every record. Workflows and an approval-first agent handle the follow-up, and Mail, Calendar and Lead Finder plug straight in.",
+  "in_app_guide_route": "/guide (also /user-guide); Avatar menu > User guide",
+  "areas": [
+    {
+      "name": "App Frame & Navigation",
+      "slug": "app-frame",
+      "nav_path": "Sidebar + Header",
+      "summary": "The shared Sales Suite frame: project switcher, Client Services Suite, CRM sidebar, command palette, avatar menu, demo data and the in-app guide.",
+      "features": [
+        {
+          "name": "Client Services Suite switcher",
+          "slug": "client-services-suite",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Client Services Suite",
+          "description": "CRM, Lead Finder, Projects, Calendar, Invoices and Documents in one fixed band.",
+          "feature": "The top of the sidebar lists the six client-services apps in the same order in every app of the family.",
+          "advantage": "CRM and Projects switch in place. The other four open through The CRM Platform in the same tab. No new logins.",
+          "benefit": "You go from lead to deal to meeting to invoice without hunting for tabs.",
+          "promised_land": "Which means your whole client business runs from one place, not six bookmarks.",
+          "tags": [
+            "suite",
+            "navigation",
+            "sidebar",
+            "app switcher"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Fold the suite band",
+              "slug": "fold-suite-band",
+              "route": "/dashboard",
+              "nav_path": "Sidebar > Client Services Suite band",
+              "description": "Click the band to fold the app list; the browser remembers it.",
+              "feature": "One click hides the suite list.",
+              "advantage": "You choose how busy the sidebar looks.",
+              "benefit": "Less noise while you sell.",
+              "promised_land": "Which means the screen shows only the work in front of you.",
+              "tags": [
+                "sidebar",
+                "collapse"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Project switcher",
+          "slug": "project-switcher",
+          "route": "/projects/new",
+          "nav_path": "Sidebar > Project switcher",
+          "description": "Pick the active CRM project, create one, or start a legacy import.",
+          "feature": "A project holds pipelines and deals. Each is tagged CRM or PB, and the sidebar changes to match.",
+          "advantage": "Run separate sales motions side by side while contacts and companies stay in one shared address book.",
+          "benefit": "Agency work, a second product line or a new region gets its own pipelines without a second CRM.",
+          "promised_land": "Which means you can grow into new markets without splitting your customer list in two.",
+          "tags": [
+            "projects",
+            "workspace",
+            "multiple pipelines"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Create project",
+              "slug": "create-project",
+              "route": "/projects/new",
+              "nav_path": "Sidebar > Project switcher > Create project",
+              "description": "Name a new CRM project; it starts with a ready pipeline.",
+              "feature": "A form with type, name and description.",
+              "advantage": "A new CRM project comes with a pipeline already in it.",
+              "benefit": "You start selling in the new project right away.",
+              "promised_land": "Which means launching a new offer takes a minute, not a setup weekend.",
+              "tags": [
+                "projects",
+                "create"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "CRM sidebar",
+          "slug": "crm-sidebar",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > CRM",
+          "description": "Dashboard, Pipeline, Deals, Contacts, Companies, Products, Activities, Email templates, then Workflows and Agent.",
+          "feature": "One short sidebar holds every CRM screen plus the automation tools.",
+          "advantage": "The whole sales job fits in one menu. Collapse it with Cmd/Ctrl+B.",
+          "benefit": "New reps find their way on day one.",
+          "promised_land": "Which means you train people on selling, not on software.",
+          "tags": [
+            "navigation",
+            "sidebar",
+            "collapse"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Command palette and record search",
+          "slug": "command-palette",
+          "route": "/dashboard",
+          "nav_path": "Header > Search (Cmd/Ctrl+K)",
+          "description": "Search companies, contacts and deals, jump to any page, create records, switch theme.",
+          "feature": "Cmd/Ctrl+K opens one box that searches your records first, then pages, create actions and settings.",
+          "advantage": "Type two letters and the matching deal or contact sits on top. No menu digging.",
+          "benefit": "You find the customer who just called before they finish saying hello.",
+          "promised_land": "Which means you sound on top of every account, every call.",
+          "tags": [
+            "search",
+            "command palette",
+            "keyboard",
+            "records"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Keyboard shortcuts",
+              "slug": "keyboard-shortcuts",
+              "route": "/dashboard",
+              "nav_path": "Avatar menu > Keyboard shortcuts (or ?)",
+              "description": "G then P for pipeline, G then C for contacts, G then D for dashboard, ? for the list.",
+              "feature": "Two-key jumps to the main screens.",
+              "advantage": "Hands stay on the keyboard.",
+              "benefit": "You move through the CRM at typing speed.",
+              "promised_land": "Which means the tool keeps up with your day instead of slowing it down.",
+              "tags": [
+                "keyboard",
+                "shortcuts"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Private demo data",
+          "slug": "demo-data",
+          "route": "/dashboard",
+          "nav_path": "Avatar menu > Demo data",
+          "description": "A full sample CRM that is yours alone, with a switch and a reset.",
+          "feature": "New accounts open on a complete sample workspace: companies, contacts, deals and workflows. Flip a switch to go to your real one.",
+          "advantage": "Every screen is full on day one. Nothing you do there touches real records. Reset rebuilds it with today's dates.",
+          "benefit": "You learn the CRM, or record a demo, without fear of breaking anything.",
+          "promised_land": "Which means you can show a client or a new hire a live, full CRM in the first five minutes.",
+          "tags": [
+            "demo",
+            "sample data",
+            "onboarding",
+            "training"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Reset demo data",
+              "slug": "reset-demo-data",
+              "route": "/dashboard",
+              "nav_path": "Avatar menu > Demo data > Reset demo data",
+              "description": "Throws away the demo workspace and writes a fresh copy dated today.",
+              "feature": "One click restores a clean sample.",
+              "advantage": "Every demo starts from the same tidy state.",
+              "benefit": "No cleanup after a messy walkthrough.",
+              "promised_land": "Which means every demo looks like the first one.",
+              "tags": [
+                "demo",
+                "reset"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "In-app user guide",
+          "slug": "in-app-guide",
+          "route": "/guide",
+          "nav_path": "Avatar menu > User guide",
+          "description": "The full guide inside the app, with search, a section list and a Support button.",
+          "feature": "Help lives one click from the work, and says plainly what is live and what is planned.",
+          "advantage": "Answers without leaving the app or opening a ticket.",
+          "benefit": "You unblock yourself in a minute.",
+          "promised_land": "Which means you never sit stuck waiting on support to close a deal.",
+          "tags": [
+            "help",
+            "guide",
+            "support",
+            "docs"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Theme and landing page",
+          "slug": "theme-landing",
+          "route": "/settings/profile",
+          "nav_path": "Header > theme toggle; Settings > Profile",
+          "description": "Light, dark or system theme, and pick which page the app opens on.",
+          "feature": "Your theme and home page are saved to your account, not the browser.",
+          "advantage": "The CRM opens where and how you like on any machine.",
+          "benefit": "Straight to the pipeline every morning.",
+          "promised_land": "Which means your first click each day is real work.",
+          "tags": [
+            "theme",
+            "dark mode",
+            "preferences"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Sales Dashboard",
+      "slug": "dashboard",
+      "nav_path": "Sidebar > Dashboard (Sales tab)",
+      "summary": "A live sales dashboard calculated from your real records: what needs you now, headline numbers, charts and a leaderboard.",
+      "features": [
+        {
+          "name": "Sales dashboard",
+          "slug": "sales-dashboard",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Dashboard > Sales",
+          "description": "Attention strip, KPI tiles, pipeline by stage, won and lost over time, deals to watch, leaderboard and activity volume.",
+          "feature": "Every number is computed from your own deals and activities, and every tile links to the list behind it.",
+          "advantage": "No spreadsheet export to know how the month is going. Click any number to see the deals inside it.",
+          "benefit": "You see the health of the business in one screen, every morning.",
+          "promised_land": "Which means you walk into the sales meeting already knowing the answer.",
+          "tags": [
+            "dashboard",
+            "kpi",
+            "charts",
+            "reporting",
+            "analytics"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Charts, KPI tiles, funnel and leaderboard on one screen; the most visual overview of the CRM.",
+            "data_needed": "Demo workspace with 30+ deals across stages, several won and lost this quarter, 3+ owners with activities, Last 90 days range.",
+            "url_hint": "/dashboard?tab=sales"
+          },
+          "children": [
+            {
+              "name": "Needs your attention",
+              "slug": "needs-attention",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Sales > Needs your attention",
+              "description": "Overdue activities, deals with no next step, rotting deals and deals closing this week.",
+              "feature": "The dashboard leads with what is slipping, not with vanity totals. Zero shows as a green tick.",
+              "advantage": "One click opens exactly those deals, or the single record when there is only one.",
+              "benefit": "Nothing quietly dies in the pipeline.",
+              "promised_land": "Which means no more finding out a hot deal went cold three weeks too late.",
+              "tags": [
+                "attention",
+                "overdue",
+                "rotting deals",
+                "follow-up"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Red counts and green ticks read instantly.",
+                "data_needed": "A few overdue activities, 2-3 stale deals, deals closing this week.",
+                "url_hint": "/dashboard"
+              },
+              "children": []
+            },
+            {
+              "name": "Headline KPI tiles",
+              "slug": "kpi-tiles",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Sales > KPI row",
+              "description": "Open pipeline, weighted pipeline, won this period, win rate, average sales cycle, average deal size.",
+              "feature": "Each tile compares against the previous matching window and links to its list. Weighted uses the deal's own probability when set.",
+              "advantage": "Six numbers tell you if you are ahead or behind.",
+              "benefit": "You spot a slump the week it starts.",
+              "promised_land": "Which means you fix a bad month while it can still be saved.",
+              "tags": [
+                "kpi",
+                "win rate",
+                "weighted pipeline",
+                "sales cycle"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Pipeline by stage",
+              "slug": "pipeline-by-stage",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Sales > Pipeline by stage",
+              "description": "A funnel of value and count per stage.",
+              "feature": "Shows where deals pile up.",
+              "advantage": "You see the stuck stage at a glance.",
+              "benefit": "Coaching goes to the right step of the process.",
+              "promised_land": "Which means you fix the leak instead of pouring in more leads.",
+              "tags": [
+                "funnel",
+                "stages",
+                "chart"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Won and lost over time",
+              "slug": "won-lost-chart",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Sales > Won and lost",
+              "description": "A chart of deals won and lost across the period.",
+              "feature": "Trend, not a single number.",
+              "advantage": "You see momentum.",
+              "benefit": "You know if the new pitch is working.",
+              "promised_land": "Which means decisions come from the trend line, not from gut feel.",
+              "tags": [
+                "chart",
+                "won",
+                "lost",
+                "trend"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Deals to watch",
+              "slug": "deals-to-watch",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Sales > Deals to watch",
+              "description": "The deals that deserve attention now.",
+              "feature": "A short list instead of the whole board.",
+              "advantage": "You know which three calls to make first.",
+              "benefit": "The big ones get your best hours.",
+              "promised_land": "Which means your time goes where the money is.",
+              "tags": [
+                "deals",
+                "priority"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Leaderboard",
+              "slug": "leaderboard",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Sales > Leaderboard",
+              "description": "Ranks owners by results.",
+              "feature": "Everyone sees the same scoreboard.",
+              "advantage": "Healthy competition with no manual tallying.",
+              "benefit": "Top performers get noticed, and others see what good looks like.",
+              "promised_land": "Which means the team pushes itself without you nagging.",
+              "tags": [
+                "leaderboard",
+                "team",
+                "sales reps"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Activity volume",
+              "slug": "activity-volume",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Sales > Activity volume",
+              "description": "Calls, emails, meetings and tasks over time.",
+              "feature": "Measures the effort, not only the outcome.",
+              "advantage": "You see if the work is happening.",
+              "benefit": "You catch a quiet week before it shows up in revenue.",
+              "promised_land": "Which means next month's numbers stop being a surprise.",
+              "tags": [
+                "activities",
+                "chart",
+                "effort"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Date range and scope",
+              "slug": "dashboard-controls",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > toolbar",
+              "description": "Last 7/30/90 days, this quarter or 12 months; this project or all projects. Kept in the link.",
+              "feature": "The view lives in the page address, so a link you send opens the same view.",
+              "advantage": "Share an exact snapshot with a partner in one paste.",
+              "benefit": "Everyone discusses the same numbers.",
+              "promised_land": "Which means meetings argue about decisions, not about whose numbers are right.",
+              "tags": [
+                "date range",
+                "filter",
+                "share link"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pipeline Board",
+      "slug": "pipeline",
+      "nav_path": "Sidebar > Pipeline",
+      "summary": "The drag-and-drop Kanban at the heart of the CRM: stages, deal cards with health signals, closing drop zones, a stage editor and pipeline settings.",
+      "features": [
+        {
+          "name": "Kanban pipeline board",
+          "slug": "pipeline-board",
+          "route": "/crm/pipeline",
+          "nav_path": "Sidebar > Pipeline",
+          "description": "Every deal as a card in a coloured stage column, with totals, weighted value and deal count on top.",
+          "feature": "Each column shows count, total and win probability; the summary line shows total and weighted value.",
+          "advantage": "You see the whole sales process and where every dollar sits in one look.",
+          "benefit": "You know what to push today without opening a report.",
+          "promised_land": "Which means you stop guessing what the quarter will close at.",
+          "tags": [
+            "pipeline",
+            "kanban",
+            "deals",
+            "board",
+            "stages"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The signature CRM screen: colourful stage columns full of deal cards.",
+            "data_needed": "One pipeline with 6 stages, 20-30 deals with values, owners' avatars, tags, a few overdue/rotting badges and close dates.",
+            "url_hint": "/crm/pipeline"
+          },
+          "children": [
+            {
+              "name": "Deal cards with health signals",
+              "slug": "deal-card-signals",
+              "route": "/crm/pipeline",
+              "nav_path": "Pipeline > deal card",
+              "description": "Tags, company and contact, next-activity icon, owner, amount, close date, rot badge and paperclip count.",
+              "feature": "Each card says if the deal is healthy: red past-due date, stale-days badge, overdue next-step icon.",
+              "advantage": "Problems jump out while you scan the board.",
+              "benefit": "You rescue a deal before it goes quiet.",
+              "promised_land": "Which means fewer deals die of neglect.",
+              "tags": [
+                "deal card",
+                "rotting",
+                "next activity",
+                "tags"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Drag to move a deal",
+              "slug": "drag-move-deal",
+              "route": "/crm/pipeline",
+              "nav_path": "Pipeline > drag a card",
+              "description": "Drop on a card for an exact spot, or on a column to send it to the end; saved at once.",
+              "feature": "The move saves instantly and the deal takes the new stage's win probability.",
+              "advantage": "Updating the pipeline takes one drag, not a form.",
+              "benefit": "Your board is always current.",
+              "promised_land": "Which means the forecast is true the moment the call ends.",
+              "tags": [
+                "drag and drop",
+                "stage change"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Won, Lost and Delete drop zones",
+              "slug": "close-drop-zones",
+              "route": "/crm/pipeline",
+              "nav_path": "Pipeline > drag a card > drop zones",
+              "description": "While dragging, drop zones for Won, Lost (with an optional reason) and Delete appear; each has Undo.",
+              "feature": "Close a deal from the board, and record why it was lost, without leaving the view.",
+              "advantage": "Closing is one gesture, and a mistake is one Undo away.",
+              "benefit": "Wins and losses are logged the second they happen.",
+              "promised_land": "Which means your win-rate numbers finally tell the truth.",
+              "tags": [
+                "won",
+                "lost",
+                "lost reason",
+                "undo"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Keyboard deal moves",
+              "slug": "keyboard-deal-moves",
+              "route": "/crm/pipeline",
+              "nav_path": "Pipeline > card actions > Move to...",
+              "description": "Arrow keys or Move to... top or bottom of any stage, Mark won, Mark lost, Delete.",
+              "feature": "Every drag has a keyboard equivalent, and the board announces each move.",
+              "advantage": "Works without a mouse and for screen readers.",
+              "benefit": "Everyone on the team can run the board.",
+              "promised_land": "Which means nobody is left out of the sales process.",
+              "tags": [
+                "accessibility",
+                "keyboard"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Pipeline picker",
+              "slug": "pipeline-picker",
+              "route": "/crm/pipeline",
+              "nav_path": "Pipeline > picker beside title",
+              "description": "Switch between the pipelines in the active project.",
+              "feature": "Several pipelines, one board view.",
+              "advantage": "Different sales processes stay separate but close.",
+              "benefit": "New business and renewals each get the right stages.",
+              "promised_land": "Which means each kind of deal follows the steps that fit it.",
+              "tags": [
+                "multiple pipelines"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Wide-board scrolling",
+              "slug": "wide-board-scroll",
+              "route": "/crm/pipeline",
+              "nav_path": "Pipeline > edge arrows",
+              "description": "Faded edges and arrow buttons when stages overflow; the top bar stays put.",
+              "feature": "Long pipelines stay readable.",
+              "advantage": "You never lose a column off-screen.",
+              "benefit": "Big processes fit.",
+              "promised_land": "Which means your real process fits the tool, not the other way round.",
+              "tags": [
+                "layout",
+                "scroll"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Stage editor",
+          "slug": "stage-editor",
+          "route": "/crm/pipeline",
+          "nav_path": "Pipeline > Edit stages",
+          "description": "Set each stage's colour, name, type (Open/Won/Lost), win probability, rot days and order, with a live funnel preview.",
+          "feature": "Stage types make a column a real outcome column, and rot days flag stale deals automatically.",
+          "advantage": "Your pipeline matches how you actually sell, and weighted value follows your own odds.",
+          "benefit": "The board warns you about stale deals using your own rules.",
+          "promised_land": "Which means your CRM thinks the way your best closer thinks.",
+          "tags": [
+            "stages",
+            "win probability",
+            "rotting",
+            "customize pipeline"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Colour swatches, probability fields and a funnel preview updating live.",
+            "data_needed": "A 6-stage pipeline with distinct colours and probabilities 10-90%.",
+            "url_hint": "/crm/pipeline"
+          },
+          "children": []
+        },
+        {
+          "name": "Pipeline settings",
+          "slug": "pipeline-settings",
+          "route": "/crm/pipeline/list",
+          "nav_path": "Pipeline > list button > Pipeline settings",
+          "description": "Every pipeline with open deals, open value and weighted value; create, rename, set default, delete.",
+          "feature": "One page to run all pipelines. Click a stage tile to open its deals. Delete is blocked while deals remain.",
+          "advantage": "Manage many pipelines without losing a deal.",
+          "benefit": "Clean setup as the business grows.",
+          "promised_land": "Which means adding a new sales process never breaks the old one.",
+          "tags": [
+            "pipelines",
+            "settings",
+            "default pipeline"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Deals",
+      "slug": "deals",
+      "nav_path": "Sidebar > Deals",
+      "summary": "The deal list and the full deal page: stage progress, win/loss, line items, stage history, activities, files, email, text, meetings and automation history.",
+      "features": [
+        {
+          "name": "Deals list",
+          "slug": "deals-list",
+          "route": "/crm/deals",
+          "nav_path": "Sidebar > Deals",
+          "description": "Search and filter by pipeline, stage, status, owner, tag and value; sort; choose columns, including tags and custom fields; export CSV.",
+          "feature": "A spreadsheet view of every deal with filters that stack and a one-click Clear.",
+          "advantage": "Find any slice of the pipeline in seconds and take it to a spreadsheet when needed.",
+          "benefit": "You answer 'what is closing this month for Sam?' instantly.",
+          "promised_land": "Which means you never scramble for a number when the boss asks.",
+          "tags": [
+            "deals",
+            "list",
+            "filter",
+            "export",
+            "csv"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Tag and value filters",
+              "slug": "deal-tag-value-filters",
+              "route": "/crm/deals",
+              "nav_path": "Deals / Pipeline > Tags and Value filters",
+              "description": "Filter deals by tag and by a value range, with $10k+, $50k+ and $100k+ shortcuts. Works on the Deals list and the Pipeline board.",
+              "feature": "On the board you see 'Showing 2 of 12', and the column totals add up only the deals on screen.",
+              "advantage": "Look at just the big deals, or just one type of client, in one click.",
+              "benefit": "You know what your top deals are worth right now.",
+              "promised_land": "Which means your weekly review starts with the deals that matter most.",
+              "tags": [
+                "filter",
+                "tags",
+                "deal value",
+                "board"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Tags and custom fields as columns",
+              "slug": "deal-extra-columns",
+              "route": "/crm/deals",
+              "nav_path": "Deals > Columns",
+              "description": "Turn on Tags and any custom deal field as columns. The list remembers your choice.",
+              "feature": "Your own fields sit right in the table.",
+              "advantage": "See the details you track without opening each deal.",
+              "benefit": "One screen answers your team's real questions.",
+              "promised_land": "Which means the list looks like the way your business works.",
+              "tags": [
+                "columns",
+                "custom fields",
+                "tags"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Row actions",
+              "slug": "deal-row-actions",
+              "route": "/crm/deals",
+              "nav_path": "Deals > row menu",
+              "description": "Edit, Mark as won, Mark as lost, Delete; closed deals offer Reopen.",
+              "feature": "Close or reopen without opening the deal.",
+              "advantage": "Fast list cleanup.",
+              "benefit": "End-of-month tidying takes minutes.",
+              "promised_land": "Which means your reports stay clean without a weekend of admin.",
+              "tags": [
+                "won",
+                "lost",
+                "reopen"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Add deal form",
+              "slug": "deal-form",
+              "route": "/crm/deals",
+              "nav_path": "Deals > Add deal",
+              "description": "Name and pipeline required; value, close date, stage, company, contact, owner, probability, description, custom fields.",
+              "feature": "Leave stage blank for the first open stage; leave probability blank to follow the stage.",
+              "advantage": "A deal takes seconds to log, with smart defaults.",
+              "benefit": "Deals get logged the moment they appear.",
+              "promised_land": "Which means no opportunity lives only in someone's head.",
+              "tags": [
+                "create deal",
+                "form"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Deal page",
+          "slug": "deal-page",
+          "route": "/crm/deals/[id]",
+          "nav_path": "Deals > open a deal",
+          "description": "Everything about one deal: progress bar, details, products, stage history, activities, files, email, text and meetings.",
+          "feature": "One page holds the whole story of the deal, from first touch to signature.",
+          "advantage": "Anyone can pick up the deal and know exactly where it stands.",
+          "benefit": "Handoffs and vacations stop killing deals.",
+          "promised_land": "Which means the deal keeps moving even when you are not in the room.",
+          "tags": [
+            "deal",
+            "record",
+            "detail"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Rich record page: stage progress bar, details card, line items, timeline.",
+            "data_needed": "A mid-pipeline deal with company, contact, 2-3 products, stage history, 5+ activities, an attachment and tags.",
+            "url_hint": "/crm/deals/[id]"
+          },
+          "children": [
+            {
+              "name": "Pipeline progress bar",
+              "slug": "deal-stage-progress",
+              "route": "/crm/deals/[id]",
+              "nav_path": "Deal page > Pipeline progress",
+              "description": "Stages shown as buttons; click one to move the deal.",
+              "feature": "Move stages without going back to the board.",
+              "advantage": "The deal's position is always one click from correct.",
+              "benefit": "Always-current records.",
+              "promised_land": "Which means your forecast trusts every deal page.",
+              "tags": [
+                "stage",
+                "progress"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Mark won, lost or reopen",
+              "slug": "deal-outcome",
+              "route": "/crm/deals/[id]",
+              "nav_path": "Deal page > Mark won / Mark lost / Reopen",
+              "description": "Close the deal with a lost reason, or reopen it.",
+              "feature": "Lost reasons are captured at the moment of loss.",
+              "advantage": "You learn why deals are lost.",
+              "benefit": "Patterns show up: price, timing, competitor.",
+              "promised_land": "Which means every lost deal teaches you how to win the next one.",
+              "tags": [
+                "won",
+                "lost reason",
+                "reopen"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Deal details",
+              "slug": "deal-details",
+              "route": "/crm/deals/[id]",
+              "nav_path": "Deal page > Details",
+              "description": "Company, contact, owner, expected close, weighted value, pipeline, age, tags, description and custom fields.",
+              "feature": "Facts plus computed age and weighted value in one card.",
+              "advantage": "No hunting for context.",
+              "benefit": "You prep for a call in thirty seconds.",
+              "promised_land": "Which means you always walk in sounding prepared.",
+              "tags": [
+                "details",
+                "tags",
+                "custom fields"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Product line items",
+              "slug": "deal-line-items",
+              "route": "/crm/deals/[id]",
+              "nav_path": "Deal page > Products",
+              "description": "Add products with quantity, unit price, discount and total from the catalogue.",
+              "feature": "Deal value is built from real products, not a guess.",
+              "advantage": "Quotes and deal values match.",
+              "benefit": "You know what you are selling, not only how much.",
+              "promised_land": "Which means your revenue forecast breaks down by product.",
+              "tags": [
+                "products",
+                "line items",
+                "quote",
+                "discount"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Stage history",
+              "slug": "stage-history",
+              "route": "/crm/deals/[id]",
+              "nav_path": "Deal page > Stage history",
+              "description": "Every stage the deal passed through, who moved it and when.",
+              "feature": "A built-in audit trail.",
+              "advantage": "See how long deals really sit in each step.",
+              "benefit": "You find the slow step in your process.",
+              "promised_land": "Which means you shorten the sales cycle with facts.",
+              "tags": [
+                "history",
+                "audit",
+                "sales cycle"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Send email and Send text",
+              "slug": "deal-send",
+              "route": "/crm/deals/[id]",
+              "nav_path": "Deal page > Send email / Send text",
+              "description": "Write to the deal's contact through Mail, from a template, logged on the timeline.",
+              "feature": "Sending lives on the deal, and nothing is ever silently dropped: unsendable messages are held with a reason.",
+              "advantage": "Follow-up happens in the same place as the deal.",
+              "benefit": "Every touch is on record.",
+              "promised_land": "Which means nobody asks 'did anyone reply to them?' ever again.",
+              "tags": [
+                "email",
+                "sms",
+                "follow-up"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Automation runs on the record",
+              "slug": "record-automation",
+              "route": "/crm/deals/[id]",
+              "nav_path": "Deal page > Automation",
+              "description": "The workflow runs that touched this deal.",
+              "feature": "See what the robots did, per record.",
+              "advantage": "No mystery changes.",
+              "benefit": "You trust your automations.",
+              "promised_land": "Which means you can automate more without losing control.",
+              "tags": [
+                "workflows",
+                "runs",
+                "audit"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Attachments",
+          "slug": "attachments",
+          "route": "/crm/deals/[id]",
+          "nav_path": "Deal / Contact / Company page > Attachments",
+          "description": "Drag in contracts, proposals and scans; preview, download, rename, delete with Undo.",
+          "feature": "Files sit on the record with private, expiring download links and type checks; paperclip counts show on board cards.",
+          "advantage": "The signed contract lives with the deal, not in someone's inbox.",
+          "benefit": "You find any document in two clicks, securely.",
+          "promised_land": "Which means no more 'can you resend the contract?' emails before a renewal.",
+          "tags": [
+            "attachments",
+            "files",
+            "documents",
+            "contracts",
+            "upload"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Upload progress bars and a file list with type icons.",
+            "data_needed": "3-4 files: a PDF proposal, a signed contract, a screenshot.",
+            "url_hint": "/crm/deals/[id]"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Contacts",
+      "slug": "contacts",
+      "nav_path": "Sidebar > Contacts",
+      "summary": "The people you sell to: list, form, contact page with deals, activities and a full email/text conversation, marketing readiness from Mail, and leads that arrive on their own.",
+      "features": [
+        {
+          "name": "Contacts list",
+          "slug": "contacts-list",
+          "route": "/crm/contacts",
+          "nav_path": "Sidebar > Contacts",
+          "description": "Search by name, email, phone or company; filter by owner or tag; one-click email or call; CSV export.",
+          "feature": "A shared address book for every project, with tags you colour yourself.",
+          "advantage": "One list of people, however many pipelines you run.",
+          "benefit": "You find anyone and reach them in one click.",
+          "promised_land": "Which means no customer ever gets 'sorry, who are you again?'",
+          "tags": [
+            "contacts",
+            "list",
+            "tags",
+            "search",
+            "export"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Bulk add to Mail",
+              "slug": "bulk-add-to-mail",
+              "route": "/crm/contacts",
+              "nav_path": "Contacts > select rows > Add to Mail",
+              "description": "Select contacts and put them on a Mail list, tag or sequence.",
+              "feature": "The CRM hands people straight to email marketing, using Mail's own lists, tags and sequences.",
+              "advantage": "Sales and marketing work the same people without CSV shuffling.",
+              "benefit": "A batch of new leads is in a nurture sequence in seconds.",
+              "promised_land": "Which means leads that are not ready today still hear from you until they are.",
+              "tags": [
+                "mail",
+                "email marketing",
+                "sequence",
+                "bulk",
+                "lists"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Coloured tags",
+              "slug": "tags",
+              "route": "/crm/contacts",
+              "nav_path": "Contact / Deal > Tags",
+              "description": "Create tags with colours and put them on contacts and deals.",
+              "feature": "Tags show on board cards and drive filters and workflows.",
+              "advantage": "Group people any way you like.",
+              "benefit": "You pull 'VIP' or 'webinar lead' in one filter.",
+              "promised_land": "Which means every segment you care about is one click away.",
+              "tags": [
+                "tags",
+                "segments",
+                "labels"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Contact form with duplicate warning",
+          "slug": "contact-form",
+          "route": "/crm/contacts",
+          "nav_path": "Contacts > Add contact",
+          "description": "Name, title, department, company, owner, email, phone, mobile, tags, address, notes and custom fields.",
+          "feature": "Warns while you type if another contact already uses that email.",
+          "advantage": "Fewer duplicate records from the start.",
+          "benefit": "One clean record per person.",
+          "promised_land": "Which means you never email the same person twice from two records.",
+          "tags": [
+            "contacts",
+            "duplicates",
+            "form"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Contact page",
+          "slug": "contact-page",
+          "route": "/crm/contacts/[id]",
+          "nav_path": "Contacts > open a contact",
+          "description": "Open pipeline, won revenue, deal and activity counts, with Deals, Activities and Conversation tabs.",
+          "feature": "The person's value and history in one screen.",
+          "advantage": "You know who matters most before you pick up the phone.",
+          "benefit": "Every conversation starts with context.",
+          "promised_land": "Which means customers feel remembered, not processed.",
+          "tags": [
+            "contact",
+            "record",
+            "revenue"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Stat tiles plus tabs and a timeline.",
+            "data_needed": "A contact on 2 deals, with won revenue, 6+ activities and a conversation thread.",
+            "url_hint": "/crm/contacts/[id]"
+          },
+          "children": [
+            {
+              "name": "Conversation tab",
+              "slug": "conversation-tab",
+              "route": "/crm/contacts/[id]?tab=conversation",
+              "nav_path": "Contact page > Conversation",
+              "description": "Every email and text with the contact, sent and received, as one thread; held or failed ones marked.",
+              "feature": "Email and SMS replies land in one chat-style thread on the contact.",
+              "advantage": "The full back-and-forth in one scroll.",
+              "benefit": "Anyone can pick up the conversation mid-stream.",
+              "promised_land": "Which means a customer never has to repeat themselves to your team.",
+              "tags": [
+                "conversation",
+                "replies",
+                "sms",
+                "email",
+                "inbox"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Chat bubbles of emails and texts both ways.",
+                "data_needed": "A contact with 4-6 emails and texts sent and 2-3 replies.",
+                "url_hint": "/crm/contacts/[id]?tab=conversation"
+              },
+              "children": []
+            },
+            {
+              "name": "Marketing readiness card",
+              "slug": "marketing-readiness",
+              "route": "/crm/contacts/[id]",
+              "nav_path": "Contact / Deal page > Marketing readiness",
+              "description": "From Mail: can this person be emailed, their lists and tags, last form, last click.",
+              "feature": "Sales sees marketing's view of the person without switching apps.",
+              "advantage": "You know if they just clicked the pricing email.",
+              "benefit": "You call at the right moment with the right message.",
+              "promised_land": "Which means your call lands while they are still thinking about you.",
+              "tags": [
+                "mail",
+                "engagement",
+                "consent",
+                "marketing"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Send email from a template",
+          "slug": "send-email",
+          "route": "/crm/contacts/[id]",
+          "nav_path": "Contact / Deal page > Send email",
+          "description": "Pick a template, see it filled with the contact's real data, edit, choose a sender and reply-to, send via Mail.",
+          "feature": "Templates render against the real person before you send. Held messages are stored and explained, never faked as sent.",
+          "advantage": "Personal emails in seconds, logged automatically.",
+          "benefit": "Follow-up gets done even on busy days.",
+          "promised_land": "Which means the fortune in the follow-up actually gets collected.",
+          "tags": [
+            "email",
+            "templates",
+            "merge fields",
+            "mail",
+            "gmail"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Composer with a rendered template and sender picker.",
+            "data_needed": "A contact with first name and company, a template with merge fields, one connected sender.",
+            "url_hint": "/crm/contacts/[id]"
+          },
+          "children": []
+        },
+        {
+          "name": "Send text (SMS)",
+          "slug": "send-text",
+          "route": "/crm/contacts/[id]",
+          "nav_path": "Contact / Deal page > Send text",
+          "description": "Text up to 1,600 characters from a Mail number, with merge fields and a segment counter.",
+          "feature": "SMS from inside the CRM, logged on the timeline, with replies coming back to the thread.",
+          "advantage": "Reach people where they actually read.",
+          "benefit": "Faster answers to time-sensitive questions.",
+          "promised_land": "Which means the 'running late, still on for 3?' text gets a reply in minutes, not days.",
+          "tags": [
+            "sms",
+            "text message",
+            "mail"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Leads from Lead Finder",
+          "slug": "leads-from-leadfinder",
+          "route": "/crm/contacts",
+          "nav_path": "Lead Finder > Add to Sales Suite",
+          "description": "Prospects arrive as contacts with company, tags and a source note; optional deals in the stage you pick.",
+          "feature": "Matched by email, and only empty fields are filled, so nothing you typed is overwritten.",
+          "advantage": "Found leads become worked leads in one click.",
+          "benefit": "No CSV copy-paste between tools.",
+          "promised_land": "Which means the lead you found this morning is in a follow-up call this afternoon.",
+          "tags": [
+            "lead finder",
+            "prospects",
+            "import",
+            "lead generation"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Leads from Quiz",
+          "slug": "leads-from-quiz",
+          "route": "/settings/integrations",
+          "nav_path": "Settings > Integrations > API key",
+          "description": "Paste a workspace key into Quiz and each quiz lead becomes a contact.",
+          "feature": "Repeat quiz takers update the same person and add a note.",
+          "advantage": "Quiz leads land in the CRM with no middleman tool.",
+          "benefit": "Your funnel feeds your pipeline on its own.",
+          "promised_land": "Which means every quiz taker who opts in lands in your pipeline without a manual import.",
+          "tags": [
+            "quiz",
+            "api key",
+            "lead capture"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Companies",
+      "slug": "companies",
+      "nav_path": "Sidebar > Companies",
+      "summary": "The organisations you sell to, with their people, deals, activities and revenue.",
+      "features": [
+        {
+          "name": "Companies list",
+          "slug": "companies-list",
+          "route": "/crm/companies",
+          "nav_path": "Sidebar > Companies",
+          "description": "Search by name or domain, filter by industry, CSV import and export.",
+          "feature": "Accounts live in one shared workspace list across all projects.",
+          "advantage": "Every account in one place.",
+          "benefit": "You see all your customers as businesses, not scattered names.",
+          "promised_land": "Which means you sell to accounts, not just to whoever answered the phone.",
+          "tags": [
+            "companies",
+            "accounts",
+            "b2b",
+            "list"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Company page",
+          "slug": "company-page",
+          "route": "/crm/companies/[id]",
+          "nav_path": "Companies > open a company",
+          "description": "Open pipeline, won revenue, contacts and deals tabs, activities, files and custom fields.",
+          "feature": "Every person and deal at the account on one page.",
+          "advantage": "See the whole relationship before a meeting.",
+          "benefit": "Nobody on your team steps on another's toes at the same account.",
+          "promised_land": "Which means big accounts feel looked after by one team, not pestered by five reps.",
+          "tags": [
+            "company",
+            "account",
+            "record"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Add everyone at a company to Mail",
+              "slug": "company-add-to-mail",
+              "route": "/crm/companies/[id]",
+              "nav_path": "Company page > Add to Mail",
+              "description": "Put every contact at the account on a Mail list, tag or sequence.",
+              "feature": "Account-wide nurture in one click.",
+              "advantage": "Keep a whole buying committee warm.",
+              "benefit": "Everyone involved hears the same story.",
+              "promised_land": "Which means the decision-maker you never met already knows your name.",
+              "tags": [
+                "mail",
+                "account based"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Activities",
+      "slug": "activities",
+      "nav_path": "Sidebar > Activities",
+      "summary": "Calls, emails, meetings, tasks and notes: a Today-first list, a month calendar and next-step panels on every record.",
+      "features": [
+        {
+          "name": "Activities list",
+          "slug": "activities-list",
+          "route": "/crm/activities",
+          "nav_path": "Sidebar > Activities",
+          "description": "Today, Overdue, Upcoming, Completed and All tabs with live counts; filter by type and owner; search.",
+          "feature": "Opens on today and defaults to your own work.",
+          "advantage": "Your to-do list writes itself from the CRM.",
+          "benefit": "You start each day knowing exactly who to call.",
+          "promised_land": "Which means no follow-up slips through the cracks.",
+          "tags": [
+            "activities",
+            "tasks",
+            "to-do",
+            "follow-up",
+            "overdue"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Log activity",
+              "slug": "log-activity",
+              "route": "/crm/activities",
+              "nav_path": "Activities > Log activity; record quick buttons",
+              "description": "Log call, email, meeting, task or note, with duration, location, outcome and links.",
+              "feature": "Quick buttons on each record pre-fill what it relates to.",
+              "advantage": "Logging takes seconds.",
+              "benefit": "The record of every touch is complete.",
+              "promised_land": "Which means you can prove what happened on any deal.",
+              "tags": [
+                "log call",
+                "note",
+                "task"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Complete, reschedule, undo",
+              "slug": "complete-activity",
+              "route": "/crm/activities",
+              "nav_path": "Activities > tick / row menu",
+              "description": "Tick to complete; Edit, Reschedule or Delete from the menu; Undo on both.",
+              "feature": "One tick clears a task, and a slip is one Undo.",
+              "advantage": "Fast daily cleanup.",
+              "benefit": "Your list shows only what is left.",
+              "promised_land": "Which means you end the day with a clear head.",
+              "tags": [
+                "complete",
+                "reschedule",
+                "undo"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Activities calendar",
+          "slug": "activities-calendar",
+          "route": "/crm/activities?view=calendar",
+          "nav_path": "Activities > calendar button",
+          "description": "A month calendar of meetings, calls and tasks in your time zone; overdue red, done grey.",
+          "feature": "The same filters as the list, drawn on a calendar, with Calendar meetings marked.",
+          "advantage": "See the shape of your week at a glance.",
+          "benefit": "You spot an overloaded Tuesday before it happens.",
+          "promised_land": "Which means your week runs to plan instead of running you.",
+          "tags": [
+            "calendar",
+            "meetings",
+            "schedule"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Colour-coded month calendar full of entries.",
+            "data_needed": "15+ activities spread across the month: meetings, calls, tasks, some overdue and done.",
+            "url_hint": "/crm/activities?view=calendar"
+          },
+          "children": []
+        },
+        {
+          "name": "Next steps and history on records",
+          "slug": "record-activity-panel",
+          "route": "/crm/deals/[id]",
+          "nav_path": "Deal / Contact / Company page > Activities",
+          "description": "Each record splits its activities into Next steps and History.",
+          "feature": "What is next and what happened, side by side.",
+          "advantage": "Context and plan in one glance.",
+          "benefit": "Every deal always has a next step.",
+          "promised_land": "Which means deals keep moving forward instead of drifting.",
+          "tags": [
+            "next steps",
+            "timeline",
+            "history"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Meetings & Scheduling",
+      "slug": "meetings",
+      "nav_path": "Record > Schedule a meeting",
+      "summary": "Book Calendar meetings, share booking links or log meetings from any deal, contact or company; bookings sync back on their own.",
+      "features": [
+        {
+          "name": "Schedule a meeting",
+          "slug": "schedule-meeting",
+          "route": "/crm/deals/[id]",
+          "nav_path": "Deal / Contact / Company page > Schedule a meeting",
+          "description": "One dialog with three tabs: Book in Calendar, Share my link, Log a meeting.",
+          "feature": "Meetings get booked from the record, not from a separate calendar app.",
+          "advantage": "The meeting is booked and on the record in one step.",
+          "benefit": "Hot leads get a time on the calendar while they are hot.",
+          "promised_land": "Which means 'let me check my calendar and get back to you' stops losing you deals.",
+          "tags": [
+            "meetings",
+            "scheduling",
+            "booking",
+            "calendar"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Day picker with open-slot counts and time buttons.",
+            "data_needed": "A connected Calendar account with 2-3 meeting types and open slots this week; a deal with a contact email.",
+            "url_hint": "/crm/deals/[id]"
+          },
+          "children": [
+            {
+              "name": "Book in Calendar",
+              "slug": "book-in-calendar",
+              "route": "/crm/deals/[id]",
+              "nav_path": "Schedule a meeting > Book in Calendar",
+              "description": "Pick a meeting type, a day and a time; Calendar sends the invite, link and confirmation.",
+              "feature": "Books on your real calendar in your time zone, refreshes if a slot is taken, and never double-books on a double click.",
+              "advantage": "Book the meeting while still on the call.",
+              "benefit": "No back-and-forth emails about times.",
+              "promised_land": "Which means the prospect hangs up with a meeting in their calendar, not a 'maybe'.",
+              "tags": [
+                "calendar",
+                "booking",
+                "invite"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Share my booking link",
+              "slug": "share-booking-link",
+              "route": "/crm/contacts/[id]",
+              "nav_path": "Schedule a meeting > Share my link",
+              "description": "Writes a short message with the contact's first name; copy it or send by email.",
+              "feature": "A ready message, and a 'Booking link shared' note on the timeline.",
+              "advantage": "Invite in two clicks.",
+              "benefit": "The prospect picks their own time.",
+              "promised_land": "Which means scheduling happens while you do something else.",
+              "tags": [
+                "booking link",
+                "calendar link"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Log a meeting",
+              "slug": "log-meeting",
+              "route": "/crm/deals/[id]",
+              "nav_path": "Schedule a meeting > Log a meeting",
+              "description": "Title, start, end, location or link, notes; record people listed as attendees.",
+              "feature": "A meeting knows its real start and end, so it reads right in any time zone.",
+              "advantage": "Meetings agreed by phone still land on the record.",
+              "benefit": "Complete history.",
+              "promised_land": "Which means your calendar and CRM never disagree.",
+              "tags": [
+                "log meeting",
+                "time zone"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Calendar bookings sync back",
+          "slug": "calendar-sync",
+          "route": "/crm/activities",
+          "nav_path": "Automatic (via Mail)",
+          "description": "Bookings, moves and cancellations made in Calendar appear as meetings on the contact, company and deal.",
+          "feature": "Canceled meetings stay on the record, marked, instead of vanishing.",
+          "advantage": "Your booking page fills the CRM with no data entry.",
+          "benefit": "You see every meeting a prospect booked.",
+          "promised_land": "Which means you walk into every call knowing it is a real opportunity.",
+          "tags": [
+            "calendar",
+            "sync",
+            "cancellations"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Upcoming meetings strip",
+          "slug": "upcoming-meetings",
+          "route": "/crm/activities",
+          "nav_path": "Activities > filter Meeting",
+          "description": "The next 14 days of meetings with a calendar-file download on each.",
+          "feature": "One-click .ics for any calendar.",
+          "advantage": "Your CRM meetings drop into Google, Apple or Outlook.",
+          "benefit": "Fewer missed calls.",
+          "promised_land": "Which means CRM meetings sit on the same calendar as the rest of your day.",
+          "tags": [
+            "ics",
+            "calendar file",
+            "upcoming"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Scheduling links",
+          "slug": "scheduling-links",
+          "route": "/settings/profile",
+          "nav_path": "Settings > Profile > Scheduling links",
+          "description": "Save up to five booking links from any scheduling tool.",
+          "feature": "Works with your existing scheduler.",
+          "advantage": "Share the right link for the right meeting.",
+          "benefit": "No copy-paste hunting.",
+          "promised_land": "Which means the right meeting type gets booked every time.",
+          "tags": [
+            "scheduling links",
+            "profile"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Products",
+      "slug": "products",
+      "nav_path": "Sidebar > Products",
+      "summary": "The catalogue of what you sell, used for line items on deals.",
+      "features": [
+        {
+          "name": "Product catalogue",
+          "slug": "product-catalogue",
+          "route": "/crm/products",
+          "nav_path": "Sidebar > Products",
+          "description": "Name, SKU, category, price, unit, tax rate, description and an active switch; search and filter.",
+          "feature": "One price list feeds every deal's line items.",
+          "advantage": "Consistent pricing across the team.",
+          "benefit": "Nobody quotes last year's price.",
+          "promised_land": "Which means every quote you send is right the first time.",
+          "tags": [
+            "products",
+            "catalogue",
+            "pricing",
+            "sku"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Duplicate, deactivate, protect",
+              "slug": "product-actions",
+              "route": "/crm/products",
+              "nav_path": "Products > row menu",
+              "description": "Duplicate, Deactivate or Activate, Delete; used products can only be deactivated.",
+              "feature": "Past deals keep their figures when a product retires.",
+              "advantage": "History stays accurate.",
+              "benefit": "Old reports still add up.",
+              "promised_land": "Which means changing your offer never rewrites your past.",
+              "tags": [
+                "deactivate",
+                "duplicate"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Email Templates",
+      "slug": "email-templates",
+      "nav_path": "Sidebar > Email templates",
+      "summary": "Reusable emails with a rich-text editor, merge fields and a live preview against real records.",
+      "features": [
+        {
+          "name": "Template gallery",
+          "slug": "template-gallery",
+          "route": "/crm/inbox/templates",
+          "nav_path": "Sidebar > Email templates",
+          "description": "Cards for every template with search, category filter and In use / Archived switch.",
+          "feature": "Your best emails, written once, reused by everyone and by workflows.",
+          "advantage": "Your top rep's emails become everyone's emails.",
+          "benefit": "Consistent messaging across the team.",
+          "promised_land": "Which means your whole team writes like your best closer.",
+          "tags": [
+            "email templates",
+            "gallery",
+            "reuse"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Grid of template cards with categories.",
+            "data_needed": "8-10 templates across categories: follow-up, proposal, onboarding, win-back.",
+            "url_hint": "/crm/inbox/templates"
+          },
+          "children": [
+            {
+              "name": "Duplicate, archive, draft",
+              "slug": "template-actions",
+              "route": "/crm/inbox/templates",
+              "nav_path": "Email templates > card menu",
+              "description": "Edit, Duplicate (saved as draft), Archive with Undo; drafts stay out of workflows.",
+              "feature": "Drafts cannot be picked by automations by accident.",
+              "advantage": "Safe experimenting.",
+              "benefit": "Test new copy without risk.",
+              "promised_land": "Which means you improve your emails without breaking live automations.",
+              "tags": [
+                "archive",
+                "draft"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Template editor with live preview",
+          "slug": "template-editor",
+          "route": "/crm/inbox/templates",
+          "nav_path": "Email templates > Edit",
+          "description": "Rich-text editor with subject, preview line, Insert field menu, and a preview rendered against a real deal or contact.",
+          "feature": "The preview uses your real data and lists fields that would come out blank, instead of failing.",
+          "advantage": "You see exactly what the customer will read before it goes out.",
+          "benefit": "No more 'Hi {{first_name}}' embarrassments.",
+          "promised_land": "Which means automated emails go out with the right names and details filled in.",
+          "tags": [
+            "editor",
+            "merge fields",
+            "preview",
+            "personalization"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Split editor and rendered preview with real names filled in.",
+            "data_needed": "A template using contact first name, company name, deal value and owner name, previewed on a real deal.",
+            "url_hint": "/crm/inbox/templates"
+          },
+          "children": [
+            {
+              "name": "Merge fields",
+              "slug": "merge-fields",
+              "route": "/crm/inbox/templates",
+              "nav_path": "Editor > Insert field",
+              "description": "Contact, company, deal, owner, sender, workspace and today's date fields.",
+              "feature": "Pick from a menu; no typing braces.",
+              "advantage": "Personal emails at scale.",
+              "benefit": "Each email feels one-to-one.",
+              "promised_land": "Which means a hundred emails still feel like a hundred conversations.",
+              "tags": [
+                "merge fields",
+                "personalization"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Workflows",
+      "slug": "workflows",
+      "nav_path": "Sidebar > Automation > Workflows",
+      "summary": "A visual automation builder that runs on its own: 27 triggers, branching, waits, CRM actions, email and SMS, Mail steps, webhooks, test runs, run history and self-protection.",
+      "features": [
+        {
+          "name": "Workflows list",
+          "slug": "workflows-list",
+          "route": "/workflows",
+          "nav_path": "Sidebar > Workflows",
+          "description": "Stats for live, paused and draft workflows; search, filter, sort; open, rename, duplicate, switch on/off, delete, view runs.",
+          "feature": "Every automation and its status on one page.",
+          "advantage": "You know what is running for you.",
+          "benefit": "Nothing automated happens behind your back.",
+          "promised_land": "Which means you can trust the machine to work while you sell.",
+          "tags": [
+            "workflows",
+            "automation",
+            "list"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Workflow templates",
+              "slug": "workflow-templates",
+              "route": "/workflows",
+              "nav_path": "Workflows > Templates tab",
+              "description": "Six ready-made workflows: new lead follow-up task, deal won onboarding card and notification, proposal chase after 3 days, high-value deal alert, card reaches Review, tag new contacts for nurture.",
+              "feature": "Pick one and get your own editable copy in the builder.",
+              "advantage": "Automation in a minute, no blank canvas.",
+              "benefit": "Ready-made sales plays running from day one.",
+              "promised_land": "Which means your follow-up system is built before your coffee cools.",
+              "tags": [
+                "templates",
+                "recipes",
+                "automation"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Gallery of recipe cards.",
+                "data_needed": "The templates tab with all built-in templates visible.",
+                "url_hint": "/workflows"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Visual workflow builder",
+          "slug": "workflow-builder",
+          "route": "/workflows/builder",
+          "nav_path": "Workflows > New workflow / Open in builder",
+          "description": "A map-like canvas: choose a trigger, add steps with +, configure each in the right panel; autosave with undo/redo.",
+          "feature": "Branching automations you can see, built by clicking, not coding.",
+          "advantage": "Your sales process runs itself, step by step.",
+          "benefit": "Tasks, stage moves, emails and texts happen on time without you.",
+          "promised_land": "Which means follow-up happens even on the days you forget.",
+          "tags": [
+            "workflow builder",
+            "automation",
+            "canvas",
+            "no-code"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The most visual screen: nodes, branches and connections on a canvas.",
+            "data_needed": "A workflow with a Deal stage changed trigger, an If/else branch, a Wait, Send email and Create task steps.",
+            "url_hint": "/workflows/builder?id=..."
+          },
+          "children": [
+            {
+              "name": "Triggers",
+              "slug": "workflow-triggers",
+              "route": "/workflows/builder",
+              "nav_path": "Builder > Trigger",
+              "description": "27 triggers: deal created, stage changed, won, lost, updated or going stale; contact and company events; activity created, completed or overdue; meeting booked, rescheduled or canceled; email reply or text received; card events; comment or tag added; on a schedule; webhook received; something happens in Mail.",
+              "feature": "Twenty-seven real moments can start a workflow, from a stage change to a reply to a booked meeting.",
+              "advantage": "Automate the moment it matters.",
+              "benefit": "Every key moment in a deal gets an instant response.",
+              "promised_land": "Which means no hot moment in a deal goes unanswered.",
+              "tags": [
+                "triggers",
+                "events",
+                "schedule",
+                "webhook",
+                "mail"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Webhook received trigger",
+              "slug": "workflow-webhook-trigger",
+              "route": "/workflows/builder",
+              "nav_path": "Builder > Trigger > Webhook received",
+              "description": "Copy the workflow's own web address and secret, and paste them into another tool, like a dialer. Data it sends can be used in later steps.",
+              "feature": "Owners and admins see the address as soon as the trigger is saved. It starts accepting data when the workflow is switched on.",
+              "advantage": "Other tools can start your CRM workflows.",
+              "benefit": "Calls, forms and sign-ups elsewhere start follow-up here.",
+              "promised_land": "Which means the tools you already use can kick off sales follow-up with no extra work.",
+              "tags": [
+                "webhook",
+                "trigger",
+                "integration"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Logic: If/else, Wait, Wait until, Stop",
+              "slug": "workflow-logic",
+              "route": "/workflows/builder",
+              "nav_path": "Builder > Logic",
+              "description": "Branch on up to five checks; wait minutes to weeks; wait until a date or condition; stop.",
+              "feature": "Waits survive restarts: a two-week wait really resumes in two weeks.",
+              "advantage": "Real sales cadences, not one-shot rules.",
+              "benefit": "The right follow-up at the right time for each deal.",
+              "promised_land": "Which means your follow-up is patient and perfectly timed, like a pro's.",
+              "tags": [
+                "if else",
+                "wait",
+                "branching",
+                "delay"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "CRM actions",
+              "slug": "workflow-crm-actions",
+              "route": "/workflows/builder",
+              "nav_path": "Builder > Actions",
+              "description": "Create task, create deal, update field, move stage, mark won/lost, assign owner (incl. round-robin), add/remove tag, notify.",
+              "feature": "The busywork of running a pipeline done by the workflow.",
+              "advantage": "Reps spend time selling, not updating.",
+              "benefit": "Leads get assigned and followed up as soon as the workflow runs.",
+              "promised_land": "Which means your team spends more of the day selling.",
+              "tags": [
+                "actions",
+                "round robin",
+                "tasks",
+                "assign owner"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Send email and text steps",
+              "slug": "workflow-messaging",
+              "route": "/workflows/builder",
+              "nav_path": "Builder > Send email from a template / Send a text",
+              "description": "Render a template for the contact or owner and send via a chosen Mail sender; text from a Mail number.",
+              "feature": "Messages send as the sender you pick, and anything that cannot send is held with a reason.",
+              "advantage": "Personal follow-up that goes out on schedule.",
+              "benefit": "Every new deal gets a timely touch.",
+              "promised_land": "Which means prospects hear from you fast, every time, without you typing a word.",
+              "tags": [
+                "email automation",
+                "sms automation",
+                "mail"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Handoffs: card and webhook",
+              "slug": "workflow-handoffs",
+              "route": "/workflows/builder",
+              "nav_path": "Builder > Create card / Call a webhook",
+              "description": "Create a Projects card from a won deal, or call a signed https webhook so another tool hears about it.",
+              "feature": "Won deals turn into delivery work, and other tools hear about it safely.",
+              "advantage": "Sales to delivery with no dropped handoff.",
+              "benefit": "Onboarding starts the moment the deal is won.",
+              "promised_land": "Which means new clients feel your team move the second they say yes.",
+              "tags": [
+                "projects",
+                "webhook",
+                "integration",
+                "onboarding"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Mail steps",
+              "slug": "workflow-mail-steps",
+              "route": "/workflows/builder",
+              "nav_path": "Builder > Actions > Mail",
+              "description": "Enroll a contact in or remove them from a Mail sequence, add or remove a Mail tag, subscribe or unsubscribe a Mail list, or send Mail a named event for one of its automations.",
+              "feature": "Seven Mail steps sit in the same builder as your CRM steps, and their pickers read your connected Mail workspace.",
+              "advantage": "Sales moments start marketing without a second tool or a Zap.",
+              "benefit": "A won deal can put the customer into onboarding emails the same minute.",
+              "promised_land": "Which means sales and marketing finally work the same customer, in step.",
+              "tags": [
+                "mail",
+                "sequence",
+                "list",
+                "tag",
+                "automation"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Mail trigger",
+              "slug": "workflow-mail-trigger",
+              "route": "/workflows/builder",
+              "nav_path": "Builder > Trigger > Something happens in Mail",
+              "description": "Start a workflow when Mail sends an event you subscribed to.",
+              "feature": "Marketing activity in Mail can start sales follow-up in the CRM.",
+              "advantage": "The two apps start each other, with no glue code in between.",
+              "benefit": "A hot marketing signal becomes a task or a deal right away.",
+              "promised_land": "Which means no interested lead cools off between marketing and sales.",
+              "tags": [
+                "mail",
+                "trigger",
+                "events",
+                "automation"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Problems panel",
+              "slug": "workflow-problems",
+              "route": "/workflows/builder",
+              "nav_path": "Builder > Problems",
+              "description": "Lists anything blocking a workflow from going live.",
+              "feature": "It will not switch on with a blocking problem.",
+              "advantage": "Broken automations never go live.",
+              "benefit": "Confidence to switch on.",
+              "promised_land": "Which means automations never embarrass you in front of a customer.",
+              "tags": [
+                "validation",
+                "errors"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Canvas navigation",
+              "slug": "canvas-navigation",
+              "route": "/workflows/builder",
+              "nav_path": "Builder > zoom controls / minimap",
+              "description": "Pan, pinch-zoom, fit, minimap, and a scroll-mode toggle; Cmd/Ctrl+Z, S and Delete shortcuts.",
+              "feature": "Moves like a map.",
+              "advantage": "Large workflows stay easy to read.",
+              "benefit": "You build fast.",
+              "promised_land": "Which means big automations feel as easy as small ones.",
+              "tags": [
+                "canvas",
+                "zoom",
+                "shortcuts"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Test run",
+          "slug": "workflow-test-run",
+          "route": "/workflows/builder",
+          "nav_path": "Builder > Test run",
+          "description": "Runs the saved workflow for real with every write switched off, showing which branch it takes.",
+          "feature": "A dry run on real data before anything is live.",
+          "advantage": "You see what would happen, safely.",
+          "benefit": "No test emails to real customers.",
+          "promised_land": "Which means you switch automations on without holding your breath.",
+          "tags": [
+            "test",
+            "dry run",
+            "debug"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Run history",
+          "slug": "workflow-runs",
+          "route": "/workflows/builder",
+          "nav_path": "Builder > Runs; Workflows > View runs",
+          "description": "Every run with status, duration and record; step-by-step inputs, outputs and errors; cancel waiting runs; retry from the failed step.",
+          "feature": "Full visibility per step, and retries keep what already succeeded.",
+          "advantage": "You see why something happened.",
+          "benefit": "Fixing a failed automation takes minutes.",
+          "promised_land": "Which means you always know what your automations did and why.",
+          "tags": [
+            "runs",
+            "logs",
+            "retry",
+            "history"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Timeline of steps with statuses.",
+            "data_needed": "A workflow with 5+ runs: succeeded, waiting and one failed with an error.",
+            "url_hint": "/workflows/builder"
+          },
+          "children": []
+        },
+        {
+          "name": "Self-pausing safety",
+          "slug": "workflow-auto-pause",
+          "route": "/workflows/builder",
+          "nav_path": "Automatic",
+          "description": "Workflows that fail twenty times in a row or run away pause themselves and tell their creator; no self-retriggering loops.",
+          "feature": "Guardrails stop runaway automations.",
+          "advantage": "A bad rule cannot spam your list.",
+          "benefit": "Your reputation stays safe.",
+          "promised_land": "Which means one mistake never becomes a thousand angry emails.",
+          "tags": [
+            "safety",
+            "loops",
+            "guardrails"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Sales Suite Agent",
+      "slug": "agent",
+      "nav_path": "Sidebar > Automation > Agent; Header > Agent",
+      "summary": "Talk to your CRM: ask questions, get changes prepared for your approval, have workflows drafted from one sentence, and use the same agent from your own AI assistant.",
+      "features": [
+        {
+          "name": "Ask your CRM",
+          "slug": "agent-ask",
+          "route": "/agent",
+          "nav_path": "Sidebar > Agent",
+          "description": "Ask about pipeline, deals, contacts and activities in plain words; answers link every record.",
+          "feature": "Answers come from your real data, and the header Agent button knows which record you are on.",
+          "advantage": "No report building to get an answer.",
+          "benefit": "You get the answer in the time it takes to ask.",
+          "promised_land": "Which means you run your pipeline by asking, like a CEO with an assistant.",
+          "tags": [
+            "ai",
+            "agent",
+            "chat",
+            "questions"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Chat with linked records and a proposal card.",
+            "data_needed": "A question about overdue follow-ups answered with linked deals, plus one pending proposal.",
+            "url_hint": "/agent"
+          },
+          "children": []
+        },
+        {
+          "name": "Docked Agent panel",
+          "slug": "agent-panel",
+          "route": "/crm/pipeline",
+          "nav_path": "Header > Agent",
+          "description": "Open the agent beside any page from the header; it knows the page and the record in view, and opens as a sheet on phones.",
+          "feature": "Ask about the deal you are looking at without leaving it.",
+          "advantage": "No copying names into a chat window.",
+          "benefit": "Answers arrive right next to the work they are about.",
+          "promised_land": "Which means help is one click away on every screen, like an assistant at your elbow.",
+          "tags": [
+            "ai",
+            "agent",
+            "panel",
+            "mobile"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Clarifying questions",
+          "slug": "agent-clarifying-questions",
+          "route": "/agent",
+          "nav_path": "Agent > question buttons",
+          "description": "When a request is ambiguous, the agent asks one question with two to four tap-to-answer buttons.",
+          "feature": "It checks with you instead of guessing.",
+          "advantage": "No wrong record gets changed because two names matched.",
+          "benefit": "Changes land on the right deal the first time.",
+          "promised_land": "Which means you can hand it a quick, loose request and still trust the result.",
+          "tags": [
+            "ai",
+            "agent",
+            "questions"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Approve prepared changes",
+          "slug": "agent-approvals",
+          "route": "/agent",
+          "nav_path": "Agent > proposal card / Approvals tab",
+          "description": "The agent prepares a card listing exact changes: create or update contacts, companies and deals, move stages, mark deals won or lost, log up to 50 activities, and create, move or comment on Projects cards. Nothing happens until you press Approve.",
+          "feature": "You get AI speed with human sign-off; deletes need an owner or admin; unapproved items expire in 30 minutes.",
+          "advantage": "Bulk updates without the risk of a rogue AI.",
+          "benefit": "Tedious changes done in one approval.",
+          "promised_land": "Which means you get an assistant's speed without ever losing control of your data.",
+          "tags": [
+            "approval",
+            "ai safety",
+            "bulk update"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Emails, texts and Mail from the agent",
+          "slug": "agent-messages",
+          "route": "/agent",
+          "nav_path": "Agent > proposal card",
+          "description": "Ask the agent to email or text a contact, or to add them to a Mail list, tag or sequence; it prepares the message or hand-off for your approval and sends it through your Mail sender or number.",
+          "feature": "Outreach you describe in a sentence goes out only after you approve the exact words.",
+          "advantage": "You never have to fear an AI emailing a customer on its own.",
+          "benefit": "Follow-up gets sent in seconds, in your voice, on your say-so.",
+          "promised_land": "Which means no deal waits on the email you meant to write.",
+          "tags": [
+            "ai",
+            "agent",
+            "email",
+            "sms",
+            "mail",
+            "approval"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Agent drafts workflows",
+          "slug": "agent-drafts-workflows",
+          "route": "/agent",
+          "nav_path": "Agent > Automate with a workflow",
+          "description": "Describe an automation in one sentence; the agent builds it from your real stages, templates and senders as a switched-off draft.",
+          "feature": "It asks when something is unclear and never switches workflows on itself.",
+          "advantage": "Automation without learning a builder.",
+          "benefit": "Your idea becomes a working draft in a minute.",
+          "promised_land": "Which means the automations you kept meaning to build finally exist.",
+          "tags": [
+            "ai",
+            "workflow",
+            "automation",
+            "draft"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Proposal card listing trigger and steps with Approve and Open in builder.",
+            "data_needed": "A sentence like 'When a deal moves to Proposal, text the contact and add a follow-up task' and its draft card.",
+            "url_hint": "/agent"
+          },
+          "children": []
+        },
+        {
+          "name": "Use it from your own AI assistant",
+          "slug": "agent-superpowers",
+          "route": "/agent",
+          "nav_path": "Campaigns Superpowers > Sales Suite",
+          "description": "The same agent tools and approvals work from your own AI assistant through Campaigns Superpowers; every request is signed, and nothing runs without your approval. Proposals also show in the Approvals tab.",
+          "feature": "Run your CRM from the AI assistant you already work in.",
+          "advantage": "No switching tabs to update a deal in the middle of a project.",
+          "benefit": "Your pipeline stays current wherever you are working.",
+          "promised_land": "Which means your CRM works where you do, and still asks before it acts.",
+          "tags": [
+            "ai",
+            "mcp",
+            "codex",
+            "cursor",
+            "superpowers"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Notifications",
+      "slug": "notifications",
+      "nav_path": "Header > Bell",
+      "summary": "An in-app bell and page for deal wins, losses, stage moves, assignments, replies and workflow alerts.",
+      "features": [
+        {
+          "name": "Notification bell",
+          "slug": "notification-bell",
+          "route": "/notifications",
+          "nav_path": "Header > Bell",
+          "description": "Unread and All tabs, click to jump, mark read, archive, delete, mark all read.",
+          "feature": "Only other people's actions notify you (plus your own wins), refreshed every half-minute.",
+          "advantage": "You hear about what matters, not about yourself.",
+          "benefit": "You react fast to replies and wins.",
+          "promised_land": "Which means you answer a replying lead while they are still at their desk.",
+          "tags": [
+            "notifications",
+            "alerts",
+            "replies"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Notifications page",
+              "slug": "notifications-page",
+              "route": "/notifications",
+              "nav_path": "Bell > View all notifications",
+              "description": "Search, category filter and bulk mark read, archive or delete.",
+              "feature": "Full inbox for alerts.",
+              "advantage": "Catch up after time off in minutes.",
+              "benefit": "Nothing missed.",
+              "promised_land": "Which means you come back from vacation calm.",
+              "tags": [
+                "notifications",
+                "bulk"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Import & Export",
+      "slug": "import-export",
+      "nav_path": "Settings > Import / Export; Project switcher > Import from legacy",
+      "summary": "CSV import and export, and a safe, repeatable import from Legacy Sales Suite.",
+      "features": [
+        {
+          "name": "CSV import wizard",
+          "slug": "csv-import",
+          "route": "/settings/import-export",
+          "nav_path": "Settings > Import / Export; Contacts / Deals > Import CSV",
+          "description": "Upload, map columns (auto-matched, custom fields included), review rows with problems by row number; download templates. Contacts and Deals have an Import CSV button too.",
+          "feature": "Problems are listed by row so you can fix the file and come back.",
+          "advantage": "Move from your old CRM without a consultant.",
+          "benefit": "Your contacts and companies are in on day one.",
+          "promised_land": "Which means switching CRMs is an afternoon, not a project.",
+          "tags": [
+            "import",
+            "csv",
+            "migration"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "A deal for each contact row",
+              "slug": "csv-import-deals",
+              "route": "/settings/import-export",
+              "nav_path": "Settings > Import / Export > mapping step",
+              "description": "Flip a switch to create a linked deal for every contact you import, in the pipeline and stage you pick. Map deal name, value, close date, tags and custom deal fields.",
+              "feature": "Imported records are owned by you, and workflows that start on a new deal run for them.",
+              "advantage": "Bring contacts and their deals over in one file.",
+              "benefit": "Your pipeline is full the same day you switch.",
+              "promised_land": "Which means you start selling in the new CRM on day one, not after a week of retyping.",
+              "tags": [
+                "import",
+                "csv",
+                "deals",
+                "custom fields"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "CSV export",
+              "slug": "csv-export",
+              "route": "/settings/import-export",
+              "nav_path": "Settings > Import / Export; Contacts / Companies / Deals lists",
+              "description": "Export records to CSV from settings or from the lists.",
+              "feature": "Your data is always yours.",
+              "advantage": "Take numbers into any spreadsheet.",
+              "benefit": "No lock-in.",
+              "promised_land": "Which means you never feel trapped by your software.",
+              "tags": [
+                "export",
+                "csv"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Import from Legacy Sales Suite",
+          "slug": "legacy-import",
+          "route": "/import/legacy",
+          "nav_path": "Project switcher > Import from legacy...",
+          "description": "Four steps: choose source, preview changes, run in batches, read the summary with a CSV of skipped rows.",
+          "feature": "Safe to run again: it updates instead of duplicating, keeps your edits, brings your custom field setup across, and never touches the legacy app.",
+          "advantage": "Years of pipelines, leads, people and activities come across intact.",
+          "benefit": "Upgrade to version 2.0 without losing history.",
+          "promised_land": "Which means you move forward without leaving your past deals behind.",
+          "tags": [
+            "legacy",
+            "migration",
+            "import",
+            "agent"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Step wizard with preview counts.",
+            "data_needed": "A connected legacy account with pipelines and a few hundred leads.",
+            "url_hint": "/import/legacy"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Settings & Integrations",
+      "slug": "settings",
+      "nav_path": "Avatar menu > Settings",
+      "summary": "Profile, notification preferences, custom fields, and the Mail, connector, API key and Calendar cards.",
+      "features": [
+        {
+          "name": "Profile",
+          "slug": "profile-settings",
+          "route": "/settings/profile",
+          "nav_path": "Settings > Profile",
+          "description": "Display name, avatar colour, theme, time zone, landing page and scheduling links.",
+          "feature": "Saved to your account, so it follows you across machines.",
+          "advantage": "The CRM feels like yours.",
+          "benefit": "Times always read right for you.",
+          "promised_land": "Which means you never miss a call over a time-zone mix-up.",
+          "tags": [
+            "profile",
+            "time zone",
+            "preferences"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Notification preferences and quiet hours",
+          "slug": "notification-settings",
+          "route": "/settings/notifications",
+          "nav_path": "Settings > Notifications",
+          "description": "Switch categories on or off, including email and text replies; set quiet hours that hold the badge back.",
+          "feature": "Off really means off; quiet hours hide the badge but keep every alert.",
+          "advantage": "Focus without missing anything.",
+          "benefit": "Evenings stay quiet.",
+          "promised_land": "Which means you rest at night and still catch every reply in the morning.",
+          "tags": [
+            "notifications",
+            "quiet hours",
+            "preferences"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Custom fields",
+          "slug": "custom-fields",
+          "route": "/settings/custom-fields",
+          "nav_path": "Settings > Custom fields",
+          "description": "Twelve field types on companies, contacts, deals and cards; required, limits, order, archive and restore.",
+          "feature": "Archiving never deletes data, and type changes are blocked once data exists.",
+          "advantage": "The CRM tracks exactly what your business tracks.",
+          "benefit": "No more notes-field hacks.",
+          "promised_land": "Which means your CRM fits your business like it was built for it.",
+          "tags": [
+            "custom fields",
+            "customization",
+            "data model"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Field list with type badges.",
+            "data_needed": "6-8 custom fields of different types across record types.",
+            "url_hint": "/settings/custom-fields"
+          },
+          "children": []
+        },
+        {
+          "name": "Mail integration hub",
+          "slug": "mail-integration",
+          "route": "/settings/integrations",
+          "nav_path": "Settings > Integrations > Mail",
+          "description": "Connection state, paired workspace, subscribed events, delivery counts, retry buttons and links to Mail.",
+          "feature": "One hub carries CRM events to email marketing and back, with visible delivery health.",
+          "advantage": "Sales and marketing share one customer.",
+          "benefit": "Deals trigger nurture, and nurture creates deals.",
+          "promised_land": "Which means marketing and sales finally pull in the same direction.",
+          "tags": [
+            "mail",
+            "integration",
+            "events",
+            "sync"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Outside automation tools via Mail",
+          "slug": "connectors",
+          "route": "/settings/integrations",
+          "nav_path": "Settings > Integrations > Connectors",
+          "description": "External automation tools read the same CRM events through Mail.",
+          "feature": "One hub for every outside tool.",
+          "advantage": "Connect the rest of your stack.",
+          "benefit": "Your tools talk to each other.",
+          "promised_land": "Which means your stack works as one system instead of copy-paste.",
+          "tags": [
+            "zapier",
+            "make",
+            "automation",
+            "composio"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "API key for Quiz",
+          "slug": "api-key",
+          "route": "/settings/integrations",
+          "nav_path": "Settings > Integrations > API key",
+          "description": "Owners and admins generate or revoke one workspace key.",
+          "feature": "The key is shown once; revoking it stops new leads from that key right away.",
+          "advantage": "Secure lead capture.",
+          "benefit": "You control who can push data in.",
+          "promised_land": "Which means your CRM stays clean and safe.",
+          "tags": [
+            "api key",
+            "security",
+            "quiz"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Calendar card",
+          "slug": "calendar-card",
+          "route": "/settings/integrations",
+          "nav_path": "Settings > Integrations > Calendar",
+          "description": "Shows whether booking is available, which account and how many meeting types.",
+          "feature": "Clear status, no guessing.",
+          "advantage": "You know booking works before you need it.",
+          "benefit": "No surprises mid-call.",
+          "promised_land": "Which means you book with confidence in front of a prospect.",
+          "tags": [
+            "calendar",
+            "status"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Mail Automations link",
+          "slug": "mail-automations-link",
+          "route": "/workflows",
+          "nav_path": "Sidebar > Automation > Automations",
+          "description": "Opens Mail in a new tab; Mail automations can start your workflows and your workflows can hand events to Mail.",
+          "feature": "Workflows run the sales process; Mail runs long email nurture; each can start the other.",
+          "advantage": "The right tool for each job, joined together.",
+          "benefit": "Seamless lead-to-customer journeys.",
+          "promised_land": "Which means every lead gets the right message at the right time from the right system.",
+          "tags": [
+            "mail",
+            "automations",
+            "sequences"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Teams & Workspaces",
+      "slug": "teams",
+      "nav_path": "Avatar menu > Workspace",
+      "summary": "Shared workspaces from The CRM Platform with roles, guest mode and workspace switching.",
+      "features": [
+        {
+          "name": "Work in a teammate's workspace",
+          "slug": "teammate-workspace",
+          "route": "/dashboard",
+          "nav_path": "Avatar menu > Switch workspace / Back to my workspace",
+          "description": "Open a shared workspace from The CRM Platform; an amber Guest label shows where you are.",
+          "feature": "Invites and roles live on The CRM Platform, and roles are checked on every action.",
+          "advantage": "One login for every workspace you help with.",
+          "benefit": "Agencies and teams share one CRM safely.",
+          "promised_land": "Which means your team works as one, and clients see one organised company.",
+          "tags": [
+            "teams",
+            "workspaces",
+            "collaboration",
+            "agency"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Roles",
+          "slug": "roles",
+          "route": "/dashboard",
+          "nav_path": "The CRM Platform > Team",
+          "description": "Member, Admin and Owner, with admins controlling deletes, exports and custom fields.",
+          "feature": "Sensible permissions with no setup.",
+          "advantage": "People can do their job, not break yours.",
+          "benefit": "Your data stays safe as the team grows.",
+          "promised_land": "Which means you can hire without worrying about your data.",
+          "tags": [
+            "roles",
+            "permissions",
+            "security"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Agency send pause",
+          "slug": "agency-send-pause",
+          "route": "/crm/contacts/[id]",
+          "nav_path": "Automatic",
+          "description": "An agency can pause sending for a client workspace; emails are kept with the reason.",
+          "feature": "Agencies control client sending centrally.",
+          "advantage": "No accidental sends from a paused client.",
+          "benefit": "Protects the agency's reputation.",
+          "promised_land": "Which means you can run many clients without one mistake hurting all of them.",
+          "tags": [
+            "agency",
+            "sending",
+            "pause"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "pipeline-board",
+    "sales-dashboard",
+    "deal-page",
+    "workflow-builder",
+    "template-editor",
+    "conversation-tab",
+    "schedule-meeting",
+    "agent-ask",
+    "stage-editor",
+    "activities-calendar",
+    "workflow-templates",
+    "agent-drafts-workflows",
+    "template-gallery",
+    "send-email"
+  ],
+  "motion_moments": [
+    {
+      "slug": "drag-deal-to-won",
+      "title": "Drag a deal to Won",
+      "steps": [
+        "Open the pipeline board",
+        "Grab a deal card in Negotiation",
+        "Drag it down; Won, Lost and Delete zones appear",
+        "Drop on Won; the card leaves and the Undo toast shows"
+      ],
+      "duration_s": 5,
+      "route": "/crm/pipeline"
+    },
+    {
+      "slug": "build-workflow",
+      "title": "Build a follow-up workflow",
+      "steps": [
+        "Open a new workflow",
+        "Choose trigger Deal stage changed > Proposal",
+        "Click + and add Wait 3 days",
+        "Click + and add Send email from a template",
+        "Switch it on"
+      ],
+      "duration_s": 7,
+      "route": "/workflows/builder"
+    },
+    {
+      "slug": "book-calendar-meeting",
+      "title": "Book a meeting from a deal",
+      "steps": [
+        "On a deal page click Schedule a meeting",
+        "Pick a meeting type",
+        "Pick a day and a time",
+        "Click Book; the meeting appears on the deal"
+      ],
+      "duration_s": 6,
+      "route": "/crm/deals/[id]"
+    },
+    {
+      "slug": "agent-drafts-workflow",
+      "title": "Agent drafts a workflow",
+      "steps": [
+        "Type: When a deal moves to Proposal, text the contact and add a follow-up task",
+        "Proposal card lists trigger and steps",
+        "Click Approve",
+        "Click Open in workflow builder"
+      ],
+      "duration_s": 7,
+      "route": "/agent"
+    }
+  ]
+}

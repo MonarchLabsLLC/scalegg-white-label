@@ -1,0 +1,9 @@
+/* White Label "agent native" section: the homepage hero rotor (css/home-rotor.css,
+   js/home-rotor.js) under a headline in the homepage hero type. Only the scoping the
+   section needs lives here; the rotor itself is the shared homepage code. */
+.wl-an-h { max-width: 20ch; margin: 0 auto; text-align: center; color: var(--ink, #1b1b1b); text-wrap: balance; }
+.wl-an-h .home-rotor-word { display: block; position: relative; width: fit-content; max-width: 100%; margin: .08em auto 0; padding-bottom: .1em; color: inherit; transition: opacity .28s ease, transform .28s ease; }
+.wl-an-rotor { margin-top: clamp(26px, 3vw, 36px); padding-bottom: clamp(36px, 4vw, 52px); }
+.wl-an-sub { margin: 0; font-size: clamp(24px, 2.6vw, 34px); line-height: 1.12; letter-spacing: -0.03em; text-wrap: balance; }
+.wl-an-sub + .wl-lede { margin-top: 14px; }
+@media (prefers-reduced-motion: reduce) { .wl-an-h .home-rotor-word { transition: none; } }

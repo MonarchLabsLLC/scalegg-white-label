@@ -1,0 +1,2187 @@
+{
+  "app": "Studio",
+  "slug": "studio",
+  "site_page": "/studio/",
+  "tagline": "Seven AI production studios for video, UGC ads, storyboards, thumbnails, and visual explainers.",
+  "elevator_pitch": "Studio is an AI content production suite with a separate studio for each format: AI video, UGC ads, storyboard commercials, YouTube thumbnails, infographics, mind maps, and process maps. Each studio asks only for the inputs its job needs, shows the model and estimated cost before you spend, and saves everything to one Unified Gallery. You go from an idea, a photo, or a YouTube link to finished media you can post, without a crew or a design team.",
+  "in_app_guide_route": "/user-guide",
+  "areas": [
+    {
+      "name": "Apps Dashboard",
+      "slug": "apps-dashboard",
+      "nav_path": "Home (Apps Dashboard)",
+      "summary": "The home screen after sign-in. Poster cards open each studio, the Unified Gallery button sits on top, and your credits show at the bottom. The profile menu holds settings, help, and utilities.",
+      "features": [
+        {
+          "name": "Studio launcher",
+          "slug": "studio-launcher",
+          "route": "/",
+          "nav_path": "Home > Choose a studio",
+          "description": "Poster cards open AI Video, Storyboard, UGC, Thumbnail, Infographic, Mind Map, and Process Map studios, plus Images.",
+          "feature": "One screen of picture cards, one card per studio, each tagged with what it makes.",
+          "advantage": "You pick the job, not a blank prompt. Each card opens a workspace built for that one format.",
+          "benefit": "You never have to explain the same job twice to a chatbot or guess which tool to open.",
+          "promised_land": "Which means you sit down, click the thing you need to make, and start making it inside a minute.",
+          "tags": [
+            "dashboard",
+            "home",
+            "studios",
+            "launcher",
+            "apps"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Seven large illustrated poster cards make a strong first impression of the whole suite.",
+            "data_needed": "Signed-in account; all poster images loaded; credits panel visible below.",
+            "url_hint": "/"
+          },
+          "children": []
+        },
+        {
+          "name": "Images shortcut",
+          "slug": "images-shortcut",
+          "route": "/",
+          "nav_path": "Home > Images card",
+          "description": "A poster card that opens Images, The CRM Platform AI image suite.",
+          "feature": "Images sits right next to your video studios on the same dashboard.",
+          "advantage": "Make the still image in Images, then bring it back here to animate it.",
+          "benefit": "Images and video live in one family of tools under one login.",
+          "promised_land": "Which means your best image does not die in a downloads folder. It becomes the first frame of your next video.",
+          "tags": [
+            "images",
+            "image",
+            "cross-app"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Credits panel",
+          "slug": "credits-panel",
+          "route": "/",
+          "nav_path": "Home > Your Credits",
+          "description": "Shows your image credits and any remaining legacy video credits.",
+          "feature": "Balances sit on the dashboard and in the profile menu, with tooltips that say what each credit pays for.",
+          "advantage": "You know what you can make before you start a job.",
+          "benefit": "No surprise stops halfway through a project.",
+          "promised_land": "Which means you plan the day's work with confidence instead of hitting a wall at the generate button.",
+          "tags": [
+            "credits",
+            "balance",
+            "image credits",
+            "video credits"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Low credits prompt",
+          "slug": "low-credits-dialog",
+          "route": "/",
+          "nav_path": "Any studio > Low credits dialog",
+          "description": "A dialog appears when you run low, with a link to buy more AI credits.",
+          "feature": "The warning arrives at the moment it matters, with the fix one click away.",
+          "advantage": "You top up and keep going instead of hunting for a billing page.",
+          "benefit": "Work keeps moving.",
+          "promised_land": "Which means a low balance costs you ten seconds, not your creative momentum.",
+          "tags": [
+            "credits",
+            "purchase",
+            "top up"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Profile menu",
+          "slug": "profile-menu",
+          "route": "/",
+          "nav_path": "Home > Profile icon",
+          "description": "Shows your email and balances, and opens Settings & Integrations, User Guide, Change Log, YouTube Transcript, and Back to Dashboard.",
+          "feature": "Account tools and utilities live in one dropdown, out of the way of the studios.",
+          "advantage": "You find settings, help, and the transcript tool without digging.",
+          "benefit": "The workspace stays clean.",
+          "promised_land": "Which means the only thing on your screen is the work you came to do.",
+          "tags": [
+            "profile",
+            "menu",
+            "account",
+            "settings",
+            "help"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Change Log",
+              "slug": "change-log",
+              "route": "/",
+              "nav_path": "Home > Profile > Change Log",
+              "description": "A window that lists recent Studio updates.",
+              "feature": "Updates are written for users, newest first, inside the app.",
+              "advantage": "You spot new models and features the day they land.",
+              "benefit": "You use the newest tools without reading release emails.",
+              "promised_land": "Which means you are never the last one on your team to know a better model just arrived.",
+              "tags": [
+                "changelog",
+                "updates",
+                "what's new"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Back to The CRM Platform dashboard",
+              "slug": "back-to-platform",
+              "route": "https://app.example.com",
+              "nav_path": "Home > Profile > Back to Dashboard",
+              "description": "Returns you to The CRM Platform account dashboard.",
+              "feature": "One click from any Studio session back to your whole The CRM Platform account.",
+              "advantage": "Move between products without logging in again.",
+              "benefit": "Your tools feel like one system.",
+              "promised_land": "Which means switching from video to email to CRM feels like changing tabs, not changing companies.",
+              "tags": [
+                "the crm platform",
+                "dashboard",
+                "navigation"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "The CRM Platform app launcher",
+          "slug": "platform-app-launcher",
+          "route": "/",
+          "nav_path": "Header > App launcher (next to the Studio name)",
+          "description": "Jump to any other The CRM Platform app you have access to.",
+          "feature": "Uses the same The CRM Platform sign-in, so no second login.",
+          "advantage": "Hop to the next tool in your campaign in one click.",
+          "benefit": "Your marketing stack works as one.",
+          "promised_land": "Which means your video can be in an email or on a page minutes after it renders.",
+          "tags": [
+            "app switcher",
+            "launcher",
+            "the crm platform",
+            "sso"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform sign-in",
+          "slug": "platform-sign-in",
+          "route": "/",
+          "nav_path": "Open Studio > Sign in",
+          "description": "Sign in once with your The CRM Platform account.",
+          "feature": "One account and one password across The CRM Platform family.",
+          "advantage": "No separate account to set up or remember.",
+          "benefit": "Access is simple and secure.",
+          "promised_land": "Which means you get to work in seconds, and your team gets in with the accounts they already have.",
+          "tags": [
+            "login",
+            "sso",
+            "keycloak",
+            "account"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "AI Video Studio",
+      "slug": "ai-video-studio",
+      "nav_path": "Home > AI Video Studio",
+      "summary": "A step-by-step video workspace: choose how to start, set the requirements, pick a recommended AI video model, add direction, check the price, and generate one, two, or four variations.",
+      "features": [
+        {
+          "name": "Starting paths",
+          "slug": "video-starting-paths",
+          "route": "/?app=video",
+          "nav_path": "AI Video Studio > Start",
+          "description": "Five picture cards: Text to Video, Image to Video, Start + End Frames, Multiple References, and Edit a Video. Extend Video opens from the gallery.",
+          "feature": "Every later control reshapes itself around the path you chose, so only compatible models appear.",
+          "advantage": "You start from what you already have: an idea, a photo, two frames, a set of references, or a clip.",
+          "benefit": "No wasted runs on models that cannot do the job.",
+          "promised_land": "Which means your first try is a real try, not an expensive experiment.",
+          "tags": [
+            "text to video",
+            "image to video",
+            "start end frames",
+            "references",
+            "edit video",
+            "extend video"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Five cinematic image cards in a row show the range of video jobs at a glance.",
+            "data_needed": "Signed-in account; start cards loaded.",
+            "url_hint": "/?app=video"
+          },
+          "children": [
+            {
+              "name": "Text to Video",
+              "slug": "text-to-video",
+              "route": "/?app=video",
+              "nav_path": "AI Video Studio > Start > Text to Video",
+              "description": "Describe a scene and get a moving clip, no image needed.",
+              "feature": "Write subject, action, camera, dialogue, lighting, and mood in one box.",
+              "advantage": "Turn a sentence into footage.",
+              "benefit": "You skip the shoot, the crew, and the stock-footage search.",
+              "promised_land": "Which means the shot in your head is on screen before your coffee gets cold.",
+              "tags": [
+                "text to video",
+                "prompt",
+                "generate video"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Image to Video",
+              "slug": "image-to-video",
+              "route": "/?app=video",
+              "nav_path": "AI Video Studio > Start > Image to Video",
+              "description": "Animate one still image while keeping its subject and look.",
+              "feature": "The image stays the anchor, so the face, product, and style do not drift.",
+              "advantage": "Your best product photo or headshot starts to move.",
+              "benefit": "Old stills become new video content.",
+              "promised_land": "Which means your photo library turns into a video library without one new shoot.",
+              "tags": [
+                "image to video",
+                "animate",
+                "photo"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Start + End Frames",
+              "slug": "start-end-frames",
+              "route": "/?app=video",
+              "nav_path": "AI Video Studio > Start > Start + End Frames",
+              "description": "Give the first and final frames. The model fills in the motion between.",
+              "feature": "You direct where the shot begins and where it lands.",
+              "advantage": "Get controlled transitions and reveals.",
+              "benefit": "The clip ends where the story needs it to.",
+              "promised_land": "Which means you stop re-rolling for a lucky ending and get the one you planned.",
+              "tags": [
+                "first frame",
+                "last frame",
+                "transition",
+                "keyframes"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Multiple References",
+              "slug": "multiple-references",
+              "route": "/?app=video",
+              "nav_path": "AI Video Studio > Start > Multiple References",
+              "description": "Add labeled Person, Product, and Place images and the model combines them in one scene.",
+              "feature": "Each image is labeled by role, so the model knows who, what, and where. The written prompt is optional.",
+              "advantage": "Put your spokesperson, your product, and your location together in one shot.",
+              "benefit": "Brand-accurate scenes without a set.",
+              "promised_land": "Which means your real product can appear in the hands of your real spokesperson in a place you never had to book.",
+              "tags": [
+                "references",
+                "ingredients",
+                "person product place"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Edit a Video",
+              "slug": "edit-a-video",
+              "route": "/?app=video",
+              "nav_path": "AI Video Studio > Start > Edit a Video",
+              "description": "Upload a clip and describe the visual changes you want.",
+              "feature": "Change the look of footage with words instead of an editing timeline.",
+              "advantage": "Rework an existing clip without reshooting.",
+              "benefit": "Old footage gets a second life.",
+              "promised_land": "Which means one good clip can become several fresh versions for new campaigns.",
+              "tags": [
+                "edit video",
+                "video to video",
+                "restyle"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Extend Video",
+              "slug": "extend-video",
+              "route": "/?app=video",
+              "nav_path": "Unified Gallery > video > Extend video (or result > Extend)",
+              "description": "Continue a saved generated clip by describing what happens next.",
+              "feature": "Starts from a clip that already worked, so the look carries forward.",
+              "advantage": "Make a short clip longer without starting over.",
+              "benefit": "Keep the take you love and build on it.",
+              "promised_land": "Which means a great five seconds can grow into the full moment you needed.",
+              "tags": [
+                "extend",
+                "continue",
+                "longer video"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Video requirements",
+          "slug": "video-requirements",
+          "route": "/?app=video",
+          "nav_path": "AI Video Studio > Video Setup > Video requirements",
+          "description": "Set resolution, length, orientation, and sound before choosing a model.",
+          "feature": "Choices update the model list instantly. Only verified combinations appear.",
+          "advantage": "You describe the deliverable once and see what can actually make it.",
+          "benefit": "No trial and error across providers.",
+          "promised_land": "Which means you pick the right model the first time, even if you have never heard of it.",
+          "tags": [
+            "resolution",
+            "duration",
+            "orientation",
+            "aspect ratio",
+            "sound",
+            "4k",
+            "1080p"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Resolution",
+              "slug": "video-resolution",
+              "route": "/?app=video",
+              "nav_path": "AI Video Studio > Video Setup > Resolution",
+              "description": "360p and 480p drafts up to 720p/768p HD, 1080p, 2K, and 4K where supported.",
+              "feature": "Draft cheap and fast, then deliver sharp.",
+              "advantage": "Pay for high resolution only when it counts.",
+              "benefit": "Budget goes to finished work, not tests.",
+              "promised_land": "Which means you can explore ten ideas for the cost of one polished render.",
+              "tags": [
+                "resolution",
+                "4k",
+                "1080p",
+                "draft"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Video length",
+              "slug": "video-length",
+              "route": "/?app=video",
+              "nav_path": "AI Video Studio > Video Setup > Video length",
+              "description": "Durations adjust to the compatible models, generally from 4 to 30 seconds.",
+              "feature": "Only lengths a model can deliver are offered.",
+              "advantage": "No failed jobs from impossible settings.",
+              "benefit": "Fewer surprises.",
+              "promised_land": "Which means the clip that comes back is the length your edit needs.",
+              "tags": [
+                "duration",
+                "seconds",
+                "length"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Orientation",
+              "slug": "video-orientation",
+              "route": "/?app=video",
+              "nav_path": "AI Video Studio > Video Setup > Orientation",
+              "description": "Vertical 9:16, Landscape 16:9, Square 1:1, or Classic 4:3 when supported.",
+              "feature": "Your orientation is enforced, including on image and start/end-frame sources.",
+              "advantage": "Get video shaped for Reels, YouTube, feeds, or slides.",
+              "benefit": "No awkward crops after the fact.",
+              "promised_land": "Which means every clip drops straight into the channel it was made for.",
+              "tags": [
+                "9:16",
+                "16:9",
+                "square",
+                "vertical",
+                "aspect ratio"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Sound",
+              "slug": "video-sound",
+              "route": "/?app=video",
+              "nav_path": "AI Video Studio > Video Setup > Sound",
+              "description": "Turn generated sound on or off; the list shows which models support it.",
+              "feature": "Sound support is part of the filter, not a surprise afterward.",
+              "advantage": "Get clips with audio when you need it and silence when you will add your own.",
+              "benefit": "Clean audio decisions up front.",
+              "promised_land": "Which means you never pay for sound you will just mute.",
+              "tags": [
+                "audio",
+                "sound",
+                "silent"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Priority-based recommendations",
+          "slug": "video-recommendations",
+          "route": "/?app=video",
+          "nav_path": "AI Video Studio > Video Setup > Recommended for your choices",
+          "description": "Choose Quality, Speed, or Lower Price (or any two) and see four compatible models, each with price, speed, max length, sound, and why it fits.",
+          "feature": "Plain-language reasons replace model spec sheets. Sort the same four by best quality, fastest, or most affordable.",
+          "advantage": "You pick a model in seconds, with the tradeoffs spelled out.",
+          "benefit": "You stop guessing between dozens of AI video models.",
+          "promised_land": "Which means you get pro-level model choices without keeping up with every AI release.",
+          "tags": [
+            "recommendations",
+            "quality",
+            "speed",
+            "price",
+            "model picker",
+            "sort"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Four model cards with prices, speed, and reasons look like a smart buying guide.",
+            "data_needed": "Resolution 1080p, 8 seconds, 16:9, sound on, Quality + Speed selected; four recommendation cards loaded.",
+            "url_hint": "/?app=video"
+          },
+          "children": []
+        },
+        {
+          "name": "Video Model Guide",
+          "slug": "video-model-guide",
+          "route": "/?app=video",
+          "nav_path": "AI Video Studio > Video Setup > Custom / See more models",
+          "description": "A full directory of every compatible model with quality, A/V quality, speed, cost per second, and maximum length, sortable.",
+          "feature": "Every verified option in one table, filtered to your exact setup.",
+          "advantage": "Power users can choose any compatible model, not just the top four.",
+          "benefit": "Full control when you want it.",
+          "promised_land": "Which means you are never boxed in by a recommendation you disagree with.",
+          "tags": [
+            "model guide",
+            "directory",
+            "compare models",
+            "ai media account"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A dense comparison table of models is strong proof of breadth.",
+            "data_needed": "Same setup as recommendations; directory overlay open with 10+ rows.",
+            "url_hint": "/?app=video"
+          },
+          "children": []
+        },
+        {
+          "name": "Automatic model backup",
+          "slug": "automatic-model-backup",
+          "route": "/?app=video",
+          "nav_path": "AI Video Studio > Video Setup > Automatic model backup",
+          "description": "If your chosen model fails, Studio tries the next compatible recommendation, then the third.",
+          "feature": "The backup order is shown up front, and it only uses models that fit your settings.",
+          "advantage": "A provider hiccup does not kill your job.",
+          "benefit": "You come back to a finished video, not an error.",
+          "promised_land": "Which means you can start a render, walk away, and trust it will be there.",
+          "tags": [
+            "fallback",
+            "backup",
+            "reliability",
+            "retry"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Creative direction",
+          "slug": "video-creative-direction",
+          "route": "/?app=video",
+          "nav_path": "AI Video Studio > Create",
+          "description": "Write what should happen and add the images or video the path needs.",
+          "feature": "Controls change with the path: one image, two frames, three labeled references, or a source clip.",
+          "advantage": "You only see the inputs your chosen path uses.",
+          "benefit": "Less confusion, better prompts.",
+          "promised_land": "Which means your direction goes straight into the shot instead of getting lost in settings.",
+          "tags": [
+            "prompt",
+            "direction",
+            "inputs"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Image inputs from Gallery or Images",
+              "slug": "video-image-inputs",
+              "route": "/?app=video",
+              "nav_path": "AI Video Studio > Create > Upload / Gallery / Create with Images",
+              "description": "Drag in a file, pick a saved Studio or Images image, or open Images to make one.",
+              "feature": "Images images are copied securely into your project, no downloading and re-uploading.",
+              "advantage": "Your existing images are one click from becoming video.",
+              "benefit": "No file shuffling.",
+              "promised_land": "Which means the path from idea to image to video is one continuous flow.",
+              "tags": [
+                "upload",
+                "gallery",
+                "images",
+                "headshots"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Visual style library",
+              "slug": "video-visual-styles",
+              "route": "/?app=video",
+              "nav_path": "AI Video Studio > Create > Selected visual style",
+              "description": "Keep the current look, use only your prompt, or add one of dozens of style directions from Realistic to Pixar, Anime, Noir, and more.",
+              "feature": "Styles are chosen separately from your prompt, so you can restyle without rewriting.",
+              "advantage": "Try a new look with one click.",
+              "benefit": "Consistent style across a series.",
+              "promised_land": "Which means your channel gets a signature look without hiring an art director.",
+              "tags": [
+                "style",
+                "anime",
+                "pixar",
+                "cinematic",
+                "look"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Bitrate option",
+              "slug": "video-bitrate",
+              "route": "/?app=video",
+              "nav_path": "AI Video Studio > Create > Bitrate",
+              "description": "Some models offer standard or high bitrate output.",
+              "feature": "Choose file quality per job.",
+              "advantage": "Crisper files for final delivery.",
+              "benefit": "Delivery-ready quality.",
+              "promised_land": "Which means the final file holds up on a big screen, not just a phone.",
+              "tags": [
+                "bitrate",
+                "quality"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Review & price",
+          "slug": "video-review-price",
+          "route": "/?app=video",
+          "nav_path": "AI Video Studio > Review",
+          "description": "Confirms path, model, format, and sound, then shows cost per video, total cost, and how it will be paid before you generate.",
+          "feature": "Estimated cost shown up front, with no Studio markup. Legacy video credits apply first.",
+          "advantage": "You know the cost before you spend a cent.",
+          "benefit": "No bill shock.",
+          "promised_land": "Which means you can say yes to four variations without doing math in your head.",
+          "tags": [
+            "price",
+            "cost estimate",
+            "review",
+            "ai media account",
+            "billing"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A clean review card with a cost breakdown shows transparent pricing.",
+            "data_needed": "A chosen model, 2 variations selected, funded Fal.ai account connected.",
+            "url_hint": "/?app=video"
+          },
+          "children": [
+            {
+              "name": "Variations (1, 2, or 4)",
+              "slug": "video-variations",
+              "route": "/?app=video",
+              "nav_path": "AI Video Studio > Review > How many variations?",
+              "description": "Generate one, two, or four versions of the same video at once.",
+              "feature": "Each variation runs and saves on its own. One failure does not sink the others.",
+              "advantage": "Pick the best take from several.",
+              "benefit": "Better odds of a keeper.",
+              "promised_land": "Which means you choose the winner instead of settling for the only one you have.",
+              "tags": [
+                "variations",
+                "batch",
+                "multiple videos"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Results",
+          "slug": "video-results",
+          "route": "/?app=video",
+          "nav_path": "AI Video Studio > Result",
+          "description": "Each variation gets its own progress and result card. Play, download, extend, start another, or open the gallery.",
+          "feature": "Successful videos auto-save to Unified Gallery as Video Studio Videos for 90 days.",
+          "advantage": "Nothing gets lost after generation.",
+          "benefit": "Your work is always findable.",
+          "promised_land": "Which means you can close the tab and find every good clip tomorrow.",
+          "tags": [
+            "results",
+            "download",
+            "extend",
+            "save"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Side-by-side playing video results show real output.",
+            "data_needed": "A finished batch of 2-4 successful variations.",
+            "url_hint": "/?app=video"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "UGC Studio",
+      "slug": "ugc-studio",
+      "nav_path": "Home > UGC Studio",
+      "summary": "A guided wizard for talking-head video ads: pick the spokesperson, the scene, and an optional product, generate the scene image, write the script, pick a video model, and get a lip-synced ad.",
+      "features": [
+        {
+          "name": "Avatar selection",
+          "slug": "ugc-avatar-selection",
+          "route": "/?app=ugc",
+          "nav_path": "UGC Studio > Step 1 > Who is starring in this ad?",
+          "description": "Choose your spokesperson four ways: upload a photo, pick from the gallery, describe a new person, or reuse a saved scene.",
+          "feature": "Stock models, your own saved models, and AI-generated people all sit in one step.",
+          "advantage": "Get the right face for your audience in minutes.",
+          "benefit": "No casting calls or model fees.",
+          "promised_land": "Which means you can test a new face for every audience without booking a single actor.",
+          "tags": [
+            "avatar",
+            "spokesperson",
+            "persona",
+            "actor",
+            "talent"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A grid of stock spokesperson models looks like a casting board.",
+            "data_needed": "Gallery tab with Stock Models loaded and one selected; a few saved My Models.",
+            "url_hint": "/?app=ugc"
+          },
+          "children": [
+            {
+              "name": "Upload Photo",
+              "slug": "ugc-upload-photo",
+              "route": "/?app=ugc",
+              "nav_path": "UGC Studio > Step 1 > Upload Photo",
+              "description": "Use your own photo as the spokesperson.",
+              "feature": "Facial identity is kept in the generated scene.",
+              "advantage": "Put yourself or your team in the ad.",
+              "benefit": "Real faces your audience already trusts.",
+              "promised_land": "Which means you can be in ten ads this week without stepping in front of a camera.",
+              "tags": [
+                "upload",
+                "photo",
+                "your face"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Stock model gallery",
+              "slug": "ugc-stock-models",
+              "route": "/?app=ugc",
+              "nav_path": "UGC Studio > Step 1 > Gallery > Stock Models",
+              "description": "Browse ready-made models, filtered by All, Women, or Men.",
+              "feature": "Pre-generated people are ready now.",
+              "advantage": "Start an ad without any photo of your own.",
+              "benefit": "Instant cast.",
+              "promised_land": "Which means you can launch an ad today even if you have no one to put in it.",
+              "tags": [
+                "stock models",
+                "gallery",
+                "filter"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Describe Person",
+              "slug": "ugc-describe-person",
+              "route": "/?app=ugc",
+              "nav_path": "UGC Studio > Step 1 > Describe Person",
+              "description": "Describe your ideal spokesperson and the AI creates them.",
+              "feature": "Any look, age, or style from a short description.",
+              "advantage": "Build a spokesperson who matches your buyer.",
+              "benefit": "The right face for the right market.",
+              "promised_land": "Which means your ad shows buyers someone who looks like them.",
+              "tags": [
+                "ai persona",
+                "generate person"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "My Models",
+              "slug": "ugc-my-models",
+              "route": "/?app=ugc",
+              "nav_path": "UGC Studio > Step 1 > Gallery > My Models",
+              "description": "Save generated personas and reuse them in future ads.",
+              "feature": "Your custom spokesperson becomes a reusable asset, with expiry status shown.",
+              "advantage": "The same face across a whole campaign.",
+              "benefit": "Brand consistency.",
+              "promised_land": "Which means your audience starts to recognize your spokesperson, like a real brand face.",
+              "tags": [
+                "saved personas",
+                "my models",
+                "reuse"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Save to UGC Uploads",
+              "slug": "ugc-uploads",
+              "route": "/?app=ugc",
+              "nav_path": "UGC Studio > Upload > Save to UGC Uploads",
+              "description": "Optionally keep uploaded talent or product images for later.",
+              "feature": "Uploads become reusable library items.",
+              "advantage": "No re-uploading the same files every time.",
+              "benefit": "Faster next ad.",
+              "promised_land": "Which means ad number ten takes a fraction of the time of ad number one.",
+              "tags": [
+                "uploads",
+                "reuse",
+                "library"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Talent Scene Library",
+          "slug": "talent-scene-library",
+          "route": "/?app=ugc",
+          "nav_path": "UGC Studio > Step 1 > Talent Scene Library",
+          "description": "Every generated scene is saved. Pick one to skip straight to the product step.",
+          "feature": "Person and setting are reused together, with location and prompt shown. Permanent scenes get a star.",
+          "advantage": "Make the next ad with the same person in the same place.",
+          "benefit": "Series content without rebuilding.",
+          "promised_land": "Which means you can run a whole ad series that looks like one shoot.",
+          "tags": [
+            "scene library",
+            "reuse",
+            "saved scenes",
+            "consistency"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A grid of saved person-in-scene images shows reusable assets.",
+            "data_needed": "Several saved scenes, some starred as permanent.",
+            "url_hint": "/?app=ugc"
+          },
+          "children": []
+        },
+        {
+          "name": "Scene selection",
+          "slug": "ugc-scene-selection",
+          "route": "/?app=ugc",
+          "nav_path": "UGC Studio > Step 2 > Choose a Scene",
+          "description": "Pick from 25 locations like Modern Kitchen, Gym, Coffee Shop, or Luxury Car, then edit the AI instruction.",
+          "feature": "Every location comes with a starter prompt you can rewrite with the pencil icon.",
+          "advantage": "Put your spokesperson anywhere.",
+          "benefit": "No location scouting.",
+          "promised_land": "Which means your ad can be set in a kitchen, a car, or on a beach by lunchtime.",
+          "tags": [
+            "location",
+            "scene",
+            "background",
+            "setting"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Product placement",
+          "slug": "ugc-product-placement",
+          "route": "/?app=ugc",
+          "nav_path": "UGC Studio > Step 3 > Featuring a Product?",
+          "description": "Upload a product image and say how the person should hold or show it. Optional.",
+          "feature": "Click-to-add examples help you write placement instructions.",
+          "advantage": "Your real product appears in the spokesperson's hands.",
+          "benefit": "Ads that sell the actual item.",
+          "promised_land": "Which means viewers see your product in use, not a logo slapped on at the end.",
+          "tags": [
+            "product",
+            "placement",
+            "holding product"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Scene generation",
+          "slug": "ugc-scene-generation",
+          "route": "/?app=ugc",
+          "nav_path": "UGC Studio > Step 4 > Scene Generated!",
+          "description": "The AI places your person and product in the scene as a photorealistic UGC-style image.",
+          "feature": "Keeps the face, auto-saves to Talent Scene Library, and lets you Save Permanently or Regenerate.",
+          "advantage": "You approve the still before paying for video.",
+          "benefit": "Only good scenes become videos.",
+          "promised_land": "Which means you spend video money only on shots you already like.",
+          "tags": [
+            "scene image",
+            "regenerate",
+            "permanent"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A photoreal spokesperson holding a product is the visual payoff of the wizard.",
+            "data_needed": "A generated scene with a product in hand, from a clean stock model and a kitchen location.",
+            "url_hint": "/?app=ugc"
+          },
+          "children": []
+        },
+        {
+          "name": "Script & direction",
+          "slug": "ugc-script-direction",
+          "route": "/?app=ugc",
+          "nav_path": "UGC Studio > Step 5 > Script & Direction",
+          "description": "Choose Portrait or Landscape, write the spoken line, describe the movement, and turn subtitles on or off.",
+          "feature": "The character counter fits your clip length. Example scripts and movements are one click away.",
+          "advantage": "Say exactly what you want, in the right length.",
+          "benefit": "Scripts that fit and lip-sync cleanly.",
+          "promised_land": "Which means the AI spokesperson delivers the script you wrote, in the framing you chose.",
+          "tags": [
+            "script",
+            "lip sync",
+            "subtitles",
+            "orientation",
+            "movement"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "A form with script and movement fields shows direct control.",
+            "data_needed": "A filled spoken script and movement with example chips visible.",
+            "url_hint": "/?app=ugc"
+          },
+          "children": []
+        },
+        {
+          "name": "Choose a video model",
+          "slug": "ugc-video-model",
+          "route": "/?app=ugc",
+          "nav_path": "UGC Studio > Step 6 > Choose Your Video Model",
+          "description": "Pick resolution and clip length, set Quality, Speed, or Lower Price, and compare four recommended models.",
+          "feature": "Video quality, audio quality, speed, price, and length side by side. Open the full guide for every option.",
+          "advantage": "The right model for this ad and budget.",
+          "benefit": "No guesswork on cost.",
+          "promised_land": "Which means you know what the ad will cost before you click generate.",
+          "tags": [
+            "model picker",
+            "price",
+            "quality",
+            "speed"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "UGC video result",
+          "slug": "ugc-video-result",
+          "route": "/?app=ugc",
+          "nav_path": "UGC Studio > Step 7 > Your Ad is Ready!",
+          "description": "The finished lip-synced ad plays automatically. Download MP4, edit the script, change the model, or start over.",
+          "feature": "Change Model and Edit Script reuse the scene you already built.",
+          "advantage": "Try new lines or models without redoing the scene.",
+          "benefit": "Fast ad testing.",
+          "promised_land": "Which means you can test three hooks on the same spokesperson in one sitting.",
+          "tags": [
+            "result",
+            "download",
+            "mp4",
+            "ugc ad"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A playing talking-head ad in portrait format is the core product proof.",
+            "data_needed": "A finished 9:16 UGC video with a clear spokesperson and product.",
+            "url_hint": "/?app=ugc"
+          },
+          "children": []
+        },
+        {
+          "name": "My Videos",
+          "slug": "ugc-my-videos",
+          "route": "/?app=ugc",
+          "nav_path": "UGC Studio > Header > My Videos",
+          "description": "A grid of your generated UGC videos with script, date, and days remaining. Download or delete.",
+          "feature": "Every ad auto-saves with its script attached.",
+          "advantage": "Find past ads and the words that went with them.",
+          "benefit": "An organized ad library.",
+          "promised_land": "Which means your winning ad and its exact script are always one click away.",
+          "tags": [
+            "video gallery",
+            "my videos",
+            "history"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Leave-wizard warning",
+          "slug": "ugc-leave-warning",
+          "route": "/?app=ugc",
+          "nav_path": "UGC Studio > Leave the Wizard?",
+          "description": "A confirmation appears before you leave a wizard in progress.",
+          "feature": "Stops accidental clicks from wiping your setup.",
+          "advantage": "Your work in progress stays safe.",
+          "benefit": "Less frustration.",
+          "promised_land": "Which means one stray click never costs you twenty minutes of setup.",
+          "tags": [
+            "safety",
+            "unsaved work",
+            "confirmation"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Storyboard Studio",
+      "slug": "storyboard-studio",
+      "nav_path": "Home > Storyboard Studio",
+      "summary": "AI Director turns a short brief into a finished 15, 30, or 60-second commercial. You review the script and cost; AI casts, films each scene, and edits one final video.",
+      "features": [
+        {
+          "name": "Your commercials",
+          "slug": "storyboard-home",
+          "route": "/?app=storyboard",
+          "nav_path": "Storyboard Studio > Your commercials",
+          "description": "A home grid of your commercials with thumbnail, length, and status: Ready to watch or Saved draft.",
+          "feature": "Every project auto-saves at each stage.",
+          "advantage": "Pick up any commercial where you left off.",
+          "benefit": "No lost work.",
+          "promised_land": "Which means a big ad can be built across several short sessions.",
+          "tags": [
+            "projects",
+            "commercials",
+            "drafts"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A grid of commercial thumbnails with status badges shows an active production slate.",
+            "data_needed": "Three or more saved commercials, at least one Ready to watch.",
+            "url_hint": "/?app=storyboard"
+          },
+          "children": []
+        },
+        {
+          "name": "AI Director or Advanced Controls",
+          "slug": "storyboard-control-mode",
+          "route": "/?app=storyboard",
+          "nav_path": "Storyboard Studio > The brief > Creative control",
+          "description": "AI Director handles cast, shots, and production. Advanced Controls adds style, sound, cast, setting, resolution, and prompt fields.",
+          "feature": "One switch sets how many decisions you want to make.",
+          "advantage": "Beginners get a commercial fast. Pros fine-tune every scene.",
+          "benefit": "The tool fits your skill level.",
+          "promised_land": "Which means you get a finished ad whether you have five minutes or five hours.",
+          "tags": [
+            "ai director",
+            "advanced",
+            "control"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The brief",
+          "slug": "storyboard-brief",
+          "route": "/?app=storyboard",
+          "nav_path": "Storyboard Studio > The brief",
+          "description": "Enter brand, what you sell, the idea, and anything that must be said or shown. Pick 15, 30, or 60 seconds and 16:9, 9:16, or 1:1.",
+          "feature": "A short form replaces a long prompt. Must say or show keeps your offer and call to action in every draft.",
+          "advantage": "Describe the ad the way you would to a director.",
+          "benefit": "The ad is built around your offer.",
+          "promised_land": "Which means your commercial ends with your call to action, not a random pretty shot.",
+          "tags": [
+            "brief",
+            "commercial",
+            "length",
+            "format"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The brief form with production choice cards shows the whole idea-to-ad setup on one page.",
+            "data_needed": "A filled brief (brand, product, idea), 30 seconds, 16:9, three production cards with estimates.",
+            "url_hint": "/?app=storyboard"
+          },
+          "children": [
+            {
+              "name": "Script modes",
+              "slug": "storyboard-script-modes",
+              "route": "/?app=storyboard",
+              "nav_path": "Storyboard Studio > The brief > Script",
+              "description": "Write it for me, Use my talking points, or Use my exact words.",
+              "feature": "Exact words are kept word for word, with a warning if the script is too long for the length.",
+              "advantage": "Choose how much of the script you write.",
+              "benefit": "Your message, your control.",
+              "promised_land": "Which means legal-approved lines stay exactly as approved.",
+              "tags": [
+                "script",
+                "dialogue",
+                "talking points",
+                "exact words"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Cast and brand assets",
+              "slug": "storyboard-cast-assets",
+              "route": "/?app=storyboard",
+              "nav_path": "Storyboard Studio > The brief > Your cast and brand assets",
+              "description": "Add up to four named characters with roles, plus a product, logo, or app screenshot with placement notes.",
+              "feature": "Upload new or pick from My models & library. Named roles keep the right person in the right scene.",
+              "advantage": "Your real product and people appear in the ad.",
+              "benefit": "On-brand commercials.",
+              "promised_land": "Which means the ad looks like your brand, not a stock video with your logo on it.",
+              "tags": [
+                "characters",
+                "cast",
+                "logo",
+                "product",
+                "references"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Style presets",
+              "slug": "storyboard-style-presets",
+              "route": "/?app=storyboard",
+              "nav_path": "Storyboard Studio > The brief > Advanced Controls > Style",
+              "description": "Viral Commercials, UGC Story Ad, Founder Story, Customer Transformation, Product Launch Mini-Film, or Cinematic Brand Story.",
+              "feature": "Each preset shapes the story structure for that ad type.",
+              "advantage": "Get the right storytelling pattern for your goal.",
+              "benefit": "Common ad formats built in.",
+              "promised_land": "Which means you pick the kind of ad, and the story follows the right shape.",
+              "tags": [
+                "presets",
+                "ad styles",
+                "founder story",
+                "ugc"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Sound, cast, setting, and resolution",
+              "slug": "storyboard-advanced-settings",
+              "route": "/?app=storyboard",
+              "nav_path": "Storyboard Studio > The brief > Advanced Controls",
+              "description": "Choose Dialogue and sound or Silent, add cast and setting direction, and pick 720p to 4K where supported.",
+              "feature": "Fine controls stay hidden until you want them.",
+              "advantage": "Dial in the exact production.",
+              "benefit": "Pro control without clutter.",
+              "promised_land": "Which means experienced creators get their exact vision without fighting the tool.",
+              "tags": [
+                "sound",
+                "silent",
+                "resolution",
+                "setting"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Production choice",
+              "slug": "storyboard-production-choice",
+              "route": "/?app=storyboard",
+              "nav_path": "Storyboard Studio > The brief > Choose your production",
+              "description": "Premium, Recommended, or Affordable model cards, each with a quality score, speed, and estimated cost for the whole commercial. More models shows every option.",
+              "feature": "The price is for the full commercial, not per clip.",
+              "advantage": "Match quality to budget in one click.",
+              "benefit": "Clear cost before anything is filmed.",
+              "promised_land": "Which means a flagship ad and a quick test each get the right budget.",
+              "tags": [
+                "premium",
+                "affordable",
+                "cost",
+                "models"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Your plan",
+          "slug": "storyboard-plan",
+          "route": "/?app=storyboard",
+          "nav_path": "Storyboard Studio > Your plan",
+          "description": "Read every scene with its time range, shot, action, speaker, and spoken words. Edit lines, then review the cost.",
+          "feature": "The whole commercial on one page before any money is spent on video.",
+          "advantage": "Fix the story on paper, where changes cost nothing.",
+          "benefit": "No paying to film a bad script.",
+          "promised_land": "Which means you approve the ad before it is made, like a real agency review.",
+          "tags": [
+            "script review",
+            "scenes",
+            "plan",
+            "dialogue"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Scene cards with time ranges and dialogue read like a real storyboard.",
+            "data_needed": "A planned 30-second commercial with 3-4 scenes and dialogue lines.",
+            "url_hint": "/?app=storyboard"
+          },
+          "children": [
+            {
+              "name": "Scene direction",
+              "slug": "storyboard-scene-direction",
+              "route": "/?app=storyboard",
+              "nav_path": "Storyboard Studio > Your plan > Scene direction",
+              "description": "Edit Action, Camera, Performance, and Brand moment for each scene.",
+              "feature": "Direct each shot like a director would.",
+              "advantage": "Every scene does its job.",
+              "benefit": "Tighter commercials.",
+              "promised_land": "Which means the product moment lands exactly where you planned it.",
+              "tags": [
+                "camera",
+                "action",
+                "performance",
+                "brand moment"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Design sheet library",
+              "slug": "storyboard-design-sheets",
+              "route": "/?app=storyboard",
+              "nav_path": "Storyboard Studio > Your plan > Production prompts and reference sheet",
+              "description": "Edit the cast and style prompt, upload an existing design sheet, or reuse one from the Design sheet library.",
+              "feature": "A saved character sheet keeps faces and outfits consistent across scenes and projects.",
+              "advantage": "Same characters every scene, every ad.",
+              "benefit": "Visual continuity.",
+              "promised_land": "Which means your mascot or spokesperson looks the same in ad one and ad twenty.",
+              "tags": [
+                "design sheet",
+                "character consistency",
+                "reference"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Cost review",
+              "slug": "storyboard-cost-review",
+              "route": "/?app=storyboard",
+              "nav_path": "Storyboard Studio > Your plan > Your production",
+              "description": "Shows model, scenes, resolution, length, estimated video cost, and whether your AI media account or video credits will pay.",
+              "feature": "One number for the whole commercial.",
+              "advantage": "Approve the spend with eyes open.",
+              "benefit": "No surprise bills.",
+              "promised_land": "Which means you can say yes to production with total confidence.",
+              "tags": [
+                "cost",
+                "estimate",
+                "billing"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Automatic scene recovery",
+              "slug": "storyboard-auto-recovery",
+              "route": "/?app=storyboard",
+              "nav_path": "Storyboard Studio > Your plan > Automatically try compatible models if a scene fails",
+              "description": "If a scene fails, tries up to 8 compatible models, keeps length, format, and sound, never exceeds the per-scene estimate, and reuses finished scenes.",
+              "feature": "Recovery is capped by your original budget.",
+              "advantage": "One bad scene does not stop the commercial.",
+              "benefit": "Finished ads, not error screens.",
+              "promised_land": "Which means you come back to a finished commercial instead of a broken one.",
+              "tags": [
+                "recovery",
+                "fallback",
+                "reliability"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "AI production",
+          "slug": "storyboard-production",
+          "route": "/?app=storyboard",
+          "nav_path": "Storyboard Studio > Production",
+          "description": "AI makes the design sheet, a starting image for each scene, and each clip, with a progress bar.",
+          "feature": "Every stage saves as it finishes. Pause and resume without paying again for finished work.",
+          "advantage": "Walk away mid-production safely.",
+          "benefit": "Nothing is lost or paid twice.",
+          "promised_land": "Which means a long production fits around your day, not the other way around.",
+          "tags": [
+            "production",
+            "progress",
+            "pause",
+            "resume"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A scene-by-scene progress view shows the AI crew at work.",
+            "data_needed": "A production mid-run with some scenes filmed and progress visible.",
+            "url_hint": "/?app=storyboard"
+          },
+          "children": [
+            {
+              "name": "Try another model",
+              "slug": "storyboard-try-another-model",
+              "route": "/?app=storyboard",
+              "nav_path": "Storyboard Studio > Production > Try another model",
+              "description": "When a scene fails, see the next compatible model and its price, then continue with one click.",
+              "feature": "Completed scenes, images, and script stay saved.",
+              "advantage": "Fix one scene without redoing the ad.",
+              "benefit": "Fast recovery.",
+              "promised_land": "Which means a hiccup costs you one click, not the whole afternoon.",
+              "tags": [
+                "recovery",
+                "retry",
+                "model"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Model recovery log",
+              "slug": "storyboard-recovery-log",
+              "route": "/?app=storyboard",
+              "nav_path": "Storyboard Studio > Production > Model recovery",
+              "description": "Lists every automatic model switch and why it happened.",
+              "feature": "Full transparency on what changed.",
+              "advantage": "Know exactly how each scene was made.",
+              "benefit": "Trust in the output.",
+              "promised_land": "Which means you can explain every choice to a client or boss.",
+              "tags": [
+                "log",
+                "transparency",
+                "history"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Finished commercial",
+          "slug": "storyboard-finished-commercial",
+          "route": "/?app=storyboard",
+          "nav_path": "Storyboard Studio > Production > Finished commercial",
+          "description": "Clips are edited into one commercial at your chosen length with balanced audio. Play and download.",
+          "feature": "Editing is automatic. No timeline needed.",
+          "advantage": "Get one ready-to-post video, not a pile of clips.",
+          "benefit": "Publish-ready output.",
+          "promised_land": "Which means you go from a three-line idea to a finished commercial you can post today.",
+          "tags": [
+            "final video",
+            "stitched",
+            "download",
+            "commercial"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The finished commercial player is the headline result of the studio.",
+            "data_needed": "A completed 30-second commercial with an appealing first frame.",
+            "url_hint": "/?app=storyboard"
+          },
+          "children": [
+            {
+              "name": "Revise as a new edit",
+              "slug": "storyboard-revise",
+              "route": "/?app=storyboard",
+              "nav_path": "Storyboard Studio > Finished commercial > Revise as a new edit",
+              "description": "Make a copy you can change while keeping the original.",
+              "feature": "Productions lock for cost safety; revisions branch off.",
+              "advantage": "Try a new version without losing the first.",
+              "benefit": "Safe experimentation.",
+              "promised_land": "Which means you can make the bold version and still have the safe one ready.",
+              "tags": [
+                "revise",
+                "copy",
+                "version"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Download production notes",
+              "slug": "storyboard-production-notes",
+              "route": "/?app=storyboard",
+              "nav_path": "Storyboard Studio > Finished commercial > Download production notes",
+              "description": "Save the full plan as a file.",
+              "feature": "The script and scene plan leave the app with you.",
+              "advantage": "Share with editors, clients, or other tools.",
+              "benefit": "Portable plans.",
+              "promised_land": "Which means your team can reshoot or re-edit from the same blueprint anytime.",
+              "tags": [
+                "notes",
+                "export",
+                "plan"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Thumbnail Studio",
+      "slug": "thumbnail-studio",
+      "nav_path": "Home > Thumbnail Studio",
+      "summary": "Generate YouTube thumbnails from a video, edit them with plain words, make Professional, Viral, and Extreme versions for testing, and keep a face library for consistent branding.",
+      "features": [
+        {
+          "name": "Thumbnail dashboard",
+          "slug": "thumbnail-dashboard",
+          "route": "/?app=thumbnail",
+          "nav_path": "Thumbnail Studio > My Dashboard",
+          "description": "Launch the Generator, Editor, or Optimizer and see all your thumbnail collections by video.",
+          "feature": "Collections are organized per video with name, date, count, and a YouTube link.",
+          "advantage": "Every video's thumbnails stay together.",
+          "benefit": "An organized channel.",
+          "promised_land": "Which means you find last month's winning thumbnail in seconds.",
+          "tags": [
+            "dashboard",
+            "collections",
+            "youtube"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Collection cards full of colorful thumbnails look like a busy channel.",
+            "data_needed": "Several collections with 3+ thumbnails each.",
+            "url_hint": "/?app=thumbnail"
+          },
+          "children": []
+        },
+        {
+          "name": "Thumbnail Generator",
+          "slug": "thumbnail-generator",
+          "route": "/?app=thumbnail",
+          "nav_path": "Thumbnail Studio > Thumbnail Generator",
+          "description": "Paste a YouTube URL or the transcript, pick a face, choose styles, and generate a collection.",
+          "feature": "The AI reads the video's content, so thumbnails match what the video is really about.",
+          "advantage": "Relevant thumbnails from your actual video.",
+          "benefit": "No blank-canvas design.",
+          "promised_land": "Which means your thumbnail promises what your video actually delivers.",
+          "tags": [
+            "generate thumbnails",
+            "youtube url",
+            "transcript"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The style framework picker with example images is highly visual.",
+            "data_needed": "A YouTube URL entered, a face selected, 3 frameworks chosen with examples visible.",
+            "url_hint": "/?app=thumbnail"
+          },
+          "children": [
+            {
+              "name": "Video content source",
+              "slug": "thumbnail-content-source",
+              "route": "/?app=thumbnail",
+              "nav_path": "Thumbnail Studio > Generator > Video Content Source",
+              "description": "Use a YouTube URL or paste the video transcript.",
+              "feature": "The transcript is prefetched in the background when you paste a URL.",
+              "advantage": "Works for published and unpublished videos.",
+              "benefit": "Thumbnails ready before launch.",
+              "promised_land": "Which means your thumbnail is done before the video goes live.",
+              "tags": [
+                "youtube",
+                "transcript",
+                "source"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Face selection",
+              "slug": "thumbnail-face-select",
+              "route": "/?app=thumbnail",
+              "nav_path": "Thumbnail Studio > Generator > Who is in this video?",
+              "description": "Choose a face from your Face Library, upload one, or generate without a face.",
+              "feature": "The same person appears across thumbnails.",
+              "advantage": "Your face becomes your channel's brand.",
+              "benefit": "Instant recognition.",
+              "promised_land": "Which means subscribers spot your video in a crowded feed.",
+              "tags": [
+                "face",
+                "branding",
+                "creator face"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Thumbnail style frameworks",
+              "slug": "thumbnail-frameworks",
+              "route": "/?app=thumbnail",
+              "nav_path": "Thumbnail Studio > Generator > Choose Thumbnail Styles",
+              "description": "Ten frameworks: Comparison, Curiosity, Reaction, Celebration, Bold Text, Arrow Highlight, Proof & Results, Storytelling, Listicle, and Product Compare.",
+              "feature": "Each selected framework makes one thumbnail, with an example shown.",
+              "advantage": "Test several formats at once.",
+              "benefit": "Know which style fits your video.",
+              "promised_land": "Which means you use the formats top channels use without studying them for years.",
+              "tags": [
+                "frameworks",
+                "styles",
+                "curiosity",
+                "reaction",
+                "listicle"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Colors and custom instructions",
+              "slug": "thumbnail-colors",
+              "route": "/?app=thumbnail",
+              "nav_path": "Thumbnail Studio > Generator > Customize Style",
+              "description": "Let AI choose colors or set brand primary and secondary colors, save them as default, and add custom instructions.",
+              "feature": "Brand colors can apply automatically next time.",
+              "advantage": "On-brand thumbnails every time.",
+              "benefit": "Consistent channel look.",
+              "promised_land": "Which means your channel page looks designed, not random.",
+              "tags": [
+                "brand colors",
+                "instructions"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Collection detail",
+          "slug": "thumbnail-collection-detail",
+          "route": "/?app=thumbnail",
+          "nav_path": "Thumbnail Studio > Dashboard > Collection",
+          "description": "See every thumbnail in a collection with its prompt and framework. Preview, download, edit, optimize, delete, or rename.",
+          "feature": "Each thumbnail carries the prompt that made it.",
+          "advantage": "Reuse what worked.",
+          "benefit": "Repeatable results.",
+          "promised_land": "Which means your next winning thumbnail starts from your last one.",
+          "tags": [
+            "collection",
+            "download",
+            "rename"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Thumbnail Editor",
+          "slug": "thumbnail-editor",
+          "route": "/?app=thumbnail",
+          "nav_path": "Thumbnail Studio > Thumbnail Editor",
+          "description": "Upload or pick a thumbnail, describe the change in plain words, and optionally swap in a face from your library.",
+          "feature": "Edit with sentences, not layers.",
+          "advantage": "Fix a thumbnail in seconds without design software.",
+          "benefit": "No designer needed.",
+          "promised_land": "Which means a late-night thumbnail fix takes one sentence instead of a designer's invoice.",
+          "tags": [
+            "edit",
+            "ai editing",
+            "face swap"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Before and after edits show AI editing power.",
+            "data_needed": "An uploaded thumbnail, an instruction typed, and the edited result shown.",
+            "url_hint": "/?app=thumbnail"
+          },
+          "children": []
+        },
+        {
+          "name": "Thumbnail Optimizer",
+          "slug": "thumbnail-optimizer",
+          "route": "/?app=thumbnail",
+          "nav_path": "Thumbnail Studio > Thumbnail Optimizer",
+          "description": "Upload a thumbnail and generate Professional, Viral, and Extreme versions together.",
+          "feature": "Three intensity levels from clean contrast to shock face and neon, side by side. Re-roll, download, send to Editor, or save.",
+          "advantage": "Ready candidates for your own YouTube A/B testing.",
+          "benefit": "Test with real options.",
+          "promised_land": "Which means you let real viewers pick the winner instead of guessing.",
+          "tags": [
+            "optimizer",
+            "ctr",
+            "a/b testing",
+            "variations"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Three escalating thumbnail versions side by side are instantly compelling.",
+            "data_needed": "One uploaded thumbnail with all three results generated.",
+            "url_hint": "/?app=thumbnail"
+          },
+          "children": []
+        },
+        {
+          "name": "Face Library",
+          "slug": "thumbnail-face-library",
+          "route": "/?app=thumbnail",
+          "nav_path": "Thumbnail Studio > Face Library",
+          "description": "Upload, name, preview, and delete faces for use in the Generator and Editor.",
+          "feature": "Drag-and-drop faces into a reusable library.",
+          "advantage": "Consistent faces across every thumbnail.",
+          "benefit": "Recognizable brand.",
+          "promised_land": "Which means your face does the branding for you on every video.",
+          "tags": [
+            "face library",
+            "faces",
+            "branding"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Thumbnail Gallery",
+          "slug": "thumbnail-gallery",
+          "route": "/?app=thumbnail",
+          "nav_path": "Thumbnail Studio > Thumbnail Gallery",
+          "description": "Browse every thumbnail across collections with preview, download, edit, optimize, copy URL, and delete.",
+          "feature": "All thumbnails in one place with action buttons on each.",
+          "advantage": "Find and reuse any thumbnail.",
+          "benefit": "No digging through folders.",
+          "promised_land": "Which means your whole thumbnail history is a working asset, not an archive.",
+          "tags": [
+            "gallery",
+            "thumbnails"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Visual Studios",
+      "slug": "visual-studios",
+      "nav_path": "Home > Infographic / Mind Map / Process Map Studio",
+      "summary": "Three studios that share one workflow: pick a content source, set style and brand, and generate infographics, mind maps, or process maps organized into collections.",
+      "features": [
+        {
+          "name": "Infographic Studio",
+          "slug": "infographic-studio",
+          "route": "/?app=infographic",
+          "nav_path": "Home > Infographic Studio",
+          "description": "Turn a YouTube video, web page, document, or pasted text into infographics.",
+          "feature": "The AI reads your real source content, then designs the visual in the style and colors you choose.",
+          "advantage": "Get infographics without design tools.",
+          "benefit": "Complex ideas become easy to see and share.",
+          "promised_land": "Which means one video or blog post becomes a shareable graphic your audience saves and reposts.",
+          "tags": [
+            "infographic",
+            "visual",
+            "content repurposing"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Finished infographics are highly visual.",
+            "data_needed": "A collection with 2-4 generated infographics from a real article or video.",
+            "url_hint": "/?app=infographic"
+          },
+          "children": []
+        },
+        {
+          "name": "Mind Map Studio",
+          "slug": "mind-map-studio",
+          "route": "/?app=mindmap",
+          "nav_path": "Home > Mind Map Studio",
+          "description": "Turn a YouTube video, web page, document, or pasted text into mind maps.",
+          "feature": "The AI reads your real source content, then designs the visual in the style and colors you choose.",
+          "advantage": "Get mind maps without design tools.",
+          "benefit": "Complex ideas become easy to see and share.",
+          "promised_land": "Which means a dense topic finally makes sense at a glance, for you and your students.",
+          "tags": [
+            "mind map",
+            "visual",
+            "content repurposing"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Finished mind maps are highly visual.",
+            "data_needed": "A collection with 2-4 generated mind maps from a real article or video.",
+            "url_hint": "/?app=mindmap"
+          },
+          "children": []
+        },
+        {
+          "name": "Process Map Studio",
+          "slug": "process-map-studio",
+          "route": "/?app=processmap",
+          "nav_path": "Home > Process Map Studio",
+          "description": "Turn a YouTube video, web page, document, or pasted text into process maps and flowcharts.",
+          "feature": "The AI reads your real source content, then designs the visual in the style and colors you choose.",
+          "advantage": "Get process maps and flowcharts without design tools.",
+          "benefit": "Complex ideas become easy to see and share.",
+          "promised_land": "Which means your SOPs stop living in someone's head and your team can follow them.",
+          "tags": [
+            "process map",
+            "visual",
+            "content repurposing"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Finished process maps and flowcharts are highly visual.",
+            "data_needed": "A collection with 2-4 generated process maps and flowcharts from a real article or video.",
+            "url_hint": "/?app=processmap"
+          },
+          "children": []
+        },
+        {
+          "name": "Content sources",
+          "slug": "visual-content-sources",
+          "route": "/?app=infographic",
+          "nav_path": "Visual Studio > Step 1 > Content Source",
+          "description": "YouTube URL, Website URL, Upload Document (PDF, Word, TXT, Markdown, RTF), or Paste Text.",
+          "feature": "Transcripts, page text, and document text are pulled automatically.",
+          "advantage": "Repurpose content you already have.",
+          "benefit": "No retyping.",
+          "promised_land": "Which means every video and article you have made becomes fuel for new visuals.",
+          "tags": [
+            "youtube",
+            "website",
+            "pdf",
+            "docx",
+            "paste text",
+            "sources"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Style and brand settings",
+          "slug": "visual-style-settings",
+          "route": "/?app=infographic",
+          "nav_path": "Visual Studio > Step 2 > Customize Style",
+          "description": "Pick 1-4 visuals, aspect ratio (9:16, 16:9, 1:1), Let AI Decide or brand colors, save colors as default, and add custom instructions.",
+          "feature": "Each variation uses a different style for the same content. Smart aspect ratio defaults per studio.",
+          "advantage": "Choose from several looks and stay on brand.",
+          "benefit": "Professional, consistent visuals.",
+          "promised_land": "Which means your graphics look like they came from one design team.",
+          "tags": [
+            "aspect ratio",
+            "brand kit",
+            "colors",
+            "variations"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Collections dashboard",
+          "slug": "visual-collections",
+          "route": "/?app=infographic",
+          "nav_path": "Visual Studio > Your Collections",
+          "description": "See every collection with previews, name, date, and count. Delete what you do not need.",
+          "feature": "Visuals group by project automatically.",
+          "advantage": "Find any visual fast.",
+          "benefit": "Organized library.",
+          "promised_land": "Which means last quarter's graphic is ready when a client asks for it again.",
+          "tags": [
+            "collections",
+            "dashboard"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Collection detail",
+          "slug": "visual-collection-detail",
+          "route": "/?app=infographic",
+          "nav_path": "Visual Studio > Collection",
+          "description": "View all visuals with style and prompt info, rename, download one or all, favorite, delete, and see the source URL.",
+          "feature": "Download All grabs the whole set at once.",
+          "advantage": "Share a full set in one step.",
+          "benefit": "Faster delivery.",
+          "promised_land": "Which means sending a client their graphics takes one click.",
+          "tags": [
+            "download all",
+            "favorites",
+            "rename"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Visual gallery",
+          "slug": "visual-gallery",
+          "route": "/?app=infographic",
+          "nav_path": "Visual Studio > Gallery",
+          "description": "Browse visuals across all collections, filter by Favorites, and view full screen with arrow-key navigation.",
+          "feature": "A lightbox built for quick review.",
+          "advantage": "Review your best work quickly.",
+          "benefit": "Easy curation.",
+          "promised_land": "Which means picking the graphic for today's post takes seconds.",
+          "tags": [
+            "gallery",
+            "lightbox",
+            "favorites"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Unified Gallery",
+      "slug": "unified-gallery",
+      "nav_path": "Home > Unified Gallery",
+      "summary": "One place for everything you made across the studios, plus your connected Images creations and headshots, with one-click handoffs into other studios.",
+      "features": [
+        {
+          "name": "Studio assets",
+          "slug": "gallery-studio-assets",
+          "route": "/?app=gallery",
+          "nav_path": "Unified Gallery > Studio",
+          "description": "Filter chips show All, Favorites, or asset groups: UGC, Thumbnails, Faces, Infographics, Mind Maps, Process Maps, Storyboard assets, and Video Studio images and videos.",
+          "feature": "Every studio's output lands in one searchable grid.",
+          "advantage": "Find any asset without remembering which studio made it.",
+          "benefit": "One library for all media.",
+          "promised_land": "Which means your whole content library is one click away, not scattered across tools.",
+          "tags": [
+            "gallery",
+            "assets",
+            "filter",
+            "favorites"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A mixed grid of videos, thumbnails, and infographics shows the suite's full output.",
+            "data_needed": "Many assets across types; a few filter chips selected.",
+            "url_hint": "/?app=gallery"
+          },
+          "children": []
+        },
+        {
+          "name": "Preview and actions",
+          "slug": "gallery-preview-actions",
+          "route": "/?app=gallery",
+          "nav_path": "Unified Gallery > Item preview",
+          "description": "Open a larger preview to download, delete, favorite, or send the item on.",
+          "feature": "Actions change to fit each asset type.",
+          "advantage": "Do the next step right from the gallery.",
+          "benefit": "Fewer clicks.",
+          "promised_land": "Which means your content keeps moving instead of sitting in storage.",
+          "tags": [
+            "preview",
+            "download",
+            "delete"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Animate image",
+              "slug": "gallery-animate-image",
+              "route": "/?app=gallery",
+              "nav_path": "Unified Gallery > Image > Animate image",
+              "description": "Open any image in AI Video Studio to turn it into video.",
+              "feature": "The image loads straight into Image to Video.",
+              "advantage": "Images become video in one click.",
+              "benefit": "More value from every image.",
+              "promised_land": "Which means every still you make is one click from being a moving ad.",
+              "tags": [
+                "animate",
+                "image to video",
+                "handoff"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Extend video",
+              "slug": "gallery-extend-video",
+              "route": "/?app=gallery",
+              "nav_path": "Unified Gallery > Video > Extend video",
+              "description": "Continue a saved video in AI Video Studio.",
+              "feature": "Opens directly in Extend Video mode.",
+              "advantage": "Build on clips that work.",
+              "benefit": "Longer content from proven takes.",
+              "promised_land": "Which means a clip you love can keep going.",
+              "tags": [
+                "extend",
+                "video"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Edit or optimize thumbnail",
+              "slug": "gallery-thumbnail-handoff",
+              "route": "/?app=gallery",
+              "nav_path": "Unified Gallery > Thumbnail > Edit / Optimize for CTR",
+              "description": "Send a thumbnail to the Thumbnail Editor or Optimizer.",
+              "feature": "The image loads straight into the tool.",
+              "advantage": "Improve old thumbnails fast.",
+              "benefit": "Better CTR on existing videos.",
+              "promised_land": "Which means your back catalog gets a second chance at clicks.",
+              "tags": [
+                "thumbnail",
+                "optimize",
+                "edit"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Reopen storyboard project",
+              "slug": "gallery-open-storyboard",
+              "route": "/?app=gallery",
+              "nav_path": "Unified Gallery > Storyboard Projects > Open in Storyboard Studio",
+              "description": "Reopen a saved commercial project in Storyboard Studio.",
+              "feature": "Picks up with every saved stage.",
+              "advantage": "Continue or revise any commercial.",
+              "benefit": "Nothing is a dead end.",
+              "promised_land": "Which means old campaigns become the starting point for new ones.",
+              "tags": [
+                "storyboard",
+                "reopen",
+                "project"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Images library",
+          "slug": "gallery-images-library",
+          "route": "/?app=gallery",
+          "nav_path": "Unified Gallery > Images",
+          "description": "Browse Images My Creations or Headshots (Pro Studio Shots, YouTube Expressions). Search, sort, open collections, and load more.",
+          "feature": "Same login, same gallery. No exporting from one app to import into another.",
+          "advantage": "Use your Images images inside Studio.",
+          "benefit": "Connected tools.",
+          "promised_land": "Which means your images and videos work together like one studio.",
+          "tags": [
+            "images",
+            "headshots",
+            "search",
+            "sort"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A grid of Images headshots inside Studio shows cross-app power.",
+            "data_needed": "A connected Images account with creations and headshot collections.",
+            "url_hint": "/?app=gallery"
+          },
+          "children": [
+            {
+              "name": "Create video from Images",
+              "slug": "gallery-images-create-video",
+              "route": "/?app=gallery",
+              "nav_path": "Unified Gallery > Images > Create video",
+              "description": "Copy an Images image securely into AI Video Studio and start a video.",
+              "feature": "Handoff is automatic and secure.",
+              "advantage": "Headshots and designs become video.",
+              "benefit": "Faster production.",
+              "promised_land": "Which means your professional headshot can become a talking video intro today.",
+              "tags": [
+                "images",
+                "create video",
+                "headshot video"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "YouTube Transcript",
+      "slug": "youtube-transcript",
+      "nav_path": "Home > Profile menu > YouTube Transcript",
+      "summary": "A utility that fetches the available English transcript of a public YouTube video so you can copy it.",
+      "features": [
+        {
+          "name": "Get transcript",
+          "slug": "youtube-transcript-fetch",
+          "route": "/?app=youtubeTranscript",
+          "nav_path": "Profile menu > YouTube Transcript",
+          "description": "Paste a YouTube URL, click Get transcript, and copy the full plain text with title and channel shown.",
+          "feature": "Uses a fallback provider if the first method fails, and explains clearly when no transcript exists.",
+          "advantage": "Get any public video's words in seconds.",
+          "benefit": "Research and repurposing made easy.",
+          "promised_land": "Which means a competitor's video or your own becomes text you can study, quote, or turn into new content.",
+          "tags": [
+            "transcript",
+            "youtube",
+            "copy",
+            "research"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Settings & Integrations",
+      "slug": "settings-integrations",
+      "nav_path": "Home > Profile menu > Settings & Integrations",
+      "summary": "Connect your own AI media account for video, choose who pays for images, and open the Video Model Guide.",
+      "features": [
+        {
+          "name": "AI media account connection",
+          "slug": "fal-connection",
+          "route": "/?app=settings",
+          "nav_path": "Settings & Integrations > AI media account",
+          "description": "A guided setup to create an AI media account, fund it, create a key, paste it, and verify.",
+          "feature": "The key is verified and encrypted on the server. Only a masked ID shows. Replace or disconnect anytime.",
+          "advantage": "Use leading video models at provider prices.",
+          "benefit": "No Studio markup, no monthly video fee.",
+          "promised_land": "Which means you pay wholesale for AI video and keep the difference.",
+          "tags": [
+            "ai media account",
+            "api key",
+            "integration",
+            "billing"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "The guided connection panel shows a simple setup.",
+            "data_needed": "A connected account showing a masked key.",
+            "url_hint": "/?app=settings"
+          },
+          "children": []
+        },
+        {
+          "name": "Image billing switch",
+          "slug": "image-billing-switch",
+          "route": "/?app=settings",
+          "nav_path": "Settings & Integrations > Use my AI media account for images",
+          "description": "Choose whether Studio images use your AI media account balance or built-in image credits.",
+          "feature": "Only affects Studio; Images keeps its own setting. Billing errors retry once with built-in credits.",
+          "advantage": "Decide which balance pays for images.",
+          "benefit": "Control over spend.",
+          "promised_land": "Which means you decide which balance each image draws down.",
+          "tags": [
+            "image credits",
+            "billing",
+            "ai media account"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Video payment routing",
+          "slug": "video-payment-routing",
+          "route": "/?app=settings",
+          "nav_path": "Settings & Integrations > How video payment works",
+          "description": "Legacy video credits are used first, then your connected AI media account.",
+          "feature": "Estimates appear before every generation.",
+          "advantage": "Existing credits never go to waste.",
+          "benefit": "Fair, clear billing.",
+          "promised_land": "Which means you always know which balance a video comes from.",
+          "tags": [
+            "video credits",
+            "billing"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Video Selector (public)",
+      "slug": "video-selector",
+      "nav_path": "studio.gg/video-selector",
+      "summary": "A public guide that recommends compatible AI video models for your setup, no sign-in needed.",
+      "features": [
+        {
+          "name": "Video model selector",
+          "slug": "video-selector-tool",
+          "route": "/video-selector",
+          "nav_path": "studio.gg/video-selector",
+          "description": "Choose a starting method, resolution, length, orientation, sound, and priorities to see recommended models with reasons and prices.",
+          "feature": "Public and open to anyone. Live model intelligence, no account needed.",
+          "advantage": "Pick the right video model before you spend anything.",
+          "benefit": "Clear choices in a crowded market.",
+          "promised_land": "Which means you walk into any AI video project already knowing which model to use.",
+          "tags": [
+            "video selector",
+            "public",
+            "model guide",
+            "recommendations"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A public model picker with cards and prices is a great top-of-funnel visual.",
+            "data_needed": "Text to Video, 1080p, 8 seconds, 16:9, sound on, recommendations loaded.",
+            "url_hint": "/video-selector"
+          },
+          "children": [
+            {
+              "name": "See more models",
+              "slug": "video-selector-directory",
+              "route": "/video-selector",
+              "nav_path": "Video Selector > See more models",
+              "description": "Open the full directory of every compatible model.",
+              "feature": "Sortable by quality, speed, cost, and length.",
+              "advantage": "Compare every option.",
+              "benefit": "Full transparency.",
+              "promised_land": "Which means you choose with the whole market in view.",
+              "tags": [
+                "directory",
+                "compare"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Connect your AI media account from the selector",
+              "slug": "video-selector-connect",
+              "route": "/video-selector",
+              "nav_path": "Video Selector > Sign in to connect / Connect AI media account",
+              "description": "Sign in and connect your AI media account right from the guide.",
+              "feature": "Goes from research to ready in one flow.",
+              "advantage": "Start generating the moment you decide.",
+              "benefit": "No lost momentum.",
+              "promised_land": "Which means the gap between choosing and creating disappears.",
+              "tags": [
+                "connect",
+                "ai media account",
+                "sign in"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Embeddable selector",
+              "slug": "video-selector-embed",
+              "route": "/video-selector?embed=1",
+              "nav_path": "studio.gg/video-selector?embed=1",
+              "description": "Load the selector inside a webview or iframe with an embed option.",
+              "feature": "The key never leaves the server; the embed only gets status and model settings.",
+              "advantage": "Put the model guide inside other tools.",
+              "benefit": "Help where people work.",
+              "promised_land": "Which means the right model choice shows up wherever your team plans video.",
+              "tags": [
+                "embed",
+                "iframe",
+                "webview"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "User Guide",
+      "slug": "user-guide",
+      "nav_path": "Profile menu > User Guide (public at /user-guide)",
+      "summary": "A public, searchable help center covering every studio, with What's New and a link to Support.",
+      "features": [
+        {
+          "name": "Searchable User Guide",
+          "slug": "user-guide-help",
+          "route": "/user-guide",
+          "nav_path": "Profile menu > User Guide",
+          "description": "Step-by-step guides for every studio, searchable, with topics, tips, FAQs, and What's New.",
+          "feature": "Public, so teammates can read it before they sign in. Support Center is one click away.",
+          "advantage": "Answers in seconds without a support ticket.",
+          "benefit": "Faster learning.",
+          "promised_land": "Which means your whole team gets productive without waiting on you to train them.",
+          "tags": [
+            "help",
+            "user guide",
+            "docs",
+            "support",
+            "what's new"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "studio-launcher",
+    "video-starting-paths",
+    "video-recommendations",
+    "ugc-avatar-selection",
+    "ugc-scene-generation",
+    "ugc-video-result",
+    "storyboard-brief",
+    "storyboard-plan",
+    "storyboard-finished-commercial",
+    "thumbnail-generator",
+    "thumbnail-optimizer",
+    "infographic-studio",
+    "mind-map-studio",
+    "process-map-studio",
+    "gallery-creatorstudio-assets",
+    "video-selector-tool"
+  ],
+  "motion_moments": [
+    {
+      "slug": "video-recommendations-refresh",
+      "title": "Pick a path, watch the models re-rank",
+      "steps": [
+        "Click the Image to Video start card",
+        "Switch Orientation from Landscape to Vertical",
+        "Toggle Quality then Lower Price",
+        "Recommendation cards reshuffle with new prices"
+      ],
+      "duration_s": 6,
+      "route": "/?app=video"
+    },
+    {
+      "slug": "storyboard-brief-to-plan",
+      "title": "Brief to scene-by-scene plan",
+      "steps": [
+        "Fill brand, product, and idea on The brief",
+        "Click the Recommended production card",
+        "Click Plan my commercial",
+        "Scroll the scene cards with time ranges and dialogue"
+      ],
+      "duration_s": 7,
+      "route": "/?app=storyboard"
+    },
+    {
+      "slug": "thumbnail-optimizer-three-versions",
+      "title": "One thumbnail, three intensities",
+      "steps": [
+        "Upload a thumbnail in Thumbnail Optimizer",
+        "Click Generate 3 Versions",
+        "Professional, Viral, and Extreme cards appear side by side",
+        "Click Extreme to preview full size"
+      ],
+      "duration_s": 6,
+      "route": "/?app=thumbnail"
+    },
+    {
+      "slug": "gallery-animate-image",
+      "title": "Gallery image to video in one click",
+      "steps": [
+        "Open Unified Gallery and filter to Video Studio Images",
+        "Click an image to preview",
+        "Click Animate image",
+        "AI Video Studio opens with the image loaded"
+      ],
+      "duration_s": 5,
+      "route": "/?app=gallery"
+    }
+  ]
+}

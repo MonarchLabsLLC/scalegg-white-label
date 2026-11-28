@@ -1,0 +1,2209 @@
+{
+  "app": "Mail",
+  "slug": "mail",
+  "site_page": "/mail/",
+  "tagline": "Email and text marketing on your own sending provider.",
+  "elevator_pitch": "Mail is a full email-marketing workspace where you bring your own sending provider and your own texting account. It keeps contacts, lists, segments, forms, broadcasts, sequences, automations, and reports in one place, with consent rules baked into every step. An AI agent drafts the work, and you approve anything that reaches a real inbox.",
+  "in_app_guide_route": "/user-guide",
+  "scope_note": "Internal operator tools (KumoMTA sending and the private AI Layer at /ai-layer) are limited to approved internal operators and are left out of the tree. The CRM Platform marketing page does not publicly claim SMS; SMS broadcasts are real in code and mapped here, but texts inside sequences and automations are not available yet.",
+  "areas": [
+    {
+      "name": "Workspace & Navigation",
+      "slug": "workspace-navigation",
+      "nav_path": "Tool rail + menu shelf + top bar",
+      "summary": "How you move around Mail: a tool rail, a menu shelf per area, full-screen wizards, built-in help, and one login across The CRM Platform apps.",
+      "features": [
+        {
+          "name": "The CRM Platform single sign-on",
+          "slug": "sign-in",
+          "route": "/login",
+          "nav_path": "Sign in",
+          "description": "Sign in with your The CRM Platform account.",
+          "feature": "One The CRM Platform login opens Mail.",
+          "advantage": "No new password and no separate account to manage.",
+          "benefit": "You are inside and working in seconds.",
+          "promised_land": "Which means one less login to forget and one less reason to put off your next email.",
+          "tags": [
+            "login",
+            "sso",
+            "the crm platform",
+            "single sign-on"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Workspace switcher",
+          "slug": "workspace-switcher",
+          "route": "/dashboard",
+          "nav_path": "Avatar menu > Workspace",
+          "description": "Pick which workspace you are working in; all data stays separate per workspace.",
+          "feature": "Separate workspaces, each with its own contacts, senders, and campaigns, switched from the avatar menu.",
+          "advantage": "Brands and clients never share a list by accident.",
+          "benefit": "You can run several businesses from one login.",
+          "promised_land": "Which means you never send client A's promo to client B's customers.",
+          "tags": [
+            "workspace",
+            "multi-brand",
+            "agency",
+            "switch"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Tool rail and menu shelf",
+          "slug": "tool-rail",
+          "route": "/dashboard",
+          "nav_path": "Tool rail (left edge)",
+          "description": "One icon per area, with a collapsible shelf listing the pages inside it; a scrolling row on phones.",
+          "feature": "A left rail with one icon per area and a shelf that lists that area's pages.",
+          "advantage": "You always see where you are and what else lives here.",
+          "benefit": "You find any screen in two clicks.",
+          "promised_land": "Which means you spend your time writing emails, not hunting for buttons.",
+          "tags": [
+            "navigation",
+            "sidebar",
+            "menu",
+            "mobile"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Full-screen wizard mode",
+          "slug": "wizard-mode",
+          "route": "/campaigns/broadcasts/new",
+          "nav_path": "Any multi-step task",
+          "description": "Every multi-step job opens full screen with a step list, progress dots, Save & Continue, and Save & Exit.",
+          "feature": "Imports, segments, senders, forms, automations, broadcasts, templates, and sequences all use the same step-by-step screen.",
+          "advantage": "Green and red dots show what is done and what needs work. Your step stays in the address bar, and Mail warns before you lose changes.",
+          "benefit": "You finish big jobs without getting lost or losing work.",
+          "promised_land": "Which means a 'quick broadcast' stays quick, even on a hectic day.",
+          "tags": [
+            "wizard",
+            "steps",
+            "unsaved changes",
+            "progress"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "The step list with green and red dots makes the guided flow obvious.",
+            "data_needed": "A broadcast mid-edit with 2 done steps (green) and 1 flagged (red)",
+            "url_hint": "/campaigns/broadcasts/new"
+          },
+          "children": []
+        },
+        {
+          "name": "About help bars",
+          "slug": "about-help-bars",
+          "route": "/contacts",
+          "nav_path": "Top of most pages",
+          "description": "Collapsible tinted bar with topic tabs, a simple rule, and a Learn more link into the guide.",
+          "feature": "A small help bar on each page that explains the idea behind that screen.",
+          "advantage": "Help sits where the question comes up, not in a separate help site.",
+          "benefit": "You learn the rules of the page at a glance.",
+          "promised_land": "Which means you stop second-guessing whether you are about to do something wrong.",
+          "tags": [
+            "help",
+            "onboarding",
+            "guide",
+            "tips"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "In-app User Guide",
+          "slug": "user-guide",
+          "route": "/user-guide",
+          "nav_path": "Tool rail > ? / Avatar menu > User Guide",
+          "description": "Searchable guide with a section menu and What's New list, readable without signing in.",
+          "feature": "A full guide inside the product, organized like the app menu, with search and a What's New list.",
+          "advantage": "It matches the screens you see, and anyone can read it before signing up.",
+          "benefit": "You get answers without opening a support ticket.",
+          "promised_land": "Which means you are unstuck in a minute instead of waiting a day for a reply.",
+          "tags": [
+            "user guide",
+            "help",
+            "docs",
+            "what's new",
+            "search"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform app launcher",
+          "slug": "app-launcher",
+          "route": "/dashboard",
+          "nav_path": "Top bar > App launcher",
+          "description": "Jump to your other The CRM Platform apps without signing in again.",
+          "feature": "A launcher that opens your other The CRM Platform apps with the same login.",
+          "advantage": "No re-login, no bookmarks list.",
+          "benefit": "You move from email to CRM to pages in one click.",
+          "promised_land": "Which means your whole marketing stack feels like one tool, not twelve tabs.",
+          "tags": [
+            "app launcher",
+            "the crm platform",
+            "suite",
+            "switcher"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Dashboard",
+      "slug": "dashboard",
+      "nav_path": "Tool rail > Dashboard",
+      "summary": "Home page: counts, 30-day email performance, quick links with an all-clear status, a setup checklist, and recent campaigns.",
+      "features": [
+        {
+          "name": "Dashboard overview",
+          "slug": "dashboard-overview",
+          "route": "/dashboard",
+          "nav_path": "Dashboard",
+          "description": "Stat cards for contacts, lists, broadcasts, and sequences plus recent campaigns with status.",
+          "feature": "One home screen with your contact, list, broadcast, and sequence counts and your latest campaigns.",
+          "advantage": "You see the health of your email business before you click anything.",
+          "benefit": "You know what to do next the moment you log in.",
+          "promised_land": "Which means Monday morning starts with a plan, not a scavenger hunt.",
+          "tags": [
+            "dashboard",
+            "stats",
+            "overview",
+            "recent campaigns"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Stat cards plus a recent-campaigns table read as a real working account.",
+            "data_needed": "Thousands of contacts, 5+ lists, several sent and scheduled broadcasts",
+            "url_hint": "/dashboard"
+          },
+          "children": [
+            {
+              "name": "Email performance",
+              "slug": "email-performance",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Email performance",
+              "description": "Delivered recipients, unique open rate, and unique click rate for the last 30 days.",
+              "feature": "Three numbers that show how your email did this past month.",
+              "advantage": "You see if people are getting, opening, and clicking your emails without opening a report.",
+              "benefit": "You spot a drop in opens or clicks the day you log in.",
+              "promised_land": "Which means you fix a slipping list before it costs you a launch.",
+              "tags": [
+                "dashboard",
+                "open rate",
+                "click rate",
+                "delivered",
+                "performance"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Getting set up checklist",
+              "slug": "setup-checklist",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Getting set up",
+              "description": "Connect provider, verify sender, add contacts, create a list, create first broadcast; ticks itself off.",
+              "feature": "A five-step checklist that links to each setup page and checks itself off.",
+              "advantage": "It turns a technical setup into a to-do list you can finish.",
+              "benefit": "You reach your first send without guessing the order.",
+              "promised_land": "Which means you actually launch this week instead of stalling on DNS.",
+              "tags": [
+                "onboarding",
+                "checklist",
+                "setup",
+                "first send"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Quick links",
+              "slug": "quick-links",
+              "route": "/dashboard",
+              "nav_path": "Dashboard > Quick links",
+              "description": "One-click links to Broadcasts, Sequences, Lists, Automations, Opt-in Forms, Smart Forms, Professional Templates, and New Broadcast. Its header shows All clear when nothing needs your attention.",
+              "feature": "Shortcut buttons to the pages you use most, with your account status in the same card.",
+              "advantage": "No menu digging for daily jobs.",
+              "benefit": "You start a new email in one click.",
+              "promised_land": "Which means the idea in your head reaches the inbox before it fades.",
+              "tags": [
+                "shortcuts",
+                "quick links",
+                "new broadcast"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Contacts",
+      "slug": "contacts",
+      "nav_path": "Tool rail > Contacts",
+      "summary": "One master record per person, bulk list and tag changes, CSV imports with AI mapping, and never-send suppressions.",
+      "features": [
+        {
+          "name": "Contacts table",
+          "slug": "contacts-table",
+          "route": "/contacts",
+          "nav_path": "Contacts > Contacts",
+          "description": "Search and filter by status, source, import, list, tag, segment, suppression, or archived; add a contact by hand.",
+          "feature": "A searchable contact table with filters for status, source, import, list, tag, segment, and suppression.",
+          "advantage": "One person is one record, however many lists, tags, and segments they are in.",
+          "benefit": "You find anyone and see the whole picture fast.",
+          "promised_land": "Which means no duplicate records and no 'why did Jane get this twice?' emails.",
+          "tags": [
+            "contacts",
+            "crm",
+            "search",
+            "filter",
+            "new contact"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "A dense, filtered table shows the audience at scale.",
+            "data_needed": "200+ realistic contacts with mixed statuses, tags, and sources",
+            "url_hint": "/contacts"
+          },
+          "children": [
+            {
+              "name": "Bulk list and tag actions",
+              "slug": "bulk-audience-actions",
+              "route": "/contacts",
+              "nav_path": "Contacts > select > toolbar",
+              "description": "Select rows or all N matching, then add/remove lists or tags with a result report.",
+              "feature": "Select all matching contacts and add or remove lists and tags in one job.",
+              "advantage": "It shows the count and any consent warning first, then reports what changed, stayed the same, was protected, or failed.",
+              "benefit": "You clean up thousands of contacts in one move, safely.",
+              "promised_land": "Which means list housekeeping takes a coffee break, not a weekend.",
+              "tags": [
+                "bulk",
+                "select all",
+                "tags",
+                "lists",
+                "mass update"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Contact record",
+              "slug": "contact-record",
+              "route": "/contacts/[id]",
+              "nav_path": "Contacts > open a contact",
+              "description": "Profile, Audience, Engagement, and Timeline tabs with custom fields, lists, tags, broadcasts, forms, sequences, and matching suppressions.",
+              "feature": "One page per person with Profile, Audience, Engagement, and Timeline tabs.",
+              "advantage": "Every email, form fill, sequence step, and block reason sits in one place.",
+              "benefit": "You answer 'what happened with this person?' in seconds.",
+              "promised_land": "Which means you can reply to any customer like you remember them personally.",
+              "tags": [
+                "contact profile",
+                "timeline",
+                "engagement",
+                "history"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "The timeline and engagement tabs tell a person's story at a glance.",
+                "data_needed": "A contact with several lists and tags, opens and clicks, a form submission, and an active sequence",
+                "url_hint": "/contacts/[id]"
+              },
+              "children": [
+                {
+                  "name": "Manage lists and tags for one person",
+                  "slug": "contact-manage-audience",
+                  "route": "/contacts/[id]",
+                  "nav_path": "Contact > Audience > Manage Lists / Manage Tags",
+                  "description": "Change one contact's lists and tags from their record.",
+                  "feature": "Buttons to change just this person's lists and tags.",
+                  "advantage": "The same consent safeguards apply as bulk actions.",
+                  "benefit": "You fix one person's subscriptions without touching anyone else.",
+                  "promised_land": "Which means a customer's request gets handled while they are still on the phone.",
+                  "tags": [
+                    "manage lists",
+                    "manage tags",
+                    "single contact"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Archive and restore contacts",
+                  "slug": "contact-archive",
+                  "route": "/contacts/[id]",
+                  "nav_path": "Contact > Archive",
+                  "description": "Hide a contact without losing their history; restore any time.",
+                  "feature": "Archive hides a contact and keeps their full history.",
+                  "advantage": "Nothing is lost and archived people cannot be added to lists.",
+                  "benefit": "Your working list stays clean.",
+                  "promised_land": "Which means you can tidy up without fear of deleting something you need later.",
+                  "tags": [
+                    "archive",
+                    "restore",
+                    "cleanup"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CSV import wizard",
+          "slug": "csv-import",
+          "route": "/contacts/imports/new",
+          "nav_path": "Contacts > Imported Contacts > Import CSV",
+          "description": "Upload CSV/TSV/semicolon/pipe files up to 90 MB, AI column mapping, choose mode, lists, tags, validation, then queue.",
+          "feature": "A four-step import: Upload, Map columns, Options, Confirm. AI suggests the column mapping from a small sample.",
+          "advantage": "AI reads the messy headers for you, and nothing imports until you press Queue import.",
+          "benefit": "Your list moves in cleanly, with the right fields in the right places.",
+          "promised_land": "Which means switching to Mail is an afternoon, not a migration project.",
+          "tags": [
+            "import",
+            "csv",
+            "ai mapping",
+            "migration",
+            "upload"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The AI column-mapping step is a clear before/after moment.",
+            "data_needed": "A real-looking CSV with odd headers mapped to email, first name, phone, custom fields",
+            "url_hint": "/contacts/imports/new"
+          },
+          "children": [
+            {
+              "name": "AI column mapping",
+              "slug": "ai-column-mapping",
+              "route": "/contacts/imports/new",
+              "nav_path": "Import CSV > Map columns",
+              "description": "AI suggests which contact field each column goes into; Analyze again to retry.",
+              "feature": "AI matches your column headers to Mail fields using a small sample only.",
+              "advantage": "No manual dragging of 20 columns, and your full list is not sent to the AI.",
+              "benefit": "You skip the most tedious part of any import.",
+              "promised_land": "Which means the export from your old tool just works, even with weird column names.",
+              "tags": [
+                "ai",
+                "mapping",
+                "columns"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Import modes",
+              "slug": "import-modes",
+              "route": "/contacts/imports/new",
+              "nav_path": "Import CSV > Options",
+              "description": "Subscribe, Add / update contacts, or Suppress, plus AI-suggested tags and email validation.",
+              "feature": "Three modes: subscribe to lists, update contacts only, or suppress addresses.",
+              "advantage": "One wizard handles new signups, data updates, and do-not-mail files.",
+              "benefit": "You use the right mode and never subscribe people by mistake.",
+              "promised_land": "Which means an old buyer file can update records without you spamming anyone.",
+              "tags": [
+                "subscribe",
+                "update",
+                "suppress",
+                "validate emails",
+                "ai tags"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Import history and skipped rows",
+              "slug": "import-history",
+              "route": "/contacts/imports",
+              "nav_path": "Contacts > Imported Contacts",
+              "description": "Background progress, cancel unfinished imports, download skipped rows with reasons.",
+              "feature": "A history page with live progress, cancel, and a download of skipped rows and why.",
+              "advantage": "You see exactly which rows failed and why.",
+              "benefit": "You fix the few bad rows instead of redoing the whole file.",
+              "promised_land": "Which means you trust your numbers when the boss asks how many leads came in.",
+              "tags": [
+                "import history",
+                "progress",
+                "skipped rows",
+                "cancel"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Suppressions",
+          "slug": "suppressions",
+          "route": "/contacts/suppressions",
+          "nav_path": "Contacts > Suppressions",
+          "description": "Never-send rules for an email, a domain, or a top-level domain; search, filter, export CSV.",
+          "feature": "A never-send list for single emails, whole domains, or top-level domains.",
+          "advantage": "Hard bounces and spam complaints add themselves, and every send checks the list.",
+          "benefit": "Bad addresses and do-not-contact requests stay blocked.",
+          "promised_land": "Which means you protect your sender reputation without babysitting it.",
+          "tags": [
+            "suppression",
+            "do not email",
+            "bounces",
+            "complaints",
+            "domain block"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Lists",
+      "slug": "lists",
+      "nav_path": "Tool rail > Lists",
+      "summary": "Lists record permission, tags record facts, segments ask live questions, categories keep things tidy.",
+      "features": [
+        {
+          "name": "Lists",
+          "slug": "lists-manager",
+          "route": "/lists",
+          "nav_path": "Lists > Lists",
+          "description": "Single or double opt-in lists, Public or Private, with member statuses.",
+          "feature": "Lists that record permission, with single or double opt-in and Public or Private visibility.",
+          "advantage": "Each membership keeps its own status: subscribed, awaiting confirmation, unsubscribed, or bounced.",
+          "benefit": "You always know who said yes to what.",
+          "promised_land": "Which means you can mail with a clear conscience and a clean audit trail.",
+          "tags": [
+            "lists",
+            "opt-in",
+            "double opt-in",
+            "public",
+            "private"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "List detail and Add Contacts",
+              "slug": "list-detail",
+              "route": "/lists/[id]",
+              "nav_path": "Lists > open a list",
+              "description": "Members by status; add via search, Tags & Segments (Match Any/All), or Import CSV; unsubscribe selected or all matching.",
+              "feature": "A list page that shows members by status and adds people three ways.",
+              "advantage": "Copy everyone matching tags or segments into the list in one step.",
+              "benefit": "You build targeted lists in minutes.",
+              "promised_land": "Which means your next launch list is ready before the launch.",
+              "tags": [
+                "list members",
+                "add contacts",
+                "unsubscribe"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Tags",
+          "slug": "tags",
+          "route": "/lists/tags",
+          "nav_path": "Lists > Tags",
+          "description": "Internal labels with no opt-in status; add, remove, or copy tagged contacts to a list.",
+          "feature": "Tags for facts like 'customer' or 'webinar attendee'.",
+          "advantage": "Tags never change permission, so removing one never unsubscribes anyone.",
+          "benefit": "You mark who did what without risk.",
+          "promised_land": "Which means you can personalize by behavior without legal worry.",
+          "tags": [
+            "tags",
+            "labels",
+            "facts"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Segment builder",
+          "slug": "segment-builder",
+          "route": "/lists/segments/builder",
+          "nav_path": "Lists > Segments > New Segment",
+          "description": "Include and exclude blocks over lists, tags, status, fields, activity, events, suppression, Do Not Disturb, last opened, created date; live preview count.",
+          "feature": "A two-step wizard: build include and exclude rules, then preview the live count and save.",
+          "advantage": "Segments update themselves, and exclusions always win.",
+          "benefit": "You target 'opened in 30 days but not a customer' with no spreadsheet.",
+          "promised_land": "Which means every email goes to the people most likely to care, and your unsubscribe rate stays low.",
+          "tags": [
+            "segments",
+            "rules",
+            "filters",
+            "dynamic audience",
+            "targeting"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Rule blocks with a live match count show smart targeting.",
+            "data_needed": "Segment with 2 include blocks, 1 exclude block, and a count in the thousands",
+            "url_hint": "/lists/segments/builder"
+          },
+          "children": [
+            {
+              "name": "Add current matches to list",
+              "slug": "segment-to-list",
+              "route": "/lists/segments/[id]",
+              "nav_path": "Segment > Add current matches to list",
+              "description": "Snapshot today's matches into a list.",
+              "feature": "Copy today's segment matches into a list.",
+              "advantage": "It is a one-time snapshot, so the list stays stable for a promotion.",
+              "benefit": "You freeze an audience when you need a fixed group.",
+              "promised_land": "Which means a promo list does not shift under you mid-campaign.",
+              "tags": [
+                "snapshot",
+                "segment to list"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Categories",
+          "slug": "categories",
+          "route": "/lists/categories",
+          "nav_path": "Lists > Categories / Campaigns > Categories",
+          "description": "Folders per type for lists, tags, broadcasts, templates, sequences, forms, and automations.",
+          "feature": "Folders for everything you create, set from any create screen.",
+          "advantage": "Categories only organize; they never change who gets what.",
+          "benefit": "You find the right list or template fast as the account grows.",
+          "promised_land": "Which means year three of your account feels as tidy as week one.",
+          "tags": [
+            "categories",
+            "folders",
+            "organize"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Consent protection",
+          "slug": "consent-protection",
+          "route": "/lists",
+          "nav_path": "All list additions",
+          "description": "Never re-subscribes opt-outs; blocks suppressed, bounced, complained, or archived contacts; double opt-in waits for confirmation.",
+          "feature": "One set of consent rules behind every way of adding people to a list.",
+          "advantage": "Imports, forms, webhooks, automations, and bulk actions cannot override an opt-out.",
+          "benefit": "You cannot accidentally mail someone who said no.",
+          "promised_land": "Which means one careless click never turns into a spam complaint or a legal letter.",
+          "tags": [
+            "consent",
+            "compliance",
+            "gdpr",
+            "can-spam",
+            "protected"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Campaigns",
+      "slug": "campaigns",
+      "nav_path": "Tool rail > Campaigns",
+      "summary": "Broadcasts (email and text), templates, the email designer, sequences, and campaign categories.",
+      "features": [
+        {
+          "name": "Email broadcasts",
+          "slug": "email-broadcasts",
+          "route": "/campaigns/broadcasts/new",
+          "nav_path": "Campaigns > Broadcasts > New Broadcast > Email",
+          "description": "Info, Recipients, Content, and Review & send; send now or schedule.",
+          "feature": "A four-step wizard for a one-time email: Info, Recipients, Content, Review & send.",
+          "advantage": "The Recipients step shows how many will get it and why others are left out.",
+          "benefit": "You send the right email to the right people with no surprises.",
+          "promised_land": "Which means you hit send with confidence instead of crossed fingers.",
+          "tags": [
+            "broadcast",
+            "newsletter",
+            "email campaign",
+            "schedule",
+            "send"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The recipient estimate with exclusion reasons is a trust-builder.",
+            "data_needed": "Recipients step with lists and a segment chosen, count in the thousands, exclusion breakdown",
+            "url_hint": "/campaigns/broadcasts/new"
+          },
+          "children": [
+            {
+              "name": "Recipient estimate",
+              "slug": "recipient-estimate",
+              "route": "/campaigns/broadcasts/new",
+              "nav_path": "Broadcast > Recipients",
+              "description": "Count of who gets it and who is left out (suppressed, unsubscribed, invalid, duplicate) with reasons.",
+              "feature": "A live count of recipients plus a breakdown of who is skipped and why.",
+              "advantage": "You see the real audience before you send, not after.",
+              "benefit": "No mystery about why someone missed an email.",
+              "promised_land": "Which means you can answer 'why didn't I get it?' with a fact, not a guess.",
+              "tags": [
+                "estimate",
+                "audience count",
+                "exclusions"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Test send",
+              "slug": "broadcast-test-send",
+              "route": "/campaigns/broadcasts/new",
+              "nav_path": "Broadcast > Content > Test Send",
+              "description": "Send yourself a copy before launch.",
+              "feature": "A button that sends you a copy.",
+              "advantage": "You see it in a real inbox first.",
+              "benefit": "Mistakes get caught by you, not your list.",
+              "promised_land": "Which means no apology emails.",
+              "tags": [
+                "test email",
+                "preview"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Send now or schedule",
+              "slug": "broadcast-schedule",
+              "route": "/campaigns/broadcasts/new",
+              "nav_path": "Broadcast > Review & send",
+              "description": "Send now with confirmation, or pick a time and Schedule.",
+              "feature": "Send immediately or pick a future time.",
+              "advantage": "Write when you have time, send when your audience reads.",
+              "benefit": "Your email lands at the best moment.",
+              "promised_land": "Which means you can write Sunday night and still hit Tuesday morning inboxes.",
+              "tags": [
+                "schedule",
+                "send later"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Send readiness checks",
+              "slug": "send-readiness",
+              "route": "/campaigns/broadcasts/new",
+              "nav_path": "Broadcast > Review & send",
+              "description": "Requires verified sender, active provider, brand footer with address, and unsubscribe link.",
+              "feature": "Checks that block a send until sender, provider, footer, and unsubscribe link are ready.",
+              "advantage": "Compliance is built in, not a checklist you forget.",
+              "benefit": "Every email you send is legal and deliverable.",
+              "promised_land": "Which means you sleep fine after a big send.",
+              "tags": [
+                "compliance",
+                "readiness",
+                "can-spam"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Broadcast row actions",
+              "slug": "broadcast-row-actions",
+              "route": "/campaigns/broadcasts",
+              "nav_path": "Broadcasts > row menu",
+              "description": "Edit, send, pause, resume, cancel, clone, archive, restore, or open analytics.",
+              "feature": "One menu to pause, resume, cancel, clone, archive, or open analytics on any broadcast.",
+              "advantage": "Clone copies content but not recipients or history.",
+              "benefit": "You reuse your best emails in seconds.",
+              "promised_land": "Which means last month's winner becomes this month's campaign with two edits.",
+              "tags": [
+                "clone",
+                "pause",
+                "cancel",
+                "archive"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Text message broadcasts",
+          "slug": "sms-broadcasts",
+          "route": "/campaigns/broadcasts/new",
+          "nav_path": "Campaigns > Broadcasts > New Broadcast > Text message",
+          "description": "Pick your texting number, write the text with live character and segment counts, merge fields, opt-out text, test, send.",
+          "feature": "Text broadcasts from your own texting number, with live character and segment counts.",
+          "advantage": "Same wizard, same audience tools, same consent rules as email.",
+          "benefit": "You reach people on their phone when email is not enough.",
+          "promised_land": "Which means a time-sensitive reminder reaches people who never open the promotions tab.",
+          "tags": [
+            "sms",
+            "text message",
+            "twilio",
+            "broadcast"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Email designer",
+          "slug": "email-designer",
+          "route": "/campaigns/templates/new",
+          "nav_path": "Broadcast / Template / Sequence email > Design",
+          "description": "Drag-and-drop Blocks, Visual rich text, Preview, and Advanced HTML modes with device previews.",
+          "feature": "One email editor used by broadcasts, templates, and sequences, with four modes: Blocks, Write, Preview, and Advanced.",
+          "advantage": "Edit text right on the canvas, drag blocks by the grip, and check desktop, laptop, tablet, and phone widths.",
+          "benefit": "You build good-looking emails without code or a designer.",
+          "promised_land": "Which means your emails look as professional as a big brand's, sent from your kitchen table.",
+          "tags": [
+            "email builder",
+            "drag and drop",
+            "blocks",
+            "html",
+            "responsive"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The block canvas is the most visual screen in the app.",
+            "data_needed": "A branded newsletter with hero, image, text, button, and social blocks",
+            "url_hint": "/campaigns/templates/new"
+          },
+          "children": [
+            {
+              "name": "Content blocks",
+              "slug": "email-blocks",
+              "route": "/campaigns/templates/new",
+              "nav_path": "Design > Blocks",
+              "description": "Hero, heading, text, list, callout, quote, image, video (YouTube thumbnail), button, social links, divider, spacer.",
+              "feature": "Twelve block types, including video that turns a YouTube link into a thumbnail.",
+              "advantage": "Blocks stack into a layout that works on every screen.",
+              "benefit": "You assemble an email like building blocks.",
+              "promised_land": "Which means a new newsletter takes minutes, not a morning.",
+              "tags": [
+                "blocks",
+                "video",
+                "button",
+                "hero"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Inline text editing",
+              "slug": "inline-text-editing",
+              "route": "/campaigns/templates/new",
+              "nav_path": "Design > click text",
+              "description": "Type directly on the canvas; Cmd/Ctrl+B bold, Cmd/Ctrl+K link.",
+              "feature": "Click any text on the canvas and type.",
+              "advantage": "No side panel round-trips.",
+              "benefit": "Editing feels like writing a document.",
+              "promised_land": "Which means you fix a typo in two seconds right before you hit send.",
+              "tags": [
+                "inline editing",
+                "wysiwyg"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Device preview",
+              "slug": "device-preview",
+              "route": "/campaigns/templates/new",
+              "nav_path": "Design > device buttons",
+              "description": "Preview desktop, laptop, tablet, and phone widths.",
+              "feature": "Buttons that show the email at four screen widths.",
+              "advantage": "You catch a broken phone layout before subscribers do.",
+              "benefit": "Your email looks right where most people read it.",
+              "promised_land": "Which means no more cringing at your own email on your phone.",
+              "tags": [
+                "mobile preview",
+                "responsive"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Advanced HTML and plain text",
+              "slug": "advanced-html",
+              "route": "/campaigns/templates/new",
+              "nav_path": "Design > Advanced",
+              "description": "Edit raw HTML and the plain-text version.",
+              "feature": "A mode for raw HTML and plain text.",
+              "advantage": "Pros keep full control without leaving the app.",
+              "benefit": "You can paste a custom design and still send from Mail.",
+              "promised_land": "Which means you never outgrow the editor.",
+              "tags": [
+                "html",
+                "plain text",
+                "code"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Image library",
+              "slug": "image-library",
+              "route": "/campaigns/templates/new",
+              "nav_path": "Image block > Open image library",
+              "description": "Uploads, pasted links, free stock photos, AI images, and your connected Pages, Images, and Studio libraries, plus a legacy media library when your account has one.",
+              "feature": "One image picker with your uploads, free stock photos, AI images, and your connected The CRM Platform tools.",
+              "advantage": "Every image source is one click from the email.",
+              "benefit": "You always find the right picture without leaving the editor.",
+              "promised_land": "Which means no more emails held up waiting on 'the right photo'.",
+              "tags": [
+                "images",
+                "pexels",
+                "ai images",
+                "stock photos",
+                "media"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "A grid of stock and AI images shows breadth of sources.",
+                "data_needed": "Pexels search results plus a few AI images and uploads",
+                "url_hint": "/campaigns/templates/new"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Professional Email Templates",
+          "slug": "professional-templates",
+          "route": "/campaigns/templates/professional",
+          "nav_path": "Campaigns > Professional Email Templates",
+          "description": "Ready-made designs: welcome, newsletter, announcement, promotion, event, re-engagement, thank-you, feedback, seasonal, digest, blank.",
+          "feature": "A gallery of ready-made email designs you can preview and clone.",
+          "advantage": "You start from a finished layout, not a blank page.",
+          "benefit": "Your first email looks finished from day one.",
+          "promised_land": "Which means you never stare at an empty screen wondering how to start.",
+          "tags": [
+            "templates",
+            "gallery",
+            "email designs"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A gallery of polished email designs is instantly appealing.",
+            "data_needed": "The full gallery with preview thumbnails",
+            "url_hint": "/campaigns/templates/professional"
+          },
+          "children": []
+        },
+        {
+          "name": "My Templates",
+          "slug": "my-templates",
+          "route": "/campaigns/templates/my",
+          "nav_path": "Campaigns > My Templates",
+          "description": "Your own templates: info, design, then preview with readiness checks.",
+          "feature": "Your own reusable templates, built in the same designer.",
+          "advantage": "Templates hold content only; your company footer is added at send time.",
+          "benefit": "Your brand look is saved and reused.",
+          "promised_land": "Which means every email from your business looks like it came from the same business.",
+          "tags": [
+            "templates",
+            "reusable",
+            "brand"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Sequences",
+          "slug": "sequences",
+          "route": "/campaigns/sequences/new",
+          "nav_path": "Campaigns > Sequences > New Sequence",
+          "description": "Simple autoresponder or visual builder, start rules, activate, and enrollments.",
+          "feature": "Automatic email series, built as a simple day-by-day list or on a visual canvas.",
+          "advantage": "Start rules enroll people when they subscribe, and each email uses the full designer.",
+          "benefit": "Your follow-up runs every day without you.",
+          "promised_land": "Which means new leads get a warm welcome at 3 a.m. while you are asleep.",
+          "tags": [
+            "sequence",
+            "autoresponder",
+            "drip",
+            "follow-up",
+            "nurture"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The visual builder canvas with emails, delays, and splits is highly visual.",
+            "data_needed": "A 5-step sequence with delays, a tag step, and a conditional split",
+            "url_hint": "/campaigns/sequences/[id]"
+          },
+          "children": [
+            {
+              "name": "Simple autoresponder",
+              "slug": "simple-autoresponder",
+              "route": "/campaigns/sequences/new",
+              "nav_path": "New Sequence > Simple autoresponder",
+              "description": "Email 1 on day zero, then each email a set number of days later.",
+              "feature": "A plain list of emails spaced by days.",
+              "advantage": "No flowchart needed for a basic drip.",
+              "benefit": "You set up a welcome series in minutes.",
+              "promised_land": "Which means every new subscriber gets a proper introduction to you.",
+              "tags": [
+                "autoresponder",
+                "drip",
+                "welcome series"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Visual sequence builder",
+              "slug": "visual-sequence-builder",
+              "route": "/campaigns/sequences/[id]",
+              "nav_path": "New Sequence > Visual builder",
+              "description": "Canvas with emails, delays, tags, lists, conditional splits, and end steps.",
+              "feature": "A canvas where each step is a box: email, wait, tag, list, split, or end.",
+              "advantage": "Branch the path on what each person did.",
+              "benefit": "Different people get the follow-up that fits them.",
+              "promised_land": "Which means clickers get the offer and non-clickers get a nudge, automatically.",
+              "tags": [
+                "visual builder",
+                "branching",
+                "conditional split"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Start rules",
+              "slug": "sequence-start-rules",
+              "route": "/campaigns/sequences/new",
+              "nav_path": "Sequence > Settings > Start rules",
+              "description": "Enroll automatically, e.g. when someone subscribes to a list.",
+              "feature": "Rules that enroll people automatically.",
+              "advantage": "No manual adding after every signup.",
+              "benefit": "The right people enter at the right time.",
+              "promised_land": "Which means your sequence works from the first signup without a single reminder.",
+              "tags": [
+                "start rules",
+                "enroll",
+                "trigger"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Enrollments",
+              "slug": "sequence-enrollments",
+              "route": "/campaigns/sequences/[id]",
+              "nav_path": "Sequence > Enrollments",
+              "description": "See who is in the sequence and at which step.",
+              "feature": "A list of who is enrolled and where they are.",
+              "advantage": "You see progress per person.",
+              "benefit": "You know exactly who is about to get which email.",
+              "promised_land": "Which means you can follow up personally with the hot leads at the right moment.",
+              "tags": [
+                "enrollments",
+                "progress"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automations",
+      "slug": "automations",
+      "nav_path": "Tool rail > Automations",
+      "summary": "When this happens, check what is true, make these changes. Triggers from Mail and across The CRM Platform suite.",
+      "features": [
+        {
+          "name": "Automation builder",
+          "slug": "automation-builder",
+          "route": "/automations/new",
+          "nav_path": "Automations > New Automation",
+          "description": "Name, Build flow (trigger, conditions, up to 25 actions), then Review & activate.",
+          "feature": "A flow builder: one trigger, optional conditions, and up to 25 actions.",
+          "advantage": "A readiness check flags problems before you switch it on.",
+          "benefit": "Busywork like tagging, list moves, and course access runs itself.",
+          "promised_land": "Which means your business keeps working the same way whether you check in or not.",
+          "tags": [
+            "automation",
+            "workflow",
+            "trigger",
+            "if this then that"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Trigger-condition-action flow is the classic automation hero shot.",
+            "data_needed": "Trigger 'Pay purchase', condition 'has tag Lead', 3 actions incl. Courses access",
+            "url_hint": "/automations/new"
+          },
+          "children": [
+            {
+              "name": "Triggers",
+              "slug": "automation-triggers",
+              "route": "/automations/new",
+              "nav_path": "Build flow > Trigger",
+              "description": "List, tag, form, Smart Form, sequence, email open/click/reply, SMS reply, named events, Pay purchases, and connected-app events.",
+              "feature": "Start an automation from list, tag, form, sequence, email, or SMS activity, named events, Pay purchases, or events in your other The CRM Platform apps.",
+              "advantage": "Your whole suite can start a follow-up, not just email.",
+              "benefit": "Every customer action can kick off the next step.",
+              "promised_land": "Which means a purchase, a booking, or a form fill never sits unanswered.",
+              "tags": [
+                "triggers",
+                "events",
+                "the crm platform purchase",
+                "suite"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Conditions",
+              "slug": "automation-conditions",
+              "route": "/automations/new",
+              "nav_path": "Build flow > Conditions",
+              "description": "Every condition must be true, e.g. has tag Customer; plain-language Has / Did / Is choices per app.",
+              "feature": "Checks that must all be true, written in plain language.",
+              "advantage": "You stop the wrong people from getting the wrong action.",
+              "benefit": "Automations stay precise.",
+              "promised_land": "Which means customers never get your 'buy now' email the day after they bought.",
+              "tags": [
+                "conditions",
+                "filters",
+                "rules"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Actions",
+              "slug": "automation-actions",
+              "route": "/automations/new",
+              "nav_path": "Build flow > Actions",
+              "description": "Subscribe/unsubscribe list, add/remove tag, start/stop sequence, grant/remove Courses access, outside automation tools, connected-app actions.",
+              "feature": "Up to 25 actions per automation, including Courses access and outside apps.",
+              "advantage": "One trigger can update lists, tags, sequences, and other apps at once.",
+              "benefit": "You replace a pile of manual steps with one rule.",
+              "promised_land": "Which means a new buyer gets access, a welcome, and the right tags before they close the checkout tab.",
+              "tags": [
+                "actions",
+                "courses.gg",
+                "composio",
+                "zapier"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Execution history",
+              "slug": "automation-executions",
+              "route": "/automations/[id]",
+              "nav_path": "Automation > Executions",
+              "description": "Every run with skip reasons and failures.",
+              "feature": "A log of every run, with why it skipped or failed.",
+              "advantage": "You debug in plain words, not guesswork.",
+              "benefit": "You trust your automations because you can see them work.",
+              "promised_land": "Which means you stop double-checking by hand.",
+              "tags": [
+                "executions",
+                "logs",
+                "debug",
+                "history"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Forms",
+      "slug": "forms",
+      "nav_path": "Tool rail > Forms",
+      "summary": "Opt-in forms that grow your list, Smart Forms that collect real answers, and share, embed, and analytics for both.",
+      "features": [
+        {
+          "name": "Opt-in form builder",
+          "slug": "optin-form-builder",
+          "route": "/forms/new",
+          "nav_path": "Forms > Opt-in Forms > New Form",
+          "description": "Pick one of 29 templates or blank, then Build, Behavior, and Review & publish.",
+          "feature": "A click-to-edit form builder with 29 templates in stacked, horizontal, and split-row layouts.",
+          "advantage": "Edit anything on the canvas, set field widths side by side, and design the thank-you screen too.",
+          "benefit": "You get a good-looking signup form without a designer.",
+          "promised_land": "Which means your list starts growing tonight from the site you already have.",
+          "tags": [
+            "opt-in",
+            "signup form",
+            "lead capture",
+            "templates"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Template gallery and canvas builder are both highly visual.",
+            "data_needed": "A split-row form with image background, 3 fields, and a styled button",
+            "url_hint": "/forms/new"
+          },
+          "children": [
+            {
+              "name": "Form template gallery",
+              "slug": "optin-templates",
+              "route": "/forms/new",
+              "nav_path": "New Form > Templates",
+              "description": "29 templates (stacked, horizontal, split-row) or blank canvas.",
+              "feature": "A gallery of ready form designs.",
+              "advantage": "Start from a layout that already converts.",
+              "benefit": "A finished form in minutes.",
+              "promised_land": "Which means you test a new lead magnet the same day you think of it.",
+              "tags": [
+                "templates",
+                "gallery"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Fields, themes, and backgrounds",
+              "slug": "optin-fields-design",
+              "route": "/forms/[id]",
+              "nav_path": "Form > Build",
+              "description": "Text, email, phone, number, paragraph, dropdown, checkbox, consent, hidden fields; themes, color/transparent/image backgrounds, button styles; Success view.",
+              "feature": "Field types, themes, backgrounds, and button styles, all edited on the canvas.",
+              "advantage": "What you see is what visitors get.",
+              "benefit": "Your form matches your brand.",
+              "promised_land": "Which means visitors trust it and actually sign up.",
+              "tags": [
+                "fields",
+                "themes",
+                "background",
+                "success screen"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Behavior: opt-in, lists, emails",
+              "slug": "optin-behavior",
+              "route": "/forms/[id]",
+              "nav_path": "Form > Behavior",
+              "description": "Single/double opt-in, lists, tags, sequences, notifications, redirect, confirmation and welcome emails.",
+              "feature": "Settings for opt-in type, where people go, and which emails they get.",
+              "advantage": "A double opt-in welcome email only sends after confirmation, perfect for a download link.",
+              "benefit": "Each signup lands on the right list and starts the right sequence.",
+              "promised_land": "Which means your freebie delivers itself and your follow-up starts itself.",
+              "tags": [
+                "double opt-in",
+                "welcome email",
+                "lead magnet",
+                "redirect"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Publish and embed",
+              "slug": "optin-publish",
+              "route": "/forms/[id]",
+              "nav_path": "Form > Review & publish",
+              "description": "Hosted link, JavaScript embed, HTML iframe, or Popup Button.",
+              "feature": "Four ways to use a form: hosted page, JavaScript embed, iframe, or popup button.",
+              "advantage": "Works on any site builder.",
+              "benefit": "You put the form anywhere in a minute.",
+              "promised_land": "Which means every page you own can grow your list.",
+              "tags": [
+                "embed",
+                "popup",
+                "hosted form",
+                "iframe"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Bot protection",
+              "slug": "optin-bot-protection",
+              "route": "/forms/[id]",
+              "nav_path": "Publish > Advanced verification",
+              "description": "Built-in bot protection without CAPTCHA; optional bot verification.",
+              "feature": "Bot protection that works without a CAPTCHA, with an optional extra check.",
+              "advantage": "Real people are not slowed down by puzzles.",
+              "benefit": "A clean list without fake signups.",
+              "promised_land": "Which means your open rates reflect real people.",
+              "tags": [
+                "spam",
+                "bots",
+                "captcha"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Smart Forms",
+          "slug": "smart-forms",
+          "route": "/smart-forms/new",
+          "nav_path": "Forms > Smart Forms > New smart form",
+          "description": "Multi-section forms for registrations, applications, intake, and requests, from blank or an industry template.",
+          "feature": "Multi-step forms that collect real answers, not just an email address.",
+          "advantage": "Build, Design, Logic, Settings, Share, and Responses live in one place, and saving a contact is optional.",
+          "benefit": "You replace Google Forms and a spreadsheet with one tool tied to your email list.",
+          "promised_land": "Which means a client intake form turns into a follow-up email on its own, with no copy-paste.",
+          "tags": [
+            "smart forms",
+            "applications",
+            "intake",
+            "registration",
+            "survey"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Multi-section form builder with themes is highly visual.",
+            "data_needed": "A client-intake form with 3 sections, mixed question types, and a custom theme",
+            "url_hint": "/smart-forms/[id]"
+          },
+          "children": [
+            {
+              "name": "Smart Form template gallery",
+              "slug": "smart-form-templates",
+              "route": "/smart-forms/new",
+              "nav_path": "New smart form > Template",
+              "description": "Start blank or from a template filtered by industry and use case.",
+              "feature": "Templates filtered by industry and use case.",
+              "advantage": "You start with questions that already work for your kind of business.",
+              "benefit": "A finished form in minutes.",
+              "promised_land": "Which means you ship the application form today instead of 'someday'.",
+              "tags": [
+                "templates",
+                "industry"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Question builder",
+              "slug": "smart-form-questions",
+              "route": "/smart-forms/[id]",
+              "nav_path": "Smart Form > Build",
+              "description": "Sections plus short/long text, email, phone, number, date, time, dropdown, multiple choice, checkboxes, yes/no, rating, linear scale, URL, address, consent, hidden, file upload, and display blocks.",
+              "feature": "Nineteen question types in sections, including file upload, rating, and address.",
+              "advantage": "One tool handles simple sign-ups and detailed applications.",
+              "benefit": "You ask exactly what you need to know.",
+              "promised_land": "Which means you walk into every sales call already knowing the answers.",
+              "tags": [
+                "questions",
+                "file upload",
+                "rating",
+                "sections"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Design themes",
+              "slug": "smart-form-design",
+              "route": "/smart-forms/[id]",
+              "nav_path": "Smart Form > Design",
+              "description": "14 themes plus Default; save your own.",
+              "feature": "Fourteen themes, plus your own saved themes.",
+              "advantage": "Forms match your brand without CSS.",
+              "benefit": "Your form looks like part of your site.",
+              "promised_land": "Which means people trust it enough to finish it.",
+              "tags": [
+                "themes",
+                "design",
+                "branding"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Skip logic",
+              "slug": "smart-form-logic",
+              "route": "/smart-forms/[id]",
+              "nav_path": "Smart Form > Logic",
+              "description": "Send people to different sections or end the form based on answers.",
+              "feature": "Rules that skip sections based on answers.",
+              "advantage": "People only see questions that apply to them.",
+              "benefit": "Shorter forms and more finished submissions.",
+              "promised_land": "Which means fewer people give up halfway.",
+              "tags": [
+                "logic",
+                "branching",
+                "conditional"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Settings and share",
+              "slug": "smart-form-share",
+              "route": "/smart-forms/[id]",
+              "nav_path": "Smart Form > Settings / Share",
+              "description": "Contact saving, notifications, thank-you message or redirect, public link and embeds.",
+              "feature": "Settings for what happens after submit, and a Share step with link and embeds.",
+              "advantage": "The same form lives on its own page or inside your site.",
+              "benefit": "You collect answers wherever your visitors are.",
+              "promised_land": "Which means one form works on your site, in email, and in your bio link.",
+              "tags": [
+                "share",
+                "embed",
+                "redirect",
+                "notifications"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Responses workspace",
+              "slug": "smart-form-responses",
+              "route": "/smart-forms/[id]/responses",
+              "nav_path": "Smart Form > Responses",
+              "description": "Overview, Grid, Individual, and Summary views with date filter, search, and answer filters.",
+              "feature": "Four ways to read answers: Overview, Grid, Individual, and Summary with charts.",
+              "advantage": "Filter by date and answer to find the exact group you want.",
+              "benefit": "You see patterns instead of scrolling rows.",
+              "promised_land": "Which means you learn what your market wants without a data analyst.",
+              "tags": [
+                "responses",
+                "charts",
+                "filters",
+                "summary"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Charts per question plus AI themes make a strong data screen.",
+                "data_needed": "60+ responses with multiple-choice and rating answers",
+                "url_hint": "/smart-forms/[id]/responses"
+              },
+              "children": [
+                {
+                  "name": "CSV and Excel export",
+                  "slug": "smart-form-export",
+                  "route": "/smart-forms/[id]/responses",
+                  "nav_path": "Responses > Download",
+                  "description": "Download CSV or Excel, up to 50,000 rows.",
+                  "feature": "One-click CSV or Excel download of filtered responses.",
+                  "advantage": "Your data leaves when you want it to.",
+                  "benefit": "You work in the spreadsheet you already know.",
+                  "promised_land": "Which means sharing results with your team takes one attachment.",
+                  "tags": [
+                    "export",
+                    "csv",
+                    "excel"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "AI response insights",
+                  "slug": "smart-form-ai-insights",
+                  "route": "/smart-forms/[id]/responses",
+                  "nav_path": "Responses > Key themes / Sentiment / Executive summary",
+                  "description": "AI key themes, sentiment, and an executive summary on the filtered responses.",
+                  "feature": "AI reads the filtered answers and writes themes, sentiment, and a summary.",
+                  "advantage": "Hundreds of open answers become one readable page.",
+                  "benefit": "You get the takeaway in a minute.",
+                  "promised_land": "Which means you make the next decision from what customers actually said.",
+                  "tags": [
+                    "ai",
+                    "sentiment",
+                    "themes",
+                    "summary"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Ask AI about these responses",
+                  "slug": "smart-form-ask-ai",
+                  "route": "/smart-forms/[id]/responses",
+                  "nav_path": "Responses > Ask AI about these responses",
+                  "description": "Opens the Mail Agent with this form chosen.",
+                  "feature": "A button that opens the Agent already pointed at this form.",
+                  "advantage": "Ask follow-up questions in plain English.",
+                  "benefit": "You dig deeper without building reports.",
+                  "promised_land": "Which means 'what do my best leads have in common?' gets an answer today.",
+                  "tags": [
+                    "ai agent",
+                    "questions",
+                    "analysis"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Share, embed, and form analytics",
+          "slug": "form-share-analytics",
+          "route": "/forms",
+          "nav_path": "Forms list > Share link / Embed code / Analytics icons",
+          "description": "Per-form icons for public link, embed codes, and unique views, submissions, conversion, hosted vs embedded.",
+          "feature": "Three icons on every form: Share link, Embed code, and Analytics.",
+          "advantage": "Views and submissions count each person once, with no third-party trackers.",
+          "benefit": "You see which forms convert without extra tools.",
+          "promised_land": "Which means you double down on the form that works and fix the one that doesn't.",
+          "tags": [
+            "analytics",
+            "conversion",
+            "share",
+            "embed",
+            "views"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Conversion stats in a side sheet show measurable results.",
+            "data_needed": "A form with a few hundred unique views and a realistic conversion rate",
+            "url_hint": "/forms"
+          },
+          "children": []
+        },
+        {
+          "name": "Quizzes and Surveys",
+          "slug": "quizzes-surveys",
+          "route": "https://quiz (external)",
+          "nav_path": "Forms > Quizzes / Surveys",
+          "description": "Links out to Quiz for quiz and survey funnels.",
+          "feature": "Menu links to Quiz for quizzes and surveys.",
+          "advantage": "Your quiz tool is one click from your forms.",
+          "benefit": "You pick the right format for each lead magnet.",
+          "promised_land": "Which means you can try a quiz funnel without hunting for another login.",
+          "tags": [
+            "quiz",
+            "survey",
+            "quiz"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Sender Settings",
+      "slug": "sender-settings",
+      "nav_path": "Tool rail > Sender Settings",
+      "summary": "Bring your own sending provider: email providers, your own texting account, outside automation senders, test recipients, and custom fields.",
+      "features": [
+        {
+          "name": "Email sender setup",
+          "slug": "email-sender-setup",
+          "route": "/sender-settings/email/setup",
+          "nav_path": "Sender Settings > Email Sender > Start setup",
+          "description": "Connect your email sending provider; add From address; verify; send test.",
+          "feature": "A guided setup to connect your own email provider and verify your From address.",
+          "advantage": "You own your sending reputation and pay provider rates. Keys are encrypted and never shown again.",
+          "benefit": "You send from your own domain, through a provider you trust.",
+          "promised_land": "Which means your deliverability is yours to build, not shared with strangers on one server.",
+          "tags": [
+            "email provider",
+            "sendgrid",
+            "mailgun",
+            "amazon ses",
+            "resend",
+            "sparkpost",
+            "byo"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Provider picker and Ready to send state show the setup story.",
+            "data_needed": "Connected provider, verified sender, domain health section",
+            "url_hint": "/sender-settings/email"
+          },
+          "children": [
+            {
+              "name": "Sending provider auto-setup",
+              "slug": "resend-auto-setup",
+              "route": "/sender-settings/email/setup",
+              "nav_path": "Email Sender > Connect provider > Auto-setup",
+              "description": "With a Full access key, Mail creates the webhook and imports existing suppressions; sends pace within your provider's limits and resume after quota resets.",
+              "feature": "Provider setup that creates its own webhook, imports suppressions, and paces sends.",
+              "advantage": "If a daily quota runs out, the broadcast pauses and resumes with only the people not yet sent.",
+              "benefit": "No manual webhook setup and no half-sent broadcasts.",
+              "promised_land": "Which means a big send finishes correctly even on a starter sending plan.",
+              "tags": [
+                "resend",
+                "quota",
+                "webhook"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Domain health and BIMI readiness",
+              "slug": "domain-health",
+              "route": "/sender-settings/email",
+              "nav_path": "Email Sender > Domain health",
+              "description": "Domain health section with BIMI brand-logo readiness.",
+              "feature": "A domain health check, including BIMI brand-logo readiness.",
+              "advantage": "You see what inbox providers see.",
+              "benefit": "You fix issues before they cost you opens.",
+              "promised_land": "Which means your logo can show up next to your emails in the inbox.",
+              "tags": [
+                "bimi",
+                "dns",
+                "deliverability",
+                "domain"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Legacy email senders",
+              "slug": "legacy-email-senders",
+              "route": "/sender-settings/email",
+              "nav_path": "Email Sender > Legacy email tab",
+              "description": "If you also run the legacy email app, its verified senders appear here; choose Use in Mail to send from one in broadcasts, sequences, and forms. Senders that use the legacy app's own built-in sending show Needs attention and can't be used, so mail never goes out on a sender that won't deliver it.",
+              "feature": "A tab that lets you reuse senders you already verified in the legacy email app.",
+              "advantage": "No second domain setup for senders you already verified there.",
+              "benefit": "You start sending right away.",
+              "promised_land": "Which means the sending setup you already did keeps working for you.",
+              "tags": [
+                "legacy senders",
+                "senders"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "SMS sender",
+          "slug": "sms-sender",
+          "route": "/sender-settings/sms/setup",
+          "nav_path": "Sender Settings > SMS Sender > Start setup",
+          "description": "Connect your texting account, add a number or a Messaging Service, verify, and route replies.",
+          "feature": "Texting setup for numbers and whole Messaging Services, with reply routing handled for you.",
+          "advantage": "It asks before replacing an existing reply setup.",
+          "benefit": "Text sending from your own texting account.",
+          "promised_land": "Which means your texts come from your number, and replies do not vanish.",
+          "tags": [
+            "sms",
+            "twilio",
+            "messaging service",
+            "phone number"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Automation tool senders",
+          "slug": "automation-senders",
+          "route": "/sender-settings/automation",
+          "nav_path": "Sender Settings > Email Sender > Automation tools tab",
+          "description": "Owners and admins connect a webhook-based sender for Sales Suite emails and texts, with a Reply URL and signing secret.",
+          "feature": "Use your own automation tool as a sender for Sales Suite emails and texts.",
+          "advantage": "Replies come back to the contact's timeline.",
+          "benefit": "You send through the tools you already run.",
+          "promised_land": "Which means your CRM conversations stay in one place, whatever sends them.",
+          "tags": [
+            "zapier",
+            "make",
+            "automation",
+            "sender",
+            "crm suite"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Test recipients",
+          "slug": "recipients",
+          "route": "/sender-settings/recipients",
+          "nav_path": "Sender Settings > Recipients",
+          "description": "Your own verified addresses for tests and notifications.",
+          "feature": "A list of your own verified addresses for tests and alerts.",
+          "advantage": "Tests never go to a real subscriber by mistake.",
+          "benefit": "Safe testing, every time.",
+          "promised_land": "Which means you can test freely without fear.",
+          "tags": [
+            "test addresses",
+            "notifications",
+            "recipients"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Custom fields",
+          "slug": "custom-fields",
+          "route": "/sender-settings/custom-fields",
+          "nav_path": "Sender Settings > Custom Fields",
+          "description": "Typed fields (text, number, date, choice, more) for forms, imports, segments, and merge tags; locked once used.",
+          "feature": "Typed custom fields for anything you want to know about a contact.",
+          "advantage": "The same field works in forms, imports, segments, and merge tags.",
+          "benefit": "You personalize and target on your own data.",
+          "promised_land": "Which means 'Hi Sarah, how's the bakery?' at scale.",
+          "tags": [
+            "custom fields",
+            "merge tags",
+            "personalization",
+            "data"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Integrations",
+      "slug": "integrations",
+      "nav_path": "Tool rail > Integrations",
+      "summary": "Connect The CRM Platform apps, outside automation tools, incoming webhooks, and the REST API.",
+      "features": [
+        {
+          "name": "Universal Integrations",
+          "slug": "universal-integrations",
+          "route": "/integrations",
+          "nav_path": "Integrations > Universal Integrations",
+          "description": "Three tabs: Platform apps, Automation tools, and More apps; search by app or action.",
+          "feature": "One page to connect your The CRM Platform apps, supported legacy apps, and outside automation tools.",
+          "advantage": "Search by app or by action, and see each app's triggers, conditions, and actions before connecting.",
+          "benefit": "Your tools finally talk to your email list.",
+          "promised_land": "Which means no more copying leads between apps by hand.",
+          "tags": [
+            "integrations",
+            "platform apps",
+            "composio",
+            "zapier",
+            "make",
+            "automation"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A grid of connectable app cards shows ecosystem breadth.",
+            "data_needed": "Several connected suite apps with status badges",
+            "url_hint": "/integrations"
+          },
+          "children": [
+            {
+              "name": "Platform apps",
+              "slug": "platform-apps",
+              "route": "/integrations",
+              "nav_path": "Universal Integrations > Platform apps",
+              "description": "Sales Suite, Calendar, Courses, and more suite apps, plus supported legacy apps; View integration; legacy CRM and Projects.",
+              "feature": "Cards for each suite app with a View integration page listing its triggers, conditions, and actions.",
+              "advantage": "You see exactly what an app can do before you rely on it.",
+              "benefit": "Your purchases, bookings, and course access feed your email.",
+              "promised_land": "Which means your customer journey runs across apps without gaps.",
+              "tags": [
+                "crm",
+                "calendar",
+                "courses.gg",
+                "legacy apps"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Calendar calendar connect",
+              "slug": "calendar-connect",
+              "route": "/integrations",
+              "nav_path": "Platform apps > Calendar > Connect my calendar",
+              "description": "Each person connects their calendar; bookings, reschedules, and cancellations show on the contact in Sales Suite.",
+              "feature": "Connect your own Calendar calendar.",
+              "advantage": "Meetings show up on the contact automatically.",
+              "benefit": "You see every booked call in context.",
+              "promised_land": "Which means you walk into each call knowing the person's history.",
+              "tags": [
+                "calendar",
+                "meetings",
+                "bookings"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Outside apps and My Gmail",
+              "slug": "composio-gmail",
+              "route": "/integrations",
+              "nav_path": "Universal Integrations > Outside apps",
+              "description": "Connect outside apps for automations; connect My Gmail so Sales Suite can send from your Gmail.",
+              "feature": "Connections to outside apps, plus My Gmail for sending from your own address.",
+              "advantage": "Hundreds of outside tools become automation actions.",
+              "benefit": "One-to-one emails come from your real inbox.",
+              "promised_land": "Which means prospects see your name, not a no-reply address.",
+              "tags": [
+                "composio",
+                "gmail",
+                "outside apps"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Incoming webhooks",
+          "slug": "incoming-webhooks",
+          "route": "/integrations/incoming",
+          "nav_path": "Integrations > Incoming Webhooks",
+          "description": "Private URL that other platforms call to add people to lists and tags; Test & mapping, Only run when conditions, pause.",
+          "feature": "A private URL your checkout, CRM, or membership site calls to add people to Mail.",
+          "advantage": "A live test shows what arrived and which fields it picked; opt-outs are never re-subscribed.",
+          "benefit": "Any tool with a webhook can feed your list.",
+          "promised_land": "Which means buyers from any checkout land on the right list within seconds.",
+          "tags": [
+            "webhooks",
+            "incoming",
+            "checkout",
+            "membership"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Test & mapping",
+              "slug": "webhook-test-mapping",
+              "route": "/integrations/incoming",
+              "nav_path": "Incoming webhook > Test & mapping",
+              "description": "Press Start, send a test, see fields picked for email, name, phone; pin a different field.",
+              "feature": "A live listener that shows the test payload and the fields Mail picked.",
+              "advantage": "You see the mapping instead of guessing at JSON.",
+              "benefit": "You set up a webhook right the first time.",
+              "promised_land": "Which means no silent failures three weeks later.",
+              "tags": [
+                "mapping",
+                "test",
+                "payload"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "API keys and outgoing webhooks",
+          "slug": "api-outgoing-webhooks",
+          "route": "/sender-settings/integrations",
+          "nav_path": "Integrations > API & Outgoing Webhooks",
+          "description": "REST API keys, signed outgoing webhooks with test, retry, pause, delete, delivery history, and quick-start examples.",
+          "feature": "A REST API plus signed outgoing webhooks with delivery history.",
+          "advantage": "Developers get test, retry, and pause, and copy-paste examples.",
+          "benefit": "Mail fits into any custom stack.",
+          "promised_land": "Which means your developer builds it once and it just keeps working.",
+          "tags": [
+            "api",
+            "rest",
+            "outgoing webhooks",
+            "developers"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Analytics",
+      "slug": "analytics",
+      "nav_path": "Tool rail > Analytics",
+      "summary": "Reports for contacts, lists, broadcasts, and sequences with category filters.",
+      "features": [
+        {
+          "name": "Contacts report",
+          "slug": "analytics-contacts",
+          "route": "/analytics/contacts",
+          "nav_path": "Analytics > Contacts",
+          "description": "Totals, new contacts, sources, statuses, list health, tags, and segments.",
+          "feature": "A report on your whole audience: growth, sources, and health.",
+          "advantage": "You see where contacts come from.",
+          "benefit": "You know which channels grow your list.",
+          "promised_land": "Which means you spend marketing money where it actually brings people in.",
+          "tags": [
+            "contacts report",
+            "growth",
+            "sources"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Growth and source charts.",
+            "data_needed": "A few months of contact growth across 3+ sources",
+            "url_hint": "/analytics/contacts"
+          },
+          "children": []
+        },
+        {
+          "name": "Lists report",
+          "slug": "analytics-lists",
+          "route": "/analytics/lists",
+          "nav_path": "Analytics > Lists",
+          "description": "Growth, churn, member statuses, feeding forms, and engagement per list and date range.",
+          "feature": "Per-list growth, churn, and engagement over any date range.",
+          "advantage": "See which forms feed each list.",
+          "benefit": "You spot a leaky list early.",
+          "promised_land": "Which means you fix churn before it quietly shrinks your business.",
+          "tags": [
+            "list growth",
+            "churn",
+            "engagement"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Broadcasts report",
+          "slug": "analytics-broadcasts",
+          "route": "/analytics/broadcasts",
+          "nav_path": "Analytics > Broadcasts",
+          "description": "Sent, delivered, open and click rates, link clicks, and who opened, clicked, bounced, complained, unsubscribed, or was skipped.",
+          "feature": "Per-broadcast results down to each person and link.",
+          "advantage": "Rates count unique people over delivered emails, so the numbers are honest.",
+          "benefit": "You know what worked and who cared.",
+          "promised_land": "Which means your next email is better than your last one.",
+          "tags": [
+            "open rate",
+            "click rate",
+            "broadcast analytics",
+            "links"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Rate cards, link table, and engagement charts are the classic email-report shot.",
+            "data_needed": "A sent broadcast to thousands with realistic open/click rates and several links",
+            "url_hint": "/analytics/broadcasts"
+          },
+          "children": []
+        },
+        {
+          "name": "Sequences report",
+          "slug": "analytics-sequences",
+          "route": "/analytics/sequences",
+          "nav_path": "Analytics > Sequences",
+          "description": "Enrollments, completion, per-step performance, and recent paths.",
+          "feature": "Step-by-step performance for each sequence.",
+          "advantage": "You see which email loses people.",
+          "benefit": "You fix the weak step, not the whole series.",
+          "promised_land": "Which means your welcome series gets better every month without a rewrite.",
+          "tags": [
+            "sequence analytics",
+            "steps",
+            "completion"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Settings",
+      "slug": "settings",
+      "nav_path": "Tool rail > Settings / Avatar menu > Settings",
+      "summary": "Workspace access, brand footers, privacy requests, Pay store events, and the CRM control center.",
+      "features": [
+        {
+          "name": "Workspace settings",
+          "slug": "workspace-settings",
+          "route": "/settings",
+          "nav_path": "Settings > Workspace",
+          "description": "Workspace name, status, and roles (owner, admin, member, viewer).",
+          "feature": "Workspace details and role-based access.",
+          "advantage": "Owners and admins control what others can change.",
+          "benefit": "Your team helps without breaking things.",
+          "promised_land": "Which means you can hand off the newsletter and still sleep at night.",
+          "tags": [
+            "workspace",
+            "roles",
+            "team",
+            "permissions"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Brand footers",
+          "slug": "brand-footers",
+          "route": "/settings/brand-footers",
+          "nav_path": "Settings > Brand footers",
+          "description": "Company name, mailing address, country, optional website, support email, and legal note; one default; snapshot per broadcast.",
+          "feature": "Saved company footers added above the unsubscribe links in every email.",
+          "advantage": "Each broadcast keeps a snapshot, so old emails never change.",
+          "benefit": "Every email carries the legal address it needs.",
+          "promised_land": "Which means compliance is set once and never forgotten.",
+          "tags": [
+            "footer",
+            "can-spam",
+            "address",
+            "compliance"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Privacy and data requests",
+          "slug": "privacy-requests",
+          "route": "/settings/privacy",
+          "nav_path": "Settings > Privacy & data requests",
+          "description": "Log access and erasure requests, dry-run erasure counts, per-type retention days, timeline and audit log.",
+          "feature": "A place to log, run, and record privacy requests, plus retention settings.",
+          "advantage": "Erasure shows a dry run with exact counts and keeps a suppression so the person is never mailed again.",
+          "benefit": "You handle GDPR-style requests in minutes.",
+          "promised_land": "Which means a scary legal email becomes a calm five-minute task.",
+          "tags": [
+            "gdpr",
+            "privacy",
+            "erasure",
+            "retention",
+            "audit"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Pay store events",
+          "slug": "pay-settings",
+          "route": "/settings/scalegg",
+          "nav_path": "Settings > Pay",
+          "description": "Connection status and recent purchases, refunds, subscriptions, and cart events; buyers join Pay Customers with product tags.",
+          "feature": "Your Pay store feeds Mail with purchases, refunds, subscriptions, and cart events.",
+          "advantage": "Buyers are listed and tagged automatically for automations.",
+          "benefit": "Onboarding, cross-sells, refund saves, and cart recovery run on real events.",
+          "promised_land": "Which means every sale starts a relationship instead of ending a transaction.",
+          "tags": [
+            "the crm platform",
+            "purchases",
+            "cart recovery",
+            "refunds"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "CRM control center",
+          "slug": "crm-control-center",
+          "route": "/settings/crm",
+          "nav_path": "Settings > CRM",
+          "description": "Pair workspaces, choose which contacts sync, review conflicts, install ready sales recipes; manages Sales Suite.",
+          "feature": "One screen to pair Mail with CRM and Suite, pick what syncs, and install sales recipes.",
+          "advantage": "Preview and review conflicts before anything syncs.",
+          "benefit": "Your email list and sales pipeline agree.",
+          "promised_land": "Which means a hot lead from your email becomes a deal your team actually calls.",
+          "tags": [
+            "crm",
+            "crm",
+            "sync",
+            "recipes",
+            "sales"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Mail Agent",
+      "slug": "mail-agent",
+      "nav_path": "Top bar > Agent",
+      "summary": "An AI assistant that reads reports and drafts work; anything that emails people or changes lists waits for your approval.",
+      "features": [
+        {
+          "name": "Agent chat",
+          "slug": "agent-chat",
+          "route": "/dashboard",
+          "nav_path": "Top bar > Agent > Chat",
+          "description": "Answers from reports, finds lists, tags, segments, senders, templates, campaigns, forms, and contacts; creates drafts with links.",
+          "feature": "A chat assistant that answers questions and builds drafts: broadcasts, sequences, templates, lists, tags, segments, and switched-off automations.",
+          "advantage": "It drafts the whole sequence, every email and wait, and links you to it.",
+          "benefit": "You describe the campaign and get a working draft back.",
+          "promised_land": "Which means the blank page is gone; you edit instead of starting from zero.",
+          "tags": [
+            "ai agent",
+            "assistant",
+            "drafts",
+            "chat"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Chat drafting a sequence with links to the drafts is a strong AI moment.",
+            "data_needed": "A conversation where the agent drafts a 3-email sequence and links to it",
+            "url_hint": "/dashboard"
+          },
+          "children": []
+        },
+        {
+          "name": "Approvals",
+          "slug": "agent-approvals",
+          "route": "/dashboard",
+          "nav_path": "Top bar > Agent > Approvals",
+          "description": "Sends, activations, and list changes show a preview with exact people counts; approve in chat or Approvals; previews expire in 30 minutes.",
+          "feature": "An approvals tab where every send or list change waits for you, with the exact number of people.",
+          "advantage": "AI can never email your list on its own.",
+          "benefit": "You get AI speed with human control.",
+          "promised_land": "Which means you use AI without lying awake about what it might send.",
+          "tags": [
+            "approvals",
+            "human in the loop",
+            "safety"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Superpowers access",
+          "slug": "plan-superpowers",
+          "route": "n/a",
+          "nav_path": "Your AI assistant via Campaigns",
+          "description": "The same agent actions from your own AI assistant through Superpowers.",
+          "feature": "The same Mail actions from your AI coding or chat assistant.",
+          "advantage": "Work in the AI tool you already use.",
+          "benefit": "You run email marketing from one chat window.",
+          "promised_land": "Which means your whole launch can be planned and drafted in one conversation.",
+          "tags": [
+            "mcp",
+            "codex",
+            "cursor",
+            "superpowers"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Subscriber Experience",
+      "slug": "subscriber-experience",
+      "nav_path": "Public pages (what subscribers see)",
+      "summary": "The pages your subscribers touch: hosted forms, confirmation, unsubscribe, preferences, and view in browser.",
+      "features": [
+        {
+          "name": "One-click unsubscribe",
+          "slug": "one-click-unsubscribe",
+          "route": "/unsubscribe/[token]",
+          "nav_path": "Email footer / email app Unsubscribe button",
+          "description": "Unsubscribe link in every email; Gmail-style one-click button works.",
+          "feature": "An unsubscribe link in every email, plus support for the one-click button in Gmail and other apps.",
+          "advantage": "Inbox providers reward senders who make leaving easy.",
+          "benefit": "Better inbox placement for everyone who stays.",
+          "promised_land": "Which means your emails keep landing in the inbox, not spam.",
+          "tags": [
+            "unsubscribe",
+            "one-click",
+            "gmail",
+            "deliverability"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Manage preferences",
+          "slug": "manage-preferences",
+          "route": "/preferences/[token]",
+          "nav_path": "Email footer > Manage preferences",
+          "description": "Subscribers leave individual Public lists and keep the rest.",
+          "feature": "A page where subscribers pick which Public lists to keep.",
+          "advantage": "People drop one topic instead of leaving you entirely.",
+          "benefit": "You keep more subscribers.",
+          "promised_land": "Which means 'too many emails' becomes 'fewer emails', not goodbye.",
+          "tags": [
+            "preferences",
+            "subscription center",
+            "public lists"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Double opt-in confirmation",
+          "slug": "double-optin-confirm",
+          "route": "/forms/confirm/[token]",
+          "nav_path": "Confirmation email > Confirm subscription",
+          "description": "People click Confirm subscription; opening alone does not confirm.",
+          "feature": "A confirm button that proves a real person joined.",
+          "advantage": "Bots and typos never make it onto your list.",
+          "benefit": "A cleaner, more engaged list.",
+          "promised_land": "Which means higher open rates and fewer spam traps.",
+          "tags": [
+            "double opt-in",
+            "confirmation"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Hosted forms and view in browser",
+          "slug": "hosted-pages",
+          "route": "/f/[publicKey]",
+          "nav_path": "Public form link / View in browser",
+          "description": "Hosted form pages and a hosted copy of each email.",
+          "feature": "Hosted pages for your forms and a browser copy of each email.",
+          "advantage": "No website needed to collect signups.",
+          "benefit": "You can share a form link anywhere.",
+          "promised_land": "Which means you can grow a list before you even have a website.",
+          "tags": [
+            "hosted form",
+            "view in browser",
+            "landing"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "email-designer",
+    "segment-builder",
+    "automation-builder",
+    "sequences",
+    "smart-forms",
+    "smart-form-responses",
+    "optin-form-builder",
+    "professional-templates",
+    "email-broadcasts",
+    "csv-import",
+    "analytics-broadcasts",
+    "image-library"
+  ],
+  "motion_moments": [
+    {
+      "slug": "email-designer",
+      "title": "Build an email by dragging blocks",
+      "steps": [
+        "Drag a Hero block onto the canvas",
+        "Click the headline and type a new one",
+        "Drag a Button block under the text",
+        "Click the phone preview button"
+      ],
+      "duration_s": 6,
+      "route": "/campaigns/templates/new"
+    },
+    {
+      "slug": "segment-builder",
+      "title": "Watch the audience count change",
+      "steps": [
+        "Add an include rule: tag is Webinar attendee",
+        "Add 'and also' last email opened within 30 days",
+        "Add an exclude block: tag is Customer",
+        "Watch the live match count update"
+      ],
+      "duration_s": 6,
+      "route": "/lists/segments/builder"
+    },
+    {
+      "slug": "automation-builder",
+      "title": "Purchase to access in one rule",
+      "steps": [
+        "Pick trigger: Pay purchase",
+        "Add condition: has tag Lead",
+        "Add actions: grant Courses access, start Welcome sequence",
+        "Click Activate"
+      ],
+      "duration_s": 7,
+      "route": "/automations/new"
+    },
+    {
+      "slug": "smart-form-ai-insights",
+      "title": "From answers to insight",
+      "steps": [
+        "Open a Smart Form's Responses",
+        "Filter answers by one choice",
+        "Click Key themes",
+        "AI themes and sentiment appear"
+      ],
+      "duration_s": 6,
+      "route": "/smart-forms/[id]/responses"
+    }
+  ]
+}

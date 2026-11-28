@@ -1,0 +1,1769 @@
+{
+  "app": "Documents",
+  "slug": "documents",
+  "site_page": "/documents/",
+  "tagline": "Draft it, send it, get it signed. One app.",
+  "elevator_pitch": "Documents is an AI document and e-signature app. Start from 50+ templates, a guided AI interview, or your own PDF, then drag signature fields on, pick the signing order, and send. Clients sign from their email with no account, and you keep the signed PDF and a completion certificate.",
+  "in_app_guide_route": "/user-guide",
+  "areas": [
+    {
+      "name": "Sign-in, Layout & Navigation",
+      "slug": "sign-in-and-navigation",
+      "nav_path": "Header + Sidebar",
+      "summary": "One The CRM Platform login, a clear sidebar, an app launcher, the Client Services Suite links and a light or dark theme.",
+      "features": [
+        {
+          "name": "The CRM Platform single sign-on",
+          "slug": "scale-plus-sign-on",
+          "route": "/auth/*",
+          "nav_path": "Sign in at docsigner.ai or open from the app launcher",
+          "description": "Signs you in with the same The CRM Platform account you use everywhere else.",
+          "feature": "Documents uses your The CRM Platform login. No separate account, no new password.",
+          "advantage": "One login opens every The CRM Platform app you own. Access comes with your plan.",
+          "benefit": "You click Sign in and land on your Dashboard, ready to send.",
+          "promised_land": "Which means the contract goes out the minute the client says yes, not after a hunt for one more password.",
+          "tags": [
+            "login",
+            "sso",
+            "keycloak",
+            "the crm platform",
+            "account"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform app launcher",
+          "slug": "app-launcher",
+          "route": "/dashboard",
+          "nav_path": "Header > App launcher (top-left)",
+          "description": "Jump to any The CRM Platform app you can use.",
+          "feature": "A launcher grid in the header lists every The CRM Platform app on your account.",
+          "advantage": "One click moves you between apps. No bookmarks, no second tab of logins.",
+          "benefit": "You go from the agreement to the invoice or the CRM without losing your place.",
+          "promised_land": "Which means your whole business runs from one place instead of ten scattered tabs.",
+          "tags": [
+            "app switcher",
+            "launcher",
+            "the crm platform",
+            "navigation"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Client Services Suite links",
+          "slug": "client-services-suite",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Client Services Suite",
+          "description": "Sidebar section that links CRM, Lead Finder, Projects, Calendar, Invoices and Documents.",
+          "feature": "A collapsible sidebar list of the client tools that sit next to Documents.",
+          "advantage": "Lead, project, meeting, invoice and contract tools share one design and sit one click apart.",
+          "benefit": "You move a client from lead to signed deal to invoice without relearning a new screen.",
+          "promised_land": "Which means every client gets the same clean handoff, and nothing falls through the cracks between tools.",
+          "tags": [
+            "sales suite",
+            "invoices",
+            "calendar",
+            "projects",
+            "lead finder",
+            "suite"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Sidebar navigation",
+          "slug": "sidebar-navigation",
+          "route": "/dashboard",
+          "nav_path": "Sidebar",
+          "description": "Dashboard, New Document, Documents, Signatures, Manage (Profiles, Reports) and Support (User Guide).",
+          "feature": "The sidebar is laid out in the order you work: create, send, sign, manage.",
+          "advantage": "Every screen is one click away. The sidebar tucks away in the editor and signing views so the page gets the room.",
+          "benefit": "You always know where the next step lives.",
+          "promised_land": "Which means you spend your time closing deals, not hunting for buttons.",
+          "tags": [
+            "sidebar",
+            "menu",
+            "navigation",
+            "collapse"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Light and dark mode",
+          "slug": "dark-mode",
+          "route": "/dashboard",
+          "nav_path": "Header > Moon/Sun button",
+          "description": "Switch the whole app between light and dark themes.",
+          "feature": "One button flips the theme, and Documents remembers your choice on that device.",
+          "advantage": "Easy on the eyes at night, crisp in daylight.",
+          "benefit": "You can review a long contract late without a screen that burns your eyes.",
+          "promised_land": "Which means the late-night proposal push feels calm instead of painful.",
+          "tags": [
+            "theme",
+            "dark mode",
+            "light mode",
+            "appearance"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Avatar menu",
+          "slug": "avatar-menu",
+          "route": "/profile",
+          "nav_path": "Header > Avatar (top-right)",
+          "description": "Profile, Settings, Integrations, User Guide and Log out in one menu.",
+          "feature": "Account pages sit in one dropdown instead of cluttering the sidebar.",
+          "advantage": "You find your account details and help fast.",
+          "benefit": "You get in, check what you need and get back to work.",
+          "promised_land": "Which means account housekeeping never gets in the way of the deal.",
+          "tags": [
+            "account",
+            "profile",
+            "logout",
+            "menu"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Profile page",
+              "slug": "profile-page",
+              "route": "/profile",
+              "nav_path": "Avatar menu > Profile",
+              "description": "Shows the name and email from your The CRM Platform account.",
+              "feature": "Your identity comes straight from The CRM Platform, so it matches every other app.",
+              "advantage": "No second profile to keep in sync.",
+              "benefit": "Your name looks the same on every document you send.",
+              "promised_land": "Which means clients always know exactly who the agreement came from.",
+              "tags": [
+                "profile",
+                "account",
+                "email"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Settings (preview)",
+              "slug": "settings-preview",
+              "route": "/settings",
+              "nav_path": "Avatar menu > Settings",
+              "description": "Preview of notification, document default and security options. Not saved yet; set signing order and notifications per document.",
+              "feature": "Shows the controls planned for account-wide defaults.",
+              "advantage": "You can see what is coming. Today you choose order and alerts on each document in step 5.",
+              "benefit": "Each document gets exactly the signing rules it needs.",
+              "promised_land": "Which means no agreement goes out with the wrong order by accident.",
+              "tags": [
+                "settings",
+                "preferences",
+                "notifications",
+                "preview"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Integrations page",
+              "slug": "integrations-page",
+              "route": "/integrations",
+              "nav_path": "Avatar menu > Integrations",
+              "description": "Invoices and Sales Suite.ai hand-offs are listed as coming soon, plus Request Custom Integration.",
+              "feature": "Shows the planned links from signed contracts to invoices and leads, and lets you ask for others.",
+              "advantage": "You can tell the team which connection you need next.",
+              "benefit": "Your voice shapes what Documents connects to.",
+              "promised_land": "Which means the tool grows toward the way you actually run your business.",
+              "tags": [
+                "integrations",
+                "invoices",
+                "sales suite",
+                "coming soon",
+                "request"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dashboard",
+      "slug": "dashboard",
+      "nav_path": "Sidebar > Dashboard",
+      "summary": "Your home screen: four totals and your most recent documents.",
+      "features": [
+        {
+          "name": "Document totals",
+          "slug": "dashboard-stats",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Dashboard",
+          "description": "Total Documents, Pending Signatures, Completed and This Month at a glance.",
+          "feature": "Four live counts sit at the top of the first screen you see.",
+          "advantage": "You know in two seconds how many deals are waiting on a signature.",
+          "benefit": "You start the day knowing exactly where your paperwork stands.",
+          "promised_land": "Which means no more guessing which client still owes you a signature.",
+          "tags": [
+            "dashboard",
+            "stats",
+            "totals",
+            "pending",
+            "completed"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Clean stat cards plus a recent documents list make a strong home-screen shot.",
+            "data_needed": "15-30 documents across Completed, Pending and Draft, several created this month, realistic titles like 'Web Design Services Agreement - Rosa's Bakery'.",
+            "url_hint": "/dashboard"
+          },
+          "children": []
+        },
+        {
+          "name": "Recent Documents",
+          "slug": "recent-documents",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Dashboard > Recent Documents",
+          "description": "Your latest documents with a menu to Edit or Delete, and View all.",
+          "feature": "The newest work is right on the home screen with its actions.",
+          "advantage": "You pick up the last deal without digging through a list.",
+          "benefit": "Yesterday's unfinished agreement is one click from done.",
+          "promised_land": "Which means half-finished paperwork stops piling up.",
+          "tags": [
+            "recent",
+            "documents",
+            "edit",
+            "delete",
+            "quick access"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Header New Document button",
+          "slug": "header-new-document",
+          "route": "/documents",
+          "nav_path": "Header > New Document",
+          "description": "Opens the upload-and-prepare flow from anywhere.",
+          "feature": "A shortcut that skips the menu and goes straight to preparing a PDF.",
+          "advantage": "Have a PDF ready? You are adding signers in seconds.",
+          "benefit": "The contract goes out while the conversation is still warm.",
+          "promised_land": "Which means you close while the client still feels the yes.",
+          "tags": [
+            "new document",
+            "upload",
+            "shortcut"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "New Document",
+      "slug": "new-document",
+      "nav_path": "Sidebar > New Document",
+      "summary": "Four ways to start an agreement: template, AI assistant, upload, or blank page.",
+      "features": [
+        {
+          "name": "Create a New Agreement chooser",
+          "slug": "create-agreement-chooser",
+          "route": "/documents",
+          "nav_path": "Sidebar > New Document",
+          "description": "Four big options: Use a Template, Create with AI Assistant, Upload Document, Start from Scratch.",
+          "feature": "One screen routes you to the right start for what you already have.",
+          "advantage": "Whether you have a PDF, a template in mind, or just an idea, you are one click from a draft.",
+          "benefit": "You never stare at a blank page wondering where to begin.",
+          "promised_land": "Which means 'I need a contract for this' turns into a draft in minutes, not a week of back-and-forth.",
+          "tags": [
+            "new document",
+            "create",
+            "start",
+            "options"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Four large option cards show the breadth of the app in one frame.",
+            "data_needed": "Signed-in account with a couple of unfinished AI interviews so Continue Where You Left Off shows progress.",
+            "url_hint": "/documents"
+          },
+          "children": []
+        },
+        {
+          "name": "Continue Where You Left Off",
+          "slug": "continue-where-left-off",
+          "route": "/documents",
+          "nav_path": "Sidebar > New Document > Continue Where You Left Off",
+          "description": "Unfinished AI interviews saved with their progress; resume or discard.",
+          "feature": "Interviews save as you go instead of vanishing when you close the window.",
+          "advantage": "Get pulled into a call? Your answers are still there.",
+          "benefit": "You finish the draft on your schedule, not in one sitting.",
+          "promised_land": "Which means an interruption never costs you the work you already did.",
+          "tags": [
+            "resume",
+            "interview",
+            "saved progress",
+            "draft"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Start from Scratch",
+          "slug": "start-from-scratch",
+          "route": "/document-editor",
+          "nav_path": "Sidebar > New Document > Start from Scratch",
+          "description": "Opens a blank page in the document editor.",
+          "feature": "A full rich-text editor, not a plain box, for your own wording.",
+          "advantage": "Write your own agreement and still send it for signature in the same app.",
+          "benefit": "Your own contract, your own words, signed the same day.",
+          "promised_land": "Which means you keep full control of the language without juggling Word, PDF and an e-sign tool.",
+          "tags": [
+            "blank",
+            "scratch",
+            "write",
+            "editor"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Template Library",
+      "slug": "template-library",
+      "nav_path": "New Document > Use a Template",
+      "summary": "50+ professionally drafted agreements in 11 categories, with preview and auto-filled parties.",
+      "features": [
+        {
+          "name": "Agreement Template Library",
+          "slug": "template-library-gallery",
+          "route": "/templates",
+          "nav_path": "New Document > Use a Template",
+          "description": "50+ agreements grouped into 11 categories, from Employment & HR to Web Services.",
+          "feature": "Ready-made agreements for common business deals, organized by the kind of work you do.",
+          "advantage": "You start from a real agreement, not a blank page or a random download.",
+          "benefit": "The contract you need is already written. You just pick it.",
+          "promised_land": "Which means you stop paying for the same NDA again and again, or copying one off the internet.",
+          "tags": [
+            "templates",
+            "library",
+            "agreements",
+            "contracts",
+            "categories",
+            "nda"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A grid of template cards across categories is the most scannable proof of breadth.",
+            "data_needed": "Full seeded template set (50+) visible with categories bar, Popular badges showing.",
+            "url_hint": "/templates"
+          },
+          "children": [
+            {
+              "name": "Search, categories and Popular filter",
+              "slug": "template-search-filters",
+              "route": "/templates",
+              "nav_path": "Template Library > Search / Categories / Popular",
+              "description": "Search by name, filter by category, show Popular only, or Clear Filters.",
+              "feature": "Narrow 50+ templates to the right one in a couple of clicks.",
+              "advantage": "You find the agreement you need fast.",
+              "benefit": "No scrolling through contracts that do not fit your business.",
+              "promised_land": "Which means the right paperwork is in front of you before the client call ends.",
+              "tags": [
+                "search",
+                "filter",
+                "category",
+                "popular"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Template and Sample preview",
+              "slug": "template-preview",
+              "route": "/templates",
+              "nav_path": "Template Library > Preview",
+              "description": "Preview any template with blank placeholders or with sample wording.",
+              "feature": "Toggle between the fill-in version and a filled example before you commit.",
+              "advantage": "You see exactly what the finished agreement will read like.",
+              "benefit": "You pick with confidence instead of guessing from a title.",
+              "promised_land": "Which means no surprises when the client reads the final version.",
+              "tags": [
+                "preview",
+                "sample",
+                "template",
+                "placeholders"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "A full agreement preview with the Template/Sample toggle shows real legal content.",
+                "data_needed": "A rich template such as a Services Agreement open in Sample mode.",
+                "url_hint": "/templates"
+              },
+              "children": []
+            },
+            {
+              "name": "Use this Template: pick parties and create draft",
+              "slug": "template-create-draft",
+              "route": "/templates",
+              "nav_path": "Template Library > Use this Template",
+              "description": "Choose your company and signers, the recipient company and signers, review the summary, then Create Draft.",
+              "feature": "Party names, addresses, titles and jurisdiction fill in from your saved profiles.",
+              "advantage": "The draft opens with the details already in place. Signers can wait until later.",
+              "benefit": "You skip the retyping and the typos in the client's legal name.",
+              "promised_land": "Which means every agreement looks sharp and correct the first time the client opens it.",
+              "tags": [
+                "use template",
+                "autofill",
+                "parties",
+                "signers",
+                "draft"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Company Profile Required guard",
+              "slug": "company-profile-required",
+              "route": "/templates",
+              "nav_path": "Template Library > Use this Template",
+              "description": "Prompts you to set up your company, with a Go to Profiles button, if none exists.",
+              "feature": "Stops you before creating a draft that would be missing your details.",
+              "advantage": "You never produce a half-filled agreement.",
+              "benefit": "Your details are right on every template from day one.",
+              "promised_land": "Which means you never send a contract with a blank where your company name should be.",
+              "tags": [
+                "company profile",
+                "setup",
+                "validation"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Draft New Document (AI) from the library",
+              "slug": "template-draft-new-ai",
+              "route": "/templates",
+              "nav_path": "Template Library > Draft New Document",
+              "description": "Not sure which template fits? Let the AI assistant build one from your description.",
+              "feature": "A path to AI drafting right where people get stuck choosing.",
+              "advantage": "No match in the library does not mean no contract.",
+              "benefit": "You get a draft even for the odd, one-of-a-kind deal.",
+              "promised_land": "Which means unusual deals get handled as smoothly as the everyday ones.",
+              "tags": [
+                "ai",
+                "draft",
+                "custom document"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Create Template",
+              "slug": "create-template-button",
+              "route": "/document-editor",
+              "nav_path": "Template Library > Create Template",
+              "description": "Opens a blank document in the editor.",
+              "feature": "Start your own agreement from the library screen.",
+              "advantage": "Your own wording is one click away.",
+              "benefit": "You keep the language you trust.",
+              "promised_land": "Which means your house style stays yours.",
+              "tags": [
+                "create template",
+                "blank",
+                "custom"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI Assistant",
+      "slug": "ai-assistant",
+      "nav_path": "New Document > Create with AI Assistant",
+      "summary": "A guided interview that writes an editable agreement from plain-language answers.",
+      "features": [
+        {
+          "name": "AI document interview",
+          "slug": "ai-interview",
+          "route": "/documents",
+          "nav_path": "New Document > Create with AI Assistant",
+          "description": "Describe what you need, answer questions, pick the parties, and get an editable draft.",
+          "feature": "The AI asks the questions a careful drafter would ask, then writes the document from your answers.",
+          "advantage": "You get a first draft built around your actual deal, not a generic form.",
+          "benefit": "You go from 'I need a contract for this' to a real draft without a blank page.",
+          "promised_land": "Which means you walk into the client meeting with the agreement already in hand.",
+          "tags": [
+            "ai",
+            "interview",
+            "draft",
+            "generate",
+            "contract writer"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The chat-style interview with suggested answers is the most distinctive screen in the app.",
+            "data_needed": "An in-progress interview for 'a freelance web design contract for a local bakery' with 3-4 answered questions and multi-select suggestions visible.",
+            "url_hint": "/documents"
+          },
+          "children": [
+            {
+              "name": "Quality levels: Quick Draft and Professional Grade",
+              "slug": "ai-quality-tiers",
+              "route": "/documents",
+              "nav_path": "Create with AI Assistant > Choose a quality level",
+              "description": "Quick Draft uses no credits and asks about 8 to 12 questions. Professional Grade uses credits for a deeper interview and review step.",
+              "feature": "You choose speed or depth for each document.",
+              "advantage": "Simple deals stay fast and use no credits. Big deals get follow-ups on warranties, liability, disputes and termination.",
+              "benefit": "You spend credits only where the stakes justify it.",
+              "promised_land": "Which means small jobs stay cheap and the big contract gets the care it deserves.",
+              "tags": [
+                "quick draft",
+                "professional grade",
+                "credits",
+                "tier"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Suggested answers and multi-select",
+              "slug": "ai-suggested-answers",
+              "route": "/documents",
+              "nav_path": "AI interview > Answer each question",
+              "description": "Type an answer, pick a suggestion, or select all that apply and click Next.",
+              "feature": "Common answers are offered as buttons so you rarely type.",
+              "advantage": "The interview moves fast, even on a phone.",
+              "benefit": "You answer in taps instead of paragraphs.",
+              "promised_land": "Which means drafting a contract feels as easy as filling out a quick quiz.",
+              "tags": [
+                "suggestions",
+                "multi-select",
+                "answers"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Change a previous answer",
+              "slug": "ai-edit-answer",
+              "route": "/documents",
+              "nav_path": "AI interview > Click a previous answer",
+              "description": "Edit an earlier answer; later answers clear so the interview adapts.",
+              "feature": "The interview re-plans around your correction instead of forcing a restart.",
+              "advantage": "Change your mind without starting over.",
+              "benefit": "The final draft matches what you really meant.",
+              "promised_land": "Which means one wrong answer never locks a mistake into your contract.",
+              "tags": [
+                "edit answer",
+                "adaptive",
+                "correction"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Pick parties inside the interview",
+              "slug": "ai-pick-parties",
+              "route": "/documents",
+              "nav_path": "AI interview > Select company and signers",
+              "description": "Select your company, signers, recipient company and signers; add new ones on the spot.",
+              "feature": "Party details come from Profiles, and you can add a missing company without leaving.",
+              "advantage": "The draft comes out with names, titles and addresses filled in.",
+              "benefit": "No copy-paste between screens.",
+              "promised_land": "Which means the document is ready to sign, not ready to fix.",
+              "tags": [
+                "parties",
+                "signers",
+                "recipient",
+                "company"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Generate into the editor",
+              "slug": "ai-generate-draft",
+              "route": "/document-editor",
+              "nav_path": "AI interview > Generate",
+              "description": "When the AI has enough, it writes the document and opens it in the editor.",
+              "feature": "The output is an editable document, not a locked file.",
+              "advantage": "You read, adjust and send from the same place.",
+              "benefit": "You keep final say over every word.",
+              "promised_land": "Which means the AI does the heavy lifting and you keep full control.",
+              "tags": [
+                "generate",
+                "ai draft",
+                "editor"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Documents Agent",
+      "slug": "agent",
+      "nav_path": "Header > Agent",
+      "summary": "A chat panel that finds your documents and templates and prepares drafts you approve before anything is saved.",
+      "features": [
+        {
+          "name": "Agent panel",
+          "slug": "agent-panel",
+          "route": "/dashboard",
+          "nav_path": "Header > Agent",
+          "description": "Open a chat on the right side of any page. Ask it to find documents, drafts, or active templates, or to write a new agreement draft.",
+          "feature": "It works with your own workspace's documents and templates.",
+          "advantage": "Find and start paperwork by asking, not searching.",
+          "benefit": "You get a first draft from one sentence.",
+          "promised_land": "Which means the contract is drafted before the call ends.",
+          "tags": [
+            "agent",
+            "assistant",
+            "drafts",
+            "templates"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Approve drafts",
+          "slug": "agent-draft-approval",
+          "route": "/dashboard",
+          "nav_path": "Agent > Approve draft / Reject",
+          "description": "The Agent can create, revise, or copy a draft. You see the current and new wording side by side, then click Approve draft to save it or Reject to change nothing.",
+          "feature": "The Agent cannot send, sign, delete, or add recipients. Those stay in the normal Prepare Signing steps.",
+          "advantage": "Fast drafting with a human check on every change.",
+          "benefit": "Nothing goes to a client that you did not review.",
+          "promised_land": "Which means you get help writing contracts without ever losing control of what gets signed.",
+          "tags": [
+            "agent",
+            "approval",
+            "drafts",
+            "review"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Document Editor (Drafts)",
+      "slug": "document-editor",
+      "nav_path": "Opens from a template, AI draft or Start from Scratch; resume from Documents > Saved drafts",
+      "summary": "Edit wording, fill in details, save automatically, download a PDF and prepare the draft for signing.",
+      "features": [
+        {
+          "name": "Rich-text document editor",
+          "slug": "rich-text-editor",
+          "route": "/template-editor/:documentId",
+          "nav_path": "Draft > Editor",
+          "description": "Title, toolbar with bold, italic, underline, strikethrough, headings, lists, alignment, undo and redo, plus a pop-up format menu with superscript and subscript.",
+          "feature": "A real word-processor feel inside the signing app.",
+          "advantage": "Fix wording right where you send it. No round trip through Word.",
+          "benefit": "Your agreement reads exactly how you want before anyone signs.",
+          "promised_land": "Which means you look buttoned-up and professional to every client.",
+          "tags": [
+            "editor",
+            "rich text",
+            "formatting",
+            "toolbar",
+            "wysiwyg"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The editor with the fill-in field panel beside a real agreement is a core product visual.",
+            "data_needed": "A template draft (e.g. Services Agreement) with company and recipient fields filled from Profiles, Agreement Terms partly filled.",
+            "url_hint": "/template-editor/:documentId"
+          },
+          "children": []
+        },
+        {
+          "name": "Fill-in field panel",
+          "slug": "fill-in-fields-panel",
+          "route": "/template-editor/:documentId",
+          "nav_path": "Draft > Field panel",
+          "description": "Every fill-in field grouped into Company Information, Recipient Information and Agreement Terms. Click one to jump to it.",
+          "feature": "Company and recipient fields fill in from Profiles; typing updates the document live.",
+          "advantage": "You fill a form, and the contract writes itself around it.",
+          "benefit": "No hunting for every place the client's name appears.",
+          "promised_land": "Which means one edit updates the whole agreement, and nothing gets missed.",
+          "tags": [
+            "variables",
+            "fields",
+            "autofill",
+            "placeholders"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Preview mode",
+          "slug": "editor-preview",
+          "route": "/template-editor/:documentId",
+          "nav_path": "Draft > Preview",
+          "description": "Switch to a read-only view of the finished page.",
+          "feature": "See the document the way your signer will.",
+          "advantage": "Catch layout slips before you send.",
+          "benefit": "You send with confidence.",
+          "promised_land": "Which means the first thing the client sees is clean.",
+          "tags": [
+            "preview",
+            "read only"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Autosave with status",
+          "slug": "draft-autosave",
+          "route": "/template-editor/:documentId",
+          "nav_path": "Draft > Save status",
+          "description": "Drafts save automatically and show Draft saved, Saving draft, Unsaved changes or Save failed; Save draft saves now.",
+          "feature": "The editor tells you plainly whether your work is safe and saves before you leave.",
+          "advantage": "You never lose edits to a closed tab.",
+          "benefit": "You close the laptop without a second thought.",
+          "promised_land": "Which means an hour of careful wording is never lost to one stray click.",
+          "tags": [
+            "autosave",
+            "save",
+            "draft status"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Download PDF",
+          "slug": "draft-download-pdf",
+          "route": "/template-editor/:documentId",
+          "nav_path": "Draft > PDF",
+          "description": "Download the current draft as a PDF.",
+          "feature": "A clean PDF of the draft at any point.",
+          "advantage": "Share a copy for review before sending for signature.",
+          "benefit": "Your lawyer or partner can read it the way they like.",
+          "promised_land": "Which means review happens quickly and nobody waits on a file format.",
+          "tags": [
+            "pdf",
+            "download",
+            "export"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Prepare Signing",
+          "slug": "prepare-signing",
+          "route": "/documents",
+          "nav_path": "Draft > Prepare Signing",
+          "description": "Saves the draft, turns it into a signing document, carries over signers and opens the signing steps.",
+          "feature": "One click moves a finished draft into the send flow. Nothing is sent until you say so.",
+          "advantage": "No exporting, re-uploading or re-entering signers.",
+          "benefit": "The draft becomes a signing package in seconds.",
+          "promised_land": "Which means the gap between 'final wording' and 'out for signature' disappears.",
+          "tags": [
+            "prepare signing",
+            "send",
+            "convert"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Upload & Prepare for Signing",
+      "slug": "prepare-for-signing",
+      "nav_path": "New Document > Upload Document",
+      "summary": "Five steps: upload, details, signers, fields, signing settings. Then Request Signatures.",
+      "features": [
+        {
+          "name": "Upload a PDF",
+          "slug": "upload-pdf",
+          "route": "/documents",
+          "nav_path": "Prepare > Step 1 Upload Document",
+          "description": "Drag in a PDF up to 50 MB or click to browse.",
+          "feature": "Bring the agreement you already have and go straight to signers and fields.",
+          "advantage": "No rewriting. Your existing contract works as-is.",
+          "benefit": "The PDF your lawyer approved goes out today.",
+          "promised_land": "Which means you get signatures on your paperwork without changing how you work.",
+          "tags": [
+            "upload",
+            "pdf",
+            "drag and drop",
+            "50mb"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Document details",
+          "slug": "document-details",
+          "route": "/documents",
+          "nav_path": "Prepare > Step 2 Document Details",
+          "description": "Give the document a title and an optional description.",
+          "feature": "A clear title follows the document through email, tracking and reports.",
+          "advantage": "You and your signers know exactly what is being signed.",
+          "benefit": "Your documents list stays easy to scan.",
+          "promised_land": "Which means you find any agreement in seconds, months later.",
+          "tags": [
+            "title",
+            "description",
+            "details"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Add signers and saved signers",
+          "slug": "add-signers",
+          "route": "/documents",
+          "nav_path": "Prepare > Step 3 Add Signers",
+          "description": "Enter each signer's name and email, Quick Select from Saved Signers, and save new ones for later.",
+          "feature": "Repeat signers are one click instead of retyped every time.",
+          "advantage": "Fewer typos in email addresses. Fewer bounced invites.",
+          "benefit": "Adding your usual people takes seconds.",
+          "promised_land": "Which means your signing request lands in the right inbox the first time.",
+          "tags": [
+            "signers",
+            "recipients",
+            "saved signers",
+            "quick select"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Drag-and-drop signature fields",
+          "slug": "field-placement",
+          "route": "/documents",
+          "nav_path": "Prepare > Step 4 Signature Fields",
+          "description": "Drag Signature, Initials, Date Signed and Text Box fields onto the page and assign each to a signer.",
+          "feature": "Fields snap onto the actual page; move, resize, and fine-tune position, size, signer and defaults in the Properties panel.",
+          "advantage": "Every signer sees exactly where to act, and can only fill their own fields.",
+          "benefit": "No 'where do I sign?' emails from clients.",
+          "promised_land": "Which means signers finish in a minute and you get the signed copy back the same day.",
+          "tags": [
+            "drag and drop",
+            "fields",
+            "signature",
+            "initials",
+            "date",
+            "text box",
+            "properties"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Placing colored signature fields on a real PDF page is the classic e-sign visual.",
+            "data_needed": "A multi-page PDF with 2 signers, fields for each placed in different colors, Properties panel open on one field.",
+            "url_hint": "/documents"
+          },
+          "children": [
+            {
+              "name": "Fit Width zoom",
+              "slug": "fit-width",
+              "route": "/documents",
+              "nav_path": "Prepare > Step 4 > Fit Width",
+              "description": "Zoom the page to fill the window.",
+              "feature": "The page sizes itself to your screen.",
+              "advantage": "Precise placement without squinting.",
+              "benefit": "Fields land exactly where you mean.",
+              "promised_land": "Which means a neat, professional-looking signing page.",
+              "tags": [
+                "zoom",
+                "fit width"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Company header with logo",
+              "slug": "company-header",
+              "route": "/documents",
+              "nav_path": "Prepare > Step 4 > Header settings",
+              "description": "Add a header with your logo; choose logo position, layout style, display information and divider style.",
+              "feature": "Branding goes on any PDF, even one you uploaded.",
+              "advantage": "Every document looks like it came from your company.",
+              "benefit": "Clients see a polished, branded agreement.",
+              "promised_land": "Which means your business looks established and trustworthy before they even read a word.",
+              "tags": [
+                "branding",
+                "logo",
+                "header",
+                "letterhead"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Signing settings",
+          "slug": "signing-settings",
+          "route": "/documents",
+          "nav_path": "Prepare > Step 5 Signing Settings",
+          "description": "Customize the invitation email, choose signing order and notifications, then Request Signatures.",
+          "feature": "All the send rules sit on one final review screen.",
+          "advantage": "You control who signs when and who hears about it.",
+          "benefit": "You send knowing exactly what will happen next.",
+          "promised_land": "Which means no awkward follow-up because the wrong person got the email first.",
+          "tags": [
+            "send",
+            "request signatures",
+            "settings"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Invitation email editor",
+              "slug": "invitation-email-editor",
+              "route": "/documents",
+              "nav_path": "Prepare > Step 5 > Invitation email",
+              "description": "Edit subject and message, insert variables like signer name and document title, style header, body, button and footer, and Save as Default.",
+              "feature": "A branded, personal invite instead of a generic system email.",
+              "advantage": "Signers see your name and a clear button. Your design is saved for next time.",
+              "benefit": "The email looks like it came from you, not from a robot.",
+              "promised_land": "Which means more people open it, trust it and sign it quickly.",
+              "tags": [
+                "email",
+                "invitation",
+                "template",
+                "branding",
+                "variables"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "A styled email preview with editor controls is visual and shows branding.",
+                "data_needed": "Custom subject using the signer name variable, branded header color and button text.",
+                "url_hint": "/documents"
+              },
+              "children": []
+            },
+            {
+              "name": "Sequential or parallel signing",
+              "slug": "signing-order",
+              "route": "/documents",
+              "nav_path": "Prepare > Step 5 > Signing order",
+              "description": "Sequential sends to one signer at a time in order; Parallel emails everyone at once.",
+              "feature": "Match the handoff to how the deal really works.",
+              "advantage": "Approvals happen in the right order, or everyone signs at once for speed.",
+              "benefit": "The boss signs last, or everyone signs tonight. Your call.",
+              "promised_land": "Which means the paperwork follows your process instead of forcing a new one.",
+              "tags": [
+                "sequential",
+                "parallel",
+                "signing order",
+                "routing"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Signature notifications",
+              "slug": "signature-notifications",
+              "route": "/documents",
+              "nav_path": "Prepare > Step 5 > Notifications",
+              "description": "Notify on each signature, and notify all when complete.",
+              "feature": "Emails fire the moment something happens.",
+              "advantage": "You hear about each signature without checking the app.",
+              "benefit": "You know the deal is done the moment it is done.",
+              "promised_land": "Which means you can start the work, and the invoice, without waiting to find out.",
+              "tags": [
+                "notifications",
+                "email alerts",
+                "completion"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Send confirmation",
+              "slug": "send-confirmation",
+              "route": "/documents",
+              "nav_path": "Prepare > Request Signatures > Done",
+              "description": "A confirmation lists each signer after you send.",
+              "feature": "Clear proof the request went out and to whom.",
+              "advantage": "No doubt about whether you hit send.",
+              "benefit": "You move on to the next task.",
+              "promised_land": "Which means your head is clear for the next deal.",
+              "tags": [
+                "confirmation",
+                "sent"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Documents",
+      "slug": "documents",
+      "nav_path": "Sidebar > Documents",
+      "summary": "Every document and saved draft, with search, filters and quick actions.",
+      "features": [
+        {
+          "name": "Documents list",
+          "slug": "documents-list",
+          "route": "/documents?view=list",
+          "nav_path": "Sidebar > Documents",
+          "description": "Totals, then every document as a card with status, created date, last activity and signers.",
+          "feature": "One list shows every agreement and exactly where it stands.",
+          "advantage": "You see who still needs to sign without opening anything.",
+          "benefit": "Your whole contract pile, sorted and clear.",
+          "promised_land": "Which means you never lose track of a deal stuck waiting on a signature.",
+          "tags": [
+            "documents",
+            "list",
+            "status",
+            "cards"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Status-tagged cards with signer avatars show organization.",
+            "data_needed": "20+ documents with mixed statuses (Draft, Pending, Completed, Cancelled) and 1-3 signers each.",
+            "url_hint": "/documents?view=list"
+          },
+          "children": [
+            {
+              "name": "Search, sort and filter",
+              "slug": "documents-search-filter",
+              "route": "/documents?view=list",
+              "nav_path": "Documents > Search / Sort / Filters",
+              "description": "Search by title, sort by Latest, Alphabetical, Status or Type, filter by type and status.",
+              "feature": "Slice the list down to exactly what you need.",
+              "advantage": "Find the one pending contract in a pile of hundreds.",
+              "benefit": "Any agreement is seconds away.",
+              "promised_land": "Which means you answer 'did they sign yet?' before the caller finishes asking.",
+              "tags": [
+                "search",
+                "sort",
+                "filter",
+                "status"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Saved drafts",
+              "slug": "saved-drafts",
+              "route": "/documents?view=list",
+              "nav_path": "Documents > Saved drafts",
+              "description": "Drafts from templates, AI or scratch, searchable, with Resume draft.",
+              "feature": "Unsent work waits in its own section, not mixed with sent documents.",
+              "advantage": "Pick up any draft right where you left off.",
+              "benefit": "Nothing half-finished gets forgotten.",
+              "promised_land": "Which means every draft either goes out or gets tossed on purpose.",
+              "tags": [
+                "drafts",
+                "resume",
+                "unsent"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Invite Signers (resend)",
+              "slug": "invite-signers",
+              "route": "/documents?view=list",
+              "nav_path": "Documents > Card > Invite Signers",
+              "description": "Resend the signing email with a sender name, reply-to and optional personal message.",
+              "feature": "A fresh, personal nudge without rebuilding the document.",
+              "advantage": "Lost or buried emails are fixed in seconds.",
+              "benefit": "A friendly reminder gets the signature over the line.",
+              "promised_land": "Which means a stalled deal starts moving again today.",
+              "tags": [
+                "resend",
+                "reminder",
+                "invite",
+                "nudge"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Edit, View and Delete actions",
+              "slug": "document-actions",
+              "route": "/documents?view=list",
+              "nav_path": "Documents > Card actions",
+              "description": "Edit drafts, View sent or finished documents, Delete documents that are not completed.",
+              "feature": "The right action shows for each status. Completed documents are protected.",
+              "advantage": "You cannot accidentally delete a signed record.",
+              "benefit": "Your signed agreements stay safe.",
+              "promised_land": "Which means your records are there when you need to prove what was agreed.",
+              "tags": [
+                "edit",
+                "view",
+                "delete",
+                "actions"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Template Documents page",
+          "slug": "template-documents",
+          "route": "/saved-documents",
+          "nav_path": "docsigner.ai/saved-documents",
+          "description": "Every draft made from the template library, with search, filters by status, template and date, and bulk delete.",
+          "feature": "A dedicated view of template-based work with bulk cleanup.",
+          "advantage": "Clear out old drafts in one go.",
+          "benefit": "Your workspace stays tidy.",
+          "promised_land": "Which means you see only the documents that still matter.",
+          "tags": [
+            "saved documents",
+            "template documents",
+            "bulk delete",
+            "filter"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Signatures",
+      "slug": "signatures",
+      "nav_path": "Sidebar > Signatures",
+      "summary": "Sign what is waiting for you and follow the documents you sent.",
+      "features": [
+        {
+          "name": "Documents Awaiting Your Signature",
+          "slug": "awaiting-your-signature",
+          "route": "/pending-signatures",
+          "nav_path": "Sidebar > Signatures",
+          "description": "Documents where you are a signer, with Sign Document.",
+          "feature": "Your own to-sign pile lives in one place.",
+          "advantage": "You never miss an agreement someone sent you.",
+          "benefit": "Your side of every deal gets done on time.",
+          "promised_land": "Which means you are never the one holding things up.",
+          "tags": [
+            "to sign",
+            "inbox",
+            "pending"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Your Documents Awaiting Signatures",
+          "slug": "sent-awaiting-signatures",
+          "route": "/pending-signatures",
+          "nav_path": "Sidebar > Signatures",
+          "description": "Documents you sent that are not finished, with who has signed so far, plus View and Cancel.",
+          "feature": "Shows progress per signer and lets you stop a request.",
+          "advantage": "You see exactly who is holding up each deal.",
+          "benefit": "You follow up with the right person, not everyone.",
+          "promised_land": "Which means you chase one name instead of guessing, and deals close faster.",
+          "tags": [
+            "tracking",
+            "outstanding",
+            "cancel",
+            "progress"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Progress per sent document is useful but mostly a list.",
+            "data_needed": "Several sent documents with partial signing (1 of 2, 2 of 3).",
+            "url_hint": "/pending-signatures"
+          },
+          "children": []
+        },
+        {
+          "name": "Documents You've Signed",
+          "slug": "signed-history",
+          "route": "/pending-signatures",
+          "nav_path": "Sidebar > Signatures",
+          "description": "Your signing history with the date you signed.",
+          "feature": "A personal record of what you signed and when.",
+          "advantage": "Proof on hand whenever you need it.",
+          "benefit": "No digging through email.",
+          "promised_land": "Which means you can answer 'when did we sign that?' in seconds.",
+          "tags": [
+            "history",
+            "signed",
+            "record"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Cancel a signing request",
+          "slug": "cancel-request",
+          "route": "/pending-signatures",
+          "nav_path": "Signatures > Cancel",
+          "description": "Stops the request for everyone; collected signatures are kept.",
+          "feature": "Pull back a document when terms change.",
+          "advantage": "Nobody signs an outdated version.",
+          "benefit": "You stay in control after you hit send.",
+          "promised_land": "Which means a changed deal never leaves you bound to old terms.",
+          "tags": [
+            "cancel",
+            "void",
+            "stop"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Signature library",
+          "slug": "signature-library",
+          "route": "/signatures",
+          "nav_path": "docsigner.ai/signatures",
+          "description": "Create and store drawn or typed signatures, pick a default, and see recent signature activity.",
+          "feature": "Your signatures live in one managed place.",
+          "advantage": "Your signature is ready when you need it.",
+          "benefit": "Signing your side is fast.",
+          "promised_land": "Which means you sign and move on in seconds.",
+          "tags": [
+            "signature library",
+            "saved signatures",
+            "default signature"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Signing a Document",
+      "slug": "signing-experience",
+      "nav_path": "Email > Review & Sign link (no account)",
+      "summary": "What signers see: a secure link, highlighted fields, draw or type, Finish & Sign.",
+      "features": [
+        {
+          "name": "No-account signing link",
+          "slug": "no-account-signing",
+          "route": "/sign/:signerToken",
+          "nav_path": "Invitation email > Review & Sign",
+          "description": "Signers open a unique secure link from their email. No account needed.",
+          "feature": "Nothing to download and no signup for your client.",
+          "advantage": "Clients sign from their inbox on any device.",
+          "benefit": "Signing is as easy as opening an email.",
+          "promised_land": "Which means you get signatures back fast, without talking anyone through a new app.",
+          "tags": [
+            "signer",
+            "no account",
+            "secure link",
+            "mobile"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Guided signing page",
+          "slug": "guided-signing",
+          "route": "/sign/:signerToken",
+          "nav_path": "Signing page",
+          "description": "The signer's fields are highlighted; fields others already signed show filled in.",
+          "feature": "Signers see exactly where to act.",
+          "advantage": "No skipped fields, no confusion.",
+          "benefit": "Clients finish without calling you.",
+          "promised_land": "Which means a signed agreement lands in your inbox instead of a question.",
+          "tags": [
+            "signing page",
+            "highlighted fields",
+            "review"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The signer view with highlighted fields and the draw-signature pad is the moment of truth.",
+            "data_needed": "A document with the signer's fields highlighted, one other party already signed, signature pad open with a drawn signature.",
+            "url_hint": "/sign/:signerToken"
+          },
+          "children": []
+        },
+        {
+          "name": "Draw or type a signature",
+          "slug": "draw-type-signature",
+          "route": "/sign/:signerToken",
+          "nav_path": "Signing page > Signature field",
+          "description": "Draw with a mouse or finger, or type a name; Clear Canvas or Update Signature.",
+          "feature": "Works with a finger on a phone or a mouse at a desk.",
+          "advantage": "Signers sign the way that feels natural to them.",
+          "benefit": "Signing takes seconds, anywhere.",
+          "promised_land": "Which means your client can sign from the parking lot, and your deal is closed before they drive home.",
+          "tags": [
+            "draw",
+            "type",
+            "signature pad",
+            "mobile signing"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Date and text fields",
+          "slug": "date-text-fields",
+          "route": "/sign/:signerToken",
+          "nav_path": "Signing page > Date / Text",
+          "description": "Click a date field for today's date; click a text field to type and save.",
+          "feature": "Dates fill in by click. Text fields collect exactly what you asked for.",
+          "advantage": "Fewer mistakes in the details.",
+          "benefit": "You get complete, correct paperwork back.",
+          "promised_land": "Which means no second round to fix a missing date.",
+          "tags": [
+            "date",
+            "text",
+            "fields"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Finish & Sign",
+          "slug": "finish-and-sign",
+          "route": "/sign/:signerToken",
+          "nav_path": "Signing page > Finish & Sign",
+          "description": "One click completes signing under the Documents Terms of Service; a copy is emailed when all have signed.",
+          "feature": "A clear finish line with a consent statement.",
+          "advantage": "Signers know they are done.",
+          "benefit": "Everyone gets the final copy automatically.",
+          "promised_land": "Which means everyone walks away with the same signed record, no chasing.",
+          "tags": [
+            "finish",
+            "complete",
+            "consent"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Tracking & Certificates",
+      "slug": "tracking-certificates",
+      "nav_path": "Documents > View, or Signatures > View",
+      "summary": "Follow progress and download the original, the signed PDF and the completion certificate.",
+      "features": [
+        {
+          "name": "Document viewer and status",
+          "slug": "document-viewer",
+          "route": "/document-viewer",
+          "nav_path": "Documents > View",
+          "description": "Status, signed count (e.g. 1 / 2 signed), each signer Signed or Pending, created and completed dates, and a full preview.",
+          "feature": "Every fact about one agreement on one screen.",
+          "advantage": "You know exactly where the deal stands.",
+          "benefit": "No guessing, no emailing 'did you get it?'.",
+          "promised_land": "Which means you follow up with facts, not hunches.",
+          "tags": [
+            "tracking",
+            "status",
+            "viewer",
+            "progress"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Signer progress beside the document preview is a clear tracking story.",
+            "data_needed": "A document with 1 of 2 signed and fields visibly filled for the first signer.",
+            "url_hint": "/document-viewer"
+          },
+          "children": []
+        },
+        {
+          "name": "Download original, signed PDF and certificate",
+          "slug": "downloads-certificate",
+          "route": "/document-viewer",
+          "nav_path": "Document viewer > Downloads",
+          "description": "Original any time; Download Signed PDF and Download Certificate once everyone signs. The certificate lists each signer's name, email and signing time, plus a security hash.",
+          "feature": "A completion certificate with a tamper-evident hash comes with every finished document.",
+          "advantage": "Proof of who signed, when, and that the document did not change.",
+          "benefit": "Your records hold up when someone questions them.",
+          "promised_land": "Which means you sleep well knowing the deal is documented and defensible.",
+          "tags": [
+            "certificate",
+            "audit",
+            "signed pdf",
+            "hash",
+            "download"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "The certificate and signed PDF are the payoff of the workflow.",
+            "data_needed": "A completed document with 2-3 signers and signing times.",
+            "url_hint": "/document-viewer"
+          },
+          "children": []
+        },
+        {
+          "name": "Completion triggers Mail automations",
+          "slug": "mail-completion-trigger",
+          "route": "/document-viewer",
+          "nav_path": "Set up in Mail",
+          "description": "When every signer has signed, Documents can tell Mail automations the document is complete.",
+          "feature": "Completion becomes an event that starts follow-up on its own.",
+          "advantage": "Welcome emails and next steps start without you.",
+          "benefit": "The client hears from you the moment they sign.",
+          "promised_land": "Which means onboarding starts itself while you are already on the next deal.",
+          "tags": [
+            "mail",
+            "automation",
+            "trigger",
+            "webhook",
+            "follow-up"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Profiles",
+      "slug": "profiles",
+      "nav_path": "Sidebar > Manage > Profiles",
+      "summary": "Your company, your authorized signers, and the companies you send to.",
+      "features": [
+        {
+          "name": "My Company & Myself",
+          "slug": "my-company",
+          "route": "/profiles",
+          "nav_path": "Manage > Profiles > My Company & Myself",
+          "description": "Company name, corporation type, contact details, address, governing state and county, optional tax ID.",
+          "feature": "Enter your business details once. Templates and AI fill them in everywhere.",
+          "advantage": "No retyping your legal name and address into every contract.",
+          "benefit": "Every agreement carries the right details automatically.",
+          "promised_land": "Which means you look consistent and professional on every single document.",
+          "tags": [
+            "company profile",
+            "business details",
+            "jurisdiction",
+            "autofill"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Profile forms are useful context but not a hero shot.",
+            "data_needed": "A filled company profile with logo and 2-3 authorized signers.",
+            "url_hint": "/profiles"
+          },
+          "children": [
+            {
+              "name": "Company logo upload",
+              "slug": "logo-upload",
+              "route": "/profiles",
+              "nav_path": "Profiles > My Company > Logo",
+              "description": "Upload a logo for the company header on your documents.",
+              "feature": "Your brand lives on your agreements.",
+              "advantage": "Documents look like yours.",
+              "benefit": "Clients see a real business.",
+              "promised_land": "Which means trust starts before they read a word.",
+              "tags": [
+                "logo",
+                "branding"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Authorized signers",
+              "slug": "authorized-signers",
+              "route": "/profiles",
+              "nav_path": "Profiles > My Company > Authorized Signers",
+              "description": "Add, edit or remove the people who sign for your company, with name, email, phone and title.",
+              "feature": "Your signers are saved with their titles, ready to pick.",
+              "advantage": "Choose who signs in one click.",
+              "benefit": "The right person signs for your company every time.",
+              "promised_land": "Which means no deal stalls because the wrong person was listed.",
+              "tags": [
+                "signers",
+                "authorized",
+                "title"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Recipients",
+          "slug": "recipients",
+          "route": "/profiles",
+          "nav_path": "Manage > Profiles > Recipients",
+          "description": "Saved client, vendor and partner companies with their own signers; Edit or Delete Company.",
+          "feature": "Your clients' details are stored once and reused on every agreement.",
+          "advantage": "Repeat clients take seconds to set up.",
+          "benefit": "The second deal with a client is faster than the first.",
+          "promised_land": "Which means sending the next agreement to a repeat client takes seconds, not a re-entry of their details.",
+          "tags": [
+            "recipients",
+            "clients",
+            "vendors",
+            "companies"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Reports",
+      "slug": "reports",
+      "nav_path": "Sidebar > Manage > Reports",
+      "summary": "Completion rate, signing speed, document mix, recent activity and Excel export.",
+      "features": [
+        {
+          "name": "Signing reports",
+          "slug": "signing-reports",
+          "route": "/reports",
+          "nav_path": "Manage > Reports",
+          "description": "Documents Sent, Completion Rate, Avg. Completion Time, Active Signers, Document Types (Last 30 Days), Signing Performance and Recent Activity.",
+          "feature": "See how fast deals get signed and which agreements you send most.",
+          "advantage": "Spot the slow deals and the patterns behind them.",
+          "benefit": "You know your real paperwork speed.",
+          "promised_land": "Which means you can tighten your process and get paid sooner.",
+          "tags": [
+            "reports",
+            "analytics",
+            "completion rate",
+            "time to sign"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Headline metrics and performance breakdown make a clean analytics screen.",
+            "data_needed": "60+ documents over the last 30 days across several types, a mix of fast and slow completions.",
+            "url_hint": "/reports"
+          },
+          "children": []
+        },
+        {
+          "name": "Export to Excel",
+          "slug": "export-excel",
+          "route": "/reports",
+          "nav_path": "Manage > Reports > Export Data",
+          "description": "Download your report as an .xlsx file.",
+          "feature": "Take your numbers into any spreadsheet.",
+          "advantage": "Share results with a partner or accountant.",
+          "benefit": "Your data goes where you need it.",
+          "promised_land": "Which means reporting to your team takes one click, not an afternoon.",
+          "tags": [
+            "export",
+            "excel",
+            "xlsx",
+            "download"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Credits",
+      "slug": "credits",
+      "nav_path": "Sidebar > Credits (bottom)",
+      "summary": "AI credit balance, low-balance warning and top-up through platform credits.",
+      "features": [
+        {
+          "name": "Live credit balance",
+          "slug": "credit-balance",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Credits",
+          "description": "Your AI credit balance at the bottom of the sidebar, updating live.",
+          "feature": "You always see what you have before you spend it.",
+          "advantage": "No surprise when you start a Professional Grade draft.",
+          "benefit": "You plan your AI use with confidence.",
+          "promised_land": "Which means no stalled draft right when you need it.",
+          "tags": [
+            "credits",
+            "balance",
+            "ai usage"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Credits Running Low warning and top-up",
+          "slug": "low-credits",
+          "route": "/dashboard",
+          "nav_path": "Sidebar > Credits > Purchase credits",
+          "description": "A warning with your balance and a link to buy more at platform credits.",
+          "feature": "You hear about a low balance before it blocks you.",
+          "advantage": "Top up in a click.",
+          "benefit": "Your AI drafting never stops mid-deal.",
+          "promised_land": "Which means the big contract gets written on time.",
+          "tags": [
+            "low balance",
+            "top up",
+            "credits",
+            "purchase"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Sending and signing without credits",
+          "slug": "sending-and-signing",
+          "route": "/documents",
+          "nav_path": "Everywhere",
+          "description": "Uploading, preparing, sending, signing, and Quick Draft use no credits.",
+          "feature": "Credits apply only to Professional Grade AI interviews.",
+          "advantage": "Send as many agreements as you need.",
+          "benefit": "No meter running on the everyday work.",
+          "promised_land": "Which means you never hesitate to send a contract because of cost.",
+          "tags": [
+            "pricing",
+            "no credits",
+            "credits"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Help & Admin",
+      "slug": "help-admin",
+      "nav_path": "Sidebar > Support",
+      "summary": "Public searchable User Guide, public website, help desk, and admin AI model settings.",
+      "features": [
+        {
+          "name": "Searchable User Guide",
+          "slug": "user-guide",
+          "route": "/user-guide",
+          "nav_path": "Sidebar > Support > User Guide",
+          "description": "Step-by-step guide to every area, with search and a What's New log. Public, no sign-in needed.",
+          "feature": "The help lives inside the product and follows the sidebar order.",
+          "advantage": "Answers are one search away.",
+          "benefit": "You teach yourself or your assistant in minutes.",
+          "promised_land": "Which means you never get stuck waiting for support to find a button.",
+          "tags": [
+            "help",
+            "user guide",
+            "docs",
+            "whats new",
+            "search"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Support help desk link",
+          "slug": "support-link",
+          "route": "/user-guide",
+          "nav_path": "User Guide > Support",
+          "description": "Opens The CRM Platform support help desk.",
+          "feature": "One click from the User Guide to the support team.",
+          "advantage": "Get unstuck fast.",
+          "benefit": "Questions reach a person instead of going unanswered.",
+          "promised_land": "Which means a stuck document doesn't stay stuck.",
+          "tags": [
+            "support",
+            "help desk",
+            "contact"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Public Documents.ai website",
+          "slug": "public-site",
+          "route": "/",
+          "nav_path": "docsigner.ai",
+          "description": "Public site with features, how it works, templates and security sections, plus Sign in.",
+          "feature": "Shows prospects what Documents does before they log in.",
+          "advantage": "New team members see the value fast.",
+          "benefit": "Easy to share with a partner.",
+          "promised_land": "Which means getting buy-in to switch takes one link.",
+          "tags": [
+            "website",
+            "landing",
+            "public"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "AI Model Settings (admin)",
+          "slug": "admin-ai-settings",
+          "route": "/admin/ai-settings",
+          "nav_path": "Sidebar > Support > AI Settings (admins only)",
+          "description": "Admins choose the AI model and thinking level for each interview tier and set the title and benefits shown to users.",
+          "feature": "Tiers can be tuned without a code change.",
+          "advantage": "The AI behind each tier stays current.",
+          "benefit": "Users get the right balance of speed and quality.",
+          "promised_land": "Which means the drafting quality keeps improving without users doing anything.",
+          "tags": [
+            "admin",
+            "ai model",
+            "configuration",
+            "tiers"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "ai-interview",
+    "template-library-gallery",
+    "field-placement",
+    "guided-signing",
+    "rich-text-editor",
+    "create-agreement-chooser",
+    "invitation-email-editor",
+    "signing-reports",
+    "downloads-certificate"
+  ],
+  "motion_moments": [
+    {
+      "slug": "place-signature-fields",
+      "title": "Drag signature fields onto a real PDF",
+      "steps": [
+        "Select signer Karen Mitchell",
+        "Drag a Signature field onto the signature line",
+        "Drag a Date Signed field beside it",
+        "Switch signer and drop an Initials field",
+        "Pull a corner to resize"
+      ],
+      "duration_s": 6,
+      "route": "/documents"
+    },
+    {
+      "slug": "ai-interview-to-draft",
+      "title": "Describe a deal, get a draft",
+      "steps": [
+        "Click Create with AI Assistant",
+        "Pick Quick Draft",
+        "Type 'a freelance web design contract for a local bakery'",
+        "Tap two suggested answers",
+        "Draft opens in the editor"
+      ],
+      "duration_s": 7,
+      "route": "/documents"
+    },
+    {
+      "slug": "sign-on-phone",
+      "title": "Client signs with a finger",
+      "steps": [
+        "Open the signing link",
+        "Tap the highlighted signature field",
+        "Draw a signature",
+        "Tap the date field",
+        "Tap Finish & Sign"
+      ],
+      "duration_s": 5,
+      "route": "/sign/:signerToken"
+    },
+    {
+      "slug": "template-to-draft",
+      "title": "Template with parties filled in",
+      "steps": [
+        "Search 'services' in the Template Library",
+        "Click Preview and toggle Sample",
+        "Click Use this Template",
+        "Pick your company and the recipient",
+        "Click Create Draft and see names filled in"
+      ],
+      "duration_s": 6,
+      "route": "/templates"
+    }
+  ]
+}

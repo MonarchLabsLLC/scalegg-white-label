@@ -1,0 +1,1574 @@
+{
+  "app": "GPTs",
+  "slug": "gpts",
+  "site_page": "/gpts/",
+  "tagline": "A focused AI specialist for every job you repeat.",
+  "elevator_pitch": "GPTs is a library of 40+ ready-made AI specialists for business, plus a Personal library for everyday life. Pick one and it already knows the job, or build your own with your instructions, files, Brands documents, and tools like web search, images, and code. Every chat is saved, and nothing you build goes public unless you choose.",
+  "in_app_guide_route": "/user-guide",
+  "areas": [
+    {
+      "name": "Public Pages",
+      "slug": "public-pages",
+      "nav_path": "scalegpts.com (signed out)",
+      "summary": "What visitors see before they sign in: the home page, a browsable library, an About page, and the full User Guide.",
+      "features": [
+        {
+          "name": "Public Home Page",
+          "slug": "public-home",
+          "route": "/",
+          "nav_path": "scalegpts.com",
+          "description": "Signed-out landing page that explains the four GPT types and the builder.",
+          "feature": "A home page that shows the library, the four GPT types, and how a GPT gets built.",
+          "advantage": "Explains the idea with a real app preview, not a wall of buzzwords.",
+          "benefit": "New visitors get what GPTs does before they sign up.",
+          "promised_land": "Which means you can send a teammate one link and they get it in a minute, with no call to explain it.",
+          "tags": [
+            "landing",
+            "marketing",
+            "home"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Public GPT Library",
+          "slug": "public-library",
+          "route": "/gpts",
+          "nav_path": "scalegpts.com/gpts",
+          "description": "Browse the official library without an account.",
+          "feature": "The full official library, open to anyone, with search and filters.",
+          "advantage": "Look before you sign up. No login wall to see what is inside.",
+          "benefit": "You know the tools fit your work before you commit.",
+          "promised_land": "Which means you sign up already knowing the first three GPTs you will use.",
+          "tags": [
+            "public",
+            "browse",
+            "library",
+            "no login"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "About Page",
+          "slug": "about-page",
+          "route": "/info",
+          "nav_path": "scalegpts.com/info",
+          "description": "Short product overview: starting points, configuration, sharing rules, saved chats.",
+          "feature": "A plain page on what GPTs is and how its sharing rules work.",
+          "advantage": "Answers the 'is my stuff private?' question up front.",
+          "benefit": "You trust the tool before you put real work in it.",
+          "promised_land": "Which means you paste in your real client notes without a knot in your stomach.",
+          "tags": [
+            "about",
+            "info",
+            "privacy"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "In-App User Guide",
+          "slug": "user-guide",
+          "route": "/user-guide",
+          "nav_path": "Sidebar > User Guide; Account menu > User Guide",
+          "description": "Full step-by-step guide, open to everyone, signed in or not.",
+          "feature": "The whole how-to guide lives inside the app, with a What's New log.",
+          "advantage": "Help is one click away, not in a separate help site.",
+          "benefit": "You find the answer yourself in seconds.",
+          "promised_land": "Which means you never sit stuck waiting on a support reply to finish your task.",
+          "tags": [
+            "help",
+            "guide",
+            "docs",
+            "whats new"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "GPT Tools Library",
+      "slug": "gpt-tools-library",
+      "nav_path": "Sidebar > GPT Tools",
+      "summary": "Home base. Every GPT you can use, with search, filters, sort, two views, Business and Personal libraries, and an AI matcher.",
+      "features": [
+        {
+          "name": "GPT Library",
+          "slug": "gpt-library",
+          "route": "/",
+          "nav_path": "Sidebar > GPT Tools",
+          "description": "Every official, custom, modified, and community GPT in one searchable grid.",
+          "feature": "A library of 40+ official GPTs plus your own, shown as cards.",
+          "advantage": "A ready specialist for each job instead of one blank chat box.",
+          "benefit": "You skip writing the same setup prompt every time.",
+          "promised_land": "Which means Monday's sales email, Tuesday's webinar plan, and Wednesday's SEO brief each start with a tool that already knows the job.",
+          "tags": [
+            "library",
+            "gpts",
+            "home",
+            "grid",
+            "tools"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Dense grid of colored cards with ribbons and badges is the product's signature screen.",
+            "data_needed": "20+ official GPT cards across several categories, a few MODIFIED and COMMUNITY ribbons mixed in.",
+            "url_hint": "/"
+          },
+          "children": [
+            {
+              "name": "Search",
+              "slug": "library-search",
+              "route": "/",
+              "nav_path": "Sidebar > GPT Tools > Search",
+              "description": "Live search across GPT names and descriptions.",
+              "feature": "A search box that filters the library as you type.",
+              "advantage": "Find a GPT by the job words you already use.",
+              "benefit": "You reach the right tool in seconds.",
+              "promised_land": "Which means you never scroll through 40 cards hunting for one.",
+              "tags": [
+                "search",
+                "find",
+                "filter"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Category Filter",
+              "slug": "category-filter",
+              "route": "/",
+              "nav_path": "Sidebar > GPT Tools > Category",
+              "description": "Show one category, like Copywriting, SEO, or Webinars.",
+              "feature": "A category dropdown with 14 business categories.",
+              "advantage": "Narrow the library to one kind of work.",
+              "benefit": "You see only the tools for the task in front of you.",
+              "promised_land": "Which means your screen matches your to-do list, not the whole catalog.",
+              "tags": [
+                "category",
+                "filter",
+                "advertising",
+                "copywriting",
+                "seo",
+                "webinars",
+                "email marketing"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Type Filter",
+              "slug": "type-filter",
+              "route": "/",
+              "nav_path": "Sidebar > GPT Tools > Type",
+              "description": "Filter by All, Official, My Custom, My Modified, or Community.",
+              "feature": "A Type filter that splits the library by where each GPT came from.",
+              "advantage": "Jump straight to the GPTs you built or changed.",
+              "benefit": "Your own tools are always one click away.",
+              "promised_land": "Which means the GPT you tuned for your business is never buried under the official list.",
+              "tags": [
+                "type",
+                "official",
+                "my custom",
+                "my modified",
+                "community"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Sort Options",
+              "slug": "library-sort",
+              "route": "/",
+              "nav_path": "Sidebar > GPT Tools > Sort By",
+              "description": "Sort by name, last used, date created, or last modified.",
+              "feature": "Seven sort orders, including Last Used.",
+              "advantage": "Put your go-to GPTs at the top.",
+              "benefit": "Your daily tools are always first on the screen.",
+              "promised_land": "Which means the library learns your routine without you setting anything up.",
+              "tags": [
+                "sort",
+                "last used",
+                "recent",
+                "alphabetical"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Grid and List Views",
+              "slug": "grid-list-view",
+              "route": "/",
+              "nav_path": "Sidebar > GPT Tools > view toggle",
+              "description": "Switch between a card grid and a compact list.",
+              "feature": "Two view buttons: roomy grid or tight list.",
+              "advantage": "Pick the density that fits how you scan.",
+              "benefit": "You see more GPTs at once when you need to.",
+              "promised_land": "Which means big-screen browsing and quick laptop checks both feel right.",
+              "tags": [
+                "grid",
+                "list",
+                "view",
+                "layout"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Library Counters",
+              "slug": "library-counters",
+              "route": "/",
+              "nav_path": "Sidebar > GPT Tools",
+              "description": "Counts of available, official, modified, and community GPTs.",
+              "feature": "Live counters under the filters.",
+              "advantage": "Shows the size of your toolbox at a glance.",
+              "benefit": "You know what is there without counting cards.",
+              "promised_land": "Which means you can see your own collection grow as you build.",
+              "tags": [
+                "counts",
+                "stats"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "GPT Card",
+              "slug": "gpt-card",
+              "route": "/",
+              "nav_path": "Sidebar > GPT Tools > GPT card",
+              "description": "Each card shows name, description, tags, knowledge count, capabilities, and actions.",
+              "feature": "A card that sums up one GPT: what it does, what it knows, what it can use.",
+              "advantage": "Everything you need to choose is on the card itself.",
+              "benefit": "You choose without opening five GPTs to compare.",
+              "promised_land": "Which means picking a tool takes a glance, not a guessing game.",
+              "tags": [
+                "card",
+                "gpt",
+                "tags"
+              ],
+              "screenshot": null,
+              "children": [
+                {
+                  "name": "Type Ribbons",
+                  "slug": "gpt-type-ribbons",
+                  "route": "/",
+                  "nav_path": "Sidebar > GPT Tools > GPT card",
+                  "description": "Corner ribbon marks each GPT as Official, Custom, Modified, or Community.",
+                  "feature": "A colored corner ribbon on every card: OFFICIAL, CUSTOM, MODIFIED, or COMMUNITY.",
+                  "advantage": "You see where a GPT came from without opening it.",
+                  "benefit": "You always know if you are using the maintained tool or your own copy.",
+                  "promised_land": "Which means no more 'wait, which version did I use for that client?' moments.",
+                  "tags": [
+                    "ribbon",
+                    "badge",
+                    "official",
+                    "custom",
+                    "modified",
+                    "community"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Capability Badges",
+                  "slug": "capability-badges",
+                  "route": "/",
+                  "nav_path": "Sidebar > GPT Tools > GPT card",
+                  "description": "Badges show if a GPT can search the web, make images, or run code.",
+                  "feature": "Small badges for Web Search, Image Generation, and Code Interpreter, plus a knowledge file count.",
+                  "advantage": "Know what a GPT can do before you start the chat.",
+                  "benefit": "You pick the right tool the first time.",
+                  "promised_land": "Which means you stop asking a text-only GPT for a chart and wondering why it failed.",
+                  "tags": [
+                    "capabilities",
+                    "web search",
+                    "image",
+                    "code interpreter",
+                    "knowledge files"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Start Chat",
+                  "slug": "start-chat",
+                  "route": "/chat/:gptId",
+                  "nav_path": "Sidebar > GPT Tools > GPT card > Start Chat",
+                  "description": "One button opens a fresh chat with that GPT.",
+                  "feature": "A Start Chat button on every card.",
+                  "advantage": "One click from library to working conversation.",
+                  "benefit": "You go from idea to answer fast.",
+                  "promised_land": "Which means the tool is open before the thought leaves your head.",
+                  "tags": [
+                    "start",
+                    "chat",
+                    "launch"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                },
+                {
+                  "name": "Card Actions Menu",
+                  "slug": "card-actions-menu",
+                  "route": "/",
+                  "nav_path": "Sidebar > GPT Tools > GPT card > ⋮",
+                  "description": "Edit, Clone, Reset to Factory, and Delete from the card menu.",
+                  "feature": "A ⋮ menu on each card with the actions you are allowed to take on that GPT.",
+                  "advantage": "Owner-only actions only show up on GPTs you own.",
+                  "benefit": "You manage your GPTs right from the library.",
+                  "promised_land": "Which means your collection stays tidy without a separate admin screen.",
+                  "tags": [
+                    "menu",
+                    "edit",
+                    "clone",
+                    "delete",
+                    "reset"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Business and Personal Mode",
+          "slug": "business-personal-mode",
+          "route": "/",
+          "nav_path": "Top bar > Business / Personal; Account menu > Mode",
+          "description": "Switch between a business tool library and an everyday-life assistant library.",
+          "feature": "Two libraries in one app: Business for marketing work, Personal for daily life.",
+          "advantage": "Work tools and life tools stay apart, but one switch away.",
+          "benefit": "You get focused help for your business and your household in one login.",
+          "promised_land": "Which means the same account that writes your launch emails also helps you plan meals, prep for a license test, or care for an aging parent.",
+          "tags": [
+            "mode",
+            "business",
+            "personal",
+            "switch",
+            "life"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Personal Category Tiles",
+              "slug": "personal-category-tiles",
+              "route": "/",
+              "nav_path": "Sidebar > GPT Tools (Personal mode)",
+              "description": "Large tiles with counts for groups like Parents & Kids, Retirees, Pet Owners, Students, Legal, Life Admin.",
+              "feature": "Big category tiles, each with a count, grouped by who they help.",
+              "advantage": "Browse by your life situation, not by a list of tool names.",
+              "benefit": "You land on assistants made for your exact stage of life.",
+              "promised_land": "Which means a new parent or a first-time homebuyer finds help in two clicks, not twenty.",
+              "tags": [
+                "personal",
+                "categories",
+                "tiles",
+                "parents",
+                "retirees",
+                "students",
+                "homebuyers",
+                "pets"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Colorful tiles with counts show breadth at a glance.",
+                "data_needed": "Personal mode with populated counts on all ten tiles.",
+                "url_hint": "/ (switch top bar to Personal)"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Find the Right GPT",
+          "slug": "find-the-right-gpt",
+          "route": "/",
+          "nav_path": "Sidebar > GPT Tools > Find the Right GPT tab (Personal: Find an Assistant)",
+          "description": "Describe what you need in plain words and get up to three best matches with reasons.",
+          "feature": "An AI matcher. Type the job, get the top three GPTs and why each fits.",
+          "advantage": "You do not need to know tool names. You just say what you want done.",
+          "benefit": "You land on the best tool even in a library of 40+.",
+          "promised_land": "Which means 'I need webinar follow-up emails' turns into the right specialist in one search, not ten minutes of browsing.",
+          "tags": [
+            "find",
+            "recommend",
+            "match",
+            "ai search",
+            "assistant"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Plain-language query with three ranked matches and reasons shows the AI doing work.",
+            "data_needed": "A realistic query like 'webinar follow-up emails' and three matched official GPT cards with reasons.",
+            "url_hint": "/ (Find the Right GPT tab)"
+          },
+          "children": [
+            {
+              "name": "Create GPT Fallback",
+              "slug": "find-create-fallback",
+              "route": "/gpts/new",
+              "nav_path": "Sidebar > GPT Tools > Find the Right GPT > Create GPT Manually",
+              "description": "No match? Jump straight into the builder.",
+              "feature": "A Create GPT Manually (or Create One) button when nothing fits.",
+              "advantage": "A dead end becomes a starting point.",
+              "benefit": "You build the missing tool right then.",
+              "promised_land": "Which means every job you have ends up with a tool, even the odd ones.",
+              "tags": [
+                "create",
+                "fallback"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Assistant Helper",
+          "slug": "assistant-helper",
+          "route": "/",
+          "nav_path": "Sidebar > GPT Tools > Create Custom tab (Personal mode)",
+          "description": "Describe an assistant in one sentence and the helper drafts it for you.",
+          "feature": "A chat helper that turns 'help me plan meals for a family of four on a budget' into a ready assistant.",
+          "advantage": "No builder form. It suggests existing assistants first, or drafts a new one, and turns on web search when the job needs current info.",
+          "benefit": "You get a custom assistant without writing instructions.",
+          "promised_land": "Which means anyone in your house can make their own helper, even if they have never written a prompt.",
+          "tags": [
+            "assistant helper",
+            "create custom",
+            "personal",
+            "ai builder"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Chat-to-created-assistant flow is visual proof of 'describe it, get it'.",
+            "data_needed": "A short request, a drafted assistant with name and description, and the Yes, Create It button.",
+            "url_hint": "/ (Personal mode > Create Custom tab)"
+          },
+          "children": [
+            {
+              "name": "Yes, Create It",
+              "slug": "assistant-helper-create",
+              "route": "/",
+              "nav_path": "Sidebar > GPT Tools > Create Custom > Yes, Create It",
+              "description": "One click saves the drafted assistant to your account.",
+              "feature": "A confirm button that saves the draft as a private assistant.",
+              "advantage": "You approve before anything is saved.",
+              "benefit": "The new assistant is ready to chat right away.",
+              "promised_land": "Which means you go from idea to working helper before your coffee cools.",
+              "tags": [
+                "create",
+                "save",
+                "private"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chat",
+      "slug": "chat",
+      "nav_path": "GPT Tools > Start Chat",
+      "summary": "The workspace where you talk to a GPT: streaming answers, starters, voice, images, web sources, code, documents, and Brands context.",
+      "features": [
+        {
+          "name": "GPT Chat",
+          "slug": "gpt-chat",
+          "route": "/chat/:gptId/:sessionId",
+          "nav_path": "GPT Tools > Start Chat",
+          "description": "A full chat with a focused GPT that already knows its job.",
+          "feature": "A chat with a specialist that carries its instructions, knowledge, and tools.",
+          "advantage": "You skip the setup prompt. The GPT starts already briefed.",
+          "benefit": "Better answers from the first message.",
+          "promised_land": "Which means you get a usable draft on the first try, not the fifth.",
+          "tags": [
+            "chat",
+            "conversation",
+            "ai"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The core experience: a streamed answer from a named specialist.",
+            "data_needed": "A marketing GPT mid-conversation with a strong multi-paragraph answer and credits shown under the box.",
+            "url_hint": "/chat/:gptId/:sessionId"
+          },
+          "children": [
+            {
+              "name": "Streaming Answers",
+              "slug": "streaming-answers",
+              "route": "/chat/:gptId/:sessionId",
+              "nav_path": "GPT Tools > Start Chat",
+              "description": "Answers appear word by word as they are written.",
+              "feature": "Live streaming output.",
+              "advantage": "You start reading right away instead of staring at a spinner.",
+              "benefit": "Long answers feel fast.",
+              "promised_land": "Which means you can spot a wrong turn in the first line and redirect it.",
+              "tags": [
+                "streaming",
+                "real time",
+                "sse"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Conversation Starters",
+              "slug": "conversation-starters",
+              "route": "/chat/:gptId",
+              "nav_path": "Chat > empty state",
+              "description": "Up to four suggested prompts before your first message.",
+              "feature": "Ready-made opening prompts written for that GPT.",
+              "advantage": "You never face a blank box wondering what to ask.",
+              "benefit": "You get a strong first answer from one click.",
+              "promised_land": "Which means even a brand-new user gets real value in the first ten seconds.",
+              "tags": [
+                "starters",
+                "prompts",
+                "suggestions"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Stop Response",
+              "slug": "stop-response",
+              "route": "/chat/:gptId/:sessionId",
+              "nav_path": "Chat > Stop",
+              "description": "End an answer early and keep what was written.",
+              "feature": "A Stop button that halts the answer and cancels pending images.",
+              "advantage": "You do not wait out an answer that went the wrong way.",
+              "benefit": "You save time and credits.",
+              "promised_land": "Which means you stay in charge of the conversation, not the other way around.",
+              "tags": [
+                "stop",
+                "cancel"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Copy Message",
+              "slug": "copy-message",
+              "route": "/chat/:gptId/:sessionId",
+              "nav_path": "Chat > message > Copy",
+              "description": "Copy any message's text with one click.",
+              "feature": "A copy icon on every message.",
+              "advantage": "No sloppy highlight-and-drag.",
+              "benefit": "Clean text goes straight into your doc or email.",
+              "promised_land": "Which means the draft lands in your inbox tool looking right the first time.",
+              "tags": [
+                "copy",
+                "clipboard"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "GPT Picker",
+              "slug": "gpt-picker",
+              "route": "/chat/:gptId",
+              "nav_path": "Top bar > GPT picker (chat screen)",
+              "description": "Switch to another GPT without leaving the chat screen.",
+              "feature": "A dropdown in the top bar listing your GPTs.",
+              "advantage": "Hop between specialists without going back to the library.",
+              "benefit": "Multi-step jobs flow from one tool to the next.",
+              "promised_land": "Which means your headline writer, sales email GPT, and ad writer work like one team.",
+              "tags": [
+                "switch",
+                "picker",
+                "gpt"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Voice Input",
+              "slug": "voice-input",
+              "route": "/chat/:gptId/:sessionId",
+              "nav_path": "Chat > microphone",
+              "description": "Speak your message and it turns into editable text.",
+              "feature": "A mic button that transcribes your speech into the message box.",
+              "advantage": "Talk it out instead of typing. You still edit before sending.",
+              "benefit": "You get ideas in fast, hands-free.",
+              "promised_land": "Which means your best thinking on a walk ends up in the chat, not lost.",
+              "tags": [
+                "voice",
+                "microphone",
+                "transcription",
+                "dictation"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Image Generation in Chat",
+              "slug": "chat-image-generation",
+              "route": "/chat/:gptId/:sessionId",
+              "nav_path": "Chat (GPTs with Image Generation on)",
+              "description": "The GPT creates up to three images inside an answer.",
+              "feature": "Images made and shown right in the reply, saved with the chat.",
+              "advantage": "Words and visuals come from the same conversation.",
+              "benefit": "You get the copy and the picture together.",
+              "promised_land": "Which means your ad idea shows up with a mock-up you can show your team today.",
+              "tags": [
+                "image",
+                "generation",
+                "visual"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Generated images inline in a chat reply look striking.",
+                "data_needed": "A GPT with Image Generation on, and an answer with 2-3 on-brand images.",
+                "url_hint": "/chat/:gptId"
+              },
+              "children": []
+            },
+            {
+              "name": "Web Search with Sources",
+              "slug": "web-search-sources",
+              "route": "/chat/:gptId/:sessionId",
+              "nav_path": "Chat (GPTs with Web Search on)",
+              "description": "Answers can pull current info from the web and list sources.",
+              "feature": "Web search that adds a numbered Sources list to the answer.",
+              "advantage": "Current facts, with links you can check.",
+              "benefit": "You trust the answer and can verify it.",
+              "promised_land": "Which means you quote a price or rule to a client knowing where it came from.",
+              "tags": [
+                "web search",
+                "citations",
+                "sources",
+                "current info"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Code Interpreter",
+              "slug": "code-interpreter",
+              "route": "/chat/:gptId/:sessionId",
+              "nav_path": "Chat (GPTs with Code Interpreter on)",
+              "description": "The GPT can run calculations, analyze data, and make charts.",
+              "feature": "A GPT that runs real code for math and data.",
+              "advantage": "Numbers come from calculation, not a guess.",
+              "benefit": "You get analysis and charts from a plain question.",
+              "promised_land": "Which means you stop fighting a spreadsheet to answer one simple question.",
+              "tags": [
+                "code interpreter",
+                "data",
+                "charts",
+                "calculations"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Automatic Chat Titles",
+              "slug": "auto-chat-titles",
+              "route": "/chat/:gptId/:sessionId",
+              "nav_path": "Chat",
+              "description": "Each chat is named from your first message.",
+              "feature": "Chats title themselves.",
+              "advantage": "No 'Untitled chat 14' pile.",
+              "benefit": "You find old chats by name.",
+              "promised_land": "Which means last month's work is easy to pick back up.",
+              "tags": [
+                "titles",
+                "naming"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Add Context Menu",
+          "slug": "add-context-menu",
+          "route": "/chat/:gptId/:sessionId",
+          "nav_path": "Chat > +",
+          "description": "The + button adds files, images, or Brands documents to the chat.",
+          "feature": "One + menu for every kind of context.",
+          "advantage": "All the ways to feed the GPT sit in one place.",
+          "benefit": "The GPT knows what you know.",
+          "promised_land": "Which means answers are about your business, not the internet average.",
+          "tags": [
+            "context",
+            "upload",
+            "attachments"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Open + menu with file status chips shows rich context handling.",
+            "data_needed": "One indexed PDF and one image attached, + menu open showing Upload file, Upload images, Use Brands.",
+            "url_hint": "/chat/:gptId/:sessionId"
+          },
+          "children": [
+            {
+              "name": "Upload Documents",
+              "slug": "chat-upload-documents",
+              "route": "/chat/:gptId/:sessionId",
+              "nav_path": "Chat > + > Upload file",
+              "description": "Attach PDF, TXT, MD, DOC, DOCX, or RTF to one conversation.",
+              "feature": "Chat documents: small files are read directly, big ones are indexed for search.",
+              "advantage": "The GPT works from your actual file, not a pasted snippet.",
+              "benefit": "Answers fit your real material.",
+              "promised_land": "Which means the summary of your 40-page proposal is about your proposal, not a generic one.",
+              "tags": [
+                "upload",
+                "documents",
+                "pdf",
+                "docx",
+                "indexing"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Drag and Drop Anywhere",
+              "slug": "chat-drag-drop",
+              "route": "/chat/:gptId/:sessionId",
+              "nav_path": "Chat screen",
+              "description": "Drop a document anywhere on the chat screen.",
+              "feature": "The whole chat screen is a drop zone. Esc cancels.",
+              "advantage": "No hunting for a small upload button.",
+              "benefit": "Adding context takes one motion.",
+              "promised_land": "Which means you drag a file from your desktop and keep talking.",
+              "tags": [
+                "drag and drop",
+                "upload"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Upload Images",
+              "slug": "chat-upload-images",
+              "route": "/chat/:gptId/:sessionId",
+              "nav_path": "Chat > + > Upload images",
+              "description": "Attach up to three PNG, JPEG, WebP, or GIF images per message.",
+              "feature": "Image attachments the GPT can read, describe, and pull text from.",
+              "advantage": "Show the GPT what you mean instead of describing it.",
+              "benefit": "You get feedback on real screenshots and designs.",
+              "promised_land": "Which means 'what is wrong with this landing page?' gets an answer about your landing page.",
+              "tags": [
+                "images",
+                "vision",
+                "screenshots"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Use Brands",
+              "slug": "chat-brands",
+              "route": "/chat/:gptId/:sessionId",
+              "nav_path": "Chat > + > Use Brands",
+              "description": "Search your Brands brand documents and add one to the chat.",
+              "feature": "A picker that pulls your saved brand documents into any conversation.",
+              "advantage": "Your brand voice and offer details come along without copy-paste.",
+              "benefit": "Every answer sounds like your business.",
+              "promised_land": "Which means you stop rewriting AI drafts to make them sound like you.",
+              "tags": [
+                "brands",
+                "brand",
+                "context",
+                "integration"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Chat Screen History",
+          "slug": "chat-screen-history",
+          "route": "/chat/:gptId/:sessionId",
+          "nav_path": "Chat > Chat History",
+          "description": "History panel on the chat screen with rename and delete.",
+          "feature": "In-chat history with Recent and By GPT views.",
+          "advantage": "Manage chats without leaving the conversation.",
+          "benefit": "Your work stays organized as you go.",
+          "promised_land": "Which means you finish the day with a clean, labeled record of what you made.",
+          "tags": [
+            "history",
+            "chat"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Chat History Panel",
+              "slug": "chat-history-panel",
+              "route": "/chat/:gptId/:sessionId",
+              "nav_path": "Chat > Chat History",
+              "description": "Recent and By GPT views plus New Chat inside the chat screen.",
+              "feature": "A side panel with your chats and a New Chat button.",
+              "advantage": "Past work sits next to current work.",
+              "benefit": "You pick up any thread in one click.",
+              "promised_land": "Which means you never start over on a job you already half-finished.",
+              "tags": [
+                "history",
+                "new chat"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Rename Chat",
+              "slug": "rename-chat",
+              "route": "/chat/:gptId/:sessionId",
+              "nav_path": "Chat > Chat History > hover > Rename",
+              "description": "Give any chat a clear title.",
+              "feature": "A rename dialog on each chat.",
+              "advantage": "Label chats by client or project.",
+              "benefit": "You find the right one later.",
+              "promised_land": "Which means 'Acme launch emails' is right there when Acme calls back.",
+              "tags": [
+                "rename",
+                "organize"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Delete Chat",
+              "slug": "delete-chat",
+              "route": "/chat/:gptId/:sessionId",
+              "nav_path": "Chat > Chat History > hover > Delete",
+              "description": "Remove a chat for good, with a confirm step.",
+              "feature": "Delete with confirmation.",
+              "advantage": "Clear clutter without accidents.",
+              "benefit": "Your history stays clean.",
+              "promised_land": "Which means your list holds only the work that matters.",
+              "tags": [
+                "delete",
+                "cleanup"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chat History",
+      "slug": "chat-history",
+      "nav_path": "Sidebar > Chats",
+      "summary": "Every conversation saved to your account, on every device, in the sidebar and on a searchable Chats page.",
+      "features": [
+        {
+          "name": "Sidebar Chat History",
+          "slug": "sidebar-chat-history",
+          "route": "(every page)",
+          "nav_path": "Sidebar > Chats",
+          "description": "Recent chats in the left sidebar on every page.",
+          "feature": "A Chats list in the sidebar with Recent and By GPT views and last-used times.",
+          "advantage": "Your recent work follows you around the app.",
+          "benefit": "You jump back into any chat from anywhere.",
+          "promised_land": "Which means switching tasks never costs you your place.",
+          "tags": [
+            "history",
+            "sidebar",
+            "recent"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "By GPT Grouping",
+              "slug": "history-by-gpt",
+              "route": "(every page)",
+              "nav_path": "Sidebar > Chats > By GPT",
+              "description": "Chats grouped under each GPT, sorted by most chats or A-Z.",
+              "feature": "A grouped view of chats per GPT.",
+              "advantage": "See all the work you did with one tool.",
+              "benefit": "You find related chats together.",
+              "promised_land": "Which means every sales-email session you ran is in one stack when you need it.",
+              "tags": [
+                "group",
+                "by gpt",
+                "sort"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Chats Page",
+          "slug": "chats-page",
+          "route": "/chats",
+          "nav_path": "Sidebar > Chats > All",
+          "description": "Search every chat by title, GPT name, or message text.",
+          "feature": "A full-page list with search inside message text.",
+          "advantage": "Find a chat by what was said, not just its title.",
+          "benefit": "Old answers are never lost.",
+          "promised_land": "Which means that great headline from three weeks ago is one search away.",
+          "tags": [
+            "search",
+            "chats",
+            "archive"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Searchable list of saved chats shows work piling up.",
+            "data_needed": "15+ chats across several GPTs with descriptive titles.",
+            "url_hint": "/chats"
+          },
+          "children": []
+        },
+        {
+          "name": "Saved Across Devices",
+          "slug": "chats-cross-device",
+          "route": "/chats",
+          "nav_path": "Sidebar > Chats",
+          "description": "Chats save to your account and show up on any device.",
+          "feature": "Server-saved history tied to your login.",
+          "advantage": "Not stuck in one browser.",
+          "benefit": "Start on the laptop, finish on the phone.",
+          "promised_land": "Which means your work is where you are, not where you left it.",
+          "tags": [
+            "sync",
+            "devices",
+            "mobile"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "GPT Builder",
+      "slug": "gpt-builder",
+      "nav_path": "GPT Tools > Create GPT Manually / Create Personal Assistant",
+      "summary": "A full-page builder to make your own GPT: instructions, starters, icon, tags, knowledge files, Brands, capabilities, and visibility.",
+      "features": [
+        {
+          "name": "Create Your Own GPT",
+          "slug": "gpt-builder",
+          "route": "/gpts/new",
+          "nav_path": "GPT Tools > Create GPT Manually (Business) / Create Personal Assistant (Personal)",
+          "description": "Build a custom GPT from scratch on one page.",
+          "feature": "A builder for a reusable AI tool: name it, brief it, feed it, choose its tools.",
+          "advantage": "Turn a job you repeat into a tool that remembers how.",
+          "benefit": "You stop re-explaining the same task to AI.",
+          "promised_land": "Which means the job you do every week becomes a one-click tool you can hand to anyone.",
+          "tags": [
+            "builder",
+            "create",
+            "custom gpt",
+            "editor"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The full builder form shows the depth of control in one screen.",
+            "data_needed": "A realistic GPT ('Podcast Show Notes Writer') with filled instructions, 3 starters, tags, 2 knowledge files, and Web Search on.",
+            "url_hint": "/gpts/new"
+          },
+          "children": [
+            {
+              "name": "Basic Information",
+              "slug": "builder-basic-info",
+              "route": "/gpts/new",
+              "nav_path": "GPT Builder > Basic Information",
+              "description": "Name, short description, and full description.",
+              "feature": "Fields for name, card line, and full description.",
+              "advantage": "Your GPT reads clearly in the library.",
+              "benefit": "You and your team know what each GPT is for.",
+              "promised_land": "Which means nobody opens the wrong tool by mistake.",
+              "tags": [
+                "name",
+                "description"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "System Instructions",
+              "slug": "builder-instructions",
+              "route": "/gpts/new",
+              "nav_path": "GPT Builder > Instructions",
+              "description": "Tell the GPT who it is, what to do, and what to avoid.",
+              "feature": "A saved instruction set that runs with every chat.",
+              "advantage": "Write your best prompt once and reuse it in every chat.",
+              "benefit": "Every chat starts at your quality bar.",
+              "promised_land": "Which means your best prompt stops living in a notes file you have to dig up.",
+              "tags": [
+                "instructions",
+                "prompt",
+                "system prompt"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Visibility and Sharing",
+              "slug": "builder-visibility",
+              "route": "/gpts/new",
+              "nav_path": "GPT Builder > Visibility & Sharing",
+              "description": "Keep a GPT private or make an original one public.",
+              "feature": "A Private/Public switch. Private is the default.",
+              "advantage": "Nothing goes public by accident.",
+              "benefit": "You share only what you mean to share.",
+              "promised_land": "Which means your client-specific GPT never shows up in someone else's library.",
+              "tags": [
+                "private",
+                "public",
+                "sharing"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Conversation Starters Editor",
+              "slug": "builder-starters",
+              "route": "/gpts/new",
+              "nav_path": "GPT Builder > Conversation Starters",
+              "description": "Add up to four suggested opening prompts.",
+              "feature": "Up to four starter prompts you write.",
+              "advantage": "Guide users to the best first question.",
+              "benefit": "Your GPT gets used the right way.",
+              "promised_land": "Which means a new hire gets great results from your GPT on day one.",
+              "tags": [
+                "starters",
+                "prompts"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Icon Picker",
+              "slug": "builder-icon",
+              "route": "/gpts/new",
+              "nav_path": "GPT Builder > Icon & Appearance > Choose Icon",
+              "description": "Search an icon library or upload your own image.",
+              "feature": "A searchable icon picker plus custom image upload.",
+              "advantage": "Each GPT gets a look you spot fast.",
+              "benefit": "Your library is easy to scan.",
+              "promised_land": "Which means your favorite tools jump out of the grid.",
+              "tags": [
+                "icon",
+                "appearance",
+                "branding"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Tags and Categories",
+              "slug": "builder-tags",
+              "route": "/gpts/new",
+              "nav_path": "GPT Builder > Tags & Categories",
+              "description": "Tags decide which category a GPT shows in.",
+              "feature": "Type-and-enter tags.",
+              "advantage": "Your GPT lands in the right category and search.",
+              "benefit": "You find it later with the words you think in.",
+              "promised_land": "Which means your library stays organized as it grows.",
+              "tags": [
+                "tags",
+                "categories"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Knowledge Base",
+              "slug": "builder-knowledge-base",
+              "route": "/gpts/new",
+              "nav_path": "GPT Builder > Knowledge Base",
+              "description": "Upload reference files the GPT uses in every chat.",
+              "feature": "Knowledge files up to 50 MB each: PDF, TXT, DOC, DOCX, CSV, XLS, XLSX, JSON, MD.",
+              "advantage": "The GPT answers from your documents every time, without re-uploading.",
+              "benefit": "Answers use your facts, prices, and process.",
+              "promised_land": "Which means your GPT knows your offer as well as your best employee does.",
+              "tags": [
+                "knowledge",
+                "files",
+                "upload",
+                "rag"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Brands Knowledge",
+              "slug": "builder-brands",
+              "route": "/gpts/new",
+              "nav_path": "GPT Builder > Knowledge Base > Use Brands",
+              "description": "Attach up to three Brands documents that stay current.",
+              "feature": "Linked Brands documents whose latest version loads on every chat (private GPTs).",
+              "advantage": "Update your brand doc once and every linked GPT uses the new version.",
+              "benefit": "Your GPTs never drift off-brand.",
+              "promised_land": "Which means a new offer or tagline shows up in every tool the same day you change it.",
+              "tags": [
+                "brands",
+                "brand",
+                "live documents",
+                "integration"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Capability Toggles",
+              "slug": "builder-capabilities",
+              "route": "/gpts/new",
+              "nav_path": "GPT Builder > Capabilities",
+              "description": "Turn on Web Search, Image Generation, or Code Interpreter.",
+              "feature": "Three switches for the tools a GPT may use.",
+              "advantage": "Turn on only what the job needs, so answers stay fast.",
+              "benefit": "Each GPT does its job without extra noise.",
+              "promised_land": "Which means your research GPT searches, your ad GPT draws, and neither wastes your time.",
+              "tags": [
+                "capabilities",
+                "web search",
+                "image generation",
+                "code interpreter"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Public Quality Check",
+              "slug": "builder-public-check",
+              "route": "/gpts/new",
+              "nav_path": "GPT Builder > Visibility & Sharing > Public GPT",
+              "description": "The builder lists what to fix before a GPT can go public.",
+              "feature": "Checks for name, descriptions, instruction length, tags, and banned content.",
+              "advantage": "You see the exact gaps, not a vague error.",
+              "benefit": "Your public GPT meets the bar the first time.",
+              "promised_land": "Which means you publish with confidence instead of guessing why it was blocked.",
+              "tags": [
+                "validation",
+                "public",
+                "quality"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Edit GPT",
+          "slug": "edit-gpt",
+          "route": "/gpts/:id/edit",
+          "nav_path": "GPT card > ⋮ > Edit GPT",
+          "description": "Change any GPT you own. Changes apply on your next message.",
+          "feature": "The same builder, loaded with your GPT.",
+          "advantage": "Improve a tool without starting over.",
+          "benefit": "Your GPTs improve as you learn what works.",
+          "promised_land": "Which means one small tweak today makes every future answer better.",
+          "tags": [
+            "edit",
+            "update"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Managing Your GPTs",
+      "slug": "managing-gpts",
+      "nav_path": "GPT card > ⋮",
+      "summary": "Clone any GPT into a private copy, reset a clone to the original, or delete what you own.",
+      "features": [
+        {
+          "name": "Clone GPT",
+          "slug": "clone-gpt",
+          "route": "/",
+          "nav_path": "GPT card > ⋮ > Clone GPT",
+          "description": "Make your own private copy of any official or community GPT.",
+          "feature": "A one-click private copy that shows up under My Modified.",
+          "advantage": "Start from a working tool and bend it to your business.",
+          "benefit": "You get a custom tool without building from zero.",
+          "promised_land": "Which means the official Sales Page GPT becomes your Sales Page GPT in five minutes.",
+          "tags": [
+            "clone",
+            "copy",
+            "modified"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Reset to Factory",
+          "slug": "reset-to-factory",
+          "route": "/",
+          "nav_path": "GPT card > ⋮ > Reset to Factory",
+          "description": "Put a cloned GPT's instructions back to the original.",
+          "feature": "A reset that restores the original instructions.",
+          "advantage": "Experiment freely. You can always go back.",
+          "benefit": "No fear of breaking a good tool.",
+          "promised_land": "Which means you can try the wild idea because the safe version is one click away.",
+          "tags": [
+            "reset",
+            "undo",
+            "restore"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Delete GPT",
+          "slug": "delete-gpt",
+          "route": "/",
+          "nav_path": "GPT card > ⋮ > Delete GPT",
+          "description": "Remove a GPT you own, with a confirm step.",
+          "feature": "Delete with a confirm dialog.",
+          "advantage": "Clear out old tools safely.",
+          "benefit": "Your library holds only what you use.",
+          "promised_land": "Which means your grid stays lean and fast to scan.",
+          "tags": [
+            "delete",
+            "cleanup"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Community GPTs",
+      "slug": "community-gpts",
+      "nav_path": "GPT Tools > Community",
+      "summary": "Browse public GPTs other members chose to share, and publish your own originals.",
+      "features": [
+        {
+          "name": "Browse Community GPTs",
+          "slug": "browse-community",
+          "route": "/",
+          "nav_path": "GPT Tools > Community (button or Type filter)",
+          "description": "See public GPTs shared by other members.",
+          "feature": "A Community view with green-ribbon GPTs from other users.",
+          "advantage": "Tools built by people doing the same work as you.",
+          "benefit": "Your toolbox grows beyond the official list.",
+          "promised_land": "Which means someone else's clever GPT can save you an afternoon.",
+          "tags": [
+            "community",
+            "public",
+            "marketplace",
+            "shared"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Community Disclaimer",
+              "slug": "community-disclaimer",
+              "route": "/",
+              "nav_path": "GPT Tools > Community > open GPT",
+              "description": "A notice before you use a member-made GPT.",
+              "feature": "A confirm step that says the GPT is not an official tool.",
+              "advantage": "You always know what you are trusting.",
+              "benefit": "You choose with open eyes.",
+              "promised_land": "Which means no surprises when a community tool behaves differently.",
+              "tags": [
+                "disclaimer",
+                "trust",
+                "safety"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Publish to Community",
+          "slug": "publish-community",
+          "route": "/gpts/new",
+          "nav_path": "GPT Builder > Visibility & Sharing > Public GPT",
+          "description": "Share an original GPT with every member.",
+          "feature": "Public sharing for original GPTs. Clones always stay private.",
+          "advantage": "Share your own work without leaking anyone else's.",
+          "benefit": "Other members can use your tool.",
+          "promised_land": "Which means your best idea helps people you will never meet.",
+          "tags": [
+            "publish",
+            "share",
+            "public"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "AI Credits",
+      "slug": "ai-credits",
+      "nav_path": "Top bar > Credits",
+      "summary": "See your AI credit balance everywhere and top up in one click.",
+      "features": [
+        {
+          "name": "Credit Balance",
+          "slug": "credit-balance",
+          "route": "(every page)",
+          "nav_path": "Top bar > Credits; Account menu > Credits; below chat box",
+          "description": "Live credit balance, amber when low, red below zero.",
+          "feature": "A balance shown in the top bar, account menu, and under the chat box.",
+          "advantage": "Color warnings before you run dry.",
+          "benefit": "You are never surprised mid-task.",
+          "promised_land": "Which means you top up on your schedule, not in the middle of a deadline.",
+          "tags": [
+            "credits",
+            "balance",
+            "billing"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Add AI Credits",
+          "slug": "add-credits",
+          "route": "(every page)",
+          "nav_path": "Credits > click; Insufficient Credits > Add AI Credits",
+          "description": "Open The CRM Platform Credits page to add more.",
+          "feature": "An Insufficient Credits window with a direct Add AI Credits button.",
+          "advantage": "One click from 'out' to 'back to work'.",
+          "benefit": "Your chat does not stall for long.",
+          "promised_land": "Which means a low balance is a 30-second fix, not a lost afternoon.",
+          "tags": [
+            "top up",
+            "credits",
+            "insufficient"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Account and Suite",
+      "slug": "account-suite",
+      "nav_path": "Top bar / Account menu",
+      "summary": "Single sign-on with The CRM Platform, profile, theme, app launcher, and a phone-friendly layout.",
+      "features": [
+        {
+          "name": "The CRM Platform Single Sign-On",
+          "slug": "scale-sso",
+          "route": "/",
+          "nav_path": "Log in",
+          "description": "Sign in with your The CRM Platform account. Often automatic if you use another The CRM Platform app.",
+          "feature": "One The CRM Platform login across the suite.",
+          "advantage": "No new password to remember.",
+          "benefit": "You move between apps without signing in again.",
+          "promised_land": "Which means GPTs feels like part of one toolkit, not another tab to babysit.",
+          "tags": [
+            "login",
+            "sso",
+            "keycloak",
+            "account"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "App Launcher",
+          "slug": "app-launcher",
+          "route": "(every page)",
+          "nav_path": "Top bar > App launcher",
+          "description": "Jump to any other The CRM Platform app you have access to.",
+          "feature": "A launcher grid in the top bar.",
+          "advantage": "Switch apps in one click.",
+          "benefit": "Your whole The CRM Platform suite is one menu away.",
+          "promised_land": "Which means your GPT draft goes to Mail or Pages without hunting for bookmarks.",
+          "tags": [
+            "apps",
+            "launcher",
+            "suite",
+            "switch"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "My Profile",
+          "slug": "my-profile",
+          "route": "/profile",
+          "nav_path": "Account menu > My Profile",
+          "description": "View and edit your name and email.",
+          "feature": "A profile page with Edit Profile.",
+          "advantage": "Keep your details current in one spot.",
+          "benefit": "Your account is right.",
+          "promised_land": "Which means receipts and notices reach the right inbox.",
+          "tags": [
+            "profile",
+            "account",
+            "settings"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Light and Dark Theme",
+          "slug": "theme-toggle",
+          "route": "(every page)",
+          "nav_path": "Top bar > Theme switch",
+          "description": "Switch between light and dark mode.",
+          "feature": "A one-click theme switch.",
+          "advantage": "Easy on the eyes day or night.",
+          "benefit": "Comfortable long sessions.",
+          "promised_land": "Which means late-night work does not end with tired eyes.",
+          "tags": [
+            "theme",
+            "dark mode",
+            "light mode"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Collapsible Sidebar and Mobile Layout",
+          "slug": "mobile-layout",
+          "route": "(every page)",
+          "nav_path": "Sidebar arrow; menu icon on phone",
+          "description": "Collapse the sidebar to icons, or open it from a menu on a phone.",
+          "feature": "A sidebar that folds away, and a phone menu.",
+          "advantage": "More room to read, on any screen.",
+          "benefit": "Use GPTs on your phone.",
+          "promised_land": "Which means a quick answer in the checkout line is as easy as at your desk.",
+          "tags": [
+            "mobile",
+            "sidebar",
+            "responsive"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Admin",
+      "slug": "admin",
+      "nav_path": "Sidebar > Admin (admins only)",
+      "summary": "Admin-only tools to create and manage Official GPTs, pick their model, and see every user's GPTs.",
+      "features": [
+        {
+          "name": "GPT Management",
+          "slug": "admin-gpt-management",
+          "route": "/admin",
+          "nav_path": "Sidebar > Admin",
+          "description": "Stats, search, and sort for every GPT, with Edit, Clone, Delete per row.",
+          "feature": "An admin table with totals for GPTs, active GPTs, and tags, and Active/Inactive and model badges.",
+          "advantage": "One screen to run the whole official library.",
+          "benefit": "Admins keep the catalog clean and current.",
+          "promised_land": "Which means every member always opens a maintained, working tool.",
+          "tags": [
+            "admin",
+            "management",
+            "official"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Create Official GPT",
+              "slug": "admin-create-official",
+              "route": "/gpts/new",
+              "nav_path": "Admin > Create GPT",
+              "description": "GPTs created from Admin become Official, with a model choice.",
+              "feature": "Admin-made GPTs ship as Official, with a pick of a full or a faster, lighter AI model.",
+              "advantage": "Admins match model power to the job.",
+              "benefit": "Top quality where it counts, lower cost elsewhere.",
+              "promised_land": "Which means members get strong answers without the platform wasting credits on light tasks.",
+              "tags": [
+                "official",
+                "model"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "All Users View",
+              "slug": "admin-all-users",
+              "route": "/",
+              "nav_path": "Sidebar > GPT Tools > All Users (admins only)",
+              "description": "See every GPT, including other users' private ones.",
+              "feature": "An admin-only toggle on the library.",
+              "advantage": "Full view for support and moderation.",
+              "benefit": "Admins can help any member fast.",
+              "promised_land": "Which means support tickets get solved by looking, not guessing.",
+              "tags": [
+                "admin",
+                "moderation",
+                "support"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "gpt-library",
+    "find-the-right-gpt",
+    "assistant-helper",
+    "gpt-chat",
+    "gpt-builder",
+    "add-context-menu",
+    "chat-image-generation",
+    "personal-category-tiles",
+    "chats-page"
+  ],
+  "motion_moments": [
+    {
+      "slug": "find-the-right-gpt",
+      "title": "Say the job, get the tool",
+      "steps": [
+        "Open the Find the Right GPT tab",
+        "Type 'webinar follow-up emails'",
+        "Press Enter",
+        "Three matches appear with reasons",
+        "Click the top match to start a chat"
+      ],
+      "duration_s": 6,
+      "route": "/"
+    },
+    {
+      "slug": "gpt-chat",
+      "title": "One click to a streamed answer",
+      "steps": [
+        "Click Start Chat on an official GPT",
+        "Click a conversation starter",
+        "Watch the answer stream in word by word",
+        "Click Copy on the finished message"
+      ],
+      "duration_s": 6,
+      "route": "/chat/:gptId"
+    },
+    {
+      "slug": "assistant-helper",
+      "title": "Describe it, get an assistant",
+      "steps": [
+        "Switch the top bar to Personal",
+        "Open Create Custom",
+        "Type 'Help me plan meals for a family of four on a budget'",
+        "Draft assistant appears",
+        "Click Yes, Create It"
+      ],
+      "duration_s": 7,
+      "route": "/"
+    },
+    {
+      "slug": "gpt-builder",
+      "title": "Build a GPT in one screen",
+      "steps": [
+        "Click Create GPT Manually",
+        "Type a name and instructions",
+        "Add two conversation starters",
+        "Drop a PDF into Knowledge Base",
+        "Flip Web Search on and click Create GPT"
+      ],
+      "duration_s": 7,
+      "route": "/gpts/new"
+    }
+  ],
+  "notes": {
+    "marketing_page_drift": "The /gpts/ page does not mention Personal mode (ten life-stage libraries), the Assistant Helper, Find the Right GPT, Brands in chat and in GPT knowledge, image uploads in chat, or AI credits. It lists knowledge as PDF/TXT/DOCX only; the builder accepts PDF, TXT, DOC, DOCX, CSV, XLS, XLSX, JSON, MD up to 50 MB each. It claims a builder 'Live preview' and a user 'deactivate' control; neither is in the current builder UI (admin only shows an Active/Inactive badge).",
+    "excluded": "/test-file-chat and /simple are developer test pages; home.tsx and public.tsx are not routed. Admin 'Usage Today' tile currently shows a dash placeholder, so it is not presented as a feature.",
+    "footer_link": "This app's feature atlas page should be linked in The CRM Platform website footer; main-nav/dropdown placement is left to the atlas builder."
+  }
+}

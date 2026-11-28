@@ -1,0 +1,254 @@
+/* Outreach Agent motion graphic, in its own section below the hero (js/oa-hero-demo.js).
+   Fixed-height screen so nothing below moves while it plays. */
+.oa-demo-section { padding: clamp(56px, 7vw, 104px) 0; border-bottom: 1px solid var(--line, #e7e7e2); overflow-x: clip; }
+.oa-demo { --oad-accent: var(--magenta); position: relative; }
+.oad-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; min-height: 44px; margin: 0 auto 14px; padding: 4px; width: fit-content; max-width: 100%; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); }
+.oad-tabs:empty { visibility: hidden; }
+.oad-tabs button { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 14px 0 6px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font: 600 14px/1 "Geist", sans-serif; cursor: pointer; transition: background var(--motion-ui) var(--ease-out), color var(--motion-ui) var(--ease-out); }
+.oad-tabs button[aria-selected="true"] { background: var(--ink); color: var(--paper); }
+.oad-tabs button:focus-visible { outline: 2px solid var(--oad-accent); outline-offset: 2px; }
+.oad-mark { display: inline-grid; place-items: center; min-width: 26px; height: 26px; padding: 0 4px; border-radius: 50%; background: var(--soft); color: var(--ink); font: 700 10px/1 "Geist Mono", monospace; letter-spacing: 0.02em; }
+.oad-tabs button[aria-selected="true"] .oad-mark { background: var(--oad-accent); color: #fff; }
+
+.oad-frame { position: relative; display: grid; grid-template-columns: 200px minmax(0, 1fr); border-radius: var(--radius-lg); overflow: hidden; background: var(--paper); border: 1px solid var(--line); box-shadow: 0 2px 4px rgba(31, 29, 61, 0.05), 0 40px 80px -36px rgba(31, 29, 61, 0.38); }
+.oad-side { padding: 18px 14px; background: var(--soft); border-right: 1px solid var(--line); font-size: 13px; }
+.oad-side-title { display: flex; align-items: center; gap: 8px; margin: 0 0 18px; font-weight: 700; }
+.oad-side-title::before { content: ""; width: 10px; height: 10px; border-radius: 3px; background: var(--oad-accent); transition: background var(--motion-marketing) var(--ease-out); }
+.oad-side ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.oad-side li { padding: 7px 10px; border-radius: 8px; color: var(--muted); }
+.oad-side li.is-on { background: var(--paper); color: var(--ink); font-weight: 600; box-shadow: 0 1px 2px rgba(5, 5, 5, 0.06); }
+.oad-main { display: grid; grid-template-rows: auto 1fr auto; min-width: 0; }
+.oad-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 20px; border-bottom: 1px solid var(--line); font-weight: 650; font-size: 14px; }
+.oad-pause { display: inline-flex; align-items: center; gap: 6px; min-height: 30px; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); font: 600 12px/1 "Geist", sans-serif; color: var(--ink); cursor: pointer; }
+.oad-pause::before { content: ""; width: 8px; height: 9px; border-left: 3px solid currentColor; border-right: 3px solid currentColor; box-sizing: border-box; }
+.oa-demo.is-paused .oad-pause::before { border: 0; width: 0; height: 0; border-left: 8px solid currentColor; border-top: 5px solid transparent; border-bottom: 5px solid transparent; }
+.oad-pause:focus-visible { outline: 2px solid var(--oad-accent); outline-offset: 2px; }
+
+.oad-screen { height: 452px; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; gap: 12px; padding: 20px clamp(16px, 3vw, 36px); font-size: 14px; line-height: 1.45; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 56px); mask-image: linear-gradient(to bottom, transparent 0, #000 56px); }
+.oad-fallback { margin: 0; color: var(--muted); }
+.oad-beat { opacity: 0; transform: translateY(10px); transition: opacity 360ms var(--ease-out), transform 360ms var(--ease-out); flex: none; }
+.oad-beat.is-in { opacity: 1; transform: none; }
+.oad-beat p { margin: 0; }
+.oad-ask { display: flex; justify-content: flex-end; }
+.oad-bubble { max-width: 78%; padding: 10px 14px; border-radius: 16px 16px 4px 16px; background: var(--ink); color: var(--paper); }
+.oad-say p, .oad-note p { max-width: 62ch; }
+.oad-note p { color: var(--muted); font-size: 12.5px; }
+.oad-head p { font: 600 11px/1 "Geist Mono", monospace; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.oad-step { display: flex; align-items: baseline; gap: 10px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+.oad-step b { font-weight: 600; white-space: nowrap; }
+.oad-step span:last-child { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.oad-tick { position: relative; align-self: center; flex: none; width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--line); border-top-color: var(--oad-accent); animation: oad-spin 800ms linear infinite; }
+.oad-step.is-done .oad-tick { animation: none; border-color: var(--green); background: var(--green); }
+.oad-step.is-done .oad-tick::after { content: ""; position: absolute; left: 4px; top: 1px; width: 4px; height: 8px; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+@keyframes oad-spin { to { transform: rotate(360deg); } }
+.oa-demo.is-paused .oad-tick { animation-play-state: paused; }
+
+.oad-kv { margin: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.oad-kv div { display: grid; grid-template-columns: 120px 1fr; gap: 12px; padding: 9px 14px; border-top: 1px solid var(--line); }
+.oad-kv div:first-child { border-top: 0; }
+.oad-kv dt { color: var(--muted); }
+.oad-kv dd { margin: 0; }
+.oad-table { width: 100%; border-collapse: collapse; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; font-size: 13px; }
+.oad-table th, .oad-table td { padding: 8px 12px; text-align: left; border-top: 1px solid var(--line); }
+.oad-table th { border-top: 0; background: var(--soft); font-weight: 600; }
+.oad-more { margin: 6px 2px 0; color: var(--muted); font-size: 12.5px; }
+.oad-tag { display: inline-block; padding: 3px 8px; border-radius: 999px; background: var(--soft); font-size: 12px; font-weight: 600; white-space: nowrap; }
+.oad-tag.is-ok { background: #e2f3e7; color: #146b3a; }
+.oad-tag.is-risky { background: #fbefd2; color: #7a5410; }
+.oad-tag.is-hot { background: color-mix(in srgb, var(--oad-accent) 16%, white); color: var(--ink); }
+.oad-tag.is-stop { background: #f6dede; color: #8a2a2a; }
+.oad-mail { border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; background: var(--paper); display: grid; gap: 8px; }
+.oad-mail-to { display: flex; justify-content: space-between; gap: 10px; color: var(--muted); font-size: 12.5px; }
+.oad-mail-subj { font-weight: 650; }
+.oad-mail-foot { color: var(--muted); font-size: 12px; border-top: 1px dashed var(--line); padding-top: 8px; }
+.oad-btns { display: flex; gap: 8px; }
+.oad-btn { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; font-weight: 600; font-size: 13px; transition: transform var(--motion-fast) var(--ease-out), background var(--motion-ui) var(--ease-out); }
+.oad-approve { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.oad-approve.is-pressed { transform: scale(0.94); background: var(--green); border-color: var(--green); }
+kbd { font: 600 11px/1 "Geist Mono", monospace; padding: 2px 5px; border-radius: 5px; border: 1px solid currentColor; opacity: 0.7; }
+.oad-ok { padding: 10px 14px; border-radius: 12px; background: #e2f3e7; color: #146b3a; font-weight: 600; }
+.oad-cta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 12px 16px; border-radius: 14px; background: color-mix(in srgb, var(--oad-accent) 10%, white); font-weight: 600; }
+.oad-keys { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-weight: 500; font-size: 13px; }
+.oad-boxes { display: grid; gap: 8px; }
+.oad-boxes div { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; }
+.oad-boxes b { font-weight: 600; flex: 1 1 220px; min-width: 0; overflow-wrap: anywhere; }
+.oad-boxes span:not(.oad-tag) { color: var(--muted); }
+.oad-replies { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.oad-replies li { display: grid; grid-template-columns: 120px 1fr auto; align-items: center; gap: 12px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; }
+.oad-replies li span:not(.oad-tag) { color: var(--muted); }
+
+.oad-input { display: flex; align-items: center; gap: 10px; margin: 0 clamp(16px, 3vw, 36px) 18px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--paper); min-height: 48px; }
+.oa-demo[data-mode="app"] .oad-input { visibility: hidden; }
+.oad-input-text:empty + .oad-caret + .oad-input-ph { display: inline; }
+.oad-input-ph { display: none; color: var(--muted); }
+.oad-input-text:not(:empty) ~ .oad-input-ph { display: none; }
+.oad-caret { width: 2px; height: 18px; margin-left: -8px; background: var(--oad-accent); animation: oad-blink 1s steps(1) infinite; }
+.oad-input-text:empty + .oad-caret { margin-left: -10px; }
+@keyframes oad-blink { 50% { opacity: 0; } }
+.oad-send { margin-left: auto; width: 30px; height: 30px; border-radius: 50%; background: var(--oad-accent); opacity: 0.85; flex: none; }
+
+.oad-stages { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; counter-reset: oad; }
+.oad-stage { --oad-fill: 0; position: relative; display: block; width: 100%; padding: 14px 0 0; border: 0; background: none; text-align: left; font: 600 13px/1.3 "Geist", sans-serif; color: var(--muted); cursor: pointer; }
+.oad-stage::before { content: ""; position: absolute; inset: 0 0 auto; height: 3px; border-radius: 3px; background: var(--line); }
+.oad-stage::after { content: ""; position: absolute; left: 0; top: 0; height: 3px; width: 100%; border-radius: 3px; background: var(--oad-accent); transform-origin: left; transform: scaleX(var(--oad-fill)); transition: transform 600ms var(--ease-out); }
+.oad-stage small { display: block; margin-bottom: 4px; font: 500 11px/1 "Geist Mono", monospace; letter-spacing: 0.06em; }
+.oad-stage.is-active, .oad-stage.is-done { color: var(--ink); }
+.oad-stage:focus-visible { outline: 2px solid var(--oad-accent); outline-offset: 4px; border-radius: 4px; }
+.oad-note { margin: 14px 0 0; text-align: center; color: var(--muted); font-size: 13px; min-height: 2.6em; }
+
+@media (max-width: 760px) {
+  .oad-frame { grid-template-columns: minmax(0, 1fr); }
+  .oad-side { display: none; }
+  .oad-screen { height: 500px; padding: 16px 14px; font-size: 13.5px; }
+  .oad-table th:nth-child(2), .oad-table td:nth-child(2) { display: none; }
+  .oad-kv div { grid-template-columns: 96px 1fr; }
+  .oad-replies li { grid-template-columns: 1fr auto; }
+  .oad-replies li span:not(.oad-tag) { grid-column: 1 / -1; grid-row: 2; }
+  .oad-stages { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 14px; }
+  .oad-input { margin: 0 14px 14px; }
+  .oad-tabs button { padding-right: 10px; font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .oad-beat { transition: none; opacity: 1; transform: none; }
+  .oad-tick, .oad-caret { animation: none; }
+  .oad-stage::after { transition: none; }
+  .oad-pause { display: none; }
+}
+/* The hero's own paragraph styles must not reach inside the frame. */
+.oa-demo-section .oa-demo p { margin: 0; max-width: none; font-size: inherit; line-height: inherit; color: inherit; }
+.oa-demo-section .oa-demo { font-size: 14px; line-height: 1.45; }
+.oa-demo-section .oa-demo .oad-side-title { font-size: 14px; margin-bottom: 18px; }
+.oa-demo-section .oa-demo .oad-note { margin-top: 14px; color: var(--muted); font-size: 13px; }
+.oa-demo-section .oa-demo .oad-more, .oa-demo-section .oa-demo .oad-note p, .oa-demo-section .oa-demo .oad-mail-to, .oa-demo-section .oa-demo .oad-mail-foot { color: var(--muted); }
+.oa-demo-section .oa-demo .oad-head p { font-size: 11px; color: var(--muted); }
+.oa-demo-section .oa-demo .oad-bubble { color: var(--paper); }
+@media (max-width: 480px) { .oad-tabs { border-radius: 22px; } }
+
+/* Pause sits under the frame, so it never covers a window's own controls. */
+.oa-demo > .oad-pause { display: flex; margin: 10px auto 0; }
+
+/* ---- Windows, one per tab (frame() in js/oa-hero-demo.js). Drawn in HTML and CSS
+   in the general layout and colour mood of each tool. No logo artwork. ---- */
+.oad-frame { min-height: 0; }
+.oad-input-text { min-width: 0; overflow-wrap: anywhere; }
+.oad-conn { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; color: var(--ink); }
+.oad-conn i { width: 7px; height: 7px; border-radius: 50%; background: #2fb36f; }
+.oad-conn em { font-style: normal; font-weight: 500; color: var(--muted); }
+.oad-conn em::before { content: ": "; }
+.oad-input .oad-conn + .oad-send { margin-left: 0; }
+.oad-lights { display: inline-flex; gap: 6px; }
+.oad-lights i { width: 10px; height: 10px; border-radius: 50%; background: #ff5f57; }
+.oad-lights i:nth-child(2) { background: #febc2e; }
+.oad-lights i:nth-child(3) { background: #28c840; }
+.oad-side-h { margin: 16px 4px 6px; font-size: 11.5px; font-weight: 600; color: var(--muted); }
+.oa-demo[data-mode="chat"] .oad-step b { font: 500 12.5px/1.3 "Geist Mono", monospace; }
+.oa-demo[data-mode="chat"] .oad-step b small { margin-right: 6px; font: inherit; color: var(--muted); }
+.oa-demo[data-mode="chat"] .oad-step b small::after { content: " ·"; }
+
+/* Grok Bot / Cursor: dark multi-bot window. Bots on the left, chat in the middle,
+   the Bot's screen, routines and connected apps on the right. */
+.oad-frame[data-skin="grok"] { --paper: #17171c; --soft: #202027; --ink: #ececf1; --muted: #9a9aa7; --line: rgba(255, 255, 255, 0.1); grid-template-columns: 220px minmax(0, 1fr) 210px; background: #0f0f12; color: var(--ink); border-color: #000; }
+.oad-frame[data-skin="grok"] .oad-side { background: #131317; padding: 14px 10px; }
+.oad-frame[data-skin="grok"] .oad-side > .oad-lights { margin: 0 4px 12px; }
+.oad-search { margin: 0 0 4px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; color: var(--muted); font-size: 12.5px; }
+.oad-bots { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.oad-frame .oad-bots li { display: grid; grid-template-columns: 30px minmax(0, 1fr); column-gap: 10px; padding: 8px; border-radius: 10px; color: var(--ink); }
+.oad-frame .oad-bots li.is-on { background: #26262e; box-shadow: none; }
+.oad-bots .oad-av { grid-row: span 2; }
+.oad-bots b { display: flex; justify-content: space-between; font-weight: 600; }
+.oad-bots b small { font-weight: 400; font-size: 11px; color: var(--muted); }
+.oad-bots li > span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; color: var(--muted); }
+.oad-av { display: inline-block; width: 28px; height: 28px; border-radius: 50%; background: radial-gradient(circle at 36% 40%, #fff 0 2.5px, transparent 3px), radial-gradient(circle at 64% 40%, #fff 0 2.5px, transparent 3px), var(--c, #8b7cf6); }
+.oad-who { display: inline-flex; align-items: center; gap: 10px; }
+.oad-who .oad-av { width: 24px; height: 24px; }
+.oad-panel { padding: 14px; border-left: 1px solid var(--line); background: #131317; font-size: 12.5px; overflow: hidden; }
+.oad-mini { display: grid; gap: 6px; aspect-ratio: 16 / 10; padding: 12px; border: 1px solid var(--line); border-radius: 8px; background: #1d1d23; align-content: start; }
+.oad-mini i { height: 6px; border-radius: 3px; background: rgba(255, 255, 255, 0.12); }
+.oad-mini i:first-child { width: 60%; background: rgba(139, 124, 246, 0.6); }
+.oad-mini i:last-child { width: 80%; }
+.oa-demo-section .oa-demo .oad-cap { margin-top: 6px; text-align: center; color: var(--muted); font-size: 12px; }
+.oad-routines { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.oad-routines li, .oad-app-line { display: grid; padding-left: 14px; position: relative; }
+.oad-routines li::before, .oad-app-line::before { content: ""; position: absolute; left: 0; top: 5px; width: 7px; height: 7px; border-radius: 50%; border: 1.5px solid #2fb36f; }
+.oad-app-line::before { background: #2fb36f; }
+.oad-routines span, .oad-app-line span { color: var(--muted); font-size: 11.5px; }
+.oad-frame[data-skin="grok"] .oad-bubble { background: #2a2a32; color: var(--ink); }
+
+/* ChatGPT (Codex): light, quiet sidebar, centred conversation, grey request bubbles. */
+.oad-frame[data-skin="codex"] { --soft: #f4f4f4; --line: #e5e5e5; --ink: #0d0d0d; --muted: #6b6b6b; background: #fff; }
+.oad-frame[data-skin="codex"] .oad-side { background: #f9f9f9; border-right-color: #ececec; }
+.oad-glyph { font-size: 20px; line-height: 1; }
+.oad-frame[data-skin="codex"] .oad-side-title::before { display: none; }
+.oad-menu { list-style: none; margin: 0; padding: 0; display: grid; gap: 1px; }
+.oad-frame[data-skin="codex"] .oad-side li { padding: 7px 10px; color: var(--ink); }
+.oad-frame[data-skin="codex"] .oad-side li.is-on { background: #ececec; box-shadow: none; font-weight: 500; }
+.oad-frame[data-skin="codex"] .oad-bar { border-bottom: 0; font-size: 16px; font-weight: 600; }
+.oad-caretdown { display: inline-block; width: 6px; height: 6px; margin: 0 0 3px 4px; border: solid var(--muted); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); }
+.oad-share { padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; font-size: 13px; font-weight: 500; }
+.oa-demo-section .oa-demo .oad-frame[data-skin="codex"] .oad-bubble { background: #f0f0f0; color: var(--ink); border-radius: 18px; }
+.oad-frame[data-skin="codex"] .oad-input { border-radius: 26px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06); }
+.oad-frame[data-skin="codex"] .oad-send { background: #0d0d0d; }
+
+/* Claude Code: a terminal session. Prompt lines, tool calls with their results under them. */
+.oad-frame[data-skin="claude"] { --paper: #262522; --soft: #2f2e2a; --ink: #ebe6dc; --muted: #a39d92; --line: rgba(255, 255, 255, 0.14); grid-template-columns: minmax(0, 1fr); background: #1f1e1b; color: var(--ink); border-color: #111; font-family: "Geist Mono", monospace; }
+.oad-frame[data-skin="claude"] .oad-main { grid-template-rows: auto auto 1fr auto auto; }
+.oad-frame[data-skin="claude"] .oad-bar { position: relative; justify-content: center; padding: 10px 14px; background: #2a2926; font: 500 12.5px/1.2 "Geist Mono", monospace; color: var(--muted); }
+.oad-frame[data-skin="claude"] .oad-bar .oad-lights { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); }
+.oad-welcome { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 14px clamp(16px, 3vw, 36px) 0; padding: 8px 12px; border: 1px solid #d9673f; border-radius: 8px; font-size: 12.5px; color: var(--muted); }
+.oad-welcome b { color: #d9673f; font-weight: 600; }
+.oad-frame[data-skin="claude"] .oad-screen { height: 382px; font-size: 13px; gap: 10px; }
+.oad-frame[data-skin="claude"] .oad-ask { justify-content: flex-start; }
+.oa-demo-section .oa-demo .oad-frame[data-skin="claude"] .oad-bubble { max-width: none; padding: 4px 8px; border-radius: 4px; background: rgba(255, 255, 255, 0.07); color: var(--muted); }
+.oad-frame[data-skin="claude"] .oad-bubble::before { content: "> "; }
+.oad-frame[data-skin="claude"] .oad-say p::before { content: "⏺ "; }
+.oad-frame[data-skin="claude"] .oad-step { display: grid; grid-template-columns: 14px minmax(0, 1fr); column-gap: 4px; padding: 0; border: 0; background: none; }
+.oad-frame[data-skin="claude"] .oad-tick { width: 8px; height: 8px; border: 0; background: var(--muted); animation: oad-blink 0.8s steps(1) infinite; }
+.oad-frame[data-skin="claude"] .oad-step.is-done .oad-tick { background: #2fb36f; animation: none; }
+.oad-frame[data-skin="claude"] .oad-step.is-done .oad-tick::after { display: none; }
+.oa-demo .oad-frame[data-skin="claude"] .oad-step b { font-weight: 600; color: var(--ink); white-space: normal; }
+.oa-demo .oad-frame[data-skin="claude"] .oad-step b small { margin-right: 0; color: var(--ink); }
+.oa-demo .oad-frame[data-skin="claude"] .oad-step b small::after { content: " - "; }
+.oad-frame[data-skin="claude"] .oad-step b::after { content: " (MCP)"; font-weight: 400; color: var(--muted); }
+.oad-frame[data-skin="claude"] .oad-step > span:last-child { grid-column: 2; }
+.oad-frame[data-skin="claude"] .oad-step > span:last-child::before { content: "⎿  "; }
+.oad-frame[data-skin="claude"] .oad-kv, .oad-frame[data-skin="claude"] .oad-table, .oad-frame[data-skin="claude"] .oad-mail, .oad-frame[data-skin="claude"] .oad-boxes div, .oad-frame[data-skin="claude"] .oad-replies li { border-radius: 6px; }
+.oad-frame[data-skin="claude"] .oad-input { margin-bottom: 6px; border-radius: 6px; }
+.oad-frame[data-skin="claude"] .oad-input::before { content: ">"; color: var(--muted); }
+.oad-frame[data-skin="claude"] .oad-caret { width: 8px; }
+.oad-frame[data-skin="claude"] .oad-send { display: none; }
+.oad-status { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin: 0 clamp(16px, 3vw, 36px) 12px; font-size: 11.5px; color: var(--muted); }
+.oad-status .oad-conn { margin-left: 0; border: 0; padding: 0; font-size: 11.5px; }
+
+/* Dark windows: blocks that assume a light page. */
+.oad-frame[data-skin="grok"] .oad-cta, .oad-frame[data-skin="claude"] .oad-cta { background: color-mix(in srgb, var(--oad-accent) 20%, transparent); }
+.oad-frame[data-skin="grok"] .oad-tag.is-hot, .oad-frame[data-skin="claude"] .oad-tag.is-hot { color: #17171c; background: color-mix(in srgb, var(--oad-accent) 55%, white); }
+.oad-frame[data-skin="grok"] .oad-approve, .oad-frame[data-skin="claude"] .oad-approve { color: #17171c; }
+
+@media (max-width: 1100px) {
+  .oad-frame[data-skin="grok"] { grid-template-columns: 200px minmax(0, 1fr); }
+  .oad-panel { display: none; }
+}
+@media (max-width: 760px) {
+  .oad-frame[data-skin="grok"], .oad-frame[data-skin="codex"] { grid-template-columns: minmax(0, 1fr); }
+  .oa-demo[data-mode="chat"] .oad-step b small { display: none; }
+  .oa-demo .oad-frame[data-skin="claude"] .oad-step b small { display: inline; }
+  .oad-input { flex-wrap: wrap; }
+  .oad-input .oad-conn { margin-left: 0; font-size: 11px; }
+  .oad-frame[data-skin="claude"] .oad-screen { height: 422px; }
+  .oad-welcome span { display: none; }
+}
+
+/* One frame height for every tab, so the page never jumps when a tab changes. The screen takes what is left. */
+.oad-frame { height: 584px; }
+.oad-main { min-height: 0; }
+.oad-frame .oad-screen, .oad-frame[data-skin="claude"] .oad-screen { height: auto; min-height: 0; }
+@media (max-width: 760px) {
+  .oad-frame { height: 640px; }
+  .oad-frame .oad-screen, .oad-frame[data-skin="claude"] .oad-screen { height: auto; }
+}
+/* The hero's paragraph reset (margin: 0) would otherwise flatten these window parts. */
+.oa-demo-section .oa-demo .oad-side-h { margin: 16px 4px 6px; font-size: 11.5px; font-weight: 600; color: var(--muted); }
+.oa-demo-section .oa-demo .oad-search { margin: 0 0 4px; font-size: 12.5px; color: var(--muted); }
+.oa-demo-section .oa-demo .oad-status { margin: 0 clamp(16px, 3vw, 36px) 12px; font-size: 11.5px; color: var(--muted); }
+.oa-demo-section .oa-demo .oad-cap { margin: 6px 0 0; }
+.oad-conn em { margin-left: -6px; }

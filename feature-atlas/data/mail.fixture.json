@@ -1,0 +1,642 @@
+{
+  "_fixture": true,
+  "_fixture_note": "Design fixture written from the public Mail page. The generator ignores this file once a real mail.json map is synced in. Fixture pages are rendered noindex and kept out of the sitemap.",
+  "app": "Mail",
+  "slug": "mail",
+  "site_page": "/mail/",
+  "tagline": "Write it. Send it. Automate what happens next.",
+  "elevator_pitch": "Mail keeps your contacts, forms, broadcasts, sequences, and automations in one email workspace, so every message goes to the right people for a reason you can see.",
+  "in_app_guide_route": "/user-guide",
+  "areas": [
+    {
+      "name": "Audience",
+      "slug": "audience",
+      "nav_path": [
+        "Audience"
+      ],
+      "summary": "Organize every contact with lists, tags, custom fields, and live segments before a single email goes out.",
+      "features": [
+        {
+          "name": "Contacts",
+          "slug": "contacts",
+          "route": "/contacts",
+          "nav_path": [
+            "Audience",
+            "Contacts"
+          ],
+          "description": "A searchable record for every subscriber with their lists, tags, custom fields, and full email history.",
+          "feature": "Every subscriber gets one record that shows their lists, tags, custom fields, and email activity.",
+          "advantage": "You stop guessing who someone is or what they already received.",
+          "benefit": "You write to people as individuals and stop sending the wrong offer to the wrong buyer.",
+          "promised_land": "Which means your list feels like a room full of people you know, and they answer like it.",
+          "tags": [
+            "contacts",
+            "crm",
+            "subscribers",
+            "profiles",
+            "history"
+          ],
+          "screenshot": {
+            "priority": "high",
+            "why": "Shows the depth of a real contact record.",
+            "data_needed": "A contact with tags, two lists, and 10+ email events.",
+            "url_hint": "/contacts/:id"
+          },
+          "children": [
+            {
+              "name": "Contact import",
+              "slug": "contact-import",
+              "route": "/contacts/import",
+              "nav_path": [
+                "Audience",
+                "Contacts",
+                "Import"
+              ],
+              "description": "Upload a CSV, map each column to a field, and choose the lists and tags new contacts join.",
+              "feature": "Import a CSV, map every column, and place contacts on lists and tags in one pass.",
+              "advantage": "Moving from another tool takes minutes, not a weekend of copy and paste.",
+              "benefit": "Your whole audience is ready to email the same day you switch.",
+              "promised_land": "Which means changing platforms stops being the thing that keeps you stuck.",
+              "tags": [
+                "import",
+                "csv",
+                "migration"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Custom fields",
+              "slug": "custom-fields",
+              "route": "/settings/custom-fields",
+              "nav_path": [
+                "Audience",
+                "Contacts",
+                "Custom fields"
+              ],
+              "description": "Store any detail about a contact, like plan, city, or birthday, and use it in segments and merge tags.",
+              "feature": "Add your own fields to every contact and use them in segments and personalization.",
+              "advantage": "The details that matter to your business live next to the email address.",
+              "benefit": "Emails can reference what a buyer bought, where they live, or when they joined.",
+              "promised_land": "Which means every send reads like it was written for one person.",
+              "tags": [
+                "fields",
+                "personalization",
+                "merge tags"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Lists and tags",
+          "slug": "lists-and-tags",
+          "route": "/lists",
+          "nav_path": [
+            "Audience",
+            "Lists"
+          ],
+          "description": "Group contacts into lists for what they joined and tags for what they did.",
+          "feature": "Lists record what a contact joined. Tags record what a contact did.",
+          "advantage": "You can see both the promise you made and the action they took.",
+          "benefit": "Follow-up matches each person's real stage instead of one generic path.",
+          "promised_land": "Which means fewer unsubscribes and more buyers who feel understood.",
+          "tags": [
+            "lists",
+            "tags",
+            "organization"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Live segments",
+          "slug": "live-segments",
+          "route": "/segments",
+          "nav_path": [
+            "Audience",
+            "Segments"
+          ],
+          "description": "Build rule-based audiences that update on their own as contacts change.",
+          "feature": "Combine lists, tags, fields, and email activity into segments that update themselves.",
+          "advantage": "You preview exactly who qualifies before you send.",
+          "benefit": "Your best offers reach your warmest people without manual list pulls.",
+          "promised_land": "Which means more revenue from the same list, with less work every week.",
+          "tags": [
+            "segments",
+            "targeting",
+            "rules",
+            "audience"
+          ],
+          "screenshot": {
+            "priority": "high",
+            "why": "Rule builder with a live count is highly visual.",
+            "data_needed": "A segment with 3 rules and a matching contact count.",
+            "url_hint": "/segments/new"
+          },
+          "children": []
+        },
+        {
+          "name": "Suppressions",
+          "slug": "suppressions",
+          "route": "/suppressions",
+          "nav_path": [
+            "Audience",
+            "Suppressions"
+          ],
+          "description": "Keep unsubscribed, bounced, and complaint addresses out of every future send.",
+          "feature": "Unsubscribes, bounces, and complaints go to a suppression list that every send respects.",
+          "advantage": "Nobody who asked to leave gets mailed again by accident.",
+          "benefit": "Your sender reputation stays clean and your emails keep landing in the inbox.",
+          "promised_land": "Which means the list you build keeps paying you instead of burning out.",
+          "tags": [
+            "deliverability",
+            "compliance",
+            "unsubscribe"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Email",
+      "slug": "email",
+      "nav_path": [
+        "Email"
+      ],
+      "summary": "Design, preview, and send responsive emails from templates or reusable blocks.",
+      "features": [
+        {
+          "name": "Broadcasts",
+          "slug": "broadcasts",
+          "route": "/broadcasts",
+          "nav_path": [
+            "Email",
+            "Broadcasts"
+          ],
+          "description": "Send a one-time email to a list or segment now or on a schedule.",
+          "feature": "Pick the audience, write the email, and send now or schedule it for later.",
+          "advantage": "Every step of a send lives on one screen, with a final review before it leaves.",
+          "benefit": "You announce, promote, and teach without juggling tools or second-guessing the audience.",
+          "promised_land": "Which means every idea you have can reach your audience the same day.",
+          "tags": [
+            "broadcast",
+            "newsletter",
+            "send",
+            "schedule"
+          ],
+          "screenshot": {
+            "priority": "high",
+            "why": "Core screen every buyer expects to see.",
+            "data_needed": "Three sent broadcasts with open and click rates.",
+            "url_hint": "/broadcasts"
+          },
+          "children": [
+            {
+              "name": "Send scheduling",
+              "slug": "send-scheduling",
+              "route": "/broadcasts/:id/schedule",
+              "nav_path": [
+                "Email",
+                "Broadcasts",
+                "Schedule"
+              ],
+              "description": "Choose the exact date and time a broadcast goes out.",
+              "feature": "Set the date and time a broadcast sends.",
+              "advantage": "You write when you have time and deliver when your audience reads.",
+              "benefit": "Launch emails hit at the right hour even while you sleep.",
+              "promised_land": "Which means your calendar runs the campaign instead of the campaign running you.",
+              "tags": [
+                "schedule",
+                "timing"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Visual email builder",
+          "slug": "visual-email-builder",
+          "route": "/emails/:id/edit",
+          "nav_path": [
+            "Email",
+            "Builder"
+          ],
+          "description": "Drag in text, images, buttons, and reusable blocks to design responsive emails.",
+          "feature": "Build emails by dragging blocks, with a live desktop and mobile preview.",
+          "advantage": "Good-looking emails no longer need a designer or HTML.",
+          "benefit": "Every email looks professional on every phone and inbox.",
+          "promised_land": "Which means your brand looks as serious as the work you do.",
+          "tags": [
+            "builder",
+            "design",
+            "drag and drop",
+            "responsive"
+          ],
+          "screenshot": {
+            "priority": "high",
+            "why": "Builder canvas is the hero visual.",
+            "data_needed": "A branded email with 5+ blocks.",
+            "url_hint": "/emails/new"
+          },
+          "children": []
+        },
+        {
+          "name": "Email templates",
+          "slug": "email-templates",
+          "route": "/templates",
+          "nav_path": [
+            "Email",
+            "Templates"
+          ],
+          "description": "Start from saved layouts and reuse your own designs across broadcasts and sequences.",
+          "feature": "Save any email as a template and start new emails from it.",
+          "advantage": "Your best layout becomes the starting point for every send.",
+          "benefit": "New emails take minutes and still look on brand.",
+          "promised_land": "Which means you spend your time on the message, not the formatting.",
+          "tags": [
+            "templates",
+            "reuse",
+            "design"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Forms",
+      "slug": "forms",
+      "nav_path": [
+        "Forms"
+      ],
+      "summary": "Capture leads with opt-in forms and collect richer answers with Smart Forms.",
+      "features": [
+        {
+          "name": "Opt-in forms",
+          "slug": "opt-in-forms",
+          "route": "/forms",
+          "nav_path": [
+            "Forms",
+            "Opt-in forms"
+          ],
+          "description": "Embeddable and hosted forms that add contacts to lists and tags the moment they sign up.",
+          "feature": "Start from 25 form templates, embed them anywhere, and choose what happens on submit.",
+          "advantage": "Every signup lands on the right list with the right tag automatically.",
+          "benefit": "New leads start their follow-up while they are still interested.",
+          "promised_land": "Which means your traffic turns into an audience you own.",
+          "tags": [
+            "forms",
+            "opt-in",
+            "lead capture",
+            "embed"
+          ],
+          "screenshot": {
+            "priority": "medium",
+            "why": "Template gallery shows breadth.",
+            "data_needed": "Template gallery view.",
+            "url_hint": "/forms/new"
+          },
+          "children": []
+        },
+        {
+          "name": "Smart Forms",
+          "slug": "smart-forms",
+          "route": "/smart-forms",
+          "nav_path": [
+            "Forms",
+            "Smart Forms"
+          ],
+          "description": "Multi-step forms for applications, registrations, intake, and service requests.",
+          "feature": "Build multi-step forms from ten templates with logic, file uploads, and response views.",
+          "advantage": "You collect the full story up front instead of chasing it over email.",
+          "benefit": "Qualified applicants and complete requests arrive ready to act on.",
+          "promised_land": "Which means your calendar fills with the right people, already briefed.",
+          "tags": [
+            "smart forms",
+            "applications",
+            "intake",
+            "multi-step",
+            "surveys"
+          ],
+          "screenshot": {
+            "priority": "high",
+            "why": "Multi-step preview is distinctive.",
+            "data_needed": "An application form with 3 steps.",
+            "url_hint": "/smart-forms/:id/edit"
+          },
+          "children": [
+            {
+              "name": "Conditional logic",
+              "slug": "conditional-logic",
+              "route": "/smart-forms/:id/logic",
+              "nav_path": [
+                "Forms",
+                "Smart Forms",
+                "Logic"
+              ],
+              "description": "Show or skip questions based on earlier answers.",
+              "feature": "Questions appear or skip based on what the person already answered.",
+              "advantage": "Each respondent sees only the questions that apply to them.",
+              "benefit": "More people finish, and the answers you get are relevant.",
+              "promised_land": "Which means one form can qualify every kind of buyer you serve.",
+              "tags": [
+                "logic",
+                "branching",
+                "conditional"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Response views and export",
+              "slug": "response-views",
+              "route": "/smart-forms/:id/responses",
+              "nav_path": [
+                "Forms",
+                "Smart Forms",
+                "Responses"
+              ],
+              "description": "Read every submission in a table or card view and export to a spreadsheet.",
+              "feature": "Browse responses as a table or cards and export them to a spreadsheet.",
+              "advantage": "You review a hundred applications in the time one used to take.",
+              "benefit": "Decisions about who to call next take minutes.",
+              "promised_land": "Which means you spend your energy on the people ready to buy.",
+              "tags": [
+                "responses",
+                "export",
+                "spreadsheet",
+                "csv"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Automations",
+      "slug": "automations",
+      "nav_path": [
+        "Automations"
+      ],
+      "summary": "Trigger, condition, and action rules that move each contact to the right next step.",
+      "features": [
+        {
+          "name": "Visual automation builder",
+          "slug": "visual-automation-builder",
+          "route": "/automations/:id",
+          "nav_path": [
+            "Automations",
+            "Builder"
+          ],
+          "description": "Connect triggers, conditions, waits, and actions on a visual canvas.",
+          "feature": "Draw the path a contact takes: trigger, condition, wait, and action.",
+          "advantage": "You can see every branch of your follow-up on one screen.",
+          "benefit": "The right email goes out because of something the person really did.",
+          "promised_land": "Which means your business keeps selling while you work on something else.",
+          "tags": [
+            "automation",
+            "workflow",
+            "triggers",
+            "canvas"
+          ],
+          "screenshot": {
+            "priority": "high",
+            "why": "Canvas with branches is the most visual screen in the app.",
+            "data_needed": "An automation with a trigger, a condition, a wait, and two emails.",
+            "url_hint": "/automations/:id"
+          },
+          "children": [
+            {
+              "name": "Cross-app triggers",
+              "slug": "cross-app-triggers",
+              "route": "/automations/:id/triggers",
+              "nav_path": [
+                "Automations",
+                "Builder",
+                "Triggers"
+              ],
+              "description": "Start automations from bookings, purchases, webinars, quizzes, invoices, videos, and deals in other The CRM Platform apps.",
+              "feature": "Start an automation when something happens in another The CRM Platform app.",
+              "advantage": "A booking, purchase, or webinar signup can start follow-up with no glue code.",
+              "benefit": "Customers get the next message the moment they act, wherever they acted.",
+              "promised_land": "Which means your whole business behaves like one connected system.",
+              "tags": [
+                "triggers",
+                "integrations",
+                "the crm platform apps",
+                "events"
+              ],
+              "screenshot": null,
+              "children": [
+                {
+                  "name": "Plain-language conditions",
+                  "slug": "plain-language-conditions",
+                  "route": "/automations/:id/conditions",
+                  "nav_path": [
+                    "Automations",
+                    "Builder",
+                    "Conditions"
+                  ],
+                  "description": "Choose the app first, then pick Has or Does not have, Did or Did not, Is or Is not.",
+                  "feature": "Conditions read like sentences: did or did not, has or does not have.",
+                  "advantage": "Anyone on the team can read a rule and know what it does.",
+                  "benefit": "Fewer broken automations and faster changes.",
+                  "promised_land": "Which means your follow-up improves every month instead of gathering dust.",
+                  "tags": [
+                    "conditions",
+                    "rules",
+                    "logic"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sequences",
+          "slug": "sequences",
+          "route": "/sequences",
+          "nav_path": [
+            "Automations",
+            "Sequences"
+          ],
+          "description": "Timed series of emails that a contact moves through one step at a time.",
+          "feature": "Write a series of emails once and set the delay between each one.",
+          "advantage": "Every new subscriber gets your best welcome, every time.",
+          "benefit": "Leads warm up and buy without you writing to each one.",
+          "promised_land": "Which means a signup today can become a customer next week on autopilot.",
+          "tags": [
+            "sequences",
+            "drip",
+            "follow-up",
+            "nurture",
+            "autoresponder"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Integrations",
+      "slug": "integrations",
+      "nav_path": [
+        "Settings",
+        "Integrations"
+      ],
+      "summary": "Connect Mail to the rest of your stack through native links, webhooks, and the API.",
+      "features": [
+        {
+          "name": "Zapier, Make.com, n8n, and Composio",
+          "slug": "automation-platforms",
+          "route": "/settings/integrations",
+          "nav_path": [
+            "Settings",
+            "Integrations"
+          ],
+          "description": "Send and receive contacts and events through the automation platforms you already use.",
+          "feature": "Connect Mail to Zapier, Make.com, n8n, and Composio.",
+          "advantage": "Thousands of other tools can add contacts and start automations.",
+          "benefit": "You keep the tools you like and still run email from one place.",
+          "promised_land": "Which means your stack works together without a developer on call.",
+          "tags": [
+            "zapier",
+            "make",
+            "n8n",
+            "composio",
+            "integrations"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "CRM sync",
+          "slug": "crm-crm-sync",
+          "route": "/settings/integrations/crm",
+          "nav_path": [
+            "Settings",
+            "Integrations",
+            "CRM"
+          ],
+          "description": "Share contacts with CRM by list, tag, segment, pipeline, or stage, with a preview before syncing.",
+          "feature": "Choose contacts by list, tag, segment, or deal stage and sync them with CRM.",
+          "advantage": "Marketing and sales finally look at the same person.",
+          "benefit": "Hot leads become deals, and closed deals start the right follow-up.",
+          "promised_land": "Which means no lead slips through the gap between email and sales.",
+          "tags": [
+            "crm",
+            "crm",
+            "sync",
+            "deals"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Webhooks and API",
+          "slug": "webhooks-and-api",
+          "route": "/settings/api",
+          "nav_path": [
+            "Settings",
+            "API"
+          ],
+          "description": "Push events out with webhooks and manage contacts programmatically with the REST API.",
+          "feature": "Webhooks send events out; the REST API lets your code manage contacts.",
+          "advantage": "Anything your developer can build can talk to Mail.",
+          "benefit": "Custom apps and checkouts feed your email list directly.",
+          "promised_land": "Which means Mail grows with the business instead of limiting it.",
+          "tags": [
+            "api",
+            "webhooks",
+            "developers"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Reports",
+      "slug": "reports",
+      "nav_path": [
+        "Reports"
+      ],
+      "summary": "See delivery, opens, clicks, and automation runs so you know what worked.",
+      "features": [
+        {
+          "name": "Campaign reports",
+          "slug": "campaign-reports",
+          "route": "/reports",
+          "nav_path": [
+            "Reports"
+          ],
+          "description": "Delivery, open, click, and unsubscribe numbers for every broadcast and sequence.",
+          "feature": "Every send reports delivery, opens, clicks, and unsubscribes.",
+          "advantage": "You can see which subject lines and offers really move people.",
+          "benefit": "Each email you send is a little better than the last.",
+          "promised_land": "Which means your list gets more valuable every month you run it.",
+          "tags": [
+            "analytics",
+            "reports",
+            "open rate",
+            "click rate"
+          ],
+          "screenshot": {
+            "priority": "medium",
+            "why": "Charts read well in a screenshot.",
+            "data_needed": "30 days of send history.",
+            "url_hint": "/reports"
+          },
+          "children": []
+        },
+        {
+          "name": "Automation run history",
+          "slug": "run-history",
+          "route": "/automations/:id/runs",
+          "nav_path": [
+            "Automations",
+            "Runs"
+          ],
+          "description": "A log of every contact that entered an automation and what happened at each step.",
+          "feature": "See each contact's path through an automation, step by step.",
+          "advantage": "When something looks off, you can find the exact step that caused it.",
+          "benefit": "You fix problems in minutes and trust your automations again.",
+          "promised_land": "Which means you can hand follow-up to the system and sleep at night.",
+          "tags": [
+            "logs",
+            "debugging",
+            "automation"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "visual-automation-builder",
+    "visual-email-builder",
+    "live-segments",
+    "broadcasts",
+    "smart-forms",
+    "contacts"
+  ],
+  "motion_moments": [
+    {
+      "slug": "visual-automation-builder",
+      "moment": "Drag a condition onto the canvas and connect two email branches."
+    },
+    {
+      "slug": "live-segments",
+      "moment": "Add a rule and watch the matching contact count update."
+    }
+  ]
+}

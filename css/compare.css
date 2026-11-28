@@ -1,0 +1,659 @@
+/* ══════════════════════════════════════════
+   Compare Page — .cmp-
+   ══════════════════════════════════════════ */
+
+/* ── Hero ── */
+.cmp-hero {
+  padding: 10rem 2rem 4rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.cmp-hero::before {
+  content: '';
+  position: absolute;
+  top: -40%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 900px;
+  height: 900px;
+  background: radial-gradient(circle, rgba(108, 99, 255, 0.07) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+.cmp-hero-inner {
+  max-width: 820px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.cmp-label {
+  display: inline-block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+  padding: 0.4rem 1rem;
+  border-radius: 50px;
+  margin-bottom: 1.5rem;
+  background: var(--accent-glow);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+}
+
+.cmp-hero h1 {
+  font-size: clamp(2.25rem, 5.5vw, 3.75rem);
+  font-weight: 800;
+  letter-spacing: -2px;
+  line-height: 1.1;
+  margin-bottom: 1.25rem;
+  color: var(--text);
+}
+
+.cmp-hero h1 span {
+  background: linear-gradient(135deg, var(--accent), #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.cmp-hero-sub {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  max-width: 600px;
+  margin: 0 auto 3rem;
+}
+
+/* ── Savings Cards ── */
+.cmp-hero-savings {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.cmp-saving-card {
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.75rem 2.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.cmp-saving-card.cmp-saving-ours {
+  border-color: var(--accent);
+  background: rgba(108, 99, 255, 0.05);
+}
+
+.cmp-saving-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.cmp-saving-ours .cmp-saving-label {
+  color: var(--accent);
+}
+
+.cmp-saving-amount {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -1px;
+}
+
+.cmp-saving-amount.cmp-old {
+  color: var(--text-muted);
+  text-decoration: line-through;
+  text-decoration-color: rgba(239, 68, 68, 0.5);
+}
+
+.cmp-saving-amount.cmp-new {
+  color: var(--accent);
+}
+
+.cmp-saving-amount small {
+  font-size: 1rem;
+  font-weight: 500;
+  opacity: 0.6;
+}
+
+.cmp-saving-note {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+}
+
+.cmp-saving-vs {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* ── Comparison Table ── */
+.cmp-section {
+  padding: 4rem 2rem 2rem;
+  background: var(--bg);
+}
+
+.cmp-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Table Header */
+.cmp-table-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0;
+  padding: 1.25rem 1.5rem;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: 16px 16px 0 0;
+  position: sticky;
+  top: 72px;
+  z-index: 10;
+}
+
+.cmp-th-feature {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+}
+
+.cmp-th-scale {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.cmp-th-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cmp-logo-img {
+  height: 36px;
+  width: auto;
+}
+
+.cmp-th-scale span {
+  font-size: 0.8rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.cmp-th-old {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.cmp-th-old-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.cmp-th-old span:last-child {
+  font-size: 0.7rem;
+  color: var(--text-dim);
+}
+
+/* Category Headers */
+.cmp-category {
+  border-left: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+}
+
+.cmp-category:last-child {
+  border-bottom: 1px solid var(--border);
+  border-radius: 0 0 16px 16px;
+  overflow: hidden;
+}
+
+.cmp-cat-header {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 1rem 1.5rem;
+  background: var(--bg-alt);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.cmp-cat-header svg {
+  color: var(--accent);
+}
+
+.cmp-exclusive {
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--accent), #a78bfa);
+  color: #fff;
+  padding: 0.2rem 0.6rem;
+  border-radius: 20px;
+  margin-left: 0.5rem;
+}
+
+/* Category: AI special styling */
+.cmp-category-ai .cmp-cat-header {
+  background: rgba(108, 99, 255, 0.05);
+}
+
+.cmp-category-ai .cmp-row .cmp-scale {
+  color: var(--accent);
+}
+
+/* Rows */
+.cmp-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.15s;
+}
+
+.cmp-row:hover {
+  background: rgba(108, 99, 255, 0.02);
+}
+
+.cmp-category:last-child .cmp-row:last-child {
+  border-bottom: none;
+}
+
+.cmp-feature {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+}
+
+.cmp-scale {
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.cmp-old-val {
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+/* Check / X / NA icons */
+.cmp-check::before {
+  content: '✓';
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: rgba(16, 185, 129, 0.1);
+  color: #10b981;
+  font-size: 0.7rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.cmp-x::before {
+  content: '✕';
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+  font-size: 0.65rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.cmp-na::before {
+  content: '—';
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: rgba(156, 163, 175, 0.1);
+  color: #9ca3af;
+  font-size: 0.75rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.cmp-competitor {
+  font-size: 0.78rem;
+  color: var(--text-dim);
+  opacity: 0.7;
+}
+
+/* ── Total Value CTA ── */
+.cmp-cta-section {
+  padding: 4rem 2rem;
+  background: var(--bg);
+}
+
+.cmp-cta-inner {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  background: var(--bg-alt);
+  border: 2px solid var(--accent);
+  border-radius: 24px;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.cmp-cta-value,
+.cmp-cta-offer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.cmp-cta-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.cmp-cta-old-price {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--text-muted);
+  text-decoration: line-through;
+  text-decoration-color: rgba(239, 68, 68, 0.5);
+  letter-spacing: -1px;
+}
+
+.cmp-cta-old-price small {
+  font-size: 1rem;
+  font-weight: 500;
+  opacity: 0.6;
+}
+
+.cmp-cta-divider {
+  width: 60px;
+  height: 2px;
+  background: var(--border);
+  border-radius: 1px;
+}
+
+.cmp-cta-yours {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.cmp-cta-price {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--accent);
+  letter-spacing: -2px;
+}
+
+.cmp-cta-price small {
+  font-size: 1.25rem;
+  font-weight: 500;
+  opacity: 0.6;
+}
+
+.cmp-cta-btn {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  padding: 1rem 2.5rem;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.cmp-cta-btn:hover {
+  background: #5a52e0;
+  transform: translateY(-2px);
+}
+
+.cmp-cta-note {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+}
+
+/* ── FAQ ── */
+.cmp-faq-section {
+  padding: 4rem 2rem 5rem;
+  background: var(--bg-alt);
+}
+
+.cmp-faq-inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.cmp-faq-inner h2 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--text);
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.cmp-faq-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.cmp-faq {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.cmp-faq h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.75rem;
+}
+
+.cmp-faq p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+/* ── What The CRM Platform Replaces ── */
+.cmp-replaces-section {
+  padding: 5rem 2rem;
+  background: var(--bg);
+}
+
+.cmp-replaces-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.cmp-replaces-inner h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 0.75rem;
+}
+
+.cmp-replaces-sub {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  margin-bottom: 3rem;
+  line-height: 1.6;
+}
+
+.cmp-replaces-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.25rem;
+  text-align: left;
+}
+
+.cmp-replace-card {
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.5rem;
+  transition: border-color 0.2s;
+}
+
+.cmp-replace-card:hover {
+  border-color: var(--accent);
+}
+
+.cmp-replace-header {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.75rem;
+}
+
+.cmp-replace-header .app-logo-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cmp-replace-header .app-logo-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.cmp-replace-header h4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0;
+}
+
+.cmp-replaces-tag {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+  color: var(--text-dim);
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.cmp-replace-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.cmp-replace-card li {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .cmp-hero { padding: 7rem 1.5rem 3rem; }
+  .cmp-hero-savings { flex-direction: column; gap: 1rem; }
+  .cmp-saving-card { padding: 1.25rem 2rem; }
+  .cmp-saving-vs { display: none; }
+
+  .cmp-section { padding: 2rem 1rem 1rem; }
+
+  .cmp-table-header {
+    grid-template-columns: 1fr 1fr;
+    border-radius: 12px 12px 0 0;
+  }
+  .cmp-th-feature { display: none; }
+
+  .cmp-row {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    padding: 1rem 1.25rem;
+  }
+
+  .cmp-feature {
+    font-weight: 700;
+    font-size: 0.85rem;
+  }
+
+  .cmp-scale,
+  .cmp-old-val {
+    justify-content: flex-start;
+    text-align: left;
+    font-size: 0.8rem;
+  }
+
+  .cmp-faq-grid { grid-template-columns: 1fr; }
+
+  .cmp-replaces-grid { grid-template-columns: 1fr; }
+  .cmp-replaces-section { padding: 3rem 1.5rem; }
+
+  .cmp-cta-inner { padding: 2rem 1.5rem; }
+  .cmp-cta-old-price { font-size: 2rem; }
+  .cmp-cta-price { font-size: 2.75rem; }
+}

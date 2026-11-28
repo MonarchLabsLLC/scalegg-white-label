@@ -1,0 +1,2975 @@
+{
+  "app": "Invoices",
+  "slug": "invoices",
+  "site_page": "/invoices/",
+  "tagline": "Send the bill. Take the payment. Know what happened.",
+  "elevator_pitch": "Invoices builds branded invoices from saved customers and products, emails them with a View & Pay button, and tracks every payment in one ledger. Add recurring billing, a virtual terminal, and a hosted payment form when your account has them. Fees are simple: a small fee applies only when a client pays you online.",
+  "in_app_guide_route": "/user-guide",
+  "areas": [
+    {
+      "name": "Getting Started",
+      "slug": "getting-started",
+      "nav_path": "Home page > Sign up / Sign in",
+      "summary": "One The CRM Platform login and a short business profile. Then you are ready to bill.",
+      "features": [
+        {
+          "name": "Account Signup",
+          "slug": "account-signup",
+          "route": "/signup",
+          "nav_path": "Home page > Sign up",
+          "description": "Create your Invoices account with name, email, and password.",
+          "feature": "An account from one short form. You pay a small fee only when a client pays you online.",
+          "advantage": "You start billing today, straight from sign-up.",
+          "benefit": "You send real invoices within minutes of signing up.",
+          "promised_land": "Which means the first money that moves is money coming in to you, not going out.",
+          "tags": [
+            "signup",
+            "account",
+            "pricing"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform Single Sign-On",
+          "slug": "sso-sign-in",
+          "route": "/login",
+          "nav_path": "Home page > Sign in > Sign in with SSO",
+          "description": "Sign in with your existing The CRM Platform login. No second account.",
+          "feature": "One The CRM Platform login opens Invoices. Access is added on its own.",
+          "advantage": "No new password. No second signup form.",
+          "benefit": "You hop from your CRM or calendar straight into billing.",
+          "promised_land": "Which means you never stand at a login screen trying to remember which password goes with which app.",
+          "tags": [
+            "sso",
+            "login",
+            "the crm platform",
+            "keycloak"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Business Profile Setup",
+          "slug": "business-profile-onboarding",
+          "route": "/keycloak-onboarding",
+          "nav_path": "First sign-in > Set up your account",
+          "description": "First-run form for name, phone, company, country, and business address.",
+          "feature": "A short form on first sign-in collects the details your invoices need. International addresses welcome.",
+          "advantage": "Your company details are captured once, up front.",
+          "benefit": "Every invoice goes out with the right name and address from day one.",
+          "promised_land": "Which means your first invoice looks like it came from an established business, not a side project.",
+          "tags": [
+            "onboarding",
+            "profile",
+            "address",
+            "international"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "First 15 Minutes Checklist",
+          "slug": "first-15-minutes",
+          "route": "/user-guide#getting-started",
+          "nav_path": "User Guide > Getting Started",
+          "description": "Six-step path: company, invoice style, payments, first customer, first product, first invoice.",
+          "feature": "A clear order of setup steps, written in plain words.",
+          "advantage": "No wandering through settings wondering what matters.",
+          "benefit": "You finish setup in one sitting.",
+          "promised_land": "Which means your first invoice is out the door before your coffee gets cold.",
+          "tags": [
+            "setup",
+            "checklist",
+            "quick start"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Workspace & Navigation",
+      "slug": "workspace-navigation",
+      "nav_path": "Sidebar / Top bar",
+      "summary": "A calm, grouped menu, a top bar that shows where you are, and a mobile bar for billing on the go.",
+      "features": [
+        {
+          "name": "Grouped Sidebar",
+          "slug": "grouped-sidebar",
+          "route": "/app",
+          "nav_path": "Sidebar",
+          "description": "Menu grouped into Operate, Catalogue & forms, Analysis, Configure, and Admin.",
+          "feature": "Menu items sit in groups by job. Each person sees only what their role allows.",
+          "advantage": "Staff are not faced with screens they cannot use.",
+          "benefit": "Everyone finds their work fast.",
+          "promised_land": "Which means new hires find their way around on day one without a tour.",
+          "tags": [
+            "navigation",
+            "sidebar",
+            "menu",
+            "roles"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Collapse Menu",
+              "slug": "collapse-sidebar",
+              "route": "/app",
+              "nav_path": "Sidebar > Collapse",
+              "description": "Shrink the menu to icons.",
+              "feature": "One click turns the menu into a slim icon strip.",
+              "advantage": "More room for tables and invoices.",
+              "benefit": "Wide lists fit on a laptop screen.",
+              "promised_land": "Which means you read a full invoice list without sideways scrolling.",
+              "tags": [
+                "collapse",
+                "sidebar",
+                "layout"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Client Services Suite Menu",
+          "slug": "suite-apps-nav",
+          "route": "/app",
+          "nav_path": "Sidebar > Client Services Suite",
+          "description": "Links to CRM, Lead Finder, Projects, Calendar, Invoices, and Documents.",
+          "feature": "Your sales, project, calendar, contract, and billing apps sit in one expandable menu.",
+          "advantage": "Jump from a deal to its invoice in one click.",
+          "benefit": "Your client work runs as one flow, not six tabs.",
+          "promised_land": "Which means you go from signed deal to sent invoice without hunting for a bookmark.",
+          "tags": [
+            "suite",
+            "sales suite",
+            "documents",
+            "calendar",
+            "cross-app"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Top Bar & Breadcrumbs",
+          "slug": "top-bar",
+          "route": "/app",
+          "nav_path": "Top bar",
+          "description": "Shows where you are, a greeting with today's date, a ? help button, and The CRM Platform app launcher.",
+          "feature": "The top bar always shows your place and one click to help.",
+          "advantage": "You never feel lost deep in a screen.",
+          "benefit": "Help is always one click away.",
+          "promised_land": "Which means a question gets answered in seconds instead of waiting on a support ticket.",
+          "tags": [
+            "breadcrumbs",
+            "help",
+            "app launcher",
+            "top bar"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Mobile Bottom Bar",
+          "slug": "mobile-bottom-nav",
+          "route": "/app",
+          "nav_path": "Phone > Bottom bar",
+          "description": "Five main screens on a bar along the bottom, with More for the full menu.",
+          "feature": "The app reshapes for phones with thumb-reach buttons.",
+          "advantage": "Check invoices and payments from anywhere.",
+          "benefit": "You handle billing between jobs, not only at your desk.",
+          "promised_land": "Which means you can see who paid while standing in line for lunch.",
+          "tags": [
+            "mobile",
+            "responsive",
+            "phone"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Focus Mode",
+          "slug": "focus-mode",
+          "route": "/app/invoices/new",
+          "nav_path": "Invoices > Create Invoice",
+          "description": "Menu hides while creating an invoice. A 1 Invoice > 2 Preview > 3 Send step bar shows progress.",
+          "feature": "Distractions go away while you build a bill. A step bar shows how far along you are.",
+          "advantage": "Fewer mistakes on the thing that gets you paid.",
+          "benefit": "You finish invoices in one clean pass.",
+          "promised_land": "Which means you stop sending corrected invoices with an embarrassed \"sorry, use this one\" note.",
+          "tags": [
+            "focus",
+            "steps",
+            "wizard"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Test Mode Banner",
+          "slug": "test-mode-banner",
+          "route": "/app",
+          "nav_path": "Top of page > Test mode",
+          "description": "Banner shows when payments are simulated, with a Go live button.",
+          "feature": "A clear banner tells you when no real money is moving.",
+          "advantage": "You practice safely and never confuse a test with a real charge.",
+          "benefit": "You know exactly when you are live.",
+          "promised_land": "Which means you never tell a client they were charged when they were not.",
+          "tags": [
+            "test mode",
+            "sandbox",
+            "go live"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Dashboard",
+      "slug": "dashboard",
+      "nav_path": "Sidebar > Operate > Dashboard",
+      "summary": "Money in, money owed, and what needs attention, across five tabs.",
+      "features": [
+        {
+          "name": "Business Dashboard",
+          "slug": "dashboard",
+          "route": "/app",
+          "nav_path": "Sidebar > Operate > Dashboard",
+          "description": "Home screen with revenue, owed money, and alerts across five tabs.",
+          "feature": "One screen answers: what came in, what is owed, what needs me.",
+          "advantage": "No spreadsheet to build every Monday.",
+          "benefit": "You know where your cash stands in seconds.",
+          "promised_land": "Which means you stop lying awake wondering if payroll is covered.",
+          "tags": [
+            "dashboard",
+            "overview",
+            "cash",
+            "revenue"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Charts, status counts, and recent payments make the whole product click in one frame.",
+            "data_needed": "A few months of paid, pending, and overdue invoices across 10+ customers with realistic amounts.",
+            "url_hint": "/app"
+          },
+          "children": [
+            {
+              "name": "Overview Tab",
+              "slug": "dashboard-overview",
+              "route": "/app",
+              "nav_path": "Dashboard > Overview",
+              "description": "Revenue trends, invoice status, recent activity, and recent payments.",
+              "feature": "Trend line, status mix, and latest payments in one view.",
+              "advantage": "You spot a slow month before it hurts.",
+              "benefit": "You act early, not late.",
+              "promised_land": "Which means a dip becomes a phone call to a client, not a panic at month end.",
+              "tags": [
+                "overview",
+                "trends",
+                "activity"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Financial Tab",
+              "slug": "dashboard-financial",
+              "route": "/app",
+              "nav_path": "Dashboard > Financial",
+              "description": "Financial summary, revenue breakdown, cash-flow projection, aged receivables, and sales tax.",
+              "feature": "Cash-flow projection and aged receivables sit next to your revenue.",
+              "advantage": "You see what is coming and what is late.",
+              "benefit": "You plan spending on real numbers.",
+              "promised_land": "Which means you buy the new equipment knowing the money is really there.",
+              "tags": [
+                "cash flow",
+                "receivables",
+                "sales tax",
+                "financial"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Cash-flow projection and aging buckets look like real finance software.",
+                "data_needed": "Invoices spread across 0-30, 31-60, 61-90+ days past due; taxable line items.",
+                "url_hint": "/app"
+              },
+              "children": []
+            },
+            {
+              "name": "Operations Tab",
+              "slug": "dashboard-operations",
+              "route": "/app",
+              "nav_path": "Dashboard > Operations",
+              "description": "Payment success and failure rates, failure reasons, processing time, and payment method mix.",
+              "feature": "See why payments fail and how fast invoices get paid.",
+              "advantage": "You fix the leaks in your payment flow.",
+              "benefit": "More invoices turn into deposits.",
+              "promised_land": "Which means fewer awkward \"your card didn't go through\" emails.",
+              "tags": [
+                "payment health",
+                "failures",
+                "operations"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Customers Tab",
+              "slug": "dashboard-customers",
+              "route": "/app",
+              "nav_path": "Dashboard > Customers",
+              "description": "Top customers, lifetime value, retention, average days to pay, and on-time rate.",
+              "feature": "Each client's value and payment habits, ranked.",
+              "advantage": "You know who pays well and who drags.",
+              "benefit": "You spend your time on the best clients.",
+              "promised_land": "Which means you can say yes to the clients who pay on time and set firmer terms for the rest.",
+              "tags": [
+                "customers",
+                "lifetime value",
+                "retention",
+                "days to pay"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Products Tab & Restock",
+              "slug": "dashboard-products",
+              "route": "/app",
+              "nav_path": "Dashboard > Products",
+              "description": "Top products by revenue or orders, profit margins, inventory health, and one-click Restock.",
+              "feature": "Best sellers, margins, and low stock side by side, with Restock right there.",
+              "advantage": "You know what earns and what is running out.",
+              "benefit": "You never sell something you do not have.",
+              "promised_land": "Which means no refund emails because the shelf was empty.",
+              "tags": [
+                "products",
+                "margins",
+                "inventory",
+                "restock"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Time Period Picker",
+          "slug": "dashboard-time-period",
+          "route": "/app",
+          "nav_path": "Dashboard > Time period",
+          "description": "Switch every chart to This Week, Month, Quarter, Year, or a rolling range.",
+          "feature": "One control changes every chart at once.",
+          "advantage": "Compare periods without rebuilding reports.",
+          "benefit": "You answer \"how did we do?\" in one click.",
+          "promised_land": "Which means your accountant's question gets answered on the call, not a day later.",
+          "tags": [
+            "date range",
+            "filter",
+            "period"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Quick Actions",
+          "slug": "dashboard-quick-actions",
+          "route": "/app",
+          "nav_path": "Dashboard > Quick actions",
+          "description": "Create Invoice, Collect Payment, Invite Teammate, and View Reports buttons.",
+          "feature": "Your four most common jobs sit on the home screen.",
+          "advantage": "Start any core task in one click.",
+          "benefit": "Less clicking, more billing.",
+          "promised_land": "Which means the gap between finishing a job and billing for it shrinks to a minute.",
+          "tags": [
+            "shortcuts",
+            "quick actions"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Notifications Bell",
+          "slug": "dashboard-notifications",
+          "route": "/app",
+          "nav_path": "Dashboard > Bell icon",
+          "description": "A list of recent alerts.",
+          "feature": "Recent events collect in one list.",
+          "advantage": "You catch what changed without digging.",
+          "benefit": "Nothing important slips by.",
+          "promised_land": "Which means you hear about a failed payment from Invoices, not from an angry client.",
+          "tags": [
+            "alerts",
+            "notifications"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Invoices",
+      "slug": "invoices",
+      "nav_path": "Sidebar > Operate > Invoices",
+      "summary": "Every invoice you have sent, with search, filters, and one-click actions.",
+      "features": [
+        {
+          "name": "Invoice List",
+          "slug": "invoice-list",
+          "route": "/app/invoices",
+          "nav_path": "Sidebar > Operate > Invoices",
+          "description": "All invoices in Standard and Recurring tabs, with status and actions.",
+          "feature": "Every bill, its status, and every action in one table.",
+          "advantage": "No more guessing who has paid.",
+          "benefit": "You chase the right people at the right time.",
+          "promised_land": "Which means you stop sending \"just checking in\" emails to clients who already paid.",
+          "tags": [
+            "invoices",
+            "list",
+            "status",
+            "table"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Status pills (Paid, Pending, Overdue) across a full table show control at a glance.",
+            "data_needed": "20+ invoices with mixed statuses, real client names, varied amounts, a few Autopay tags.",
+            "url_hint": "/app/invoices"
+          },
+          "children": [
+            {
+              "name": "Standard Tab",
+              "slug": "invoices-standard-tab",
+              "route": "/app/invoices",
+              "nav_path": "Invoices > Standard",
+              "description": "One-time invoices.",
+              "feature": "One-time bills sit in their own tab.",
+              "advantage": "Clean view of project and one-off work.",
+              "benefit": "You find a single job's bill fast.",
+              "promised_land": "Which means a client asking \"what was that charge?\" gets an answer in seconds.",
+              "tags": [
+                "standard",
+                "one-time"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Recurring Tab",
+              "slug": "invoices-recurring-tab",
+              "route": "/app/invoices?tab=recurring",
+              "nav_path": "Invoices > Recurring",
+              "description": "Recurring invoice templates.",
+              "feature": "Repeat billing plans live apart from one-time bills.",
+              "advantage": "You see every retainer in one place.",
+              "benefit": "Your steady income is easy to review.",
+              "promised_land": "Which means you know your baseline monthly income without adding it up by hand.",
+              "tags": [
+                "recurring",
+                "templates",
+                "retainers"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Search & Status Filter",
+              "slug": "invoice-search-filter",
+              "route": "/app/invoices",
+              "nav_path": "Invoices > Search / Status",
+              "description": "Search by number, customer, or amount. Filter All, Paid, Pending, Overdue.",
+              "feature": "Type a name or amount and the list narrows as you type.",
+              "advantage": "Find any invoice in seconds.",
+              "benefit": "Overdue bills stand out on command.",
+              "promised_land": "Which means Friday collections take ten minutes, not an afternoon.",
+              "tags": [
+                "search",
+                "filter",
+                "overdue"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "More Filters",
+              "slug": "invoice-more-filters",
+              "route": "/app/invoices",
+              "nav_path": "Invoices > More Filters",
+              "description": "Custom date range, amount range, and invoice type.",
+              "feature": "Stack date, amount, and type filters.",
+              "advantage": "Pull exactly the slice you need.",
+              "benefit": "Answer tight questions without a spreadsheet.",
+              "promised_land": "Which means \"show me every unpaid bill over $1,000 from last quarter\" is one click away.",
+              "tags": [
+                "date range",
+                "amount range",
+                "advanced filter"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Paging & Refresh",
+              "slug": "invoice-paging",
+              "route": "/app/invoices",
+              "nav_path": "Invoices > Page controls",
+              "description": "Page size, First/Previous/Next/Last, and Refresh.",
+              "feature": "Big lists stay fast and easy to move through.",
+              "advantage": "No slow, endless scrolling.",
+              "benefit": "The list keeps up as you grow.",
+              "promised_land": "Which means year three with a thousand invoices feels as quick as week one.",
+              "tags": [
+                "pagination",
+                "refresh"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Autopay Tag",
+              "slug": "invoice-autopay-tag",
+              "route": "/app/invoices",
+              "nav_path": "Invoices > Autopay",
+              "description": "Invoices marked Autopay charge the customer's saved method on their own.",
+              "feature": "Autopay bills are marked so you know they will collect themselves.",
+              "advantage": "You skip chasing those clients.",
+              "benefit": "Fewer late payments.",
+              "promised_land": "Which means some of your clients pay you without anyone lifting a finger.",
+              "tags": [
+                "autopay",
+                "saved card"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Invoice Actions",
+          "slug": "invoice-actions",
+          "route": "/app/invoices",
+          "nav_path": "Invoices > Actions column",
+          "description": "View, open payment page, edit, download, send, refund, and delete from each row.",
+          "feature": "Every action on an invoice sits right on its row.",
+          "advantage": "No opening and closing screens to do one thing.",
+          "benefit": "Billing chores take seconds.",
+          "promised_land": "Which means admin time goes back to paid work.",
+          "tags": [
+            "actions",
+            "row actions"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "View Invoice & Activity Timeline",
+              "slug": "invoice-activity-timeline",
+              "route": "/app/invoices",
+              "nav_path": "Invoices > Actions > View invoice",
+              "description": "Preview with a timeline of created, sent, viewed, and paid events.",
+              "feature": "See when the client opened the invoice, not just whether it was sent.",
+              "advantage": "You know if a bill was seen or ignored.",
+              "benefit": "Follow-up calls come with facts.",
+              "promised_land": "Which means you can say \"I see you opened it Tuesday\" instead of hearing \"I never got it.\"",
+              "tags": [
+                "timeline",
+                "viewed",
+                "history",
+                "audit"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "A timeline beside the invoice proves you can see when a client opened it.",
+                "data_needed": "An invoice with created, sent, viewed, and paid events on separate days.",
+                "url_hint": "/app/invoices"
+              },
+              "children": []
+            },
+            {
+              "name": "View Payment Page",
+              "slug": "invoice-view-payment-page",
+              "route": "/pay/:invoiceId",
+              "nav_path": "Invoices > Actions > View payment page",
+              "description": "Open the exact page your customer uses to pay.",
+              "feature": "Check the client's view before they do.",
+              "advantage": "No surprises on the client side.",
+              "benefit": "You send with confidence.",
+              "promised_land": "Which means you never learn about a problem from a confused client.",
+              "tags": [
+                "payment page",
+                "customer view"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Edit Invoice",
+              "slug": "invoice-edit",
+              "route": "/app/invoices/edit/:id",
+              "nav_path": "Invoices > Actions > Edit invoice",
+              "description": "Change any unpaid invoice. Paid invoices are locked.",
+              "feature": "Fix unpaid bills freely; paid ones stay locked so your records stay true.",
+              "advantage": "Mistakes get fixed, history stays clean.",
+              "benefit": "Your books match what really happened.",
+              "promised_land": "Which means tax time does not start with untangling edited paid invoices.",
+              "tags": [
+                "edit",
+                "locked",
+                "paid"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Mark paid",
+              "slug": "invoice-mark-paid",
+              "route": "/app/invoices/edit/:id",
+              "nav_path": "Edit invoice > Mark paid",
+              "description": "For an invoice paid by check, cash, or bank transfer, click Mark paid below Save as draft. Pick the date you were paid and add a reference if you like.",
+              "feature": "The invoice turns Paid and the payment shows in history. No card is charged and no email goes out.",
+              "advantage": "Your records match money that came in outside the app.",
+              "benefit": "Reports and reminders stay correct.",
+              "promised_land": "Which means a client who paid by check never gets a 'you're overdue' reminder.",
+              "tags": [
+                "mark paid",
+                "manual payment",
+                "check",
+                "cash"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Download PDF",
+              "slug": "invoice-download-pdf",
+              "route": "/app/invoices",
+              "nav_path": "Invoices > Actions > Download invoice",
+              "description": "Save any invoice as a PDF.",
+              "feature": "A clean PDF copy in one click.",
+              "advantage": "Attach it, print it, or file it.",
+              "benefit": "You have a portable record for anyone who asks.",
+              "promised_land": "Which means the client whose finance team \"needs a PDF\" gets it in five seconds.",
+              "tags": [
+                "pdf",
+                "download",
+                "export"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Send / Resend Invoice",
+              "slug": "invoice-send-resend",
+              "route": "/app/invoices",
+              "nav_path": "Invoices > Actions > Send Invoice",
+              "description": "Email the invoice, or send it again.",
+              "feature": "Resend with one click, no rebuilding.",
+              "advantage": "Reminders take no effort.",
+              "benefit": "Late payers get nudged on time.",
+              "promised_land": "Which means you remind a client without writing a single awkward sentence.",
+              "tags": [
+                "send",
+                "resend",
+                "reminder",
+                "email"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Refund Invoice",
+              "slug": "invoice-refund",
+              "route": "/app/invoices",
+              "nav_path": "Invoices > Actions > Refund invoice",
+              "description": "Refund a paid invoice through the payment gateway after you confirm.",
+              "feature": "Refund from the invoice itself. The record updates with it.",
+              "advantage": "No logging into a separate processor to give money back.",
+              "benefit": "Refunds are fast and on the record.",
+              "promised_land": "Which means an unhappy client gets their money back today and leaves still respecting you.",
+              "tags": [
+                "refund",
+                "gateway"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Delete Invoice",
+              "slug": "invoice-delete",
+              "route": "/app/invoices",
+              "nav_path": "Invoices > Actions > Delete invoice",
+              "description": "Remove an invoice after confirming.",
+              "feature": "Unwanted invoices go away with a safety check.",
+              "advantage": "Your list stays clean.",
+              "benefit": "Only real bills stay on the books.",
+              "promised_land": "Which means your owed-money total is a number you can trust.",
+              "tags": [
+                "delete",
+                "cleanup"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Create & Send Invoice",
+      "slug": "invoice-builder",
+      "nav_path": "Sidebar > Operate > Invoices > Create Invoice",
+      "summary": "A three-step builder: fill in the invoice, preview it, then email it.",
+      "features": [
+        {
+          "name": "Invoice Builder",
+          "slug": "invoice-builder",
+          "route": "/app/invoices/new",
+          "nav_path": "Invoices > Create Invoice",
+          "description": "Three-step flow: 1 Invoice, 2 Preview, 3 Send. Start from Invoices, the Dashboard, or a customer.",
+          "feature": "Build, check, and send in one guided flow. Nothing sends until you say so.",
+          "advantage": "A professional invoice in minutes.",
+          "benefit": "You bill the same day the work is done.",
+          "promised_land": "Which means you get paid for this week's work this week.",
+          "tags": [
+            "create invoice",
+            "builder",
+            "wizard"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The core of the product: customer, line items, and a live-updating totals panel.",
+            "data_needed": "A named customer, 3-4 line items with quantities, tax, and a visible total due.",
+            "url_hint": "/app/invoices/new"
+          },
+          "children": [
+            {
+              "name": "Customer Picker",
+              "slug": "builder-customer",
+              "route": "/app/invoices/new",
+              "nav_path": "Create Invoice > Customer Information",
+              "description": "Pick an existing customer or add a new one inline.",
+              "feature": "Pick a saved client or add one without leaving the invoice.",
+              "advantage": "No retyping addresses.",
+              "benefit": "Every invoice lands on the right client.",
+              "promised_land": "Which means you never send Bob's bill to Bill.",
+              "tags": [
+                "customer",
+                "select",
+                "add inline"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Invoice Details",
+              "slug": "builder-details",
+              "route": "/app/invoices/new",
+              "nav_path": "Create Invoice > Invoice Details",
+              "description": "Auto-numbered invoice, invoice date, due date, payment terms, and optional P.O. number.",
+              "feature": "Numbers fill in by themselves. Terms and due dates are one pick.",
+              "advantage": "No numbering mix-ups.",
+              "benefit": "Your records line up with your client's purchase orders.",
+              "promised_land": "Which means big clients' accounts-payable teams process you without kicking it back.",
+              "tags": [
+                "invoice number",
+                "due date",
+                "terms",
+                "po number"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Line Items",
+              "slug": "builder-line-items",
+              "route": "/app/invoices/new",
+              "nav_path": "Create Invoice > Line Items > Add Item",
+              "description": "Add items from your catalogue or type them. Quantity, price, and tax; totals update as you type.",
+              "feature": "Pull saved items in one click. Math is done for you, live.",
+              "advantage": "No calculator. No math errors.",
+              "benefit": "Every total is right the first time.",
+              "promised_land": "Which means you never have to eat a mistake because you under-billed.",
+              "tags": [
+                "line items",
+                "products",
+                "tax",
+                "totals"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "Totals recalculating as items are added is the most satisfying moment in the app.",
+                "data_needed": "Catalogue with 5+ products and services; one taxable and one non-taxable item.",
+                "url_hint": "/app/invoices/new"
+              },
+              "children": []
+            },
+            {
+              "name": "Discount lines",
+              "slug": "builder-discount-lines",
+              "route": "/app/invoices/new",
+              "nav_path": "Create Invoice > Line Items > negative price",
+              "description": "Add a line with a negative price, like -25.00, to take money off. You can save a discount as a product and reuse it.",
+              "feature": "The discount lowers the subtotal, and can lower the taxed amount too. The total must stay above zero.",
+              "advantage": "Offer deals right on the invoice.",
+              "benefit": "Clients see exactly what they saved.",
+              "promised_land": "Which means the loyal-client discount shows up in writing, not in a side email.",
+              "tags": [
+                "discount",
+                "line items",
+                "negative price"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Payment Methods per Invoice",
+              "slug": "builder-payment-methods",
+              "route": "/app/invoices/new",
+              "nav_path": "Create Invoice > Payment Methods",
+              "description": "Choose which methods the customer may use, like Credit Card and ACH.",
+              "feature": "Decide per invoice how each client may pay.",
+              "advantage": "Steer big bills to bank transfer, small ones to card.",
+              "benefit": "You keep more of every payment.",
+              "promised_land": "Which means a large invoice does not quietly lose a chunk to card fees.",
+              "tags": [
+                "credit card",
+                "ach",
+                "payment options"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "AutoPay Toggle",
+              "slug": "builder-autopay",
+              "route": "/app/invoices/new",
+              "nav_path": "Create Invoice > Payment Methods > AutoPay",
+              "description": "Charge the customer's saved payment method automatically.",
+              "feature": "The invoice collects itself from a saved card or bank account.",
+              "advantage": "No waiting on the client to click Pay.",
+              "benefit": "Cash arrives on time.",
+              "promised_land": "Which means you stop being the person who has to ask for money.",
+              "tags": [
+                "autopay",
+                "automatic",
+                "saved method"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Notes, Terms & Footer",
+              "slug": "builder-notes",
+              "route": "/app/invoices/new",
+              "nav_path": "Create Invoice > Notes & Additional Information",
+              "description": "Customer-facing notes, terms, and footer text.",
+              "feature": "Put thank-yous, terms, and instructions right on the bill.",
+              "advantage": "Clients know the rules before they pay.",
+              "benefit": "Fewer disputes and questions.",
+              "promised_land": "Which means \"you never told me about the late fee\" stops being a conversation.",
+              "tags": [
+                "notes",
+                "terms",
+                "footer"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Summary Panel",
+              "slug": "builder-summary",
+              "route": "/app/invoices/new",
+              "nav_path": "Create Invoice > Summary",
+              "description": "Subtotal, tax, and total due, always visible.",
+              "feature": "The totals sit in view the whole time.",
+              "advantage": "You see the number before the client does.",
+              "benefit": "No surprises on either side.",
+              "promised_land": "Which means you hit send knowing the number is exactly what you meant.",
+              "tags": [
+                "summary",
+                "subtotal",
+                "total"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Invoice Preview",
+          "slug": "invoice-preview",
+          "route": "/app/invoices/preview",
+          "nav_path": "Create Invoice > 2 Preview",
+          "description": "See exactly what the customer will see, with Back to Edit.",
+          "feature": "A true client-eye view before anything is sent.",
+          "advantage": "Catch typos and wrong totals first.",
+          "benefit": "Every invoice looks polished.",
+          "promised_land": "Which means your invoice makes you look like the professional you are.",
+          "tags": [
+            "preview",
+            "review",
+            "check"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A fully branded invoice with logo, colors, and line items sells the look instantly.",
+            "data_needed": "Company logo, brand colors set, 3-4 line items, notes, and terms filled in.",
+            "url_hint": "/app/invoices/preview"
+          },
+          "children": []
+        },
+        {
+          "name": "Send Invoice Email",
+          "slug": "invoice-send-email",
+          "route": "/app/invoices/email",
+          "nav_path": "Create Invoice > 3 Send",
+          "description": "Edit recipient, subject, and formatted body, then Send Email or Save as Draft. Email has a View & Pay button.",
+          "feature": "Write the email right there. It carries a View & Pay button to the payment page.",
+          "advantage": "One click from inbox to payment for your client.",
+          "benefit": "Clients pay faster.",
+          "promised_land": "Which means the time between \"sent\" and \"paid\" shrinks from weeks to days.",
+          "tags": [
+            "email",
+            "send",
+            "draft",
+            "rich text"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Email composer with a pay button shows the path from inbox to paid.",
+            "data_needed": "Pre-filled subject and body with the client's name and the invoice total.",
+            "url_hint": "/app/invoices/email"
+          },
+          "children": [
+            {
+              "name": "Save as Draft",
+              "slug": "invoice-save-draft",
+              "route": "/app/invoices/email",
+              "nav_path": "Create Invoice > 3 Send > Save as Draft",
+              "description": "Keep the invoice for later without sending.",
+              "feature": "Park an invoice and come back.",
+              "advantage": "Nothing goes out half-done.",
+              "benefit": "You send when the timing is right.",
+              "promised_land": "Which means you can build the bill tonight and send it at 9 a.m. when it gets noticed.",
+              "tags": [
+                "draft",
+                "later"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Recurring Invoices",
+      "slug": "recurring-invoices",
+      "nav_path": "Sidebar > Operate > Invoices > Recurring",
+      "summary": "Set a billing schedule once. Invoices generate and can charge on their own.",
+      "features": [
+        {
+          "name": "Recurring Invoice Template",
+          "slug": "recurring-template",
+          "route": "/app/invoices/new",
+          "nav_path": "Invoices > Create Invoice > Recurring Invoice",
+          "description": "Build an invoice once and bill it on a schedule.",
+          "feature": "One template sends every cycle. No rebuilding the same bill each month.",
+          "advantage": "Retainers and subscriptions bill themselves.",
+          "benefit": "Steady, predictable income.",
+          "promised_land": "Which means the first of the month is just another day, not billing day.",
+          "tags": [
+            "recurring",
+            "subscription",
+            "retainer",
+            "template"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Payment Schedule",
+              "slug": "recurring-schedule",
+              "route": "/app/invoices/new",
+              "nav_path": "Recurring Invoice > Payment Schedule",
+              "description": "Every N weeks, months, or years; a weekday; or a day of the month. Set generate time and first due date.",
+              "feature": "Match any billing rhythm your clients use.",
+              "advantage": "Weekly, monthly, yearly, or the 15th: all covered.",
+              "benefit": "Billing fits your deals, not the other way round.",
+              "promised_land": "Which means you can offer any payment plan a client asks for and say yes on the spot.",
+              "tags": [
+                "schedule",
+                "frequency",
+                "cadence"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Schedule Preview",
+              "slug": "recurring-schedule-preview",
+              "route": "/app/invoices/new",
+              "nav_path": "Recurring Invoice > Schedule Preview",
+              "description": "Shows the upcoming billing dates before you save.",
+              "feature": "See the real dates before you commit.",
+              "advantage": "No surprise bills on the wrong day.",
+              "benefit": "You and your client agree on dates up front.",
+              "promised_land": "Which means no client ever says \"why was I billed today?\"",
+              "tags": [
+                "preview",
+                "dates",
+                "calendar"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "A list of future billing dates makes \"set it and forget it\" visible.",
+                "data_needed": "Monthly schedule on a set day with 6+ upcoming dates listed.",
+                "url_hint": "/app/invoices/new"
+              },
+              "children": []
+            },
+            {
+              "name": "Recurring AutoPay",
+              "slug": "recurring-autopay",
+              "route": "/app/invoices/new",
+              "nav_path": "Recurring Invoice > AutoPay",
+              "description": "Charge the saved payment method each cycle.",
+              "feature": "Each cycle bills and collects without a click.",
+              "advantage": "No chasing monthly payments.",
+              "benefit": "Money arrives on schedule.",
+              "promised_land": "Which means your retainer income shows up like a paycheck.",
+              "tags": [
+                "autopay",
+                "recurring charge"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Save & Activate",
+              "slug": "recurring-activate",
+              "route": "/app/invoices/email",
+              "nav_path": "Recurring Invoice > Save & Activate Recurring Template",
+              "description": "Preview, write the email, then turn the template on.",
+              "feature": "Review everything once, then switch it on.",
+              "advantage": "The plan starts only when you approve it.",
+              "benefit": "You stay in control of every charge.",
+              "promised_land": "Which means automation never sends something you did not sign off on.",
+              "tags": [
+                "activate",
+                "approve"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Manage Recurring Templates",
+          "slug": "recurring-manage",
+          "route": "/app/invoices?tab=recurring",
+          "nav_path": "Invoices > Recurring",
+          "description": "View, edit, or delete templates. Deleting stops future invoices and keeps past ones.",
+          "feature": "Change or stop a plan without losing history.",
+          "advantage": "Plans change as client deals change.",
+          "benefit": "Your records stay complete.",
+          "promised_land": "Which means a client who pauses can come back later and their history is still there.",
+          "tags": [
+            "edit template",
+            "delete template",
+            "manage"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Edit Template",
+              "slug": "recurring-edit-template",
+              "route": "/app/invoices/edit-template/:id",
+              "nav_path": "Recurring > Edit Template",
+              "description": "Change the items, amounts, or schedule of a live template.",
+              "feature": "Update a plan in place.",
+              "advantage": "Price changes take one edit.",
+              "benefit": "Next cycle bills the new amount.",
+              "promised_land": "Which means a rate increase is a two-minute job, not a new contract.",
+              "tags": [
+                "edit",
+                "price change"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Generated Invoices & Analytics",
+              "slug": "recurring-analytics",
+              "route": "/app/invoices?tab=recurring",
+              "nav_path": "Recurring > View Generated Invoices & Analytics",
+              "description": "Every invoice from a template, totals generated and paid, revenue, platform fees, and stored payment method.",
+              "feature": "One view shows a plan's full money story.",
+              "advantage": "Know what each retainer has earned.",
+              "benefit": "You see your best plans clearly.",
+              "promised_land": "Which means you know which retainer to sell more of.",
+              "tags": [
+                "analytics",
+                "revenue",
+                "history"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "A per-template stats panel shows recurring revenue building over time.",
+                "data_needed": "A template with 6+ generated invoices, most paid, and a saved card.",
+                "url_hint": "/app/invoices?tab=recurring"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Customers",
+      "slug": "customers",
+      "nav_path": "Sidebar > Operate > Customers",
+      "summary": "Every client, what they owe, their history, and their saved payment methods.",
+      "features": [
+        {
+          "name": "Customer List",
+          "slug": "customer-list",
+          "route": "/app/customers",
+          "nav_path": "Sidebar > Operate > Customers",
+          "description": "All customers with total, paid, pending, and past-due amounts, plus aging.",
+          "feature": "Each client's balance sits right on their row.",
+          "advantage": "Know who owes what at a glance.",
+          "benefit": "Collections start with a clear list.",
+          "promised_land": "Which means you walk into a client meeting already knowing their balance.",
+          "tags": [
+            "customers",
+            "balances",
+            "aging",
+            "past due"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Balances and aging per client show accounts receivable without a report.",
+            "data_needed": "15+ customers with mixed paid, pending, and past-due totals.",
+            "url_hint": "/app/customers"
+          },
+          "children": [
+            {
+              "name": "Add Customer",
+              "slug": "customer-add",
+              "route": "/app/customers",
+              "nav_path": "Customers > Add New Customer",
+              "description": "Name, email, phone, optional company, and address.",
+              "feature": "Enter a client once and reuse them on every invoice.",
+              "advantage": "No retyping details.",
+              "benefit": "Every bill is addressed right.",
+              "promised_land": "Which means you look organized from the very first invoice.",
+              "tags": [
+                "add",
+                "new customer"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Customer Search",
+              "slug": "customer-search",
+              "route": "/app/customers",
+              "nav_path": "Customers > Search customers",
+              "description": "Find a customer by typing.",
+              "feature": "The list narrows as you type.",
+              "advantage": "Find anyone in seconds.",
+              "benefit": "No scrolling through long lists.",
+              "promised_land": "Which means you pull up a caller's account before they finish saying their name.",
+              "tags": [
+                "search"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Edit / Delete Customer",
+              "slug": "customer-edit-delete",
+              "route": "/app/customers",
+              "nav_path": "Customers > Edit Customer / Delete Customer",
+              "description": "Change details, or delete a customer with no paid invoices along with their unpaid drafts.",
+              "feature": "Update details anytime. Deleting cleans up drafts too.",
+              "advantage": "Client lists stay accurate.",
+              "benefit": "No stray drafts for clients who never signed.",
+              "promised_land": "Which means your list is your real client base, not a graveyard of maybes.",
+              "tags": [
+                "edit",
+                "delete"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Customer Profile",
+          "slug": "customer-profile",
+          "route": "/app/customers",
+          "nav_path": "Customers > Click a customer",
+          "description": "Tabs for Demographics, Invoices, and Payment Methods, plus Create Invoice.",
+          "feature": "Contact info, full bill history, and saved cards in one window.",
+          "advantage": "Everything about a client in one place.",
+          "benefit": "Answer any client question fast.",
+          "promised_land": "Which means \"can you send me everything from this year?\" takes one click, not an evening.",
+          "tags": [
+            "profile",
+            "history",
+            "client record"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A single client record with invoice history and saved cards shows depth.",
+            "data_needed": "One customer with 5+ invoices, notes, and two saved payment methods (default marked).",
+            "url_hint": "/app/customers"
+          },
+          "children": [
+            {
+              "name": "Demographics Tab",
+              "slug": "customer-demographics",
+              "route": "/app/customers",
+              "nav_path": "Customer profile > Demographics",
+              "description": "Contact details, customer-since date, and notes.",
+              "feature": "Notes and key dates live with the contact info.",
+              "advantage": "Remember the details that matter.",
+              "benefit": "Clients feel known.",
+              "promised_land": "Which means you remember the thing they told you last year, and they notice.",
+              "tags": [
+                "contact",
+                "notes"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Customer Invoices Tab",
+              "slug": "customer-invoices-tab",
+              "route": "/app/customers",
+              "nav_path": "Customer profile > Invoices",
+              "description": "That client's full invoice history.",
+              "feature": "Every bill for one client, filtered for you.",
+              "advantage": "See the whole relationship in one list.",
+              "benefit": "Settle any billing question quickly.",
+              "promised_land": "Which means billing disputes end with facts, not memory.",
+              "tags": [
+                "history",
+                "invoices"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Saved Payment Methods",
+              "slug": "customer-payment-methods",
+              "route": "/app/customers",
+              "nav_path": "Customer profile > Payment Methods",
+              "description": "Saved cards and bank accounts, default marked, removable.",
+              "feature": "Cards and bank accounts are stored safely for repeat billing. Only brand and last four show.",
+              "advantage": "Repeat charges are one click.",
+              "benefit": "Returning clients pay with no friction.",
+              "promised_land": "Which means a repeat client never has to dig out their card again.",
+              "tags": [
+                "saved cards",
+                "bank accounts",
+                "tokenized"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Create Invoice from Customer",
+              "slug": "customer-create-invoice",
+              "route": "/app/invoices/new",
+              "nav_path": "Customer profile > Create Invoice",
+              "description": "Start a new invoice already filled with this customer.",
+              "feature": "Bill straight from the client record.",
+              "advantage": "One less step.",
+              "benefit": "Faster billing.",
+              "promised_land": "Which means you can bill a client while you are still on the phone with them.",
+              "tags": [
+                "shortcut",
+                "new invoice"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Products & Services",
+      "slug": "products-services",
+      "nav_path": "Sidebar > Catalogue & forms > Products & Services",
+      "summary": "A catalogue of what you sell, with prices, costs, margins, and stock.",
+      "features": [
+        {
+          "name": "Product Catalogue",
+          "slug": "product-catalogue",
+          "route": "/app/products",
+          "nav_path": "Sidebar > Catalogue & forms > Products & Services",
+          "description": "Everything you sell, with summary cards for total, low stock, out of stock, and inventory value.",
+          "feature": "Saved items drop into invoices in one click, with stock and value tracked.",
+          "advantage": "Line items take seconds and prices stay consistent.",
+          "benefit": "Every client pays the right price.",
+          "promised_land": "Which means you stop undercharging because you forgot what you quoted last time.",
+          "tags": [
+            "catalogue",
+            "products",
+            "services",
+            "inventory"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Summary cards plus a stocked product table reads as a real inventory system.",
+            "data_needed": "10+ items mixing services and physical goods, a few low-stock, one out of stock.",
+            "url_hint": "/app/products"
+          },
+          "children": [
+            {
+              "name": "Add Product or Service",
+              "slug": "product-add",
+              "route": "/app/products",
+              "nav_path": "Products & Services > Add product",
+              "description": "Name, description, category, price, cost, SKU, Taxable, and Service flags.",
+              "feature": "One form covers both goods and services.",
+              "advantage": "Your whole offer in one list.",
+              "benefit": "Invoices build faster.",
+              "promised_land": "Which means pricing is decided once, not re-argued on every bill.",
+              "tags": [
+                "add product",
+                "sku",
+                "taxable",
+                "service"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Profit Analysis",
+              "slug": "product-profit-analysis",
+              "route": "/app/products",
+              "nav_path": "Add product > Profit Analysis",
+              "description": "Shows your margin as you type price and cost.",
+              "feature": "See profit before you save the price.",
+              "advantage": "No more pricing by gut.",
+              "benefit": "Every item earns what it should.",
+              "promised_land": "Which means you find out a product loses money before you sell a hundred of them.",
+              "tags": [
+                "margin",
+                "profit",
+                "pricing"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "A live margin panel reacting to price and cost is a clear, visual moment.",
+                "data_needed": "A product with price and cost filled in showing a healthy margin.",
+                "url_hint": "/app/products"
+              },
+              "children": []
+            },
+            {
+              "name": "Stock & Low-Stock Alerts",
+              "slug": "product-stock-alerts",
+              "route": "/app/products",
+              "nav_path": "Add product > Stock Quantity / Low Stock Alert",
+              "description": "Stock quantity and a low-stock level for physical products.",
+              "feature": "Invoices warns you before you run out.",
+              "advantage": "Reorder on time.",
+              "benefit": "No overselling.",
+              "promised_land": "Which means you never promise a client something that is not on the shelf.",
+              "tags": [
+                "stock",
+                "inventory",
+                "alerts"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Categories",
+              "slug": "product-categories",
+              "route": "/app/products",
+              "nav_path": "Products & Services > Add category",
+              "description": "Group items into categories. In-use categories cannot be deleted.",
+              "feature": "Keep a big catalogue tidy.",
+              "advantage": "Find items fast.",
+              "benefit": "Your catalogue scales with you.",
+              "promised_land": "Which means item number 200 is as easy to find as item number 2.",
+              "tags": [
+                "categories",
+                "organize"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Search & Stock Filter",
+              "slug": "product-search-filter",
+              "route": "/app/products",
+              "nav_path": "Products & Services > Search / filter",
+              "description": "Search and filter by All, In Stock, Low Stock, or Out of Stock.",
+              "feature": "Jump to what needs attention.",
+              "advantage": "See reorder needs in one click.",
+              "benefit": "Stock stays healthy.",
+              "promised_land": "Which means restocking is a five-minute Monday task.",
+              "tags": [
+                "search",
+                "filter",
+                "low stock"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Edit / Delete Item",
+              "slug": "product-edit-delete",
+              "route": "/app/products",
+              "nav_path": "Products & Services > Row actions",
+              "description": "Edit or delete any item from its row.",
+              "feature": "Change prices right in the list.",
+              "advantage": "Price updates take seconds.",
+              "benefit": "Your catalogue stays current.",
+              "promised_land": "Which means next week's invoices use this week's prices.",
+              "tags": [
+                "edit",
+                "delete"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Virtual Terminal",
+      "slug": "virtual-terminal",
+      "nav_path": "Sidebar > Operate > Virtual Terminal",
+      "summary": "Charge a customer directly, like over the phone. Shown when enabled for your account.",
+      "features": [
+        {
+          "name": "Virtual Terminal",
+          "slug": "virtual-terminal",
+          "route": "/app/virtual-terminal",
+          "nav_path": "Sidebar > Operate > Virtual Terminal",
+          "description": "Pick a customer, enter an amount and tax, choose card on file, new card, or ACH, and charge.",
+          "feature": "Take a payment right now, no invoice needed.",
+          "advantage": "Phone orders and walk-ins pay on the spot.",
+          "benefit": "Cash comes in the moment a client says yes.",
+          "promised_land": "Which means \"I'll send you a check\" becomes \"it's done\" before you hang up.",
+          "tags": [
+            "virtual terminal",
+            "phone payment",
+            "charge",
+            "moto"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A clean charge screen with customer stats beside it shows instant collection.",
+            "data_needed": "A customer with a saved card, recent transactions, and spending stats.",
+            "url_hint": "/app/virtual-terminal"
+          },
+          "children": [
+            {
+              "name": "Card on File",
+              "slug": "vt-card-on-file",
+              "route": "/app/virtual-terminal",
+              "nav_path": "Virtual Terminal > Card on File",
+              "description": "Charge a saved card.",
+              "feature": "Repeat clients pay without reading out a card number.",
+              "advantage": "Fast, private repeat charges.",
+              "benefit": "Returning clients pay without re-entering card details.",
+              "promised_land": "Which means a regular's reorder takes one click and one \"thanks.\"",
+              "tags": [
+                "saved card",
+                "repeat"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "New Credit Card",
+              "slug": "vt-new-card",
+              "route": "/app/virtual-terminal",
+              "nav_path": "Virtual Terminal > Use a New Credit Card",
+              "description": "Enter new card details securely on the next step.",
+              "feature": "Card entry happens on a secure form. Numbers are tokenized, not stored.",
+              "advantage": "Take any card safely.",
+              "benefit": "No card numbers on sticky notes.",
+              "promised_land": "Which means you never have a stack of card numbers sitting in your desk drawer.",
+              "tags": [
+                "new card",
+                "secure",
+                "tokenized"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "ACH Bank Payment",
+              "slug": "vt-ach",
+              "route": "/app/virtual-terminal",
+              "nav_path": "Virtual Terminal > Bank Account (ACH)",
+              "description": "Charge a checking or savings account with no platform fee.",
+              "feature": "Bank payments carry no Invoices platform fee.",
+              "advantage": "Keep more of large payments.",
+              "benefit": "Your margin stays intact.",
+              "promised_land": "Which means a big project payment lands in your account nearly whole.",
+              "tags": [
+                "ach",
+                "bank",
+                "no fee"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Save Payment Method",
+              "slug": "vt-save-method",
+              "route": "/app/virtual-terminal",
+              "nav_path": "Virtual Terminal > Save for next time",
+              "description": "Choose to keep the payment method for future charges.",
+              "feature": "Save the card or bank account on the first charge.",
+              "advantage": "Next time is one click.",
+              "benefit": "Repeat business flows.",
+              "promised_land": "Which means your second sale to a client is easier than your first.",
+              "tags": [
+                "save",
+                "vault"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Payment Status Screen",
+              "slug": "vt-payment-status",
+              "route": "/app/virtual-terminal",
+              "nav_path": "Virtual Terminal > Payment Status",
+              "description": "Clear success or failure with the reason, and Return to Virtual Terminal.",
+              "feature": "You know right away if it worked and why not.",
+              "advantage": "No guessing while the client waits.",
+              "benefit": "Problems get fixed on the spot.",
+              "promised_land": "Which means you can say \"try another card\" while they are still on the line.",
+              "tags": [
+                "status",
+                "confirmation",
+                "decline reason"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Recent Transactions & Spending Stats",
+              "slug": "vt-customer-stats",
+              "route": "/app/virtual-terminal",
+              "nav_path": "Virtual Terminal > Right panel",
+              "description": "The selected customer's recent transactions and spending statistics.",
+              "feature": "Client history sits beside the charge form.",
+              "advantage": "No double charges.",
+              "benefit": "You charge with context.",
+              "promised_land": "Which means you catch the \"didn't I already pay?\" moment before it happens.",
+              "tags": [
+                "history",
+                "stats"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Transactions",
+      "slug": "transactions",
+      "nav_path": "Sidebar > Operate > Transactions",
+      "summary": "Every payment attempt from invoices, the terminal, and webforms in one ledger.",
+      "features": [
+        {
+          "name": "Transaction Ledger",
+          "slug": "transaction-ledger",
+          "route": "/app/transactions",
+          "nav_path": "Sidebar > Operate > Transactions",
+          "description": "Every payment attempt with search, Status and Payment Type filters, and totals collected and fees.",
+          "feature": "Invoice, terminal, and webform payments in one ledger.",
+          "advantage": "One place to reconcile.",
+          "benefit": "Reconciling starts from one list.",
+          "promised_land": "Which means month-end reconciliation starts from one ledger instead of three reports.",
+          "tags": [
+            "ledger",
+            "payments",
+            "reconcile",
+            "fees"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A full ledger with status filters and totals shows financial control.",
+            "data_needed": "30+ transactions mixing paid, failed, and refunded, card and ACH, from all three sources.",
+            "url_hint": "/app/transactions"
+          },
+          "children": [
+            {
+              "name": "Search & Filters",
+              "slug": "transaction-filters",
+              "route": "/app/transactions",
+              "nav_path": "Transactions > Search / Status / Payment Type",
+              "description": "Search by customer, description, or amount; filter Paid, Failed, Refunded and Card or Bank.",
+              "feature": "Slice the ledger any way you need.",
+              "advantage": "Find any payment in seconds.",
+              "benefit": "Failed payments are easy to follow up.",
+              "promised_land": "Which means no failed payment quietly turns into lost money.",
+              "tags": [
+                "search",
+                "failed",
+                "refunded"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Transaction Details",
+              "slug": "transaction-details",
+              "route": "/app/transactions",
+              "nav_path": "Transactions > Click a row",
+              "description": "Amounts, tax, fee, method, transaction ID, failure reason, and gateway info.",
+              "feature": "Every fact about a payment in one panel.",
+              "advantage": "Answer any money question.",
+              "benefit": "Disputes settle with proof.",
+              "promised_land": "Which means when a client's bank calls, you have the transaction ID ready.",
+              "tags": [
+                "details",
+                "transaction id",
+                "failure reason"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Refund Transaction",
+              "slug": "transaction-refund",
+              "route": "/app/transactions",
+              "nav_path": "Transactions > Details > Process Refund",
+              "description": "Refund a set amount and confirm.",
+              "feature": "Full or partial refunds from the ledger.",
+              "advantage": "Make things right fast.",
+              "benefit": "Clients trust you.",
+              "promised_land": "Which means a small problem gets a small refund, not a lost client.",
+              "tags": [
+                "refund",
+                "partial refund"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Export CSV",
+              "slug": "transaction-export",
+              "route": "/app/transactions",
+              "nav_path": "Transactions > Export CSV",
+              "description": "Download the filtered list.",
+              "feature": "Hand your bookkeeper exactly what they need.",
+              "advantage": "No copy-and-paste.",
+              "benefit": "Clean records for taxes.",
+              "promised_land": "Which means your bookkeeper stops sending you \"can you send me...\" emails.",
+              "tags": [
+                "csv",
+                "export",
+                "bookkeeping"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Take a Payment",
+              "slug": "transaction-take-payment",
+              "route": "/app/virtual-terminal",
+              "nav_path": "Transactions > Take a payment",
+              "description": "Jump straight to the Virtual Terminal.",
+              "feature": "Go from ledger to charge in one click.",
+              "advantage": "Retry a failed payment right away.",
+              "benefit": "Recover money faster.",
+              "promised_land": "Which means a declined card gets resolved in the same call.",
+              "tags": [
+                "shortcut",
+                "virtual terminal"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Webform Payments",
+      "slug": "webform-payments",
+      "nav_path": "Sidebar > Catalogue & forms > Webform Payments",
+      "summary": "A hosted payment form you can link or embed. People pay without an invoice. Shown when enabled.",
+      "features": [
+        {
+          "name": "Hosted Payment Form",
+          "slug": "webform-payments",
+          "route": "/app/donations",
+          "nav_path": "Sidebar > Catalogue & forms > Webform Payments",
+          "description": "A branded payment page at /{your-company}/{slug}. Enable it once, then follow the launch checklist.",
+          "feature": "A pay page of your own without a website builder or a developer.",
+          "advantage": "Anyone can pay you from a link.",
+          "benefit": "Deposits, fees, and donations come in without invoices.",
+          "promised_land": "Which means you can drop a link in a text and wake up to payments.",
+          "tags": [
+            "webform",
+            "payment form",
+            "payment link",
+            "donations"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "A branded public pay form is one of the most shareable visuals in the app.",
+            "data_needed": "Logo, brand colors, 3-4 preset amounts, custom amount on, one custom question.",
+            "url_hint": "/app/donations"
+          },
+          "children": [
+            {
+              "name": "Launch Checklist",
+              "slug": "webform-launch-checklist",
+              "route": "/app/donations",
+              "nav_path": "Webform Payments > Settings > Launch checklist",
+              "description": "Step-by-step setup: branding, payment options, payer experience, appearance.",
+              "feature": "A checklist walks you to a live form.",
+              "advantage": "No missed steps.",
+              "benefit": "Your form goes live right.",
+              "promised_land": "Which means your first payer sees a finished page, not a half-built one.",
+              "tags": [
+                "checklist",
+                "setup"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Overview & Branding",
+              "slug": "webform-branding",
+              "route": "/app/donations",
+              "nav_path": "Webform Settings > Overview & Branding",
+              "description": "Enable the form, set the URL slug, title, subtitle, and logo in the header.",
+              "feature": "Your name, your logo, your address on the web.",
+              "advantage": "Payers trust what they see.",
+              "benefit": "More people finish paying.",
+              "promised_land": "Which means payers feel like they are paying you, not some stranger's website.",
+              "tags": [
+                "branding",
+                "slug",
+                "logo"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Payment Options",
+              "slug": "webform-payment-options",
+              "route": "/app/donations",
+              "nav_path": "Webform Settings > Payment Options",
+              "description": "Preset amounts, custom amounts, ACH, and recurring payments (monthly or a set day).",
+              "feature": "One form handles one-time, custom, and monthly payments.",
+              "advantage": "Offer the way people want to pay.",
+              "benefit": "More payments, more repeat payers.",
+              "promised_land": "Which means a one-time supporter can become a monthly one with one checkbox.",
+              "tags": [
+                "preset amounts",
+                "custom amount",
+                "recurring",
+                "ach"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Card Fee Handling",
+              "slug": "webform-fee-handling",
+              "route": "/app/donations",
+              "nav_path": "Webform Settings > Payment Options > Fee Handling",
+              "description": "Add the card fee automatically or let the payer choose to cover it.",
+              "feature": "Pass card fees to the payer, or let them offer.",
+              "advantage": "You keep the full amount.",
+              "benefit": "Fees stop eating your income.",
+              "promised_land": "Which means a $100 payment actually puts $100 in your account.",
+              "tags": [
+                "fees",
+                "surcharge",
+                "cover fees"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Payer Experience",
+              "slug": "webform-payer-experience",
+              "route": "/app/donations",
+              "nav_path": "Webform Settings > Payer Experience",
+              "description": "Collect phone and billing address, add up to two custom questions, set a thank-you message or redirect URL.",
+              "feature": "Ask what you need to know right on the pay form.",
+              "advantage": "No follow-up emails to get details.",
+              "benefit": "Every payment arrives with context.",
+              "promised_land": "Which means you know what a payment is for the moment it lands.",
+              "tags": [
+                "custom questions",
+                "thank you page",
+                "redirect"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Form Appearance",
+              "slug": "webform-appearance",
+              "route": "/app/donations",
+              "nav_path": "Webform Settings > Form Appearance",
+              "description": "Header, background, and button colors plus button text.",
+              "feature": "Match the form to your brand colors.",
+              "advantage": "Looks like part of your business.",
+              "benefit": "Payers trust it.",
+              "promised_land": "Which means your pay page looks like it belongs on your website.",
+              "tags": [
+                "colors",
+                "design",
+                "button text"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Preview & Copy Link",
+              "slug": "webform-preview-copy",
+              "route": "/:companyName/:slug",
+              "nav_path": "Webform Settings > Preview payment form",
+              "description": "Preview the live form, copy its URL, and save.",
+              "feature": "See it as payers will, then copy the link.",
+              "advantage": "Share with confidence.",
+              "benefit": "Launch in minutes.",
+              "promised_land": "Which means your payment link can be in your email signature before lunch.",
+              "tags": [
+                "preview",
+                "copy link",
+                "share"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Web Transactions",
+          "slug": "webform-transactions",
+          "route": "/app/donations",
+          "nav_path": "Webform Payments > Web Transactions",
+          "description": "Every form submission with search, date filter, details, custom answers, refund, and export.",
+          "feature": "All form payments and payer answers in one list.",
+          "advantage": "See who paid, how much, and what they told you.",
+          "benefit": "Nothing gets lost.",
+          "promised_land": "Which means every web payment is tracked without a separate spreadsheet.",
+          "tags": [
+            "submissions",
+            "web transactions",
+            "refund",
+            "export"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "A submission list with custom answers shows the form feeding real data back.",
+            "data_needed": "20+ submissions with names, amounts, dates, and answers to a custom question.",
+            "url_hint": "/app/donations"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Reports",
+      "slug": "reports",
+      "nav_path": "Sidebar > Analysis > Reports",
+      "summary": "Revenue, aging, top customers, and payment methods for any date range, exportable.",
+      "features": [
+        {
+          "name": "Reports",
+          "slug": "reports",
+          "route": "/app/reports",
+          "nav_path": "Sidebar > Analysis > Reports",
+          "description": "Four report tabs for any date range, with CSV export.",
+          "feature": "Ready-made reports. No spreadsheet formulas.",
+          "advantage": "Answers in a click.",
+          "benefit": "Decisions on real numbers.",
+          "promised_land": "Which means your quarterly review is a download, not a weekend project.",
+          "tags": [
+            "reports",
+            "analytics",
+            "export"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Date Range Picker",
+              "slug": "reports-date-range",
+              "route": "/app/reports",
+              "nav_path": "Reports > Date range",
+              "description": "This month, last month, last 90 days, year to date, or custom dates.",
+              "feature": "Common periods are one click.",
+              "advantage": "Compare periods fast.",
+              "benefit": "Spot trends early.",
+              "promised_land": "Which means you notice a slow quarter while there is still time to fix it.",
+              "tags": [
+                "date range",
+                "period"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Revenue Report",
+              "slug": "reports-revenue",
+              "route": "/app/reports",
+              "nav_path": "Reports > Revenue",
+              "description": "Revenue summary over time.",
+              "feature": "See income trend at a glance.",
+              "advantage": "Know if you are growing.",
+              "benefit": "Plan with confidence.",
+              "promised_land": "Which means you can decide to hire based on a trend, not a hunch.",
+              "tags": [
+                "revenue",
+                "trend"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Revenue over time is the classic proof chart.",
+                "data_needed": "6-12 months of paid invoices with a visible trend.",
+                "url_hint": "/app/reports"
+              },
+              "children": []
+            },
+            {
+              "name": "Invoice Aging Report",
+              "slug": "reports-aging",
+              "route": "/app/reports",
+              "nav_path": "Reports > Invoice aging",
+              "description": "Outstanding invoices bucketed by days past due, as of today.",
+              "feature": "Late money sorted by how late.",
+              "advantage": "Chase the oldest first.",
+              "benefit": "Collect more of what you are owed.",
+              "promised_land": "Which means the 90-day invoice gets a call before it becomes a write-off.",
+              "tags": [
+                "aging",
+                "overdue",
+                "receivables"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Aging buckets make overdue money concrete and urgent.",
+                "data_needed": "Open invoices spread across all aging buckets.",
+                "url_hint": "/app/reports"
+              },
+              "children": []
+            },
+            {
+              "name": "Customers Report",
+              "slug": "reports-customers",
+              "route": "/app/reports",
+              "nav_path": "Reports > Customers",
+              "description": "Top customers by revenue.",
+              "feature": "Your best clients, ranked.",
+              "advantage": "Know who drives the business.",
+              "benefit": "Protect your key accounts.",
+              "promised_land": "Which means your best client gets a thank-you before a competitor gets their attention.",
+              "tags": [
+                "top customers",
+                "revenue"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Payment Methods Report",
+              "slug": "reports-payment-methods",
+              "route": "/app/reports",
+              "nav_path": "Reports > Payment methods",
+              "description": "Volume by payment method and by gateway.",
+              "feature": "See how clients choose to pay.",
+              "advantage": "Steer toward lower-fee methods.",
+              "benefit": "Keep more of each payment.",
+              "promised_land": "Which means you can push big clients to ACH and see the savings.",
+              "tags": [
+                "payment methods",
+                "gateway",
+                "card vs ach"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Report Export",
+              "slug": "reports-export",
+              "route": "/app/reports",
+              "nav_path": "Reports > Export CSV",
+              "description": "Download what you are viewing as CSV.",
+              "feature": "Take any report to your accountant or spreadsheet.",
+              "advantage": "No retyping numbers.",
+              "benefit": "Clean handoff to your books.",
+              "promised_land": "Which means tax season starts with a file, not a scavenger hunt.",
+              "tags": [
+                "csv",
+                "export"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Settings",
+      "slug": "settings",
+      "nav_path": "Sidebar > Configure > Settings",
+      "summary": "Company, Invoice, Payment, Email, and Users tabs. Drag tabs to reorder. Save All Changes.",
+      "features": [
+        {
+          "name": "Company Settings",
+          "slug": "settings-company",
+          "route": "/app/settings",
+          "nav_path": "Settings > Company",
+          "description": "Logo, name, email, phone, tax ID, address, and industry.",
+          "feature": "Your business details live in one place and flow to every invoice.",
+          "advantage": "Change once, update everywhere.",
+          "benefit": "Every document is consistent.",
+          "promised_land": "Which means a new address never leaves old invoices floating around.",
+          "tags": [
+            "company",
+            "logo",
+            "tax id",
+            "industry"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Industry Fields",
+              "slug": "settings-industry",
+              "route": "/app/settings",
+              "nav_path": "Settings > Company > Industry",
+              "description": "Pick Retail, Hospitality, Healthcare, Technology, or Cruise Ship to add industry fields to your webform.",
+              "feature": "Your industry adds the right fields for you.",
+              "advantage": "Forms fit your business.",
+              "benefit": "Less custom setup.",
+              "promised_land": "Which means your payment form asks the questions your industry needs.",
+              "tags": [
+                "industry",
+                "webform fields"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Invoice Settings",
+          "slug": "settings-invoice",
+          "route": "/app/settings",
+          "nav_path": "Settings > Invoice",
+          "description": "Numbering, look, and defaults for every new invoice.",
+          "feature": "Set your invoice style once. Every invoice follows it.",
+          "advantage": "Branded, consistent bills without formatting each one.",
+          "benefit": "You look established.",
+          "promised_land": "Which means every client gets the same polished bill, whether it is your first or your five-hundredth.",
+          "tags": [
+            "invoice settings",
+            "branding",
+            "defaults"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Invoice Numbering",
+              "slug": "settings-numbering",
+              "route": "/app/settings",
+              "nav_path": "Settings > Invoice > Numbering",
+              "description": "Starting number, invoice prefix, and date prefix, with a format preview.",
+              "feature": "Pick a numbering style and see it before you save.",
+              "advantage": "Numbers that match your books.",
+              "benefit": "Clean records.",
+              "promised_land": "Which means you can start at invoice 1001 and nobody knows you are new.",
+              "tags": [
+                "numbering",
+                "prefix"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Invoice Look & Templates",
+              "slug": "settings-invoice-look",
+              "route": "/app/settings",
+              "nav_path": "Settings > Invoice > Look",
+              "description": "Logo, header, Professional or Classic template, contact info, and primary, secondary, header text, table, and button colors.",
+              "feature": "Choose a template and your brand colors.",
+              "advantage": "Invoices look like your brand.",
+              "benefit": "Clients remember you.",
+              "promised_land": "Which means your invoice looks as good as your work.",
+              "tags": [
+                "template",
+                "colors",
+                "branding",
+                "design"
+              ],
+              "screenshot": {
+                "priority": 2,
+                "why": "Color and template choices produce a visibly branded invoice.",
+                "data_needed": "Logo uploaded and custom brand colors applied.",
+                "url_hint": "/app/settings"
+              },
+              "children": []
+            },
+            {
+              "name": "Invoice Defaults",
+              "slug": "settings-invoice-defaults",
+              "route": "/app/settings",
+              "nav_path": "Settings > Invoice > Defaults",
+              "description": "Default payment terms, fee display, payment methods, terms & conditions, and notes.",
+              "feature": "Set your terms once. New invoices start filled in.",
+              "advantage": "Less typing per invoice.",
+              "benefit": "Every bill carries your terms.",
+              "promised_land": "Which means your late-fee policy is on every invoice without you remembering it.",
+              "tags": [
+                "defaults",
+                "terms",
+                "notes"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Payment Settings",
+          "slug": "settings-payment",
+          "route": "/app/settings",
+          "nav_path": "Settings > Payment",
+          "description": "Default tax rate, recurring and installment switches, accepted methods, and payment processing.",
+          "feature": "Choose how you get paid, in one tab.",
+          "advantage": "Offer card, ACH, PayPal, or check.",
+          "benefit": "Clients pay their way.",
+          "promised_land": "Which means no client ever has a reason not to pay today.",
+          "tags": [
+            "payment settings",
+            "tax rate",
+            "paypal",
+            "check"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Default Tax Rate",
+              "slug": "settings-tax-rate",
+              "route": "/app/settings",
+              "nav_path": "Settings > Payment > General Settings",
+              "description": "Tax rate applied to new invoices.",
+              "feature": "Tax fills in on its own.",
+              "advantage": "No tax math per invoice.",
+              "benefit": "Accurate tax every time.",
+              "promised_land": "Which means you are not the one who forgot to charge sales tax.",
+              "tags": [
+                "tax"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Recurring & Installment Switches",
+              "slug": "settings-recurring-installment",
+              "route": "/app/settings",
+              "nav_path": "Settings > Payment > Recurring & Installment Payments",
+              "description": "Turn on Recurring Invoices and Installment Invoices when your account includes them.",
+              "feature": "Switch on repeat billing and payment plans.",
+              "advantage": "Offer plans to bigger clients.",
+              "benefit": "Close deals that need payment plans.",
+              "promised_land": "Which means a client who cannot pay all at once can still say yes.",
+              "tags": [
+                "recurring",
+                "installments",
+                "payment plans"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Accepted Payment Methods",
+              "slug": "settings-accepted-methods",
+              "route": "/app/settings",
+              "nav_path": "Settings > Payment > Available Payment Methods",
+              "description": "Credit Card, ACH Transfer, PayPal, and Check.",
+              "feature": "Turn each method on or off for your business.",
+              "advantage": "Accept what your clients use.",
+              "benefit": "Fewer excuses not to pay.",
+              "promised_land": "Which means \"we only pay by check\" is no longer a problem.",
+              "tags": [
+                "credit card",
+                "ach",
+                "paypal",
+                "check"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Email Settings & Templates",
+          "slug": "settings-email",
+          "route": "/app/settings",
+          "nav_path": "Settings > Email",
+          "description": "Sender name uses your company. Edit subject and body of every automatic email with a live preview.",
+          "feature": "Emails send from the platform with your name, no setup. Every message is yours to edit.",
+          "advantage": "No email server to configure.",
+          "benefit": "Every client email sounds like you.",
+          "promised_land": "Which means your reminder emails sound friendly, not like a robot collections agency.",
+          "tags": [
+            "email",
+            "templates",
+            "sender"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Editor with live preview shows every client email is customizable.",
+            "data_needed": "A reminder template with company name and a warm custom message.",
+            "url_hint": "/app/settings"
+          },
+          "children": [
+            {
+              "name": "Payment Request Email",
+              "slug": "email-payment-request",
+              "route": "/app/settings",
+              "nav_path": "Settings > Email > Payment Request",
+              "description": "The email that sends a new invoice.",
+              "feature": "Your first impression, in your words.",
+              "advantage": "Clients understand what to do.",
+              "benefit": "Faster payment.",
+              "promised_land": "Which means the invoice email reads like a note from you, not a bill from a machine.",
+              "tags": [
+                "payment request"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Reminder Email",
+              "slug": "email-reminder",
+              "route": "/app/settings",
+              "nav_path": "Settings > Email > Reminder",
+              "description": "The nudge for unpaid invoices.",
+              "feature": "Write the reminder once. It goes out whenever you need it.",
+              "advantage": "No awkward writing each time.",
+              "benefit": "Late payers get nudged politely.",
+              "promised_land": "Which means you never have to write \"per my last email\" again.",
+              "tags": [
+                "reminder",
+                "late"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Thank You Emails",
+              "slug": "email-thank-you",
+              "route": "/app/settings",
+              "nav_path": "Settings > Email > Thank You / Payment Thank You",
+              "description": "Thank-you emails for invoices and for webform payments.",
+              "feature": "Every payment gets a warm thank-you.",
+              "advantage": "Clients feel appreciated.",
+              "benefit": "They come back.",
+              "promised_land": "Which means paying you feels good, so clients do it again.",
+              "tags": [
+                "thank you",
+                "receipt"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Refund, Failed & Recurring Emails",
+              "slug": "email-refund-failed-recurring",
+              "route": "/app/settings",
+              "nav_path": "Settings > Email > Refund / Failed Payment / Recurring Invoice",
+              "description": "Emails for refunds, failed payments, and recurring bills.",
+              "feature": "Every money moment has a clear, edited message.",
+              "advantage": "Clients are never confused.",
+              "benefit": "Fewer support calls.",
+              "promised_land": "Which means a failed card turns into a quick fix, not a lost client.",
+              "tags": [
+                "refund email",
+                "failed payment",
+                "recurring"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Users & Roles",
+          "slug": "settings-users",
+          "route": "/app/settings",
+          "nav_path": "Settings > Users",
+          "description": "Invite teammates, assign Administrator, Manager, or Employee, or build custom roles.",
+          "feature": "Give each person exactly the access they need, down to view, create, edit, and delete.",
+          "advantage": "Delegate billing safely.",
+          "benefit": "You stop doing it all yourself.",
+          "promised_land": "Which means your assistant sends invoices while you stay out of the money details you do not need.",
+          "tags": [
+            "users",
+            "roles",
+            "permissions",
+            "team"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Add User",
+              "slug": "users-add",
+              "route": "/app/settings",
+              "nav_path": "Settings > Users > Add User",
+              "description": "Invite a teammate by email with a role.",
+              "feature": "One email adds a teammate.",
+              "advantage": "Fast onboarding.",
+              "benefit": "Help arrives quickly.",
+              "promised_land": "Which means a new hire is sending invoices on their first afternoon.",
+              "tags": [
+                "invite",
+                "team"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Custom Roles & Permissions",
+              "slug": "users-custom-roles",
+              "route": "/app/settings",
+              "nav_path": "Settings > Users > Roles & Permissions > Add Role",
+              "description": "Choose what a role can view, create, edit, or delete. System roles stay fixed.",
+              "feature": "Fine-grained control per role.",
+              "advantage": "Share work without sharing everything.",
+              "benefit": "Your money stays protected.",
+              "promised_land": "Which means you can hand off billing without handing over the keys to refunds.",
+              "tags": [
+                "roles",
+                "permissions",
+                "access control"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Reorder Settings Tabs",
+          "slug": "settings-tab-reorder",
+          "route": "/app/settings",
+          "nav_path": "Settings > Drag tabs",
+          "description": "Drag the settings tabs into your preferred order.",
+          "feature": "Put the tabs you use most first.",
+          "advantage": "Less clicking.",
+          "benefit": "Settings fit how you work.",
+          "promised_land": "Which means the screen you open every week is the first one you see.",
+          "tags": [
+            "reorder",
+            "drag",
+            "customize"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Getting Paid: Payment Processing",
+      "slug": "payment-processing",
+      "nav_path": "Settings > Payment > Payment Processing",
+      "summary": "Turn on card payments with a merchant application or with Stripe Connect.",
+      "features": [
+        {
+          "name": "Payment Activation Application",
+          "slug": "payment-activation",
+          "route": "/app/merchant-application",
+          "nav_path": "Settings > Payment > Start accepting credit cards",
+          "description": "Five-step application: business info, processing history, owners, bank details, and documents.",
+          "feature": "Apply for card processing inside the app. Save and return any time.",
+          "advantage": "No separate processor paperwork.",
+          "benefit": "Live payments without a bank visit.",
+          "promised_land": "Which means you go from \"we only take checks\" to \"tap to pay\" without leaving your desk.",
+          "tags": [
+            "merchant application",
+            "underwriting",
+            "go live"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Document Upload",
+              "slug": "activation-documents",
+              "route": "/app/merchant-application",
+              "nav_path": "Payment Activation > Documents",
+              "description": "Upload PDFs or images up to 10 MB each.",
+              "feature": "Send required documents in the same flow.",
+              "advantage": "No emailing attachments around.",
+              "benefit": "Faster approval.",
+              "promised_land": "Which means your application is not stuck waiting on a lost email attachment.",
+              "tags": [
+                "documents",
+                "upload"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Application Status",
+              "slug": "activation-status",
+              "route": "/app/settings",
+              "nav_path": "Settings > Payment > Payment Processing",
+              "description": "Shows under review, or active with your approved rate.",
+              "feature": "Always know where your application stands and what rate you got.",
+              "advantage": "No chasing updates.",
+              "benefit": "Clear expectations.",
+              "promised_land": "Which means you know the exact day you can start taking cards.",
+              "tags": [
+                "status",
+                "approved rate"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Stripe Connect",
+          "slug": "stripe-connect",
+          "route": "/app/settings",
+          "nav_path": "Settings > Payment > Stripe Connect payments",
+          "description": "Create a new Stripe account or connect your existing one; continue setup later; open the Stripe Dashboard.",
+          "feature": "Use your own Stripe account. Your money goes to your Stripe payouts.",
+          "advantage": "Set up card payments in minutes.",
+          "benefit": "Get paid online right away.",
+          "promised_land": "Which means the invoice you send today can be paid by card tonight.",
+          "tags": [
+            "stripe",
+            "stripe connect",
+            "payouts"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Create a Stripe Account",
+              "slug": "stripe-create",
+              "route": "/app/settings",
+              "nav_path": "Stripe Connect > I'm new to Stripe",
+              "description": "Stripe's secure hosted onboarding.",
+              "feature": "New to Stripe? Get an account without leaving the flow.",
+              "advantage": "No separate research or signup.",
+              "benefit": "Live fast.",
+              "promised_land": "Which means \"we'll set up card payments someday\" becomes today.",
+              "tags": [
+                "new stripe account",
+                "onboarding"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Connect Existing Stripe",
+              "slug": "stripe-connect-existing",
+              "route": "/app/settings",
+              "nav_path": "Stripe Connect > I already use Stripe",
+              "description": "Link the Stripe account you already have.",
+              "feature": "Keep your current Stripe setup and payouts.",
+              "advantage": "No migration.",
+              "benefit": "Your payouts stay where they are.",
+              "promised_land": "Which means your bookkeeping does not change one bit.",
+              "tags": [
+                "existing stripe",
+                "connect"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Continue Setup & Stripe Dashboard",
+              "slug": "stripe-continue-dashboard",
+              "route": "/app/settings",
+              "nav_path": "Stripe Connect > Continue Stripe setup / Stripe Dashboard",
+              "description": "Pick up where you left off, then jump to Stripe to see payouts.",
+              "feature": "Stop halfway and resume later. Payouts are one click away.",
+              "advantage": "No lost progress.",
+              "benefit": "Payout visibility.",
+              "promised_land": "Which means you can check when the money hits your bank without logging in twice.",
+              "tags": [
+                "resume",
+                "payouts",
+                "dashboard"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "What Your Customers See",
+      "slug": "customer-experience",
+      "nav_path": "Public pages and emails",
+      "summary": "Invoice emails, a clean pay page, receipts, and a public webform.",
+      "features": [
+        {
+          "name": "Invoice Email with View & Pay",
+          "slug": "customer-invoice-email",
+          "route": "/app/invoices/email",
+          "nav_path": "Client inbox",
+          "description": "Email with a View & Pay Invoice button.",
+          "feature": "One button from the email to payment.",
+          "advantage": "Clients pay without hunting for how.",
+          "benefit": "Faster cash.",
+          "promised_land": "Which means a client can pay you from their phone in the grocery line.",
+          "tags": [
+            "email",
+            "pay button"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Online Payment Page",
+          "slug": "customer-payment-page",
+          "route": "/pay/:invoiceId",
+          "nav_path": "Client > View & Pay Invoice",
+          "description": "Invoice, amount, tax, any processing fee, allowed methods, and an option to save the method.",
+          "feature": "A clean page that shows the bill and takes payment in one place.",
+          "advantage": "Paying you is easy.",
+          "benefit": "More invoices get paid on time.",
+          "promised_land": "Which means your due date actually means something.",
+          "tags": [
+            "pay page",
+            "checkout",
+            "customer portal"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "The client's pay screen is what buyers imagine when they think \"get paid online.\"",
+            "data_needed": "A branded invoice with 3 line items, tax, and card and ACH options visible.",
+            "url_hint": "/pay/:invoiceId"
+          },
+          "children": [
+            {
+              "name": "Save Payment Method for Next Time",
+              "slug": "customer-save-method",
+              "route": "/pay/:invoiceId",
+              "nav_path": "Payment page > Save payment method",
+              "description": "Clients can store their card or bank account for future bills.",
+              "feature": "Next invoice is faster for the client.",
+              "advantage": "Repeat payment with no friction.",
+              "benefit": "Enables autopay.",
+              "promised_land": "Which means your repeat clients pay without ever reaching for their wallet.",
+              "tags": [
+                "save card",
+                "autopay"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Clear Decline Message",
+              "slug": "customer-decline-message",
+              "route": "/pay/:invoiceId",
+              "nav_path": "Payment page > Decline",
+              "description": "When a card is declined, the payer is told to contact their bank.",
+              "feature": "Plain advice instead of a cryptic error.",
+              "advantage": "Clients know what to do.",
+              "benefit": "Fewer support emails.",
+              "promised_land": "Which means a declined card does not become a phone call to you.",
+              "tags": [
+                "decline",
+                "error message"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Payment Complete Page",
+              "slug": "customer-payment-complete",
+              "route": "/payment-complete",
+              "nav_path": "Payment page > After paying",
+              "description": "Confirmation page after a successful payment.",
+              "feature": "A clear \"you're done\" moment.",
+              "advantage": "Clients are sure it worked.",
+              "benefit": "No double payments.",
+              "promised_land": "Which means no client pays twice \"just to be safe.\"",
+              "tags": [
+                "confirmation",
+                "success"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Receipts, Thank-You & Refund Emails",
+          "slug": "customer-receipts",
+          "route": "/app/settings",
+          "nav_path": "Client inbox",
+          "description": "Automatic emails after payment and after a refund.",
+          "feature": "Every payment and refund confirmed by email automatically.",
+          "advantage": "Clients have proof for their records.",
+          "benefit": "Trust grows.",
+          "promised_land": "Which means their accountant never has to ask you for a receipt.",
+          "tags": [
+            "receipt",
+            "thank you",
+            "refund email"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Public Webform Page",
+          "slug": "customer-webform",
+          "route": "/:companyName/:slug",
+          "nav_path": "Public link",
+          "description": "Your branded payment form at /{your-company}/{slug}.",
+          "feature": "A pay page anyone can open, no invoice needed.",
+          "advantage": "Share a link, get paid.",
+          "benefit": "Money from anywhere you post the link.",
+          "promised_land": "Which means your website, email signature, and social bio can all take payments.",
+          "tags": [
+            "webform",
+            "public",
+            "payment link"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Team Members & Guest Workspaces",
+      "slug": "team-guest",
+      "nav_path": "Settings > Users / The CRM Platform workspace launcher",
+      "summary": "Teammates see only what their role allows. Shared The CRM Platform workspaces open Invoices as a guest.",
+      "features": [
+        {
+          "name": "Role-Based Menus",
+          "slug": "role-based-menus",
+          "route": "/app",
+          "nav_path": "Sidebar",
+          "description": "Teammates sign in with their own login and see only allowed menu items.",
+          "feature": "Each person gets their own login and a menu cut to their role.",
+          "advantage": "No shared passwords.",
+          "benefit": "Clear accountability.",
+          "promised_land": "Which means when something changes, you know who did it.",
+          "tags": [
+            "team",
+            "roles",
+            "own login"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Guest Workspaces",
+          "slug": "guest-workspaces",
+          "route": "/app",
+          "nav_path": "The CRM Platform launcher > Shared workspace",
+          "description": "Open Invoices inside a shared The CRM Platform workspace as a guest, with Dashboard, Invoices, Customers, and Products.",
+          "feature": "Work inside a client's or partner's billing without their password.",
+          "advantage": "Help run someone else's billing safely.",
+          "benefit": "Agencies and assistants can serve many owners.",
+          "promised_land": "Which means you can run billing for three clients from one login without juggling passwords.",
+          "tags": [
+            "guest",
+            "shared workspace",
+            "agency",
+            "the crm platform"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Platform Admin (Super Admins)",
+      "slug": "platform-admin",
+      "nav_path": "Sidebar > Admin > Tenants",
+      "summary": "Tools for platform super admins to run tenants, merchant applications, and banking partners.",
+      "features": [
+        {
+          "name": "Tenant Dashboard",
+          "slug": "admin-tenant-dashboard",
+          "route": "/app/tenants",
+          "nav_path": "Admin > Tenants > Dashboard",
+          "description": "All tenant companies, status filter, create, view, and Impersonate.",
+          "feature": "Every company on one screen, with a see-as-them button.",
+          "advantage": "Support issues get reproduced fast.",
+          "benefit": "Tenants get help quickly.",
+          "promised_land": "Which means support fixes the real problem, not a guess from a screenshot.",
+          "tags": [
+            "tenants",
+            "admin",
+            "impersonate"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "Impersonate Tenant",
+              "slug": "admin-impersonate",
+              "route": "/app/tenants",
+              "nav_path": "Tenants > Impersonate",
+              "description": "See the app as a tenant, with a banner to end it.",
+              "feature": "View exactly what the tenant sees.",
+              "advantage": "No back-and-forth screenshots.",
+              "benefit": "Faster fixes.",
+              "promised_land": "Which means a support ticket closes in one session.",
+              "tags": [
+                "impersonate",
+                "support"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Create New Tenant",
+          "slug": "admin-create-tenant",
+          "route": "/app/tenants/create",
+          "nav_path": "Admin > Tenants > Create",
+          "description": "Company, admin user, plan and features (Virtual Terminal, Recurring, Users, Webform, user limit), then review.",
+          "feature": "Set up a new company with the right features in one wizard.",
+          "advantage": "Consistent tenant setup.",
+          "benefit": "New accounts go live fast.",
+          "promised_land": "Which means a new client company is billing the same day it signs.",
+          "tags": [
+            "create tenant",
+            "features",
+            "plan"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Tenant Detail",
+          "slug": "admin-tenant-detail",
+          "route": "/app/tenants/:id",
+          "nav_path": "Admin > Tenants > Tenant",
+          "description": "Overview, Users, Activity, Features, Payments (gateway and Stripe Connect), and Danger Zone tabs.",
+          "feature": "Everything about one tenant, including payment setup.",
+          "advantage": "Change features and gateways without code.",
+          "benefit": "Tenants are managed cleanly.",
+          "promised_land": "Which means turning on a feature for a client is a toggle, not a ticket.",
+          "tags": [
+            "tenant",
+            "features",
+            "gateway",
+            "danger zone"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Tenant Customer Analytics",
+          "slug": "admin-tenant-customers",
+          "route": "/app/tenants/customers",
+          "nav_path": "Admin > Tenants > Customers",
+          "description": "Tenant analytics with volume, gateway, and rate filters.",
+          "feature": "See processing volume and rates across tenants.",
+          "advantage": "Spot growth and risk.",
+          "benefit": "Better platform decisions.",
+          "promised_land": "Which means you know which tenants are growing before they tell you.",
+          "tags": [
+            "analytics",
+            "volume",
+            "rates"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "System Logs",
+          "slug": "admin-logs",
+          "route": "/app/tenants/logs",
+          "nav_path": "Admin > Tenants > Logs",
+          "description": "System task and scheduled-job logs.",
+          "feature": "Background jobs are visible.",
+          "advantage": "Problems are found fast.",
+          "benefit": "Recurring billing stays reliable.",
+          "promised_land": "Which means a stuck job is spotted before a client misses a bill.",
+          "tags": [
+            "logs",
+            "jobs",
+            "scheduler"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Merchant Applications",
+          "slug": "admin-merchant-applications",
+          "route": "/app/merchant-applications",
+          "nav_path": "Admin > Tenants > Merchant Applications",
+          "description": "Pipeline and list views of payment applications with documents, notes, email, and underwriting submission.",
+          "feature": "Track every merchant application from start to approval.",
+          "advantage": "No lost applications.",
+          "benefit": "Merchants go live faster.",
+          "promised_land": "Which means approvals move at the speed of the paperwork, not the speed of the inbox.",
+          "tags": [
+            "merchant applications",
+            "pipeline",
+            "underwriting"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Banking Partners & Config",
+          "slug": "admin-banking-config",
+          "route": "/app/banking-partners",
+          "nav_path": "Admin > Tenants > Banking Partners / Config",
+          "description": "Manage banking partners, application fields, industry classes, email templates, and application sources.",
+          "feature": "Platform settings live in screens, not code.",
+          "advantage": "Changes are quick.",
+          "benefit": "The platform adapts.",
+          "promised_land": "Which means a new banking partner is added in an afternoon.",
+          "tags": [
+            "banking partners",
+            "config",
+            "application sources"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Help & User Guide",
+      "slug": "help",
+      "nav_path": "Sidebar > User Guide / Top bar > ?",
+      "summary": "A plain-language guide inside the app.",
+      "features": [
+        {
+          "name": "In-App User Guide",
+          "slug": "user-guide",
+          "route": "/user-guide",
+          "nav_path": "Sidebar > User Guide",
+          "description": "The full guide inside the product, linked from the menu, the ? button, and the website footer.",
+          "feature": "Answers live in the app, written in plain words and organized by menu.",
+          "advantage": "Help without leaving your work.",
+          "benefit": "You figure things out yourself, fast.",
+          "promised_land": "Which means you never wait on support to learn how to send a recurring bill.",
+          "tags": [
+            "help",
+            "guide",
+            "documentation",
+            "faq"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Pricing and Fees",
+          "slug": "pricing-and-fees",
+          "route": "/user-guide#plans-and-pricing",
+          "nav_path": "User Guide > Plans and Pricing",
+          "description": "No monthly fee. 2% + $1.00 per online Stripe payment; your The CRM Platform plan lowers or removes it. ACH in the Virtual Terminal has no platform fee.",
+          "feature": "You pay only when you get paid.",
+          "advantage": "No monthly bill for billing software.",
+          "benefit": "Costs grow only as income grows.",
+          "promised_land": "Which means Invoices never costs you money in a slow month.",
+          "tags": [
+            "pricing",
+            "platform fee",
+            "fees"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "screenshot_shortlist": [
+    "dashboard",
+    "dashboard-financial",
+    "invoice-list",
+    "invoice-builder",
+    "builder-line-items",
+    "invoice-preview",
+    "recurring-schedule-preview",
+    "virtual-terminal",
+    "transaction-ledger",
+    "webform-payments",
+    "customer-payment-page",
+    "invoice-activity-timeline",
+    "customer-profile",
+    "product-profit-analysis",
+    "recurring-analytics",
+    "reports-aging"
+  ],
+  "motion_moments": [
+    {
+      "slug": "build-invoice-live-totals",
+      "title": "Build an invoice and watch the total add up",
+      "steps": [
+        "Open Invoices > Create Invoice",
+        "Pick a customer",
+        "Click Add Item and choose a saved product",
+        "Change quantity to 3",
+        "Watch subtotal, tax, and total update in the summary panel"
+      ],
+      "duration_s": 6,
+      "route": "/app/invoices/new"
+    },
+    {
+      "slug": "preview-and-send",
+      "title": "Preview, then send with a View & Pay button",
+      "steps": [
+        "Click continue to 2 Preview",
+        "Scroll the branded invoice",
+        "Continue to 3 Send",
+        "Show the pre-filled subject and body",
+        "Click Send Email"
+      ],
+      "duration_s": 6,
+      "route": "/app/invoices/preview"
+    },
+    {
+      "slug": "recurring-schedule-preview",
+      "title": "Set a monthly schedule and see the dates appear",
+      "steps": [
+        "Choose Create Invoice > Recurring Invoice",
+        "Set Payment Schedule to every 1 month on the 1st",
+        "Watch Schedule Preview list the next dates",
+        "Toggle AutoPay on"
+      ],
+      "duration_s": 5,
+      "route": "/app/invoices/new"
+    },
+    {
+      "slug": "dashboard-tabs-period",
+      "title": "Flip dashboard tabs and change the period",
+      "steps": [
+        "Open Dashboard on Overview",
+        "Switch time period to This Quarter",
+        "Click Financial tab to show cash-flow projection and aging",
+        "Click Customers tab to show top customers"
+      ],
+      "duration_s": 6,
+      "route": "/app"
+    }
+  ]
+}

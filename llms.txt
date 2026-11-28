@@ -1,0 +1,136 @@
+# The CRM Platform
+
+> The CRM Platform is the all-in AI-powered marketing suite for campaigns, pages, content, courses, commerce, leads, client delivery, and operations. Campaigns is the flagship campaign operating system, and The CRM Platform is the agent-native all-in-one platform that replaces the separate CRM, funnel, email, checkout, and course tools.
+
+Use these indexable pages as the official public source map.
+
+Last verified: 2026-11-18.
+
+All 30 The CRM Platform apps are available now.
+
+## Start here
+- [Homepage](https://example.com/): Platform overview, application categories, Campaigns flagship demonstration, compatibility positioning, and the public plan.
+- [Products](https://example.com/products/): Filter the active product catalog by outcome and availability.
+- [Feature Atlas](https://example.com/feature-atlas/): Searchable map of every feature in all 30 The CRM Platform apps. Each feature page explains what it does, why it is better than the usual way, what it gets you, and where to find it inside the app.
+- [Video Library](https://example.com/videos/): Short product videos, about two minutes each, for The CRM Platform overview, every app, and the built-in features. One page per video.
+- [Solutions](https://example.com/solutions/): Audience-specific application stacks for 18 business types and niches.
+- [Pricing](https://example.com/pricing/): The single The CRM Platform plan at $99 a month, with every app and feature included.
+- [Integrations & Automations](https://example.com/integrations-and-automations/): How The CRM Platform connects with Zapier, Make.com, n8n, Composio, webhooks, and a REST API, including the ten The CRM Platform apps available in Zapier.
+- [Smart Forms](https://example.com/features/smart-forms/): Multi-step intake, registration, application, and service-request forms with response views and follow-up workflows.
+- [Team & Workspaces](https://example.com/team-and-workspaces/): Owners invite up to 15 teammates into selected apps with their own logins, while billing, money, and ownership stay with the owner.
+- [Plugin Store](https://example.com/plugins/): In preview. Where members add plugins, built and hosted by outside developers, to 16 The CRM Platform apps, with permissions shown before install, approvals for consequential actions, and instant uninstall. No plugins are listed yet.
+- [Plugin Store for Developers](https://example.com/plugins/developers/): The Developer Platform and platform SDK for building plugins across 16 apps, 253 actions, and 106 events. Free plugins are free to list, paid plugins carry a 30% platform fee, and developer access is by invitation for now.
+- [Compare](https://example.com/compare/): The CRM Platform compared with GoHighLevel, ClickFunnels, Kartra, SamCart, ThriveCart, Kajabi, Keap, and Systeme.io on price and 45 capabilities, plus an editable stack calculator.
+- [Compare all side by side](https://example.com/compare/all/): Every compared platform and capability in one grid.
+- [Build it yourself](https://example.com/compare/build-it-yourself/): What a separate tool for every The CRM Platform app costs a year for one user, line by line, next to The CRM Platform at $99 a month.
+- [About](https://example.com/about/): Company information for The CRM Platform and [Company Name].
+
+## Products
+- [Brands](https://example.com/brands/): Turn your voice, offers, audience, and visual direction into one reusable source of truth you can review before any campaign uses it.
+- [Campaigns](https://example.com/campaigns/): Alex—the AI Campaign Marketing Strategist built into Campaigns—coordinates 20+ software specialist roles inside one editable, versioned campaign workspace.
+- [Pages](https://example.com/pages/): Choose an art-directed design system, apply your brand and offer, edit by chat, visual controls, or code, then export the finished files.
+- [Apps](https://example.com/apps/): Describe an app in plain English and an AI assistant builds a working web application with sign-in, its own database, email, file uploads, and payments already in place.
+- [Courses](https://example.com/courses/): Use the Courses AI builder to organize approved source material into a curriculum, edit every layer, then teach through courses, community, quizzes, certificates, and live sessions.
+- [Images](https://example.com/images/): Use 10 focused tools to generate, edit, compare, package, mock up, and upscale campaign images without rebuilding the job across separate apps.
+- [Studio](https://example.com/studio/): Create AI video, UGC ads, storyboards, YouTube thumbnails, infographics, mind maps, and process maps in seven focused studios with one shared gallery.
+- [Mail](https://example.com/mail/): Build broadcasts, forms, audience segments, sequences, and visual automations in one email-marketing workspace.
+- [Store](https://example.com/store/): Launch a designed storefront, build the catalog, take configured payments, manage orders, recover carts, and connect available fulfillment providers.
+- [Invoices](https://example.com/invoices/): Create and send invoices, accept configured online payments, reuse customer and item records, track transactions, and organize recurring billing.
+- [Blog](https://example.com/blog/): Research, draft, schedule, and publish with reusable Voice DNA, Affiliate Writer, evergreen and news automation, plus the complete Local SEO module.
+- [Video](https://example.com/video/): Wrap a YouTube video in your own branded player, then add timed calls to action, lead capture, embeds, playback controls, and viewing analytics.
+- [ChatAgent](https://example.com/chatagent/): Give an AI agent one job, approved files or text, clear instructions, and a defined identity. Test it in the playground, then improve it from chat logs and analytics.
+- [HelpDesk](https://example.com/helpdesk/): Run branded helpdesks with ticket assignment, real-time chat, customer portals, team roles, canned responses, audit trails, and performance analytics.
+- [Quiz](https://example.com/quiz/): Build branching quizzes and surveys with 12 question types, three outcome systems, tailored result pages, lead capture, embeds, webhooks, and funnel analytics.
+- [Funnel Mapping](https://example.com/funnel-mapping/): Map 69 funnel components, test traffic and conversion assumptions, then share or export the complete customer journey before anyone builds it.
+- [Affiliate Pages](https://example.com/affiliate-pages/): Train the product source, choose a page structure, generate through 14 focused section workflows, keep affiliate links attached, and save the assembled page.
+- [LeadFinder](https://example.com/leadfinder/): Search people, local businesses, companies, domains, or influencers. Enrich selected records, score fit against your business context, and organize the list for human review.
+- [Outreach Agent](https://example.com/outreach-agent/): Writes each lead a short personal email sequence from real findings, sends it from your own mailbox after you approve it, handles the replies, and hands interested people to CRM.
+- [CRM](https://example.com/crm/): A pipeline CRM that follows up for you: workflows on 27 triggers, two-way email and texts, Calendar booking, and an AI agent that prepares changes you approve.
+- [Projects](https://example.com/projects/): Boards, cards, a calendar, and a dashboard for delivery work, with workflows that start the job when a deal is won and an AI agent that prepares card changes you approve.
+- [Calendar](https://example.com/calendar/): Create meeting types, protect your availability, share branded booking pages, manage appointments, and review scheduling activity.
+- [Documents](https://example.com/documents/): Use AI-assisted discovery or 50+ templates, prepare or upload the document, assign fields and signer order, then send, track, and retain the completion record.
+- [GPTs](https://example.com/gpts/): Use 40+ official GPTs across 14 categories, modify trusted starting points, or build private AI tools with your own instructions, knowledge, and enabled capabilities.
+- [High Ticket Offers](https://example.com/high-ticket-offers/): Build a high-ticket VSL through a guided AI workflow or adapt an existing sales script from your brand intake while preserving its source structure.
+- [Terms Docs](https://example.com/terms-docs/): Create website profiles, generate and edit nine template-driven document types, export six formats, embed documents, and configure cookie banners from 10+ templates.
+- [Pay](https://example.com/pay): Build products, sales funnels, and checkouts that charge through your own Stripe or PayPal—then give approved affiliates tracked links and promo assets, and pay them from one payout ledger.
+- [Webinar](https://example.com/webinar/): Build registration pages, schedule automated or simulated-live sessions, configure audience moments, send reminders and follow-up, publish replays, and review engagement.
+- [Testing](https://example.com/testing/): Compare full pages, individual page elements, tracked links, and traffic routes with lift, confidence, attribution health, and a plain-English recommendation.
+
+## Feature Atlas
+- [Campaigns features](https://example.com/feature-atlas/campaigns/): Every Campaigns feature, mapped from what it does to where it takes you.
+- [Pages features](https://example.com/feature-atlas/pages/): Every Pages feature, mapped from what it does to where it takes you.
+- [Apps features](https://example.com/feature-atlas/apps/): Every Apps feature, mapped from what it does to where it takes you.
+- [Store Pro features](https://example.com/feature-atlas/store/): Every Store Pro feature, mapped from what it does to where it takes you.
+- [Courses Pro features](https://example.com/feature-atlas/courses/): Every Courses Pro feature, mapped from what it does to where it takes you.
+- [Pay features](https://example.com/feature-atlas/pay/): Every Pay feature, mapped from what it does to where it takes you.
+- [Mail features](https://example.com/feature-atlas/mail/): Every Mail feature, mapped from what it does to where it takes you.
+- [Blog features](https://example.com/feature-atlas/blog/): Every Blog feature, mapped from what it does to where it takes you.
+- [Video features](https://example.com/feature-atlas/video/): Every Video feature, mapped from what it does to where it takes you.
+- [Webinar features](https://example.com/feature-atlas/webinar/): Every Webinar feature, mapped from what it does to where it takes you.
+- [Local SEO features](https://example.com/feature-atlas/local-seo/): Every Local SEO feature, mapped from what it does to where it takes you.
+- [LeadFinder features](https://example.com/feature-atlas/leadfinder/): Every LeadFinder feature, mapped from what it does to where it takes you.
+- [Outreach Agent features](https://example.com/feature-atlas/outreach-agent/): Every Outreach Agent feature, mapped from what it does to where it takes you.
+- [CRM features](https://example.com/feature-atlas/crm/): Every CRM feature, mapped from what it does to where it takes you.
+- [Calendar features](https://example.com/feature-atlas/calendar/): Every Calendar feature, mapped from what it does to where it takes you.
+- [Invoices features](https://example.com/feature-atlas/invoices/): Every Invoices feature, mapped from what it does to where it takes you.
+- [Documents features](https://example.com/feature-atlas/documents/): Every Documents feature, mapped from what it does to where it takes you.
+- [Studio features](https://example.com/feature-atlas/studio/): Every Studio feature, mapped from what it does to where it takes you.
+- [Images features](https://example.com/feature-atlas/images/): Every Images feature, mapped from what it does to where it takes you.
+- [Brands features](https://example.com/feature-atlas/brands/): Every Brands feature, mapped from what it does to where it takes you.
+- [GPTs features](https://example.com/feature-atlas/gpts/): Every GPTs feature, mapped from what it does to where it takes you.
+- [High Ticket Offers features](https://example.com/feature-atlas/high-ticket-offers/): Every High Ticket Offers feature, mapped from what it does to where it takes you.
+- [Terms Docs features](https://example.com/feature-atlas/terms-docs/): Every Terms Docs feature, mapped from what it does to where it takes you.
+- [Quiz features](https://example.com/feature-atlas/quiz/): Every Quiz feature, mapped from what it does to where it takes you.
+- [Funnel Mapping features](https://example.com/feature-atlas/funnel-mapping/): Every Funnel Mapping feature, mapped from what it does to where it takes you.
+- [Affiliate Pages features](https://example.com/feature-atlas/affiliate-pages/): Every Affiliate Pages feature, mapped from what it does to where it takes you.
+- [Testing features](https://example.com/feature-atlas/testing/): Every Testing feature, mapped from what it does to where it takes you.
+- [ChatAgent features](https://example.com/feature-atlas/chatagent/): Every ChatAgent feature, mapped from what it does to where it takes you.
+- [HelpDesk features](https://example.com/feature-atlas/helpdesk/): Every HelpDesk feature, mapped from what it does to where it takes you.
+- [Projects features](https://example.com/feature-atlas/projects/): Every Projects feature, mapped from what it does to where it takes you.
+- [Plugin Store features](https://example.com/feature-atlas/plugin-store/): Every Plugin Store feature, mapped from what it does to where it takes you.
+- [Developer Platform features](https://example.com/feature-atlas/developer-platform/): Every Developer Platform feature, mapped from what it does to where it takes you.
+- [Ads features](https://example.com/feature-atlas/ads/): Every Ads feature, mapped from what it does to where it takes you.
+
+## Featured capabilities
+- [Ideal Client Profile](https://example.com/ideal-client-profile/): A feature inside Campaigns. Start from an approved Campaigns BrandKit, imported BrandBase document, or Brands ICP project. Review the customer-profile hypotheses, edit all 32 Pain–Problem–Path–Prize angles, then expand only the concepts worth testing.
+- [Ads](https://example.com/ads/): A feature inside Campaigns. Start from your brand kit. Ads walks you through 11 plain-English steps: your product, the one person you speak to, the reason it works, an offer that is easy to say yes to, headlines, ad copy, ad pictures from a gallery of proven designs, the landing page and optional follow-up emails.
+- [Forms](https://example.com/forms/): A feature inside Mail. Start from 25 templates or a blank canvas. Publish a hosted or embedded form, then connect each submission to the supported lists, tags, sequences, notifications, and redirects you choose.
+- [Automations](https://example.com/automations/): A feature inside Mail. Build visible Mail workflows from supported triggers, conditions, delays, and actions. Activate the path only after you can explain exactly why each contact moves.
+- [Sequences](https://example.com/sequences/): A feature inside Mail. Build reusable email sequences, set the delays, and use supported list, tag, form, and condition rules to control the next message or audience action.
+- [Local SEO](https://example.com/local-seo/): A feature inside Blog. Set up the business once. Local SEO researches local keyword clusters, drafts a page for each one you approve, scores every draft for thin or duplicate content, and schedules the pages you trust.
+- [Proof Widget](https://example.com/proof-widget/): A feature inside Pay. Turn eligible Pay sales records into a privacy-safe site notification with an anonymized first name and last initial. Real data only, and no publishing before privacy and legal approval.
+
+## Solutions by audience
+- [Coaches, speakers & authors](https://example.com/solutions/experts/): Plan the campaign, explain the offer, publish the page, book the call, and deliver the program from one shared business brief.
+- [Infopreneurs](https://example.com/solutions/infopreneurs/): Organize your ideas once. Use them to build the campaign, sales page, product, publication, and learning experience without starting over in every tool.
+- [Personal development](https://example.com/solutions/personal-development/): Connect the campaign, enrollment page, booking flow, lessons, videos, and live support around the result your customer came to achieve.
+- [AI educators](https://example.com/solutions/ai-educators/): Plan the release campaign, update the lesson, create the visuals, publish the page, and turn one verified demonstration into every format your students need.
+- [E-commerce sellers](https://example.com/solutions/ecommerce/): Choose the product angle, create the ads and visuals, publish the landing page, merchandise the store, and keep demand growing after launch day.
+- [Affiliate marketers](https://example.com/solutions/affiliate-marketers/): Research the angle, create an original recommendation, publish useful comparisons, make the visuals, map the offer path, and grow a content library you own.
+- [Business opportunities](https://example.com/solutions/business-opportunity/): Turn the offer into a clear story, map each enrollment path, publish the pages and videos, train the network, and keep partners on approved materials.
+- [Passion-project creators](https://example.com/solutions/passion-projects/): Find the audience, shape the offer, build the launch, publish the site, sell the product, and deliver the course without becoming a software expert first.
+- [YouTubers](https://example.com/solutions/youtubers/): Plan the campaign, create thumbnails and supporting formats, give viewers a clear next step, and lead them to products and courses outside the recommendation feed.
+- [Influencers](https://example.com/solutions/influencers/): Plan the campaign, create the content, publish a branded destination, and sell products or courses that keep working after the next post disappears.
+- [Digital marketers](https://example.com/solutions/digital-marketers/): Coordinate strategy, funnels, pages, copy, visuals, video, and publishing around one campaign goal on one platform.
+- [Agencies](https://example.com/solutions/agencies/): Capture client context once, then carry it into campaign planning, production, pages, project delivery, support, and billing without rebuilding the process for every account.
+- [B2B teams](https://example.com/solutions/b2b/): Connect prospect research, campaign strategy, focused pages, booking, pipeline work, and agreements across the long B2B buying cycle.
+- [SaaS & software](https://example.com/solutions/saas/): Build the launch campaign, product page, educational content, demo, knowledge-grounded AI assistant, and support path around the software you already ship.
+- [Health & wellness](https://example.com/solutions/health-wellness/): Build a responsible campaign, guided starting point, clear page, booking flow, learning experience, and video path without making medical or outcome claims.
+- [Real estate](https://example.com/solutions/real-estate/): Plan local campaigns, research prospects, publish focused pages, book conversations, organize follow-up, and grow neighborhood search content across a long decision cycle.
+- [Finance](https://example.com/solutions/finance/): Build the education campaign, page, video, booking flow, learning experience, and website documents while your licensed, legal, and compliance teams keep control of every claim.
+- [Relationship educators](https://example.com/solutions/relationships/): Connect trust-first campaign language, guided self-selection, thoughtful pages, booking, courses, and video without asking for sensitive details too soon.
+
+## Articles
+- [Articles](https://example.com/articles/): Practical guides to connected AI workflows and adoption.
+- [Winning With AI starts with a business operating system](https://example.com/articles/winning-with-ai-business-operating-system/)
+- [Build a connected AI marketing workflow](https://example.com/articles/ai-tool-sprawl-connected-marketing-workflow/)
+- [Winning With AI across a modern marketing team](https://example.com/articles/winning-with-ai-modern-marketing-team/)
+- [A 90-day AI adoption roadmap for small business](https://example.com/articles/90-day-ai-adoption-roadmap-small-business/)
+
+## Company and support
+- [About](https://example.com/about/): Company information and the official contact address.
+- [Brand kit](https://example.com/brand-kit/): Approved The CRM Platform names, marks, colors, and usage guidance.
+
+## Optional
+- [XML sitemap](https://example.com/sitemap.xml)
+- [Robots policy](https://example.com/robots.txt)
