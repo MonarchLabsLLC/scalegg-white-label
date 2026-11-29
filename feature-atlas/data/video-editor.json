@@ -1,0 +1,379 @@
+{
+  "app": "Video Editor",
+  "slug": "video-editor",
+  "site_page": "/video-editor/",
+  "tagline": "Write the video you want, and your AI agent produces it.",
+  "elevator_pitch": "Video Editor is a desktop app for Mac, Windows, and Linux where the AI agent you already use produces finished videos from a written description: sales videos, demos, 3D, cartoons, clips, Shorts, and short-form social formats. It is part of the $99 plan.",
+  "areas": [
+    {
+      "name": "Making a video",
+      "slug": "making-a-video",
+      "nav_path": "Video Editor > Home",
+      "summary": "Describe the video or start from a format, answer a short set of questions, and let your AI agent produce it.",
+      "features": [
+        {
+          "name": "Describe the video",
+          "slug": "describe",
+          "nav_path": "Video Editor > Home",
+          "description": "A prompt box on the home screen where you write the video you want in plain language, with room to attach footage, a script, or a screenshot.",
+          "feature": "Type what you want to see, and add any source material you already have.",
+          "advantage": "You skip the blank timeline and the template hunt.",
+          "benefit": "You go from idea to a working draft without learning editing software.",
+          "promised_land": "Which means a video starts the moment you can describe it.",
+          "tags": [
+            "prompt",
+            "describe",
+            "home",
+            "plain language"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "15 video formats",
+          "slug": "formats",
+          "nav_path": "Video Editor > Formats",
+          "description": "A library of 15 video formats, each with example videos you can watch before you choose.",
+          "feature": "Pick a format such as a video sales letter, a product demo commercial, or a launch film, and get one made like it.",
+          "advantage": "You point at an example instead of explaining a style from scratch.",
+          "benefit": "Your video comes out in a style you have already seen and liked.",
+          "promised_land": "Which means fewer rounds of back and forth to get the look right.",
+          "tags": [
+            "formats",
+            "video sales letter",
+            "demo",
+            "launch film",
+            "examples"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Guided questions",
+          "slug": "questions",
+          "nav_path": "Video Editor > New project",
+          "description": "Before production, the agent asks about length, hook, captions, voice, and brand. Any question can be skipped.",
+          "feature": "Answer only what matters to you and leave the rest to the agent.",
+          "advantage": "You steer the result without filling in a long form.",
+          "benefit": "The video matches what you had in mind on the first pass.",
+          "promised_land": "Which means less rework once the video is done.",
+          "tags": [
+            "questions",
+            "length",
+            "hook",
+            "captions",
+            "voice"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Agent-produced video",
+          "slug": "agent-production",
+          "nav_path": "Video Editor > Project",
+          "description": "The agent writes the script, makes the visuals, records narration, and times each visual to the spoken words.",
+          "feature": "Your own AI agent does the production work inside the app.",
+          "advantage": "You are not the one cutting, timing, and syncing.",
+          "benefit": "You get a finished video instead of a pile of parts.",
+          "promised_land": "Which means you can start a video and walk away.",
+          "tags": [
+            "agent",
+            "script",
+            "narration",
+            "timing",
+            "Claude Code",
+            "Codex"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Self-review and timeline",
+          "slug": "review",
+          "nav_path": "Video Editor > Project > Timeline",
+          "description": "The agent checks its work frame by frame before showing it. You can request changes in chat or edit the timeline by hand.",
+          "feature": "Review in chat, or open the timeline to adjust a cut yourself.",
+          "advantage": "You keep full control without doing the first pass.",
+          "benefit": "Small fixes take seconds, and big ones are one message away.",
+          "promised_land": "Which means the final call is always yours.",
+          "tags": [
+            "review",
+            "timeline",
+            "edit",
+            "changes"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Short-form social videos",
+      "slug": "social-formats",
+      "nav_path": "Video Editor > Viral Videos",
+      "summary": "Eleven short-form formats for Reels, TikTok, Shorts, and YouTube, each with a concept, beats, a fill-in script, and prompts.",
+      "features": [
+        {
+          "name": "11 social formats",
+          "slug": "social-formats",
+          "nav_path": "Video Editor > Viral Videos",
+          "description": "Eleven short-form formats, including Bobblehead, Things That Talk, The Problem Speaks, and Don’t Buy This.",
+          "feature": "Choose a proven short-form concept and the agent produces the full video.",
+          "advantage": "You start from a format built to hold attention, not a blank idea.",
+          "benefit": "Your posts look deliberate instead of improvised.",
+          "promised_land": "Which means a steady stream of social content without a content team.",
+          "tags": [
+            "viral",
+            "Reels",
+            "TikTok",
+            "Shorts",
+            "YouTube",
+            "short-form"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Fill-in sample scripts",
+          "slug": "sample-scripts",
+          "nav_path": "Video Editor > Viral Videos > Format",
+          "description": "Each format includes a sample script with the jokes and pacing in place. The agent swaps in your business, customer, and offer.",
+          "feature": "The writing is done; your details get dropped in.",
+          "advantage": "You avoid staring at a blank script.",
+          "benefit": "The video sounds like it was written for your business.",
+          "promised_land": "Which means good short-form copy without hiring a writer.",
+          "tags": [
+            "script",
+            "fill in the blanks",
+            "copy"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Copyable prompts",
+          "slug": "prompts",
+          "nav_path": "Video Editor > Viral Videos > Format",
+          "description": "The exact image, motion, and script prompts behind each format, ready to copy.",
+          "feature": "Take the prompts and use them in any tool you like.",
+          "advantage": "You are not locked into one app to reuse the work.",
+          "benefit": "You keep the recipe, not just the result.",
+          "promised_land": "Which means your best formats travel with you.",
+          "tags": [
+            "prompts",
+            "image prompt",
+            "motion prompt"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Clips & Shorts",
+      "slug": "clips",
+      "nav_path": "Video Editor > Clips & Shorts",
+      "summary": "Turn a webinar, call, podcast, or single take into ranked, captioned vertical clips.",
+      "features": [
+        {
+          "name": "Clips from a recording",
+          "slug": "clips-from-recording",
+          "nav_path": "Video Editor > Clips & Shorts",
+          "description": "Choose a webinar, a Zoom call, a podcast, or one take of you talking, and the agent cuts it into vertical clips.",
+          "feature": "One long recording becomes many short posts.",
+          "advantage": "You skip scrubbing through an hour of footage.",
+          "benefit": "A single recording session feeds your social calendar.",
+          "promised_land": "Which means more posts from the work you already did.",
+          "tags": [
+            "clips",
+            "shorts",
+            "webinar",
+            "podcast",
+            "Zoom"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Ranked moments",
+          "slug": "ranked-moments",
+          "nav_path": "Video Editor > Clips & Shorts",
+          "description": "The strongest moments are found and ranked so you see what is worth posting first.",
+          "feature": "Best moments are listed first.",
+          "advantage": "You decide in minutes which clips to publish.",
+          "benefit": "Your feed gets your best material.",
+          "promised_land": "Which means less time judging footage.",
+          "tags": [
+            "ranked",
+            "best moments",
+            "highlights"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Vertical, captioned clips",
+          "slug": "vertical-captions",
+          "nav_path": "Video Editor > Clips & Shorts",
+          "description": "Clips are framed vertically for Reels, Shorts, and TikTok, with on-screen captions, and each one keeps a full thought from setup to payoff.",
+          "feature": "Every clip is ready for the feed it is going to.",
+          "advantage": "No reframing or caption work afterward.",
+          "benefit": "Clips land as complete thoughts, not cut-off sentences.",
+          "promised_land": "Which means you can post as soon as they are done.",
+          "tags": [
+            "vertical",
+            "captions",
+            "Reels",
+            "TikTok"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Brand and voice",
+      "slug": "brand",
+      "nav_path": "Video Editor > Brand Guides",
+      "summary": "Brand guides, brand knowledge, and your own cloned voice so every video sounds and looks like you.",
+      "features": [
+        {
+          "name": "Brand guides",
+          "slug": "brand-guides",
+          "nav_path": "Video Editor > Brand Guides",
+          "description": "Enter your website to generate a brand guide, or upload one you already have. Colors, fonts, shapes, and logo carry into every video.",
+          "feature": "Set your brand once and reuse it everywhere.",
+          "advantage": "You stop correcting colors and fonts by hand.",
+          "benefit": "Every video looks like it came from your company.",
+          "promised_land": "Which means a consistent brand across all your content.",
+          "tags": [
+            "brand guide",
+            "DESIGN.md",
+            "colors",
+            "fonts",
+            "logo"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Brand knowledge",
+          "slug": "brand-knowledge",
+          "nav_path": "Video Editor > Brand Guides > Brand knowledge",
+          "description": "Attach documents about your offer and audience so the agent knows them before it writes.",
+          "feature": "The agent writes with your positioning in mind.",
+          "advantage": "You stop re-explaining your business in every prompt.",
+          "benefit": "Scripts speak to your actual buyer.",
+          "promised_land": "Which means sharper messaging from the first draft.",
+          "tags": [
+            "brand knowledge",
+            "offer",
+            "audience",
+            "context"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Cloned voice narration",
+          "slug": "voice-clone",
+          "nav_path": "Video Editor > Tools > Voice clone",
+          "description": "Connect ElevenLabs and narration uses your own cloned voice.",
+          "feature": "Videos are narrated in your voice without recording.",
+          "advantage": "You skip the microphone and the retakes.",
+          "benefit": "Your audience hears you in every video.",
+          "promised_land": "Which means a personal touch at any volume of content.",
+          "tags": [
+            "voice clone",
+            "ElevenLabs",
+            "narration"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "On-camera clone",
+          "slug": "on-camera-clone",
+          "nav_path": "Video Editor > Formats",
+          "description": "Appear in a video through an on-camera clone of yourself instead of filming.",
+          "feature": "Be in the video without setting up a camera.",
+          "advantage": "You skip lighting, framing, and retakes.",
+          "benefit": "You show up on screen whenever you need to.",
+          "promised_land": "Which means face-to-camera video on your schedule.",
+          "tags": [
+            "clone",
+            "on camera",
+            "avatar"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Models, files, and setup",
+      "slug": "setup",
+      "nav_path": "Video Editor > Setup",
+      "summary": "Choose AI video models with costs shown first, keep projects in plain folders, and run on any desktop with the agent you use.",
+      "features": [
+        {
+          "name": "Cost shown before generating",
+          "slug": "model-costs",
+          "nav_path": "Video Editor > Tools",
+          "description": "Pick the AI video model. The app shows the cost and waits for your approval before anything is generated.",
+          "feature": "You approve every paid generation.",
+          "advantage": "No surprise charges from AI video models.",
+          "benefit": "You stay in control of what you spend.",
+          "promised_land": "Which means you can experiment without worry.",
+          "tags": [
+            "fal.ai",
+            "AI video",
+            "models",
+            "cost",
+            "approval"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Projects in plain folders",
+          "slug": "local-projects",
+          "nav_path": "Video Editor > Projects",
+          "description": "Every project is a normal folder on your computer that you can open, copy, and keep.",
+          "feature": "Your videos and source files stay on your machine.",
+          "advantage": "You never need to export from a closed system.",
+          "benefit": "You own every file the app makes.",
+          "promised_land": "Which means your work is yours, permanently.",
+          "tags": [
+            "files",
+            "folders",
+            "local",
+            "ownership"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Desktop app for every platform",
+          "slug": "desktop",
+          "nav_path": "Video Editor > Settings",
+          "description": "A desktop app for Mac, Windows, and Linux that updates itself, driven by Claude Code or Codex and compatible with Cursor, Grok Build, Antigravity, and OpenCode.",
+          "feature": "Use the computer and the agent you already have.",
+          "advantage": "No new subscription for the agent itself.",
+          "benefit": "It fits into the setup you already work in.",
+          "promised_land": "Which means you can start making videos today.",
+          "tags": [
+            "Mac",
+            "Windows",
+            "Linux",
+            "Claude Code",
+            "Codex",
+            "Cursor"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

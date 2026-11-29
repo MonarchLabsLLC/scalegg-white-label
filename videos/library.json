@@ -262,6 +262,17 @@
      "description": "Seven AI studios covering video, UGC ads, storyboards, thumbnails, and visual explainers, plus one gallery for the work you keep."
     },
     {
+     "slug": "video-editor",
+     "name": "Video Editor",
+     "title": "Introducing Video Editor",
+     "youtubeId": "aq7c6j6hmjs",
+     "duration": "5:46",
+     "uploadDate": "2026-11-13",
+     "poster": "video-editor-poster",
+     "page": "/video-editor/",
+     "description": "Write down the video you need and your AI agent produces it: sales videos, demos, 3D, cartoons, clips, Shorts, and short-form social videos."
+    },
+    {
      "slug": "images",
      "name": "Images",
      "title": "Introducing Images",

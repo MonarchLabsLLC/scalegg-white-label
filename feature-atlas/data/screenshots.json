@@ -734,7 +734,7 @@
     "height": 784,
     "title": "4P Campaign Angles",
     "alt": "Pain, Problem, Path, Prize angles document with 32 reusable angles for the Passion-Project Course Creator, starting with the Pain angle 'The Creator Who Became a Part-Time Sysadmin' and its hook",
-    "caption": "32 prepared Pain \u2192 Problem \u2192 Path \u2192 Prize angles are waiting for each type of buyer.",
+    "caption": "32 prepared Pain → Problem → Path → Prize angles are waiting for each type of buyer.",
     "kind": "screenshot",
     "rank": 14
   },
@@ -799,7 +799,7 @@
     "src768": "/images/atlas/clickcampaigns/campaign-wizard-768.webp",
     "width": 1536,
     "height": 784,
-    "title": "Campaign Wizard \u2014 Choose Tasks",
+    "title": "Campaign Wizard — Choose Tasks",
     "alt": "Create Campaign wizard showing a category sidebar (Copywriting, Email & SMS, Paid Ads, SEO, Webinar and more) and an illustrated grid of funnel types including Discovery Call, Product Launch, Shock & Awe Launch, Book Funnel, Freemium, Membership, Evergreen Launch and Tripwire",
     "caption": "Choose a funnel, tick the pages, and the AI team builds the full thing.",
     "kind": "screenshot",
@@ -3577,5 +3577,82 @@
     "caption": "The AI work the agent did is counted, along with what it covered.",
     "kind": "screenshot",
     "rank": 17
+  },
+  "video-editor/describe": {
+    "src": "/images/video-editor/home.webp",
+    "src768": "/images/video-editor/home-768.webp",
+    "width": 1536,
+    "height": 955,
+    "title": "Home",
+    "alt": "The home screen with a prompt box for describing a video and cards for Marketing, Social media, and Animation",
+    "caption": "Describe the video, or start from a format.",
+    "kind": "screenshot",
+    "rank": 1
+  },
+  "video-editor/formats": {
+    "src": "/images/video-editor/formats.webp",
+    "src768": "/images/video-editor/formats-768.webp",
+    "width": 1536,
+    "height": 955,
+    "title": "Formats",
+    "alt": "The Formats screen listing 15 video formats with example videos",
+    "caption": "Pick a format, watch the samples, and make your own.",
+    "kind": "screenshot",
+    "rank": 2
+  },
+  "video-editor/social-formats": {
+    "src": "/images/video-editor/viral.webp",
+    "src768": "/images/video-editor/viral-768.webp",
+    "width": 1536,
+    "height": 955,
+    "title": "Social formats",
+    "alt": "The short-form social screen showing Bobblehead, Things That Talk, The Problem Speaks, and Don't Buy This",
+    "caption": "Eleven short-form formats for Reels, TikTok, Shorts, and YouTube.",
+    "kind": "screenshot",
+    "rank": 3
+  },
+  "video-editor/sample-scripts": {
+    "src": "/images/video-editor/sample-script.webp",
+    "src768": "/images/video-editor/sample-script-768.webp",
+    "width": 1536,
+    "height": 955,
+    "title": "Sample script",
+    "alt": "A fill-in sample script with the customer, problem, and offer highlighted",
+    "caption": "The jokes and beats are written; your details go in.",
+    "kind": "screenshot",
+    "rank": 4
+  },
+  "video-editor/clips-from-recording": {
+    "src": "/images/video-editor/clips.webp",
+    "src768": "/images/video-editor/clips-768.webp",
+    "width": 1536,
+    "height": 955,
+    "title": "Clips and Shorts",
+    "alt": "One long recording becoming three vertical clips",
+    "caption": "One recording, many vertical clips.",
+    "kind": "screenshot",
+    "rank": 5
+  },
+  "video-editor/brand-guides": {
+    "src": "/images/video-editor/brand-guides.webp",
+    "src768": "/images/video-editor/brand-guides-768.webp",
+    "width": 1536,
+    "height": 955,
+    "title": "Brand Guides",
+    "alt": "The Brand Guides screen with a website field, an upload option, and a scan button",
+    "caption": "Set up your brand once and use it in every video.",
+    "kind": "screenshot",
+    "rank": 6
+  },
+  "video-editor/voice-clone": {
+    "src": "/images/video-editor/tools.webp",
+    "src768": "/images/video-editor/tools-768.webp",
+    "width": 1536,
+    "height": 955,
+    "title": "Voice clone",
+    "alt": "The Tools screen open on the voice clone tool",
+    "caption": "Narration in your own cloned voice.",
+    "kind": "screenshot",
+    "rank": 7
   }
 }

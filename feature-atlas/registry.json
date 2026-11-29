@@ -703,6 +703,23 @@
         "263 ready-made ad picture designs",
         "Launch through your own AI assistant, all paused"
       ]
+    },
+    {
+      "slug": "video-editor",
+      "name": "Video Editor",
+      "code": "VE",
+      "category": "ai",
+      "route": "/video-editor/",
+      "icon": "studio",
+      "theme": "lilac",
+      "parent": "studio",
+      "tagline": "Write the video you want, and your AI agent produces it.",
+      "description": "A desktop app where your AI agent produces sales videos, demos, 3D, cartoons, clips, Shorts, and short-form social videos from a written description.",
+      "highlights": [
+        "15 video formats and 11 social formats",
+        "Clips and Shorts from long recordings",
+        "Brand guides and your cloned voice"
+      ]
     }
   ]
 }
