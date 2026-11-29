@@ -17,6 +17,7 @@ Every one of the 30 The CRM Platform apps is available today.
 - [Pricing](https://example.com/pricing/): The single The CRM Platform plan at $99 a month, with every app and feature included.
 - [Integrations & Automations](https://example.com/integrations-and-automations/): How The CRM Platform connects with Zapier, Make.com, n8n, Composio, webhooks, and a REST API, including the ten The CRM Platform apps available in Zapier.
 - [Smart Forms](https://example.com/features/smart-forms/): Multi-step intake, registration, application, and service-request forms with response views and follow-up workflows.
+- [Video Editor](https://example.com/video-editor/): A desktop app where the AI agent you already use produces sales videos, demos, 3D, cartoons, clips, Shorts, and short-form social videos from a written description. Part of the $99 plan.
 - [Team & Workspaces](https://example.com/team-and-workspaces/): Owners invite up to 15 teammates into selected apps with their own logins, while billing, money, and ownership stay with the owner.
 - [Plugin Store](https://example.com/plugins/): In preview. Where members add plugins, built and hosted by outside developers, to 16 The CRM Platform apps, with permissions shown before install, approvals for consequential actions, and instant uninstall. No plugins are listed yet.
 - [Plugin Store for Developers](https://example.com/plugins/developers/): The Developer Platform and platform SDK for building plugins across 16 apps, 253 actions, and 106 events. Free plugins are free to list, paid plugins carry a 30% platform fee, and developer access is by invitation for now.
@@ -90,6 +91,7 @@ Every one of the 30 The CRM Platform apps is available today.
 - [Plugin Store features](https://example.com/feature-atlas/plugin-store/): Every Plugin Store feature, mapped from what it does to where it takes you.
 - [Developer Platform features](https://example.com/feature-atlas/developer-platform/): Every Developer Platform feature, mapped from what it does to where it takes you.
 - [Ads features](https://example.com/feature-atlas/ads/): Every Ads feature, mapped from what it does to where it takes you.
+- [Video Editor features](https://example.com/feature-atlas/video-editor/): Every Video Editor feature, mapped from what it does to where it takes you.
 
 ## Featured capabilities
 - [Ideal Client Profile](https://example.com/ideal-client-profile/): A feature inside Campaigns. Begin with an approved Campaigns BrandKit, an imported BrandBase document, or a Brands ICP project. Look over the customer-profile hypotheses, revise all 32 Pain–Problem–Path–Prize angles, and develop only the concepts that merit a test.

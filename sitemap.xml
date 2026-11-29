@@ -22,6 +22,9 @@
     <loc>https://example.com/features/smart-forms/</loc>
   </url>
   <url>
+    <loc>https://example.com/video-editor/</loc>
+  </url>
+  <url>
     <loc>https://example.com/team-and-workspaces/</loc>
   </url>
   <url>
@@ -319,6 +322,9 @@
     <loc>https://example.com/videos/studio/</loc>
   </url>
   <url>
+    <loc>https://example.com/videos/video-editor/</loc>
+  </url>
+  <url>
     <loc>https://example.com/videos/images/</loc>
   </url>
   <url>
@@ -446,6 +452,9 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/studio/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video-editor/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/images/</loc>
@@ -6308,6 +6317,60 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/studio/user-guide-help/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video-editor/describe/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video-editor/formats/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video-editor/questions/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video-editor/agent-production/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video-editor/review/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video-editor/social-formats/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video-editor/sample-scripts/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video-editor/prompts/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video-editor/clips-from-recording/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video-editor/ranked-moments/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video-editor/vertical-captions/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video-editor/brand-guides/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video-editor/brand-knowledge/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video-editor/voice-clone/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video-editor/on-camera-clone/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video-editor/model-costs/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video-editor/local-projects/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video-editor/desktop/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/images/command-deck/</loc>
