@@ -21,11 +21,16 @@ file server. There is nothing to install with npm.
 ```bash
 git clone https://github.com/MonarchLabsLLC/scalegg-white-label.git
 cd scalegg-white-label
-npx --yes serve@14 -l 8080 .
-# open http://localhost:8080
+npm start
+# open http://localhost:4321
 ```
 
-No Node? `python3 -m http.server 8080` works too.
+`npm start` runs `npx --yes serve@14 -l 4321 .`. If port 4321 is already used by
+another app, `serve` picks a different port and prints it on the
+"Accepting connections at …" line; open that address instead. A blank page usually means
+another app owns that port, or the server was started outside the repo folder.
+
+No Node? `python3 -m http.server 4321` works too.
 
 Serve from the folder root: links are root-relative (`/pricing/`, `/mail/` …).
 

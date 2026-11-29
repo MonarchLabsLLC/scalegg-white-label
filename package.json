@@ -1,0 +1,13 @@
+{
+  "name": "the-crm-platform-site",
+  "private": true,
+  "description": "White-label marketing site (static). Proprietary, see LICENSE.",
+  "license": "SEE LICENSE IN LICENSE",
+  "scripts": {
+    "start": "npx --yes serve@14 --no-clipboard -l 4321 .",
+    "build:atlas": "node scripts/build-feature-atlas.mjs",
+    "build:compare": "node scripts/build-compare-pages.js",
+    "build:solutions": "node scripts/generate-solution-pages.js",
+    "build:videos": "node scripts/build-video-library.mjs"
+  }
+}
