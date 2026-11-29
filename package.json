@@ -8,6 +8,7 @@
     "build:atlas": "node scripts/build-feature-atlas.mjs",
     "build:compare": "node scripts/build-compare-pages.js",
     "build:solutions": "node scripts/generate-solution-pages.js",
-    "build:videos": "node scripts/build-video-library.mjs"
+    "build:videos": "node scripts/build-video-library.mjs",
+    "check:copy": "node scripts/check-copy-overlap.mjs"
   }
 }

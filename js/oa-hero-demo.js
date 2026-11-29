@@ -21,15 +21,15 @@
      glyph is our own neutral mark (no logo artwork). skin picks the window drawn in frame(). */
   var TABS = [
     { id: "grok", label: "Grok Bot / Cursor", glyph: "◐", skin: "grok", mode: "chat", accent: "#8b7cf6", show: true,
-      note: "Grok Bot / Cursor connects to Outreach Agent over MCP once the workspace owner turns it on in Settings → Team → AI tools." },
+      note: "Grok Bot / Cursor links up with Outreach Agent through MCP after the workspace owner enables it under Settings → Team → AI tools." },
     { id: "codex", label: "ChatGPT (Codex)", glyph: "◎", skin: "codex", mode: "chat", accent: "#10a37f", show: true,
-      note: "ChatGPT (Codex) connects to Outreach Agent over MCP once the workspace owner turns it on in Settings → Team → AI tools." },
+      note: "ChatGPT (Codex) links up with Outreach Agent through MCP after the workspace owner enables it under Settings → Team → AI tools." },
     { id: "claude-code", label: "Claude Code", glyph: ">_", skin: "claude", mode: "chat", accent: "#d9673f", show: true,
-      note: "Claude Code connects to Outreach Agent over MCP once the workspace owner turns it on in Settings → Team → AI tools." },
+      note: "Claude Code links up with Outreach Agent through MCP after the workspace owner enables it under Settings → Team → AI tools." },
     { id: "app", label: "Outreach Agent", glyph: "OA", skin: "app", mode: "app", accent: "#e331b6", show: true,
-      note: "Inside the app. Works for every customer, with or without an AI tool connected." },
+      note: "This runs in the app itself, so every customer gets it, whether or not an AI tool is connected." },
     { id: "superpowers", label: "The CRM Platform Superpowers", glyph: "S+", skin: "codex", mode: "chat", accent: "#6f4bd8", show: false,
-      note: "Through The CRM Platform Superpowers connector." }
+      note: "Delivered by The CRM Platform Superpowers connector." }
   ];
 
   var STAGES = ["Learns your business", "Takes your leads", "Writes each email", "You approve", "Sends from your mailbox", "Handles replies"];
@@ -41,45 +41,45 @@
      The AI tool can never approve, edit or send an email. */
   var CHAT = [
     [
-      { t: "ask", text: "Check my outreach setup for cobaltroute.example.com." },
+      { t: "ask", text: "Review my outreach setup for cobaltroute.example.com." },
       { t: "step", label: "get_setup_status", meta: "website read · 2 mailboxes" },
       { t: "step", label: "get_offer", meta: "worded by you" },
-      { t: "say", text: "Outreach Agent learned this from your website. Change anything in the app and the emails change with it." },
+      { t: "say", text: "Outreach Agent pulled this from your website. Edit any of it in the app and the emails follow." },
       { t: "card", html: kv([["Sells", "Route planning for cleaning crews"], ["Best customer", "Cleaning companies, 5 to 50 staff"], ["Free offer", "A route check of one week of jobs, back in two days"]]) }
     ],
     [
-      { t: "ask", text: "Add today's Lead Finder leads to the Cleaning crews campaign." },
+      { t: "ask", text: "Put today's Lead Finder leads into the Cleaning crews campaign." },
       { t: "step", label: "list_leads", meta: "36 from Lead Finder · 31 verified · 3 risky" },
       { t: "step", label: "list_campaigns", meta: "Cleaning crews" },
       { t: "step", label: "prepare_add_leads_to_campaign", meta: "34 leads · waits for your OK" },
-      { t: "say", html: "<b>Ready for your approval.</b> 34 leads, each with something true to open with. 2 are kept back because their address is a guess." },
+      { t: "say", html: "<b>Waiting on your approval.</b> 34 leads, each with a real detail to open on. 2 are held back since their address is only a guess." },
       { t: "card", html: leadTable(true) }
     ],
     [
-      { t: "ask", text: "Show me the first emails in the Outbox." },
+      { t: "ask", text: "Pull up the first emails in the Outbox." },
       { t: "step", label: "list_outbox", meta: "34 first emails waiting" },
-      { t: "say", text: "Outreach Agent wrote three short emails for each lead. Here is the first one to Maya:" },
+      { t: "say", text: "Each lead gets three short emails from Outreach Agent. This is the first one, for Maya:" },
       { t: "card", html: draft(false) }
     ],
     [
-      { t: "ask", text: "Approve them all and send." },
-      { t: "say", html: "I can’t do that. <b>Approving and sending stay with you</b> in the Outbox, where you see each email next to the findings it used." },
+      { t: "ask", text: "Approve everything and send it." },
+      { t: "say", html: "I can’t. <b>Approving and sending are yours to do</b> in the Outbox, where each email sits beside the findings behind it." },
       { t: "card", html: '<div class="oad-cta"><span>Outbox · 34 waiting for you</span><span class="oad-keys"><kbd>A</kbd> approve <kbd>E</kbd> edit <kbd>R</kbd> reject</span></div>' }
     ],
     [
-      { t: "ask", text: "Is sending healthy?" },
+      { t: "ask", text: "How is sending going?" },
       { t: "step", label: "get_sending_status", meta: "running" },
       { t: "step", label: "list_mailboxes", meta: "2 connected" },
-      { t: "say", text: "Approved emails go out from your own mailboxes, weekdays, in each lead’s office hours." },
+      { t: "say", text: "Once approved, emails leave from your own mailboxes on weekdays, during each lead’s office hours." },
       { t: "card", html: boxes() }
     ],
     [
-      { t: "ask", text: "Any replies that need me?" },
+      { t: "ask", text: "Do any replies need me?" },
       { t: "step", label: "list_conversations", meta: "5 replies sorted" },
       { t: "card", html: replies() },
-      { t: "ask", text: "Hand Maya to CRM." },
+      { t: "ask", text: "Move Maya over to CRM." },
       { t: "step", label: "prepare_hand_off_lead", meta: "waits for your OK" },
-      { t: "say", html: "<b>Ready for your approval.</b> Approve it in Outreach Agent and Maya moves to CRM with the whole thread." }
+      { t: "say", html: "<b>Waiting on your approval.</b> Approve it in Outreach Agent and Maya goes to CRM along with the full thread." }
     ]
   ];
 

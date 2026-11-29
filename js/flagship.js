@@ -117,7 +117,7 @@
     return `<div class="nav-explorer-resources">
       <div class="nav-resource-group nav-resource-features"><strong><span aria-hidden="true">${navIcon("gpts")}</span>Built-in features</strong><div>${features.map((entry) => `<a href="${entry.route}">${navEscape(entry.name)}</a>`).join("")}<a href="/features/smart-forms/">Smart Forms</a></div></div>
       <div class="nav-resource-group nav-resource-connect"><strong><span aria-hidden="true">${navIcon("automation")}</span>Connect &amp; collaborate</strong><div><a href="/integrations-and-automations/">Integrations &amp; Automations</a><a href="/team-and-workspaces/">Team &amp; Workspaces</a></div>${megaIntegrationCallout()}</div>
-      <div class="nav-resource-group nav-resource-templates"><strong><span aria-hidden="true">${navIcon("page")}</span>Premium Templates</strong><div><a href="/premium-templates/#website-templates">Website templates</a><a href="/premium-templates/#funnels">Funnels</a><a href="/premium-templates/#landing-pages">Landing pages</a><a href="/premium-templates/">See the whole library</a></div></div>
+      <div class="nav-resource-group nav-resource-templates"><strong><span aria-hidden="true">${navIcon("page")}</span>Premium Templates</strong><div><a href="/premium-templates/#website-templates">Website templates</a><a href="/premium-templates/#funnels">Funnels</a><a href="/premium-templates/#landing-pages">Landing pages</a><a href="/premium-templates/">Open the full library</a></div></div>
       <div class="nav-resource-group nav-resource-plugins"><strong><span aria-hidden="true">${navIcon("plugin")}</span>Plugins &amp; developers</strong><div><a href="/plugins/">Plugin Store</a><a href="/plugins/developers/">Plugin Store for Developers</a></div></div>
     </div>`;
   }
@@ -127,11 +127,11 @@
     const unit = kind === "apps" ? "apps" : "tasks";
     const count = kind === "apps" ? data.catalogFacts.availableNow : groups.reduce((sum, group) => sum + group.entries.length, 0);
     return `<div class="mega-menu-inner nav-explorer" data-nav-explorer="${kind}">
-      <div class="nav-explorer-top"><div class="nav-explorer-title"><img class="brand-logo-mark" src="/images/logo/mark.svg" alt="" width="32" height="32" style="display:block;width:32px;height:32px"><div><span class="nav-eyebrow">${kind === "apps" ? "THE CRM PLATFORM TOOLKIT" : "START WITH THE JOB"}</span><h2>${kind === "apps" ? "Find your next <span>favorite app.</span>" : "What do you want to <span>get done?</span>"}</h2></div></div><label class="nav-search"><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></span><span class="sr-only">${kind === "apps" ? "Find an app" : "Find a task"}</span><input type="search" placeholder="${kind === "apps" ? "Find an app…" : "Find a task…"}" data-nav-search autocomplete="off"></label></div>
-      <div class="nav-explorer-body"><div class="nav-category-rail"><span class="nav-eyebrow">${kind === "apps" ? "BROWSE BY CATEGORY" : "CHOOSE YOUR NEXT JOB"}</span><div role="tablist" aria-label="${kind === "apps" ? "App categories" : "Solution categories"}" aria-orientation="vertical">${groups.map((group, index) => `<button class="nav-category mega-tone-${group.tone}" type="button" role="tab" id="${prefix}-tab-${group.id}" aria-controls="${prefix}-panel-${group.id}" aria-selected="${index === 0}" tabindex="${index === 0 ? "0" : "-1"}" data-nav-category="${group.id}"><span class="nav-category-icon" aria-hidden="true">${navIcon(group.icon)}</span><span>${navEscape(group.title)}</span><small>${group.entries.length}</small><i aria-hidden="true">→</i></button>`).join("")}</div><a class="nav-category-all" href="${kind === "apps" ? "/products/" : "/solutions/"}">${kind === "apps" ? "Browse every app" : "Choose by business"}<span aria-hidden="true">↗</span></a></div>
-      <div class="nav-catalog-area">${groups.map((group, index) => `<section class="nav-catalog-panel mega-tone-${group.tone}" id="${prefix}-panel-${group.id}" role="tabpanel" aria-labelledby="${prefix}-tab-${group.id}" ${index === 0 ? "" : "hidden"} data-nav-panel="${group.id}"><div class="nav-panel-heading"><div><span class="nav-eyebrow">${navEscape(group.title)}</span><h3>${navEscape(group.headline)}</h3><p>${navEscape(group.description)}</p></div><span class="nav-panel-count">${group.entries.length} ${unit}</span></div><div class="nav-catalog-grid">${group.entries.map(navigationCard).join("")}</div></section>`).join("")}<section class="nav-search-results" hidden data-nav-results aria-label="Search results"><div class="nav-panel-heading"><div><span class="nav-eyebrow">QUICK FIND</span><h3>Search results</h3></div></div><div class="nav-catalog-grid" data-nav-result-list></div><p class="nav-search-empty" hidden data-nav-empty>No matches yet. Try an app name or a different task.</p></section></div></div>
+      <div class="nav-explorer-top"><div class="nav-explorer-title"><img class="brand-logo-mark" src="/images/logo/mark.svg" alt="" width="32" height="32" style="display:block;width:32px;height:32px"><div><span class="nav-eyebrow">${kind === "apps" ? "THE CRM PLATFORM TOOLKIT" : "BEGIN WITH THE TASK"}</span><h2>${kind === "apps" ? "Discover your next <span>go-to app.</span>" : "What do you need to <span>finish today?</span>"}</h2></div></div><label class="nav-search"><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></span><span class="sr-only">${kind === "apps" ? "Find an app" : "Find a task"}</span><input type="search" placeholder="${kind === "apps" ? "Find an app…" : "Find a task…"}" data-nav-search autocomplete="off"></label></div>
+      <div class="nav-explorer-body"><div class="nav-category-rail"><span class="nav-eyebrow">${kind === "apps" ? "EXPLORE BY CATEGORY" : "PICK YOUR NEXT TASK"}</span><div role="tablist" aria-label="${kind === "apps" ? "App categories" : "Solution categories"}" aria-orientation="vertical">${groups.map((group, index) => `<button class="nav-category mega-tone-${group.tone}" type="button" role="tab" id="${prefix}-tab-${group.id}" aria-controls="${prefix}-panel-${group.id}" aria-selected="${index === 0}" tabindex="${index === 0 ? "0" : "-1"}" data-nav-category="${group.id}"><span class="nav-category-icon" aria-hidden="true">${navIcon(group.icon)}</span><span>${navEscape(group.title)}</span><small>${group.entries.length}</small><i aria-hidden="true">→</i></button>`).join("")}</div><a class="nav-category-all" href="${kind === "apps" ? "/products/" : "/solutions/"}">${kind === "apps" ? "Browse every app" : "Choose by business"}<span aria-hidden="true">↗</span></a></div>
+      <div class="nav-catalog-area">${groups.map((group, index) => `<section class="nav-catalog-panel mega-tone-${group.tone}" id="${prefix}-panel-${group.id}" role="tabpanel" aria-labelledby="${prefix}-tab-${group.id}" ${index === 0 ? "" : "hidden"} data-nav-panel="${group.id}"><div class="nav-panel-heading"><div><span class="nav-eyebrow">${navEscape(group.title)}</span><h3>${navEscape(group.headline)}</h3><p>${navEscape(group.description)}</p></div><span class="nav-panel-count">${group.entries.length} ${unit}</span></div><div class="nav-catalog-grid">${group.entries.map(navigationCard).join("")}</div></section>`).join("")}<section class="nav-search-results" hidden data-nav-results aria-label="Search results"><div class="nav-panel-heading"><div><span class="nav-eyebrow">FAST SEARCH</span><h3>Search results</h3></div></div><div class="nav-catalog-grid" data-nav-result-list></div><p class="nav-search-empty" hidden data-nav-empty>Nothing found yet. Search by app name or try another task.</p></section></div></div>
       ${navigationResources()}
-      <div class="nav-explorer-bottom"><span class="nav-explorer-status" role="status" aria-live="polite" data-nav-status>${count} ${unit}. One connected toolkit.</span><div><a href="/solutions/">Choose by business <span aria-hidden="true">↗</span></a><a href="/products/">Browse every app <span aria-hidden="true">↗</span></a><a href="/feature-atlas/">Browse every feature <span aria-hidden="true">↗</span></a><a href="/premium-templates/">Browse premium templates <span aria-hidden="true">↗</span></a><a href="/videos/">Watch the videos <span aria-hidden="true">↗</span></a></div></div>
+      <div class="nav-explorer-bottom"><span class="nav-explorer-status" role="status" aria-live="polite" data-nav-status>${count} ${unit}. A single connected toolkit.</span><div><a href="/solutions/">Choose by business <span aria-hidden="true">↗</span></a><a href="/products/">Browse every app <span aria-hidden="true">↗</span></a><a href="/feature-atlas/">Browse every feature <span aria-hidden="true">↗</span></a><a href="/premium-templates/">Browse premium templates <span aria-hidden="true">↗</span></a><a href="/videos/">Watch the videos <span aria-hidden="true">↗</span></a></div></div>
     </div>`;
   }
 
@@ -199,7 +199,7 @@
     const productMenu = `<div class="mega-menu mega-products" id="products-menu" data-nav-menu aria-label="Products menu" hidden>${navigationExplorer("apps", appGroups)}</div>`;
     const solutionMenu = `<div class="mega-menu mega-solutions" id="solutions-menu" data-nav-menu aria-label="Solutions menu" hidden>${navigationExplorer("tasks", taskGroups)}</div>`;
     const videosCurrent = isCurrent("/videos/");
-    const videoMenu = `<div class="mega-menu mega-videos" id="videos-menu" data-nav-menu aria-label="Videos menu" hidden><div class="mega-menu-inner"><div class="solution-links"><small>Watch</small><a href="/videos/"${isCurrent("/videos/") ? ' aria-current="page"' : ""}><b>Video library</b><span>A short video for every app</span></a></div></div></div>`;
+    const videoMenu = `<div class="mega-menu mega-videos" id="videos-menu" data-nav-menu aria-label="Videos menu" hidden><div class="mega-menu-inner"><div class="solution-links"><small>Watch</small><a href="/videos/"${isCurrent("/videos/") ? ' aria-current="page"' : ""}><b>Video library</b><span>One short video per app</span></a></div></div></div>`;
     const mobileSiteLinks = [["/products/", "Browse every app"], ["/solutions/", "Choose by business"], ["/premium-templates/", "Premium Templates"], ["/feature-atlas/", "Feature Atlas"], ["/videos/", "Videos"], ["/compare/", "Compare"], ["/pricing/", "Pricing"], ["/about/", "About"], ["/login/", "Member login"]].map(([href, label]) => `<a href="${href}"${isCurrent(href) ? ' aria-current="page"' : ""}>${label}</a>`).join("");
 
     target.className = "site-header no-wl-bar";
@@ -231,9 +231,9 @@
         </div>
       </div>
       <nav class="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation" data-state="closed" hidden>
-        <div class="mobile-nav-heading"><span class="nav-eyebrow">THE CRM PLATFORM TOOLKIT</span><h2>Find your next move.</h2></div>
+        <div class="mobile-nav-heading"><span class="nav-eyebrow">THE CRM PLATFORM TOOLKIT</span><h2>Decide what to do next.</h2></div>
         <div class="mobile-nav-views" role="group" aria-label="Explore by"><button type="button" data-mobile-view="apps" aria-pressed="true">Apps</button><button type="button" data-mobile-view="tasks" aria-pressed="false">Solutions</button></div>
-        <label class="nav-search mobile-nav-search"><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></span><span class="sr-only">Find an app or task</span><input type="search" placeholder="Find an app…" data-mobile-search autocomplete="off"></label>
+        <label class="nav-search mobile-nav-search"><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></span><span class="sr-only">Search for an app or task</span><input type="search" placeholder="Find an app…" data-mobile-search autocomplete="off"></label>
         ${mobileCatalog("apps", appGroups)}${mobileCatalog("tasks", taskGroups)}
         <div data-mobile-results hidden aria-label="Search results"></div><p class="mobile-nav-status" data-mobile-status role="status" aria-live="polite"></p>
         ${navigationResources()}
@@ -397,7 +397,7 @@
         seen.add(key); return true;
       });
       mobileResults.replaceChildren(...matches.map((card) => card.cloneNode(true)));
-      mobileStatus.textContent = matches.length ? `${matches.length} ${matches.length === 1 ? "result" : "results"}` : "No matches yet. Try an app name or a different task.";
+      mobileStatus.textContent = matches.length ? `${matches.length} ${matches.length === 1 ? "result" : "results"}` : "Nothing found yet. Search by app name or try another task.";
     }
     mobileSearch.addEventListener("input", filterMobile);
     mobile.querySelectorAll("[data-mobile-view]").forEach((button) => button.addEventListener("click", () => {
@@ -460,17 +460,17 @@
     target.className = "site-footer";
     target.innerHTML = `
       ${showCta ? `<div class="site-wrap"><section class="footer-cta reveal" aria-labelledby="footer-cta-title">
-        <div><span class="eyebrow">One suite. Every marketing job covered.</span><h2 id="footer-cta-title">Everything in one plan.</h2><p>Every app, Agent Native, and Superpowers, included for $99/month.</p></div>
-        <div class="button-row"><a class="button" href="/pricing/">See pricing</a><a class="button button-secondary" href="/products/">Explore the apps</a></div>
+        <div><span class="eyebrow">A single suite for every marketing task.</span><h2 id="footer-cta-title">All of it on one plan.</h2><p>Every app, plus Agent Native and Superpowers, comes with the $99/month plan.</p></div>
+        <div class="button-row"><a class="button" href="/pricing/">View pricing</a><a class="button button-secondary" href="/products/">Look through the apps</a></div>
       </section></div>` : ""}
       <div class="site-wrap">
         <div class="footer-main">
-          <div class="footer-brand"><a class="brand" href="/" aria-label="The CRM Platform home">${brandMarkup()}</a><p>One AI-powered marketing suite with 30 available apps for campaigns, content, courses, commerce, leads, clients, and operations.</p></div>
+          <div class="footer-brand"><a class="brand" href="/" aria-label="The CRM Platform home">${brandMarkup()}</a><p>A single AI-driven marketing suite offering 30 available apps that cover campaigns, content, courses, commerce, leads, clients and operations.</p></div>
           <div class="footer-col"><h3>Explore</h3><a href="/products/">All products</a><a href="/feature-atlas/">Feature Atlas</a><a href="/premium-templates/">Premium Templates</a><a href="/videos/">Video Library</a><a href="/solutions/">Solutions</a><a href="/compare/">Compare your stack</a><a href="/integrations-and-automations/">Integrations &amp; Automations</a><a href="/team-and-workspaces/">Team &amp; Workspaces</a><a href="/plugins/">Plugin Store</a><a href="/plugins/developers/">Plugin Store for Developers</a><a href="/pricing/">Pricing</a><a href="/login/">Member login</a></div>
           <div class="footer-col"><h3>Company</h3><a href="/about/">About</a><a href="#" target="_blank" rel="noopener noreferrer">Support</a><a href="/articles/">Articles</a><a href="/brand-kit/">Brand kit</a></div>
           <div class="footer-col"><h3>Legal</h3><a href="#">Terms</a><a href="#">Privacy</a><a href="#">Cookies</a><a href="#">Acceptable use</a><a href="#">Affiliate agreement</a></div>
         </div>
-        <div class="footer-bottom"><span>© <span data-current-year></span> The CRM Platform. All rights reserved.</span><span>Built for people ready to turn ideas into a business.</span></div>
+        <div class="footer-bottom"><span>© <span data-current-year></span> The CRM Platform. All rights reserved.</span><span>Made for people who are ready to turn an idea into a business.</span></div>
       </div>`;
   }
 
@@ -766,7 +766,7 @@
       if (!selected) return;
       cta.textContent = `Choose Solo · ${selected.value}`;
       cta.href = selected.dataset.checkoutRoute;
-      status.textContent = `Selected: ${selected.value}. Confirm your product and final terms in checkout.`;
+      status.textContent = `You picked ${selected.value}. Check your product and the final terms at checkout.`;
     }
 
     choice.addEventListener("change", updateSoloChoice);
@@ -788,7 +788,7 @@
         if (checkbox.checked) value += Math.max(0, Number(input.value) || 0);
       });
       total.textContent = `$${value.toLocaleString()}/mo`;
-      annual.textContent = `$${(value * 12).toLocaleString()} each year`;
+      annual.textContent = `$${(value * 12).toLocaleString()} per year`;
     }
 
     form.addEventListener("input", calculate);

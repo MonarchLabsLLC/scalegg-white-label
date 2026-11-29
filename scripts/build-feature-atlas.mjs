@@ -355,12 +355,12 @@ const searchGlyph = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="fals
 const sparkGlyph = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 1.6 5.4L19 10l-5.4 1.6L12 17l-1.6-5.4L5 10l5.4-1.6L12 3Z"/><path d="m18.5 15 .7 2.3 2.3.7-2.3.7-.7 2.3-.7-2.3-2.3-.7 2.3-.7.7-2.3Z"/></svg>';
 
 function askPanel() {
-  const chips = ["Does Mail have automations?", "Can I split test a page?", "How do I collect applications?", "Can I sell a course and take payments?"];
+  const chips = ["Can Mail run automations?", "Is split testing a page possible?", "How can I gather applications?", "Can I sell a course and accept payments?"];
   return `  <dialog class="atlas-ask" id="atlas-ask" aria-labelledby="atlas-ask-title">
     <div class="atlas-ask-inner">
       <header class="atlas-ask-head">
         <span class="atlas-ask-mark" aria-hidden="true">${sparkGlyph}</span>
-        <div><h2 id="atlas-ask-title">Ask the Atlas</h2><p>Does The CRM Platform have…? Ask in plain words.</p></div>
+        <div><h2 id="atlas-ask-title">Ask the Atlas</h2><p>Does The CRM Platform have…? Just type it the way you’d say it.</p></div>
         <button class="atlas-icon-button" type="button" data-ask-close aria-label="Close Ask the Atlas"><span aria-hidden="true">×</span></button>
       </header>
       <div class="atlas-ask-modes" role="radiogroup" aria-label="Answer mode">
@@ -368,7 +368,7 @@ function askPanel() {
         <button type="button" role="radio" aria-checked="false" data-ask-mode="quick">${searchGlyph}Quick search</button>
       </div>
       <div class="atlas-ask-log" data-ask-log aria-live="polite" aria-relevant="additions">
-        <div class="atlas-msg atlas-msg-bot atlas-msg-intro"><p><strong>Ask me what you want to get done.</strong> I’ll tell you which The CRM Platform apps and features do it, and link you straight to them.</p></div>
+        <div class="atlas-msg atlas-msg-bot atlas-msg-intro"><p><strong>Tell me what you’re trying to get done.</strong> I’ll point you to the The CRM Platform apps and features that handle it, with direct links.</p></div>
       </div>
       <div class="atlas-ask-suggest" data-ask-suggestions>${chips.map((c) => `<button type="button" data-ask-suggest>${esc(c)}</button>`).join("")}</div>
       <form class="atlas-ask-form" data-ask-form>
@@ -376,7 +376,7 @@ function askPanel() {
         <textarea id="atlas-ask-input" name="message" rows="1" maxlength="2000" autocomplete="off" placeholder="Does The CRM Platform have…" enterkeyhint="send"></textarea>
         <button class="atlas-ask-send" type="submit" aria-label="Send question"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6"/></svg></button>
       </form>
-      <p class="atlas-ask-foot" data-ask-foot>AI answers can be wrong. Each answer links to the feature pages so you can check.</p>
+      <p class="atlas-ask-foot" data-ask-foot>AI can get things wrong. Every answer links to feature pages so you can verify it.</p>
     </div>
   </dialog>`;
 }
@@ -386,7 +386,7 @@ function paletteDialog() {
     <form class="atlas-palette-bar" method="dialog" role="search" data-palette-form>
       ${searchGlyph}
       <label class="atlas-visually-hidden" for="atlas-palette-input">Search every The CRM Platform feature</label>
-      <input id="atlas-palette-input" type="search" autocomplete="off" spellcheck="false" placeholder="Search ${totalFeatures ? plural(totalFeatures, "feature") : "every feature"} across ${APP_COUNT} apps" role="combobox" aria-expanded="true" aria-controls="atlas-palette-results" aria-autocomplete="list">
+      <input id="atlas-palette-input" type="search" autocomplete="off" spellcheck="false" placeholder="Search ${totalFeatures ? plural(totalFeatures, "feature") : "all features"} in ${APP_COUNT} apps" role="combobox" aria-expanded="true" aria-controls="atlas-palette-results" aria-autocomplete="list">
       <kbd>esc</kbd>
     </form>
     <div class="atlas-palette-results" id="atlas-palette-results" role="listbox" aria-label="Search results" data-palette-results></div>
@@ -440,7 +440,7 @@ function railHtml(currentApp, currentNode) {
   }).join("");
   return `    <nav class="atlas-rail" id="atlas-rail" aria-label="Feature Atlas apps and features" data-rail>
       <div class="atlas-rail-head"><a class="atlas-rail-home" href="${ATLAS}"><span class="atlas-glyph" aria-hidden="true"></span>Feature Atlas</a><button class="atlas-icon-button atlas-rail-close" type="button" data-rail-close aria-label="Close app list"><span aria-hidden="true">×</span></button></div>
-      <button class="atlas-rail-search" type="button" data-palette-open>${searchGlyph}<span>Jump to a feature</span><kbd>⌘K</kbd></button>
+      <button class="atlas-rail-search" type="button" data-palette-open>${searchGlyph}<span>Go to a feature</span><kbd>⌘K</kbd></button>
       <ul class="atlas-rail-groups">${groups}</ul>
     </nav>
     <button class="atlas-rail-scrim" type="button" tabindex="-1" aria-hidden="true" data-rail-close></button>`;
@@ -463,7 +463,7 @@ function storyHtml(node) {
   const headline = headlineOf(node);
   const shortBenefit = !headline && node.benefit ? `<strong>${esc(tighten(node.benefit))}</strong> ` : "";
   const why = node.advantage || shortBenefit
-    ? `<div class="atlas-why"><h2 id="why-title">Why it’s better</h2><p>${shortBenefit}${esc(node.advantage || "")}</p></div>`
+    ? `<div class="atlas-why"><h2 id="why-title">What sets it apart</h2><p>${shortBenefit}${esc(node.advantage || "")}</p></div>`
     : "";
   const pull = node.promisedLand ? `<p class="atlas-pull"><span>${esc(node.promisedLand)}</span></p>` : "";
   if (!why && !pull) return "";
@@ -483,7 +483,7 @@ function spotlightHtml(node, { kicker, id }) {
             ${node.feature ? `<p class="atlas-spotlight-line">${esc(node.feature)}</p>` : ""}
             ${node.advantage ? `<p class="atlas-spotlight-why">${esc(node.advantage)}</p>` : ""}
             ${node.promisedLand ? `<p class="atlas-pull atlas-pull-sm"><span>${esc(node.promisedLand)}</span></p>` : ""}
-            <a class="atlas-text-link" href="${node.url}">See how it works <span aria-hidden="true">→</span></a>
+            <a class="atlas-text-link" href="${node.url}">Take a closer look <span aria-hidden="true">→</span></a>
           </div>
         </section>`;
 }
@@ -512,7 +512,7 @@ function ctaButtons(app) {
 }
 
 function fixtureNote(app) {
-  if (app.fixture) return `<p class="atlas-fixture-note"><b>Preview map.</b> This ${esc(app.name)} map is a design preview. The verified map replaces it as soon as it is published.</p>`;
+  if (app.fixture) return `<p class="atlas-fixture-note"><b>Preview map.</b> This ${esc(app.name)} map is a draft for design review. Once the verified map goes live, it takes this one’s place.</p>`;
   // Entries that are not generally available yet say so on every page (registry "status": "preview").
   return app.status === "preview" ? `<p class="atlas-fixture-note"><b>In preview.</b> ${esc(cleanCopy(app.statusNote || `${app.name} is in preview.`))}</p>` : "";
 }
@@ -532,7 +532,7 @@ function featurePage(node) {
   ] };
   const headline = headlineOf(node);
   const plainLine = node.feature || node.description;
-  const onPage = [(node.advantage || node.promisedLand) ? ["why", "Why it’s better"] : null, node.screenshot ? ["screen", "In the product"] : null, node.children.length ? ["inside", "Inside this feature"] : null, rel.length ? ["related", "Related features"] : null].filter(Boolean);
+  const onPage = [(node.advantage || node.promisedLand) ? ["why", "What sets it apart"] : null, node.screenshot ? ["screen", "In the product"] : null, node.children.length ? ["inside", "Inside this feature"] : null, rel.length ? ["related", "Related features"] : null].filter(Boolean);
   const body = `${atlasBar(crumbs)}
     <div class="atlas-docs">
 ${railHtml(app, node)}
@@ -542,21 +542,21 @@ ${railHtml(app, node)}
           ${headline ? `<p class="atlas-doc-name">${esc(node.name)}</p>
           <h1>${esc(headline)}</h1>` : `<h1>${esc(node.name)}</h1>`}
           ${plainLine ? `<p class="atlas-lede">${esc(plainLine)}</p>` : ""}
-          <div class="atlas-where"><span class="atlas-where-label">Find it in ${esc(app.name)}</span><ol class="atlas-where-path">${navPath.map((p) => `<li>${esc(p)}</li>`).join("")}</ol>${node.route ? `<code class="atlas-route">${esc(node.route)}</code>` : ""}</div>
+          <div class="atlas-where"><span class="atlas-where-label">Where to find it in ${esc(app.name)}</span><ol class="atlas-where-path">${navPath.map((p) => `<li>${esc(p)}</li>`).join("")}</ol>${node.route ? `<code class="atlas-route">${esc(node.route)}</code>` : ""}</div>
           ${fixtureNote(app)}
         </header>
         ${storyHtml(node)}
-        ${node.screenshot ? `<section class="atlas-shot-section" id="screen" aria-labelledby="screen-title"><div class="atlas-section-head"><p class="atlas-kicker">In the product</p><h2 id="screen-title">See it in ${esc(app.name)}.</h2></div><div class="shots shots--single" data-shots>${shotFigure(node.screenshot, { sizes: "(min-width: 1200px) 760px, (min-width: 900px) 62vw, 100vw" })}</div></section>` : ""}
-        ${node.children.length ? `<section class="atlas-inside" id="inside" aria-labelledby="inside-title"><div class="atlas-section-head"><p class="atlas-kicker">Inside this feature</p><h2 id="inside-title">${plural(node.children.length, "part")} that make${node.children.length === 1 ? "s" : ""} it work.</h2></div><div class="atlas-card-grid">${node.children.map((c) => featureCard(c)).join("")}</div></section>` : ""}
-        ${rel.length ? `<section class="atlas-related" id="related" aria-labelledby="related-title"><div class="atlas-section-head"><p class="atlas-kicker">Related features</p><h2 id="related-title">Works well with.</h2></div><div class="atlas-card-grid">${rel.map((r) => featureCard(r, { showApp: r.app !== app })).join("")}</div></section>` : ""}
-        <section class="atlas-doc-cta" aria-labelledby="doc-cta-title"><div><p class="atlas-kicker">${esc(app.name)}</p><h2 id="doc-cta-title">Put ${esc(node.name.length > 42 ? "this feature" : node.name)} to work.</h2><p>${esc(app.tagline || app.description || "")}</p></div>${ctaButtons(app)}</section>
+        ${node.screenshot ? `<section class="atlas-shot-section" id="screen" aria-labelledby="screen-title"><div class="atlas-section-head"><p class="atlas-kicker">In the product</p><h2 id="screen-title">How it looks in ${esc(app.name)}.</h2></div><div class="shots shots--single" data-shots>${shotFigure(node.screenshot, { sizes: "(min-width: 1200px) 760px, (min-width: 900px) 62vw, 100vw" })}</div></section>` : ""}
+        ${node.children.length ? `<section class="atlas-inside" id="inside" aria-labelledby="inside-title"><div class="atlas-section-head"><p class="atlas-kicker">Inside this feature</p><h2 id="inside-title">${plural(node.children.length, "part")} that ${node.children.length === 1 ? "powers" : "power"} it.</h2></div><div class="atlas-card-grid">${node.children.map((c) => featureCard(c)).join("")}</div></section>` : ""}
+        ${rel.length ? `<section class="atlas-related" id="related" aria-labelledby="related-title"><div class="atlas-section-head"><p class="atlas-kicker">Related features</p><h2 id="related-title">Pairs well with.</h2></div><div class="atlas-card-grid">${rel.map((r) => featureCard(r, { showApp: r.app !== app })).join("")}</div></section>` : ""}
+        <section class="atlas-doc-cta" aria-labelledby="doc-cta-title"><div><p class="atlas-kicker">${esc(app.name)}</p><h2 id="doc-cta-title">Start using ${esc(node.name.length > 42 ? "this feature" : node.name)}.</h2><p>${esc(app.tagline || app.description || "")}</p></div>${ctaButtons(app)}</section>
         <nav class="atlas-pager" aria-label="More ${esc(app.name)} features">${node.prev ? `<a class="atlas-pager-prev" href="${node.prev.url}"><small>Previous</small><span>${esc(node.prev.name)}</span></a>` : "<span></span>"}${node.next ? `<a class="atlas-pager-next" href="${node.next.url}"><small>Next</small><span>${esc(node.next.name)}</span></a>` : "<span></span>"}</nav>
       </article>
       <aside class="atlas-aside" aria-label="About this feature">
         <div class="atlas-aside-block"><p class="atlas-aside-label">On this page</p><ul class="atlas-toc">${onPage.map(([id, label]) => `<li><a href="#${id}">${label}</a></li>`).join("")}</ul></div>
         <div class="atlas-aside-block"><p class="atlas-aside-label">Coordinate</p><p class="atlas-aside-coord">${esc(node.coordinate)}</p><p class="atlas-aside-small">${esc(app.name)} · ${esc(node.area.name)}${node.depth > 1 ? ` · level ${node.depth}` : ""}</p></div>
         ${node.tags.length ? `<div class="atlas-aside-block"><p class="atlas-aside-label">Tags</p><ul class="atlas-tags">${node.tags.map((t) => `<li><a href="${ATLAS}?q=${encodeURIComponent(t)}">${esc(t)}</a></li>`).join("")}</ul></div>` : ""}
-        <div class="atlas-aside-block atlas-aside-ask"><p>Not sure this is the one?</p><button type="button" data-ask-open>${sparkGlyph}Ask the Atlas</button></div>
+        <div class="atlas-aside-block atlas-aside-ask"><p>Unsure whether this is the right feature?</p><button type="button" data-ask-open>${sparkGlyph}Ask the Atlas</button></div>
       </aside>
     </div>`;
   return page({ route: node.url, title, description, jsonLd, body, noindex: app.fixture, footerCta: false, bodyClass: "atlas-body-doc" });
@@ -582,10 +582,10 @@ function appVideo(app) {
 function appPage(app) {
   const route = `${ATLAS}${app.slug}/`;
   const crumbs = [atlasCrumb, { name: app.name, url: route }];
-  const title = `${app.name} Features — The CRM Platform Feature Atlas`;
+  const title = `${app.name} Features | The CRM Platform Feature Atlas`;
   const description = trimTo(app.mapped
-    ? `Every ${app.name} feature in one place: what it does, where to find it, and why it matters. ${plural(app.features.length, "feature")} across ${plural(app.areas.length, "area")}.`
-    : `Explore ${app.name} in The CRM Platform Feature Atlas: ${app.tagline || app.description}`, 158);
+    ? `All of ${app.name} in one place: what each feature does, where it lives, and why it matters. ${plural(app.features.length, "feature")} across ${plural(app.areas.length, "area")}.`
+    : `Take a look at ${app.name} in The CRM Platform Feature Atlas: ${app.tagline || app.description}`, 158);
   const jsonLd = { "@context": "https://schema.org", "@graph": [
     { "@type": "CollectionPage", "@id": `${SITE}${route}#page`, name: `${app.name} features`, url: `${SITE}${route}`, description, isPartOf: { "@id": `${SITE}${ATLAS}#atlas` }, about: { "@type": "SoftwareApplication", name: app.name, url: `${SITE}${app.route}`, applicationCategory: "BusinessApplication" },
       ...(app.mapped ? { mainEntity: { "@type": "ItemList", numberOfItems: app.areas.reduce((n, a) => n + a.features.length, 0), itemListElement: app.areas.flatMap((a) => a.features).map((f, i) => ({ "@type": "ListItem", position: i + 1, name: f.name, url: `${SITE}${f.url}` })) } } : {}) },
@@ -593,12 +593,12 @@ function appPage(app) {
   ] };
   const depth = app.features.reduce((m, f) => Math.max(m, f.depth), 0);
   const stats = app.mapped ? `<dl class="atlas-stats"><div><dt>Features</dt><dd>${app.features.length}</dd></div><div><dt>Areas</dt><dd>${app.areas.length}</dd></div><div><dt>Levels deep</dt><dd>${depth}</dd></div><div><dt>Coordinate</dt><dd class="atlas-mono">${esc(app.code)}</dd></div></dl>` : "";
-  const areas = app.mapped ? `<section class="atlas-areas" aria-labelledby="areas-title"><div class="atlas-section-head"><p class="atlas-kicker">Areas</p><h2 id="areas-title">Every part of ${esc(app.name)}.</h2></div>
+  const areas = app.mapped ? `<section class="atlas-areas" aria-labelledby="areas-title"><div class="atlas-section-head"><p class="atlas-kicker">Areas</p><h2 id="areas-title">All the areas of ${esc(app.name)}.</h2></div>
         <div class="atlas-area-grid">${app.areas.map((area) => {
           const count = (function count(list) { return list.reduce((n, f) => n + 1 + count(f.children), 0); })(area.features);
           const shown = area.features.slice(0, 8);
           return `<section class="atlas-area-card" id="${area.anchor}" aria-labelledby="${area.anchor}-title"><header><span class="atlas-coord">${esc(area.coordinate)}</span><span class="atlas-area-count">${plural(count, "feature")}</span></header><h3 id="${area.anchor}-title">${esc(area.name)}</h3>${area.summary ? `<p>${esc(area.summary)}</p>` : ""}<ul>${shown.map((f) => `<li><a href="${f.url}"><span>${esc(f.name)}</span>${f.children.length ? `<small>+${f.children.length}</small>` : ""}<i aria-hidden="true">→</i></a></li>`).join("")}</ul>${area.features.length > shown.length ? `<p class="atlas-area-more">+ ${area.features.length - shown.length} more in the list on the left</p>` : ""}</section>`;
-        }).join("")}</div></section>` : `<section class="atlas-charting" aria-labelledby="charting-title"><div class="atlas-charting-map" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div><p class="atlas-kicker">Being charted</p><h2 id="charting-title">The full ${esc(app.name)} map is on its way.</h2><p>We’re documenting every ${esc(app.name)} feature from the product itself. Until the map lands, here is what ${esc(app.name)} does best:</p><ul class="atlas-highlights">${(app.highlights || []).map((h) => `<li>${esc(h)}</li>`).join("")}</ul><p><a class="atlas-text-link" href="${app.route}">Read the full ${esc(app.name)} story <span aria-hidden="true">→</span></a></p></div></section>`;
+        }).join("")}</div></section>` : `<section class="atlas-charting" aria-labelledby="charting-title"><div class="atlas-charting-map" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div><p class="atlas-kicker">Being charted</p><h2 id="charting-title">The complete ${esc(app.name)} map is coming.</h2><p>We’re recording each ${esc(app.name)} feature straight from the product. While the map is being finished, here’s where ${esc(app.name)} shines:</p><ul class="atlas-highlights">${(app.highlights || []).map((h) => `<li>${esc(h)}</li>`).join("")}</ul><p><a class="atlas-text-link" href="${app.route}">Read more about ${esc(app.name)} <span aria-hidden="true">→</span></a></p></div></section>`;
   const seenShots = new Set();
   const appShots = app.features.filter((f) => f.screenshot && !seenShots.has(f.screenshot.src) && seenShots.add(f.screenshot.src)).sort((a, b) => a.screenshot.rank - b.screenshot.rank).slice(0, 8);
   const spotlight = app.mapped ? (app.features.find((f) => app.shortlist?.has(f.slug) && f.promisedLand) || app.features.find((f) => f.promisedLand)) : null;
@@ -619,7 +619,7 @@ ${railHtml(app, null)}
         </header>
         ${video}
         ${spotlight ? spotlightHtml(spotlight, { kicker: "Start here", id: "spotlight-title" }) : ""}
-        ${appShots.length ? `<section class="atlas-shot-section atlas-app-shots" id="screens" aria-labelledby="screens-title"><div class="atlas-section-head"><p class="atlas-kicker">In the product</p><h2 id="screens-title">See ${esc(app.name)} at work.</h2></div><div class="shots" data-shots>${appShots.map((f) => shotFigure(f.screenshot, { link: `<a href="${f.url}">Explore ${esc(f.name)} <span aria-hidden="true">→</span></a>` })).join("")}</div></section>` : ""}
+        ${appShots.length ? `<section class="atlas-shot-section atlas-app-shots" id="screens" aria-labelledby="screens-title"><div class="atlas-section-head"><p class="atlas-kicker">In the product</p><h2 id="screens-title">Watch ${esc(app.name)} in action.</h2></div><div class="shots" data-shots>${appShots.map((f) => shotFigure(f.screenshot, { link: `<a href="${f.url}">Explore ${esc(f.name)} <span aria-hidden="true">→</span></a>` })).join("")}</div></section>` : ""}
         ${areas}
       </article>
     </div>`;
@@ -628,8 +628,8 @@ ${railHtml(app, null)}
 
 function homePage() {
   const route = ATLAS;
-  const title = "Feature Atlas — Every The CRM Platform Feature, Mapped | The CRM Platform";
-  const description = `Search every feature in all ${APP_COUNT} The CRM Platform apps. See what each one does, where to find it, and why it matters to your business.`;
+  const title = "Feature Atlas — All The CRM Platform Features, Mapped | The CRM Platform";
+  const description = `Look up any feature across all ${APP_COUNT} The CRM Platform apps. Learn what it does, where it sits in the product, and how it helps your business.`;
   const jsonLd = { "@context": "https://schema.org", "@graph": [
     { "@type": "CollectionPage", "@id": `${SITE}${ATLAS}#atlas`, name: "The CRM Platform Feature Atlas", url: `${SITE}${ATLAS}`, description, isPartOf: { "@id": `${SITE}/#website` },
       mainEntity: { "@type": "ItemList", numberOfItems: apps.length, itemListElement: apps.map((a, i) => ({ "@type": "ListItem", position: i + 1, name: `${a.name} features`, url: `${SITE}${ATLAS}${a.slug}/` })) } },
@@ -648,12 +648,12 @@ ${railHtml(null, null)}
       <div class="atlas-hero-grid" aria-hidden="true"></div>
       <div class="atlas-hero-inner">
         <p class="atlas-hero-kicker"><span class="atlas-glyph" aria-hidden="true"></span>Feature Atlas · ${APP_COUNT} apps<span class="atlas-hide-sm"> · ${plural(totalFeatures, "feature")} mapped</span></p>
-        <h1 id="atlas-title">Every feature.<br><em>Every reason it matters.</em></h1>
-        <p class="atlas-hero-lede">Search all ${APP_COUNT} The CRM Platform apps in one place. Find the feature you need, see exactly where it lives, and see what it will do for your business.</p>
+        <h1 id="atlas-title">Every feature.<br><em>Why each one matters.</em></h1>
+        <p class="atlas-hero-lede">Look across all ${APP_COUNT} The CRM Platform apps from a single search box. Locate the feature you need, see where it sits, and learn what it can do for your business.</p>
         <form class="atlas-hero-search" role="search" action="${ATLAS}" method="get" data-hero-search>
           ${searchGlyph}
           <label class="atlas-visually-hidden" for="atlas-hero-input">Search every The CRM Platform feature</label>
-          <input id="atlas-hero-input" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Try “split test”, “invoices”, or “webinar replay”" role="combobox" aria-expanded="false" aria-controls="atlas-hero-results" aria-autocomplete="list">
+          <input id="atlas-hero-input" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Try “split test,” “invoices,” or “webinar replay”" role="combobox" aria-expanded="false" aria-controls="atlas-hero-results" aria-autocomplete="list">
           <kbd>⌘K</kbd>
           <div class="atlas-hero-results" id="atlas-hero-results" role="listbox" aria-label="Search results" hidden data-hero-results></div>
         </form>
@@ -663,12 +663,12 @@ ${railHtml(null, null)}
     </section>
 ${sample ? `    <section class="atlas-featured" aria-label="Featured feature">
       <div class="site-wrap">
-        ${spotlightHtml(sample, { kicker: "A page from the Atlas", id: "featured-title" })}
+        ${spotlightHtml(sample, { kicker: "Pulled from the Atlas", id: "featured-title" })}
       </div>
     </section>
 ` : ""}    <section class="atlas-directory" aria-labelledby="directory-title">
       <div class="site-wrap">
-        <div class="atlas-directory-head"><p class="atlas-kicker">Browse by app</p><h2 id="directory-title">${APP_COUNT} apps, grouped the way you work.</h2></div>
+        <div class="atlas-directory-head"><p class="atlas-kicker">Browse by app</p><h2 id="directory-title">${APP_COUNT} apps, organized by how you work.</h2></div>
         ${grid}
       </div>
     </section>
@@ -756,8 +756,8 @@ function appCta(app) {
   return ctaBlock({
     href: `${ATLAS}${app.slug}/`,
     kicker: `Feature Atlas · ${app.name}`,
-    heading: `See every ${esc(app.name)} feature—and <em>what each one gets you.</em>`,
-    copy: `Browse every ${app.name} feature, see exactly where it lives in the app, and find the one that moves your business forward today.`,
+    heading: `Every ${esc(app.name)} feature, plus <em>what each one delivers.</em>`,
+    copy: `Go through each ${app.name} feature, check where it sits in the app, and pick the one that helps your business move ahead today.`,
     button: `Explore the ${app.name} atlas`,
     peek: ctaPeek(showcaseFeatures(3, app.features, { oneperApp: false })),
     meta: app.mapped && !app.fixture ? `${plural(app.features.length, "feature")} across ${plural(app.areas.length, "area")}` : ""
@@ -767,10 +767,10 @@ const atlasCta = (heading) => ctaBlock({
   href: ATLAS,
   kicker: `Feature Atlas · ${APP_COUNT} apps`,
   heading,
-  copy: `Search every feature in all ${APP_COUNT} The CRM Platform apps. See what it does, where to find it, and what it will do for your business.`,
+  copy: `Look up any feature across all ${APP_COUNT} The CRM Platform apps. Find out what it does, where it lives, and how it helps your business.`,
   peek: ctaPeek(showcaseFeatures(3), { showApp: true }),
   button: "Open the Feature Atlas",
-  meta: realApps.length ? `${plural(realApps.reduce((n, a) => n + a.features.length, 0), "feature")} mapped so far` : ""
+  meta: realApps.length ? `${plural(realApps.reduce((n, a) => n + a.features.length, 0), "feature")} mapped to date` : ""
 });
 
 function injectCta(relative, block, anchors = CTA_ANCHORS) {
@@ -810,10 +810,10 @@ function appShowcase(app) {
   if (featured.length < 2) return "";
   const figures = featured.map(([key, shot]) => {
     const node = nodeBySlug.get(key.slice(app.slug.length + 1));
-    return shotFigure(shotData(shot), { link: node ? `<a href="${node.url}">See how it works <span aria-hidden="true">→</span></a>` : "" });
+    return shotFigure(shotData(shot), { link: node ? `<a href="${node.url}">Take a closer look <span aria-hidden="true">→</span></a>` : "" });
   }).join("");
   return `${SHOTS_START}
-    <section class="section shots-section" id="see-it-in-action" aria-labelledby="shots-title"><div class="site-wrap"><div class="shots-head"><div><span class="eyebrow">See it in action</span><h2 class="section-title" id="shots-title">A closer look at ${esc(app.name)}.</h2></div><p>The screens you’ll work in every day. Click any one to see it full size.</p></div><div class="shots" data-shots>${figures}</div></div></section>
+    <section class="section shots-section" id="see-it-in-action" aria-labelledby="shots-title"><div class="site-wrap"><div class="shots-head"><div><span class="eyebrow">See it in action</span><h2 class="section-title" id="shots-title">Up close with ${esc(app.name)}.</h2></div><p>These are the screens you’ll use day to day. Select one to view it at full size.</p></div><div class="shots" data-shots>${figures}</div></div></section>
     ${SHOTS_END}`;
 }
 function injectShots(relative, block) {

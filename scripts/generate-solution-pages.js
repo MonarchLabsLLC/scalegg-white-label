@@ -74,7 +74,7 @@ function documentShell({ title, description, route, schema, main }) {
 
 function audienceLink(solution) {
   const group = groups.find((item) => item.id === solution.group);
-  return `<a class="solution-audience-card" href="${routeFor(solution.slug)}"><small>${esc(group.name)}</small><h3>${esc(solution.name)}</h3><p>${esc(solution.description)}</p><span>See the apps and workflow →</span></a>`;
+  return `<a class="solution-audience-card" href="${routeFor(solution.slug)}"><small>${esc(group.name)}</small><h3>${esc(solution.name)}</h3><p>${esc(solution.description)}</p><span>View the apps and workflow →</span></a>`;
 }
 
 function audienceName(solution) {
@@ -85,7 +85,7 @@ function audienceName(solution) {
 function metadataDescription(solution) {
   const jobs = solution.apps.slice(0, 3).map(([, role]) => role.toLowerCase());
   const work = `${jobs.slice(0, -1).join(", ")}, and ${jobs.at(-1)}`;
-  return `AI marketing tools for ${audienceName(solution)}. Use The CRM Platform to ${work}. All in one platform.`;
+  return `The CRM Platform gives ${audienceName(solution)} AI marketing tools to ${work}, all from a single platform.`;
 }
 
 function renderHub() {
@@ -100,7 +100,7 @@ function renderHub() {
       "@type": "CollectionPage",
       name: "The CRM Platform solutions by audience",
       url: "https://example.com/solutions/",
-      description: "Find The CRM Platform AI marketing apps for your business, including campaigns, pages, creative, sales, courses, and operations.",
+      description: "Browse The CRM Platform AI marketing apps by business type, covering campaigns, pages, creative, sales, courses, and operations.",
       isPartOf: { "@id": "https://example.com/#website" },
       mainEntity: {
         "@type": "ItemList",
@@ -123,18 +123,18 @@ function renderHub() {
   const main = `
     <section class="solution-hub-hero">
       <div class="site-wrap solution-hub-hero-grid">
-        <div class="reveal"><span class="eyebrow">AI marketing software for your business</span><h1>Find the apps that fit the way you sell.</h1><p><strong>The CRM Platform is an all-in-one AI-powered marketing suite.</strong> Pick the business most like yours. We will show you the apps for campaigns, pages, creative, sales, courses, customer service, and operations.</p><div class="button-row"><a class="button" href="#audiences">Find my business type</a><a class="button button-secondary" href="/products/">See all 30 apps</a></div></div>
-        <div class="audience-map reveal" role="img" aria-label="Audience map showing experts, commerce businesses, creators, organizations, and specialist niches around The CRM Platform"><span class="audience-map-core">The CRM Platform<small>Pick the business.<br>Open the apps.</small></span><i class="map-experts">Experts</i><i class="map-commerce">Commerce</i><i class="map-creators">Creators</i><i class="map-orgs">Organizations</i><i class="map-niches">Niches</i></div>
+        <div class="reveal"><span class="eyebrow">AI marketing software for every business</span><h1>Match the apps to how you sell.</h1><p><strong>The CRM Platform is a single AI-powered marketing suite.</strong> Choose the business that looks most like yours, and we will point you to the apps for campaigns, pages, creative, sales, courses, customer service, and operations.</p><div class="button-row"><a class="button" href="#audiences">Find my business</a><a class="button button-secondary" href="/products/">Browse all 30 apps</a></div></div>
+        <div class="audience-map reveal" role="img" aria-label="Audience map showing experts, commerce businesses, creators, organizations, and specialist niches around The CRM Platform"><span class="audience-map-core">The CRM Platform<small>Choose your business.<br>Get your apps.</small></span><i class="map-experts">Experts</i><i class="map-commerce">Commerce</i><i class="map-creators">Creators</i><i class="map-orgs">Organizations</i><i class="map-niches">Niches</i></div>
       </div>
     </section>
-    <section class="solution-hub-intro"><div class="site-wrap"><span class="section-kicker">Choose your closest fit</span><h2 class="section-title">Start with the work you already do.</h2><p class="section-lede">Open your business type to see six recommended apps, the jobs each app handles, and the fastest way to run it all on The CRM Platform.</p></div></section>
+    <section class="solution-hub-intro"><div class="site-wrap"><span class="section-kicker">Pick the closest match</span><h2 class="section-title">Begin with what you already do.</h2><p class="section-lede">Open your business type for six recommended apps, what each one handles, and the quickest route to running everything on The CRM Platform.</p></div></section>
     <section class="solution-family-list" id="audiences"><div class="site-wrap">${groupSections}</div></section>
-    <section class="solution-compatibility"><div class="site-wrap solution-compatibility-panel reveal"><div><span class="eyebrow">One platform</span><h2>Every job runs in The CRM Platform.</h2><p>CRM, funnels, email, checkout, courses, and the agents that run them. One login. One membership.</p></div><div class="button-row"><a class="button" href="/products/">See every app</a><a class="button button-secondary" href="/pricing/">See pricing</a></div></div></section>
+    <section class="solution-compatibility"><div class="site-wrap solution-compatibility-panel reveal"><div><span class="eyebrow">One platform</span><h2>All of your work lives in The CRM Platform.</h2><p>CRM, funnels, email, checkout, courses, and the agents behind them, under one login and one membership.</p></div><div class="button-row"><a class="button" href="/products/">Browse every app</a><a class="button button-secondary" href="/pricing/">See pricing</a></div></div></section>
   `;
 
   return documentShell({
-    title: "AI Marketing Software by Business Type | The CRM Platform",
-    description: "Find The CRM Platform AI marketing apps for your business. Compare campaigns, pages, creative, sales, course, support, and operations workflows.",
+    title: "AI Marketing Software for Every Business Type | The CRM Platform",
+    description: "Discover The CRM Platform AI marketing apps for your business, with workflows for campaigns, pages, creative, sales, courses, support, and operations.",
     route: "/solutions/",
     schema,
     main
@@ -144,7 +144,7 @@ function renderHub() {
 function renderProductCard([slug, role]) {
   const product = productBySlug.get(slug);
   if (!product) throw new Error(`Unknown solution product slug: ${slug}`);
-  return `<a class="solution-app-card" href="${product.route}"><span class="solution-app-mark" aria-hidden="true">${esc(product.name.split(/\s|\./).filter(Boolean).map((part) => part[0]).join("").slice(0, 2).toUpperCase())}</span><small>Use it to ${esc(role.toLowerCase())}</small><h3>${esc(product.name)}</h3><p>${esc(product.description)}</p><em>See what ${esc(product.name)} does →</em></a>`;
+  return `<a class="solution-app-card" href="${product.route}"><span class="solution-app-mark" aria-hidden="true">${esc(product.name.split(/\s|\./).filter(Boolean).map((part) => part[0]).join("").slice(0, 2).toUpperCase())}</span><small>Use it for ${esc(role.toLowerCase())}</small><h3>${esc(product.name)}</h3><p>${esc(product.description)}</p><em>Learn what ${esc(product.name)} does →</em></a>`;
 }
 
 function renderSolutionPage(solution) {
@@ -161,7 +161,7 @@ function renderSolutionPage(solution) {
   const faqs = solution.faqs.map(([question, answer]) => `<details><summary>${esc(question)}</summary><p>${esc(answer)}</p></details>`).join("");
   const relatedMarkup = related.map(audienceLink).join("");
   const route = routeFor(solution.slug);
-  const title = `${solution.name}: AI Marketing Software | The CRM Platform`;
+  const title = `${solution.name}: AI Marketing Tools | The CRM Platform`;
   const description = metadataDescription(solution);
   const schema = {
     "@context": "https://schema.org",
@@ -192,19 +192,19 @@ function renderSolutionPage(solution) {
   const main = `
     <section class="solution-page-hero solution-tone-${solution.tone}">
       <div class="site-wrap solution-page-hero-grid">
-        <div class="reveal"><a class="solution-back" href="/solutions/">← All solutions</a><span class="eyebrow">${esc(solution.eyebrow)}</span><h1>${esc(solution.headline)}</h1><p class="solution-hero-primary-answer"><strong>The CRM Platform is the all-in-one AI-powered marketing suite for ${esc(audienceName(solution))}.</strong> ${esc(solution.description)}</p><p class="solution-hero-support">${esc(solution.heroSupport)}</p><div class="button-row solution-hero-actions"><a class="button" href="/pricing/">Get started</a><a class="button button-secondary" href="#app-stack">See my six-app stack</a></div></div>
-        <div class="solution-stack-scene reveal" aria-label="Recommended The CRM Platform application stack for ${esc(solution.name)}"><div class="scene-heading"><small>Your The CRM Platform stack</small><strong>${esc(solution.name)}</strong></div><div class="scene-apps">${sceneApps}</div><div class="scene-status"><i></i> Campaigns coordinates the campaign</div></div>
+        <div class="reveal"><a class="solution-back" href="/solutions/">← Back to all solutions</a><span class="eyebrow">${esc(solution.eyebrow)}</span><h1>${esc(solution.headline)}</h1><p class="solution-hero-primary-answer"><strong>The CRM Platform is one AI-powered marketing suite built for ${esc(audienceName(solution))}.</strong> ${esc(solution.description)}</p><p class="solution-hero-support">${esc(solution.heroSupport)}</p><div class="button-row solution-hero-actions"><a class="button" href="/pricing/">Get started</a><a class="button button-secondary" href="#app-stack">View my six-app stack</a></div></div>
+        <div class="solution-stack-scene reveal" aria-label="The recommended The CRM Platform app stack for ${esc(solution.name)}"><div class="scene-heading"><small>Your stack on The CRM Platform</small><strong>${esc(solution.name)}</strong></div><div class="scene-apps">${sceneApps}</div><div class="scene-status"><i></i> Campaigns keeps the launch coordinated</div></div>
       </div>
     </section>
-    <section class="solution-pain-section"><div class="site-wrap"><div class="solution-section-heading reveal"><span class="eyebrow">What the disconnected stack costs you</span><h2>${esc(solution.problemHeading)}</h2><p>${esc(solution.problemIntro)}</p></div><div class="solution-pain-grid reveal">${pains}</div></div></section>
-    <section class="solution-flow-section solution-tone-${solution.tone}"><div class="site-wrap"><div class="solution-section-heading reveal"><span class="eyebrow">How the work gets done</span><h2>${esc(solution.flowHeading)}</h2><p>${esc(solution.flowIntro)}</p></div><div class="solution-flow-grid reveal">${flow}</div></div></section>
-    <section class="solution-app-section" id="app-stack"><div class="site-wrap"><div class="solution-section-heading reveal"><span class="eyebrow">The application stack</span><h2>${esc(solution.stackHeading)}</h2><p>${esc(solution.stackIntro)}</p></div><div class="solution-app-grid reveal">${apps}</div></div></section>
-    <section class="solution-outcome-section solution-tone-${solution.tone}"><div class="site-wrap"><div class="solution-section-heading reveal"><span class="eyebrow">What you gain</span><h2>${esc(solution.closing)}</h2></div><div class="solution-outcome-grid reveal">${outcomes}</div></div></section>
-    <section class="solution-crm-strip"><div class="site-wrap"><div class="solution-crm-panel reveal"><div><span class="eyebrow">One platform</span><h2>${esc(solution.crmHeading)}</h2><p>${esc(solution.crmCopy)}</p></div><div class="button-row"><a class="button" href="/products/">See every app</a><a class="button button-secondary" href="#app-stack">Review the app stack</a></div></div></div></section>
-    <section class="solution-plan-strip"><div class="site-wrap solution-plan-panel reveal"><div><span class="eyebrow">Start with the useful part</span><h2>${esc(solution.planHeading)}</h2><p>${esc(solution.planCopy)}</p></div><a class="button" href="/pricing/">Get started →</a></div></section>
-    <section class="solution-faq"><div class="site-wrap"><div class="solution-section-heading reveal"><span class="eyebrow">Straight answers before you start</span><h2>What to know before you start.</h2></div><div class="solution-faq-list reveal">${faqs}</div></div></section>
+    <section class="solution-pain-section"><div class="site-wrap"><div class="solution-section-heading reveal"><span class="eyebrow">The price of a disconnected stack</span><h2>${esc(solution.problemHeading)}</h2><p>${esc(solution.problemIntro)}</p></div><div class="solution-pain-grid reveal">${pains}</div></div></section>
+    <section class="solution-flow-section solution-tone-${solution.tone}"><div class="site-wrap"><div class="solution-section-heading reveal"><span class="eyebrow">How the work moves</span><h2>${esc(solution.flowHeading)}</h2><p>${esc(solution.flowIntro)}</p></div><div class="solution-flow-grid reveal">${flow}</div></div></section>
+    <section class="solution-app-section" id="app-stack"><div class="site-wrap"><div class="solution-section-heading reveal"><span class="eyebrow">Your app stack</span><h2>${esc(solution.stackHeading)}</h2><p>${esc(solution.stackIntro)}</p></div><div class="solution-app-grid reveal">${apps}</div></div></section>
+    <section class="solution-outcome-section solution-tone-${solution.tone}"><div class="site-wrap"><div class="solution-section-heading reveal"><span class="eyebrow">What you get</span><h2>${esc(solution.closing)}</h2></div><div class="solution-outcome-grid reveal">${outcomes}</div></div></section>
+    <section class="solution-crm-strip"><div class="site-wrap"><div class="solution-crm-panel reveal"><div><span class="eyebrow">One platform</span><h2>${esc(solution.crmHeading)}</h2><p>${esc(solution.crmCopy)}</p></div><div class="button-row"><a class="button" href="/products/">Browse every app</a><a class="button button-secondary" href="#app-stack">Look over the app stack</a></div></div></div></section>
+    <section class="solution-plan-strip"><div class="site-wrap solution-plan-panel reveal"><div><span class="eyebrow">Start with what helps most</span><h2>${esc(solution.planHeading)}</h2><p>${esc(solution.planCopy)}</p></div><a class="button" href="/pricing/">Get started →</a></div></section>
+    <section class="solution-faq"><div class="site-wrap"><div class="solution-section-heading reveal"><span class="eyebrow">Clear answers up front</span><h2>Before you begin, know this.</h2></div><div class="solution-faq-list reveal">${faqs}</div></div></section>
     <section class="solution-related"><div class="site-wrap"><div class="solution-section-heading reveal"><span class="eyebrow">Also in ${esc(group.name)}</span><h2>${esc(solution.relatedHeading)}</h2></div><div class="solution-related-grid reveal">${relatedMarkup}</div></div></section>
-    <section class="solution-final"><div class="site-wrap"><div class="solution-final-panel reveal"><span class="eyebrow">${esc(solution.eyebrow)}</span><h2>${esc(solution.closing)}</h2><p>${esc(solution.closingCopy)}</p><div class="button-row"><a class="button" href="/pricing/">Get started</a><a class="button button-secondary" href="/products/">Explore the apps</a></div></div></div></section>
+    <section class="solution-final"><div class="site-wrap"><div class="solution-final-panel reveal"><span class="eyebrow">${esc(solution.eyebrow)}</span><h2>${esc(solution.closing)}</h2><p>${esc(solution.closingCopy)}</p><div class="button-row"><a class="button" href="/pricing/">Get started</a><a class="button button-secondary" href="/products/">Explore apps</a></div></div></div></section>
   `;
 
   return documentShell({ title, description, route, schema, main });

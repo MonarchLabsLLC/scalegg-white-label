@@ -63,7 +63,7 @@ if (accountForm && accountSubmit && formStatus) {
         throw new Error(
           typeof result.error === "string"
             ? result.error
-            : "We could not create your account right now. Please try again shortly.",
+            : "Your account could not be created at the moment. Please try again in a little while.",
         );
       }
 
@@ -71,14 +71,14 @@ if (accountForm && accountSubmit && formStatus) {
       formStatus.textContent =
         typeof result.message === "string"
           ? result.message
-          : "Your account was created. Check your email to verify it, then sign in.";
+          : "Your account is ready. Verify it using the email we sent, then sign in.";
       formStatus.classList.add("is-visible");
     } catch (error) {
       passwordInput.value = "";
       formStatus.textContent =
         error instanceof Error
           ? error.message
-          : "We could not create your account right now. Please try again shortly.";
+          : "Your account could not be created at the moment. Please try again in a little while.";
       formStatus.classList.add("is-visible");
     } finally {
       setSubmitting(false);

@@ -116,9 +116,9 @@
       '<span class="atlas-result-go" aria-hidden="true">↵</span></a>';
   }
   function renderResults(container, results, query, prefix) {
-    if (!query.trim()) { container.innerHTML = '<p class="atlas-results-empty">Type a feature, a job to be done, or an app name.</p>'; return; }
+    if (!query.trim()) { container.innerHTML = '<p class="atlas-results-empty">Enter a feature, a task you want done, or an app name.</p>'; return; }
     if (!results.length) {
-      container.innerHTML = '<div class="atlas-results-empty"><p>No feature matches “' + escapeHtml(query) + '” yet.</p><button type="button" data-ask-open data-ask-seed="' + escapeHtml(query) + '">Ask the Atlas instead</button></div>';
+      container.innerHTML = '<div class="atlas-results-empty"><p>Nothing matches “' + escapeHtml(query) + '” yet.</p><button type="button" data-ask-open data-ask-seed="' + escapeHtml(query) + '">Ask the Atlas instead</button></div>';
       return;
     }
     var groups = [], byApp = {};
@@ -177,7 +177,7 @@
       if (paletteInput.value !== q) return;
       renderResults(paletteResults, search(items, q, 40), q, "pr");
       paletteNav.reset();
-    }).catch(function () { paletteResults.innerHTML = '<p class="atlas-results-empty">Search is unavailable right now. Browse the apps instead.</p>'; });
+    }).catch(function () { paletteResults.innerHTML = '<p class="atlas-results-empty">Search isn’t working at the moment. You can browse the apps instead.</p>'; });
   }
   if (palette) {
     paletteInput.addEventListener("input", runPalette);
@@ -201,7 +201,7 @@
         if (heroInput.value !== q) return;
         renderResults(heroResults, search(items, q, 12), q, "hr");
         heroNav.reset();
-      }).catch(function () { heroResults.innerHTML = '<p class="atlas-results-empty">Search is unavailable right now.</p>'; });
+      }).catch(function () { heroResults.innerHTML = '<p class="atlas-results-empty">Search isn’t working at the moment.</p>'; });
     };
     heroInput.addEventListener("input", runHero);
     heroInput.addEventListener("focus", function () { loadIndex().catch(function () {}); if (heroInput.value.trim()) runHero(); });
@@ -347,7 +347,7 @@
   function setMode(next, silent) {
     mode = next;
     $$("[data-ask-mode]").forEach(function (b) { b.setAttribute("aria-checked", String(b.dataset.askMode === mode)); });
-    askInput && (askInput.placeholder = mode === "ai" ? "Does The CRM Platform have…" : "Search features by what you want to do");
+    askInput && (askInput.placeholder = mode === "ai" ? "Does The CRM Platform have…" : "Describe what you want to do");
     if (!silent) store();
   }
   function scrollLog() { askLog.scrollTo({ top: askLog.scrollHeight, behavior: reducedMotion.matches ? "auto" : "smooth" }); }
@@ -428,11 +428,11 @@
     return loadIndex().then(function (items) {
       var hits = search(items, question, 12).filter(function (i) { return i.k !== "area"; }).slice(0, 5);
       if (!hits.length) {
-        return { html: "<p>I couldn’t find that in the Atlas yet. Try other words, browse the apps on the left, or <a href=\"" + SUPPORT_URL + "\" target=\"_blank\" rel=\"noopener noreferrer\">ask our team</a>.</p>", text: "I couldn't find that in the Atlas yet." };
+        return { html: "<p>The Atlas has no match for that yet. Try different wording, browse the apps on the left, or <a href=\"" + SUPPORT_URL + "\" target=\"_blank\" rel=\"noopener noreferrer\">ask our team</a>.</p>", text: "The Atlas has no match for that yet." };
       }
       var apps = [];
       hits.forEach(function (h) { if (apps.indexOf(h.an) < 0) apps.push(h.an); });
-      var lead = "<p><strong>" + (hits.length === 1 ? "Here’s the closest match" : "Here are the closest matches") + "</strong> in " + escapeHtml(apps.slice(0, 3).join(", ")) + (apps.length > 3 ? " and more" : "") + ":</p>";
+      var lead = "<p><strong>" + (hits.length === 1 ? "This is the closest match" : "These are the closest matches") + "</strong> in " + escapeHtml(apps.slice(0, 3).join(", ")) + (apps.length > 3 ? " and more" : "") + ":</p>";
       var cards = '<div class="atlas-msg-hits">' + hits.map(function (h) {
         var path = h.k === "app" ? "App" : [h.an].concat(h.b || []).join(" › ");
         var line = h.e || h.d || "";
@@ -441,7 +441,7 @@
       var text = "Closest matches: " + hits.map(function (h) { return h.n + " (" + h.an + ") " + h.u; }).join("; ");
       return { html: lead + cards, text: text };
     }).catch(function () {
-      return { html: "<p>Search is unavailable right now. Browse the apps in the Atlas, or <a href=\"" + SUPPORT_URL + "\" target=\"_blank\" rel=\"noopener noreferrer\">ask our team</a>.</p>", text: "Search is unavailable right now." };
+      return { html: "<p>Search isn’t working at the moment. Browse the apps in the Atlas, or <a href=\"" + SUPPORT_URL + "\" target=\"_blank\" rel=\"noopener noreferrer\">ask our team</a>.</p>", text: "Search isn’t working at the moment." };
     });
   }
 
@@ -492,7 +492,7 @@
         a.href = SUPPORT_URL;
         a.target = "_blank";
         a.rel = "noopener noreferrer";
-        a.textContent = "Talk to our team →";
+        a.textContent = "Contact our team →";
         el.appendChild(a);
         scrollLog();
       }
@@ -501,7 +501,7 @@
     }).catch(function () {
       localAnswer(message).then(function (res) {
         finish();
-        addNote("The AI assistant isn’t reachable right now, so here’s what the Atlas search found.");
+        addNote("The AI assistant can’t be reached at the moment, so this is what the Atlas search turned up.");
         addBot(res.html);
         conversation.push({ role: "user", content: message }, { role: "assistant", content: res.text });
         store();

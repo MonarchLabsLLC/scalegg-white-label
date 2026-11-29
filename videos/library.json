@@ -15,8 +15,8 @@
      "playX": "8.2%",
      "playY": "65.3%",
      "page": "/pricing/",
-     "pageLabel": "See plans and pricing",
-     "description": "The full 36-minute tour of The CRM Platform: why it was rebuilt from scratch, what agent native means, every app in the suite, and what comes with your plan."
+     "pageLabel": "View plans and pricing",
+     "description": "A complete 36-minute walkthrough of The CRM Platform: the reasons behind the ground-up rebuild, the meaning of agent native, each app in the suite, and what your plan includes."
     },
     {
      "slug": "webinar-replay",
@@ -26,7 +26,7 @@
      "duration": "1:44:17",
      "uploadDate": "2026-10-13",
      "poster": "webinar-replay-poster",
-     "description": "The full webinar replay. [Owner Name] opens up the business, shows the team of AI agents that runs it, then has those agents build three complete campaigns live in about 15 minutes."
+     "description": "The complete webinar recording. [Owner Name] walks through the business, introduces the team of AI agents running it, and then watches those agents put together three full campaigns live in roughly 15 minutes."
     },
     {
      "slug": "overview",
@@ -37,8 +37,8 @@
      "uploadDate": "2026-09-28",
      "poster": "homepage-poster-v2",
      "page": "/",
-     "pageLabel": "Go to The CRM Platform home page",
-     "description": "Every app your business needs behind one login. A short tour of the whole suite and how the apps work together."
+     "pageLabel": "Visit The CRM Platform home page",
+     "description": "Every app your business relies on, behind a single login. This quick walkthrough covers the whole suite and how its apps fit together."
     }
    ]
   },
@@ -56,7 +56,7 @@
      "playX": "8.4%",
      "playY": "66.8%",
      "page": "/campaigns/",
-     "description": "Give one brief to an AI campaign team that keeps the whole launch connected."
+     "description": "Hand one brief to an AI campaign team and it keeps the entire launch linked up."
     },
     {
      "slug": "pages",
@@ -67,7 +67,7 @@
      "uploadDate": "2026-09-28",
      "poster": "pagebuilder-poster-v2",
      "page": "/pages/",
-     "description": "Build pages and sites on brand, and own the files when you are done."
+     "description": "Create on-brand pages and sites, and keep the files once you finish."
     },
     {
      "slug": "apps",
@@ -80,7 +80,7 @@
      "playX": "47.4%",
      "playY": "55.6%",
      "page": "/apps/",
-     "description": "Describe the app you need and get a working one, with sign-in and a database."
+     "description": "Tell it what app you want and receive a working one, complete with sign-in and a database."
     },
     {
      "slug": "store",
@@ -91,7 +91,7 @@
      "uploadDate": "2026-09-28",
      "poster": "mystore-poster-v2",
      "page": "/store/",
-     "description": "Launch a store that keeps selling: storefront design, products, checkout, orders, and fulfillment."
+     "description": "Open a store that keeps earning: storefront design, products, checkout, orders, and fulfillment."
     },
     {
      "slug": "courses",
@@ -102,7 +102,7 @@
      "uploadDate": "2026-09-28",
      "poster": "courses-poster-v2",
      "page": "/courses/",
-     "description": "Courses, community, and live sessions in one place for your members."
+     "description": "Courses, a community, and live sessions together in one spot for your members."
     },
     {
      "slug": "pay",
@@ -113,7 +113,7 @@
      "uploadDate": "2026-09-28",
      "poster": "scalegg-poster-v2",
      "page": "/pay/",
-     "description": "Build the offer and the affiliates behind it: sales flows, branded checkout, affiliate tools, contests, and reporting."
+     "description": "Set up the offer and the affiliates who promote it: sales flows, branded checkout, affiliate tools, contests, and reporting."
     },
     {
      "slug": "mail",
@@ -125,7 +125,7 @@
      "poster": "mailbaser-poster",
      "playX": "59.4%",
      "page": "/mail/",
-     "description": "Email design, audience segments, automations, Smart Forms, and follow-up in one focused workspace."
+     "description": "Email design, audience segments, automations, Smart Forms, and follow-up together in one streamlined workspace."
     },
     {
      "slug": "blog",
@@ -136,7 +136,7 @@
      "uploadDate": "2026-09-28",
      "poster": "blogbaser-poster-v2",
      "page": "/blog/",
-     "description": "Turn one research batch into a blog that keeps growing."
+     "description": "Convert a single batch of research into a blog that keeps expanding."
     },
     {
      "slug": "video",
@@ -147,7 +147,7 @@
      "uploadDate": "2026-09-28",
      "poster": "videoplayer-poster-v2",
      "page": "/video/",
-     "description": "Branded player themes, timed calls to action, opt-in layers, lead capture, and viewer analytics."
+     "description": "Branded player themes, timed calls to action, opt-in layers, lead capture, and analytics on your viewers."
     },
     {
      "slug": "webinar",
@@ -159,7 +159,7 @@
      "poster": "webinarbaser-poster",
      "playX": "85.3%",
      "page": "/webinar/",
-     "description": "Record once and run it every day: schedule the automated room, script timed moments, and follow up automatically."
+     "description": "Record one time and run it daily: set the schedule for the automated room, script timed moments, and let follow-up happen on its own."
     },
     {
      "slug": "local-seo",
@@ -170,7 +170,7 @@
      "uploadDate": "2026-09-28",
      "poster": "localsparkseo-poster-v2",
      "page": "/local-seo/",
-     "description": "Real local pages that help a business get found in the places it serves."
+     "description": "Genuine local pages that help a business show up in the areas it serves."
     }
    ]
   },
@@ -186,7 +186,7 @@
      "uploadDate": "2026-09-28",
      "poster": "pipeleads-leadfinder-poster-v2",
      "page": "/leadfinder/",
-     "description": "Find, score, and convert the right prospects."
+     "description": "Locate, score, and convert the prospects that suit you."
     },
     {
      "slug": "crm",
@@ -197,7 +197,7 @@
      "uploadDate": "2026-09-28",
      "poster": "pipeleads-crm-poster-v2",
      "page": "/crm/",
-     "description": "The visual pipeline board, deal records, contacts, companies, and activities in one CRM."
+     "description": "A visual pipeline board with deal records, contacts, companies, and activities, all in a single CRM."
     },
     {
      "slug": "outreach-agent",
@@ -210,7 +210,7 @@
      "playX": "45%",
      "playY": "49.4%",
      "page": "/outreach-agent/",
-     "description": "An AI sales rep that writes, sends and follows up on your cold email from your own mailbox."
+     "description": "An AI sales rep that drafts, sends, and follows up on your cold email straight from your own mailbox."
     },
     {
      "slug": "calendar",
@@ -221,7 +221,7 @@
      "uploadDate": "2026-09-28",
      "poster": "calendarbug-poster-v2",
      "page": "/calendar/",
-     "description": "Booking pages that get a meeting on the calendar in three clicks."
+     "description": "Booking pages that land a meeting on the calendar in three clicks."
     },
     {
      "slug": "invoices",
@@ -232,7 +232,7 @@
      "uploadDate": "2026-09-28",
      "poster": "invoicer-poster-v2",
      "page": "/invoices/",
-     "description": "Invoices, payment pages, recurring billing, and payment activity in one place."
+     "description": "Invoices, payment pages, recurring billing, and payment activity together in one place."
     },
     {
      "slug": "documents",
@@ -243,7 +243,7 @@
      "uploadDate": "2026-09-28",
      "poster": "docsigner-poster-v2",
      "page": "/documents/",
-     "description": "Draft the document, place signer fields, send a branded signing request, and keep the signed PDF on file."
+     "description": "Write the document, position the signer fields, send a branded signing request, and store the signed PDF."
     }
    ]
   },
@@ -259,7 +259,7 @@
      "uploadDate": "2026-09-28",
      "poster": "creatorstudio-poster-v2",
      "page": "/studio/",
-     "description": "Seven AI studios for video, UGC ads, storyboards, thumbnails, and visual explainers, with one gallery for the work you keep."
+     "description": "Seven AI studios covering video, UGC ads, storyboards, thumbnails, and visual explainers, plus one gallery for the work you keep."
     },
     {
      "slug": "images",
@@ -270,7 +270,7 @@
      "uploadDate": "2026-09-28",
      "poster": "imager-poster-v2",
      "page": "/images/",
-     "description": "Image creation, editing, mockups, campaign assets, thumbnails, headshots, and upscaling in one searchable workspace."
+     "description": "Create and edit images, build mockups, campaign assets, thumbnails, headshots, and upscales, all inside one searchable workspace."
     },
     {
      "slug": "brands",
@@ -281,7 +281,7 @@
      "uploadDate": "2026-09-28",
      "poster": "brandbaser-poster-v2",
      "page": "/brands/",
-     "description": "Answer 27 questions once and reuse the Brand Base, ideal-client profiles, campaign hooks, and Brand Kit everywhere."
+     "description": "Answer 27 questions a single time, then reuse the Brand Base, ideal-client profiles, campaign hooks, and Brand Kit across the platform."
     },
     {
      "slug": "gpts",
@@ -292,7 +292,7 @@
      "uploadDate": "2026-09-28",
      "poster": "scalegpts-poster-v2",
      "page": "/gpts/",
-     "description": "A library of 40+ official GPTs, plus custom GPTs you build with your own knowledge."
+     "description": "A collection of 40+ official GPTs, along with custom GPTs you create from your own knowledge."
     },
     {
      "slug": "high-ticket-offers",
@@ -303,7 +303,7 @@
      "uploadDate": "2026-09-28",
      "poster": "highticketgpt-poster-v2",
      "page": "/high-ticket-offers/",
-     "description": "The VSL Generator and the Sales Script Generator, with your brand context attached and drafts you can export."
+     "description": "The VSL Generator and the Sales Script Generator, both with your brand context attached and drafts ready to export."
     },
     {
      "slug": "terms-docs",
@@ -314,7 +314,7 @@
      "uploadDate": "2026-09-28",
      "poster": "tosdocs-poster-v2",
      "page": "/terms-docs/",
-     "description": "Create and maintain the core legal pages your websites need from one website profile."
+     "description": "Produce and keep up the essential legal pages for your websites, all from one website profile."
     }
    ]
   },
@@ -330,7 +330,7 @@
      "uploadDate": "2026-09-28",
      "poster": "quizfunnels-poster-v2",
      "page": "/quiz/",
-     "description": "Branching quizzes and surveys with rule-based outcomes, result pages, and qualified lead capture."
+     "description": "Branching quizzes and surveys with rule-based outcomes, result pages, and lead capture that qualifies."
     },
     {
      "slug": "funnel-mapping",
@@ -341,7 +341,7 @@
      "uploadDate": "2026-09-28",
      "poster": "funnelmapper-poster-v2",
      "page": "/funnel-mapping/",
-     "description": "Map the funnel and see what pays before you launch."
+     "description": "Chart the funnel and find out what earns money before you launch."
     },
     {
      "slug": "affiliate-pages",
@@ -352,7 +352,7 @@
      "uploadDate": "2026-09-28",
      "poster": "affiliatepages-poster-v2",
      "page": "/affiliate-pages/",
-     "description": "Research an offer once and publish affiliate pages faster."
+     "description": "Research an offer one time and get affiliate pages published sooner."
     },
     {
      "slug": "testing",
@@ -363,7 +363,7 @@
      "uploadDate": "2026-09-28",
      "poster": "ab-lincoln-poster-v2",
      "page": "/testing/",
-     "description": "Page split tests, live-page optimization, goals, confidence, and tracked links, so you know which page wins."
+     "description": "Page split tests, live-page optimization, goals, confidence, and tracked links, so you can tell which page wins."
     }
    ]
   },
@@ -379,7 +379,7 @@
      "uploadDate": "2026-09-28",
      "poster": "chatbaser-poster-v2",
      "page": "/chatagent/",
-     "description": "Give an AI agent one job, ground it in approved knowledge, test it, and learn from every conversation."
+     "description": "Assign an AI agent a single job, base it on approved knowledge, test it, and learn from each conversation."
     },
     {
      "slug": "helpdesk",
@@ -390,7 +390,7 @@
      "uploadDate": "2026-09-28",
      "poster": "hdhelpdesk-poster-v2",
      "page": "/helpdesk/",
-     "description": "Tickets, live chat, a branded customer portal, internal notes, and support analytics in one place."
+     "description": "Tickets, live chat, a branded customer portal, internal notes, and support analytics together in one spot."
     },
     {
      "slug": "projects",
@@ -401,7 +401,7 @@
      "uploadDate": "2026-09-28",
      "poster": "projectbaser-poster-v2",
      "page": "/projects/",
-     "description": "Boards, cards, a calendar, and the hand-off from a won deal to work that gets done."
+     "description": "Boards, cards, a calendar, and the handoff that turns a won deal into finished work."
     }
    ]
   },
@@ -417,7 +417,7 @@
      "uploadDate": "2026-09-28",
      "poster": "forms-poster-v2",
      "page": "/forms/",
-     "description": "Capture, tag, and follow up: forms inside Mail with list, tag, sequence, notification, and redirect actions."
+     "description": "Capture, tag, and follow up with forms built into Mail, including list, tag, sequence, notification, and redirect actions."
     },
     {
      "slug": "smart-forms",
@@ -428,7 +428,7 @@
      "uploadDate": "2026-09-28",
      "poster": "smart-forms-poster-v2",
      "page": "/features/smart-forms/",
-     "description": "Multi-step forms that ask better questions and send each person to a better next step."
+     "description": "Multi-step forms that ask smarter questions and route each person to a more fitting next step."
     },
     {
      "slug": "sequences",
@@ -439,7 +439,7 @@
      "uploadDate": "2026-09-28",
      "poster": "dynamic-sequencing-follow-up-poster-v2",
      "page": "/sequences/",
-     "description": "Behavior-based email automation in Mail: reusable sequences that branch on opens and clicks."
+     "description": "Email automation driven by behavior inside Mail: reusable sequences that branch on opens and clicks."
     },
     {
      "slug": "proof-widget",
@@ -450,7 +450,7 @@
      "uploadDate": "2026-09-28",
      "poster": "proof-widget-poster-v2",
      "page": "/proof-widget/",
-     "description": "Show real completed sales on your page while protecting customer privacy."
+     "description": "Display real completed sales on your page while keeping customer privacy intact."
     },
     {
      "slug": "ideal-client-profile",
@@ -461,7 +461,7 @@
      "uploadDate": "2026-09-28",
      "poster": "ideal-client-profile-generator-poster-v2",
      "page": "/ideal-client-profile/",
-     "description": "Turn your brand knowledge into clear buyer contexts, messaging angles, and campaign concepts."
+     "description": "Convert your brand knowledge into clear buyer contexts, messaging angles, and campaign concepts."
     },
     {
      "slug": "integrations-and-automations",
@@ -472,7 +472,7 @@
      "uploadDate": "2026-09-28",
      "poster": "integrations-and-automations-poster-v2",
      "page": "/integrations-and-automations/",
-     "description": "Native connections, webhooks, REST APIs, and a visual automation builder, so real events trigger the next step."
+     "description": "Native connections, webhooks, REST APIs, and a visual automation builder, so real events kick off the next step."
     },
     {
      "slug": "team-and-workspaces",
@@ -483,7 +483,7 @@
      "uploadDate": "2026-09-28",
      "poster": "team-and-workspaces-poster-v2",
      "page": "/team-and-workspaces/",
-     "description": "Bring assistants, writers, editors, and clients into your work without sharing a password."
+     "description": "Invite assistants, writers, editors, and clients into your work without handing over a password."
     },
     {
      "slug": "client-accounts",
@@ -493,7 +493,7 @@
      "duration": "1:52",
      "uploadDate": "2026-09-28",
      "poster": "agency-poster-v2",
-     "description": "A separate workspace for every client, with roles, access controls, and one dashboard to manage them."
+     "description": "Give each client their own workspace, with roles, access controls, and a single dashboard for managing them all."
     }
    ]
   },
@@ -511,8 +511,8 @@
      "playX": "8.4%",
      "playY": "71.2%",
      "page": "/plugins/",
-     "pageLabel": "Explore the Plugin Store",
-     "description": "One platform API for 16 apps, with the platform SDK and developer docs. Now in preview."
+     "pageLabel": "Browse the Plugin Store",
+     "description": "A single platform API covering 16 apps, plus the platform SDK and developer docs. Currently in preview."
     },
     {
      "slug": "agent-native",
@@ -523,7 +523,7 @@
      "uploadDate": "2026-10-06",
      "poster": "agent-native-poster",
      "page": "/agent-native/",
-     "description": "Your AI agent beside the work inside The CRM Platform: ask in plain English, review the draft, and approve the actions that matter."
+     "description": "Your AI agent working next to you inside The CRM Platform: ask in plain English, look over the draft, and approve the actions that count."
     },
     {
      "slug": "coaching-program",
@@ -533,7 +533,7 @@
      "duration": "1:59",
      "poster": "mastermind-poster",
      "playX": "10.7%",
-     "description": "Live sessions on agentic marketing, with transcripts and supporting resources."
+     "description": "Live sessions about agentic marketing, with transcripts and supporting resources."
     }
    ]
   }

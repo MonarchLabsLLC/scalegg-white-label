@@ -6,7 +6,7 @@
     "height": 784,
     "title": "Testing Agent",
     "alt": "Testing Agent side panel showing a saved conversation that explains how to set up a funnel-goal test: register a domain, install the snippet, configure registration and purchase goals, and set an attribution window",
-    "caption": "Ask the Agent to plan the test and it does the setup thinking.",
+    "caption": "Tell the Agent what to test and it handles the planning groundwork.",
     "kind": "screenshot",
     "rank": 11,
     "featured": 3
@@ -18,7 +18,7 @@
     "height": 784,
     "title": "Choose a test type",
     "alt": "Testing Create test chooser comparing Split test pages and Optimize a page, each with Best for and Requires lists and a setup button",
-    "caption": "Two clear paths: swap whole pages or tune one.",
+    "caption": "Two straightforward routes: replace entire pages or fine-tune a single one.",
     "kind": "mockup",
     "rank": 6
   },
@@ -29,7 +29,7 @@
     "height": 784,
     "title": "Chrome extension",
     "alt": "Testing Chrome extension side panel beside a live webinar landing page: snippet detected, the headline element selected and outlined, and a Variant B outcome headline saved as a variation",
-    "caption": "Point, click, and save a variation on your live page.",
+    "caption": "Select an element, click, and store a variation directly on your live page.",
     "kind": "mockup",
     "rank": 10
   },
@@ -40,7 +40,7 @@
     "height": 784,
     "title": "Tracked link builder",
     "alt": "Testing Create tracked link builder with Pretty link selected on a branded tracking subdomain, an available spring-webinar slug, and the Live route switchboard sending 100% of traffic to the webinar registration page",
-    "caption": "Build a short or pretty link with a live route preview.",
+    "caption": "Create a short or readable link and see the route it takes as you type.",
     "kind": "mockup",
     "rank": 3,
     "featured": 4
@@ -52,7 +52,7 @@
     "height": 784,
     "title": "Link command center",
     "alt": "Testing Links page with 14 links, 12 active routes, 48,317 raw clicks, 31,904 first-time clicks and 2,486 conversions, a campaign folder tree, and a route table of live and paused direct links and rotators",
-    "caption": "Every tracked link and rotator in one command center.",
+    "caption": "All of your tracked links and rotators gathered in one control panel.",
     "kind": "mockup",
     "rank": 5
   },
@@ -63,7 +63,7 @@
     "height": 784,
     "title": "Link rotator",
     "alt": "Testing link builder in Link rotator mode with sticky destination selected and three sales-page destinations weighted 40/30/30, mirrored in the live traffic switchboard",
-    "caption": "Split one link across destinations with sticky visitors.",
+    "caption": "Divide a single link among several destinations, keeping each visitor on the same one.",
     "kind": "mockup",
     "rank": 9
   },
@@ -74,7 +74,7 @@
     "height": 784,
     "title": "Page optimization setup",
     "alt": "Testing page optimization draft with a webinar headline test filled in: project, domain, page URL and hypothesis, followed by the snippet and Chrome extension requirements",
-    "caption": "Test a headline or button without rebuilding the page.",
+    "caption": "Try out a new headline or button with no need to rebuild the page.",
     "kind": "mockup",
     "rank": 7
   },
@@ -85,7 +85,7 @@
     "height": 784,
     "title": "Page split test builder",
     "alt": "Testing page split test draft with a hypothesis note and three pages, a long-form control, a short page and a video-first page, split 34/33/33 with a 100% total allocation check",
-    "caption": "Paste your page URLs, split traffic, done.",
+    "caption": "Drop in your page URLs, divide the traffic, and you're set.",
     "kind": "mockup",
     "rank": 2,
     "featured": 2
@@ -97,7 +97,7 @@
     "height": 784,
     "title": "Project dashboard",
     "alt": "Testing project dashboard for a coaching brand with 6 tests, 3 running, 24,915 visits and 1,884 conversions, the Analytics tab open showing 21,406 unique visitors, an 8.8% conversion rate and a visitors-to-conversions funnel",
-    "caption": "One funnel, all its tests and traffic in one view.",
+    "caption": "A single funnel with every test and its traffic in one place.",
     "kind": "mockup",
     "rank": 4
   },
@@ -108,7 +108,7 @@
     "height": 784,
     "title": "Test report and confidence",
     "alt": "Testing test report marked Likely Winner saying the short page is likely winning at 94% confidence against a 90% goal, with 8,214 unique visitors, 1,021 conversions, a green confidence gauge and variant bars showing 14.0% versus a 10.8% control",
-    "caption": "Plain-English verdicts, not statistics homework.",
+    "caption": "Straight-talking verdicts instead of a statistics lesson.",
     "kind": "mockup",
     "rank": 1,
     "featured": 1
@@ -120,7 +120,7 @@
     "height": 784,
     "title": "Tests library",
     "alt": "Testing Tests page scrolled to totals of 9 tests, 4 running, 31,806 visits and 3,412 conversions, with search, status and sort filters above a list of running, winner-selected, paused and draft split and optimization tests showing visitors and conversion rate",
-    "caption": "Find, filter, and sort every test in one place.",
+    "caption": "Search, filter, and sort all your tests from one spot.",
     "kind": "mockup",
     "rank": 8
   },
@@ -131,7 +131,7 @@
     "height": 784,
     "title": "Brand Knowledge Base",
     "alt": "Knowledge Base for the Kanbloom brand listing five sources, one of each type (official website, website URL, YouTube video, PDF feature guide and raw text notes), all marked Ready, with Process, Edit and delete actions",
-    "caption": "Train the AI on the brand's own words: its site, videos, PDFs and notes.",
+    "caption": "Teach the AI using the brand's own material: its website, videos, PDFs, and notes.",
     "kind": "mockup",
     "rank": 2,
     "featured": 2
@@ -143,7 +143,7 @@
     "height": 784,
     "title": "AI Content Generators",
     "alt": "Affiliate Pages dashboard AI Content Generators panel with a 14 Generators badge and cards for Hero Section, Features, Introduction, Pros & Cons, Conclusion, Pricing, Product Grid and Comparison",
-    "caption": "Fourteen AI generators for every block an affiliate page needs.",
+    "caption": "Fourteen AI generators covering each block an affiliate page requires.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -154,7 +154,7 @@
     "height": 784,
     "title": "Brand Template Library",
     "alt": "Brand Template Library tab listing 103 pre-configured brand templates for popular software, devices, and Affiliate Pages itself, each with a type badge, usage count and Use Template button",
-    "caption": "Start from 103 ready-made brands with their knowledge sources already set up.",
+    "caption": "Begin with 103 ready-made brands whose knowledge sources are already in place.",
     "kind": "screenshot",
     "rank": 1,
     "featured": 1
@@ -166,7 +166,7 @@
     "height": 784,
     "title": "Brand Directory",
     "alt": "Your Brand Directory with stats for 8 brands, 6 AI Ready, 2 Need Training and primary brand Kanbloom, All / AI Ready / Needs Training filter pills, and a grid of brand cards with logos, AI Ready or Train AI badges, source counts and page counts",
-    "caption": "See every brand and whether its AI is trained, at a glance.",
+    "caption": "Every brand is listed, with a quick view of whether its AI has been trained.",
     "kind": "mockup",
     "rank": 5
   },
@@ -177,7 +177,7 @@
     "height": 784,
     "title": "Landing Page Wizard",
     "alt": "Affiliate Pages landing page wizard on step 1 of 4 (Template, Page Info, Customize, Generate) showing template cards for Detailed Product Page, Page with Coupon Header, and Indigo Style Page with full-page thumbnails and section counts",
-    "caption": "Pick a proven affiliate page layout and let AI fill every section.",
+    "caption": "Choose a tested affiliate page layout and the AI fills in each section.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 4
@@ -189,7 +189,7 @@
     "height": 784,
     "title": "Landing page builder",
     "alt": "Landing page builder on step 1 of 4 (Templates, Name & Brand, Content, Preview) with Start from Scratch plus Complete Brand Page (7 sections) and Brand Page w Review (6 sections) global templates",
-    "caption": "Build a full brand page from a template or from scratch, section by section.",
+    "caption": "Create a complete brand page section by section, using a template or a clean slate.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -200,7 +200,7 @@
     "height": 784,
     "title": "Saved Pages",
     "alt": "Saved Pages table listing reviews and comparison pages across several brands, including Kanbloom, Brewline Coffee, Pixelnest Hosting, Voltcart and Tasklane, each with a brand tag, created date, content size, and View and Delete actions",
-    "caption": "Every page you build, saved by brand and ready to reuse.",
+    "caption": "Each page you create is stored under its brand, ready to use again.",
     "kind": "mockup",
     "rank": 6
   },
@@ -211,7 +211,7 @@
     "height": 784,
     "title": "Section Template Preview",
     "alt": "Template preview modal for Features 3 showing a Why Choose Our Platform section with feature cards for Smart Automation, Bank-Level Security and Modular Design",
-    "caption": "Preview any section template full size before you generate.",
+    "caption": "View any section template at full size before you generate it.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -222,7 +222,7 @@
     "height": 784,
     "title": "Comparison Grid Generator",
     "alt": "Comparison Grid Generator on step 3, Generated, showing a live preview of three trained brands side by side (Kanbloom marked Top Pick at 4.8 stars, Tasklane 4.6, Plotboard 4.4) with matching bullet points and Claim buttons, next to the generated HTML code and a Copy Code button",
-    "caption": "Compare brands on the same points, drawn from each brand's own research, then copy the code.",
+    "caption": "Line brands up on identical criteria, using each one's own research, and grab the finished code.",
     "kind": "mockup",
     "rank": 3,
     "featured": 3
@@ -234,7 +234,7 @@
     "height": 784,
     "title": "Hero Generator",
     "alt": "Hero Generator step 1 of 3 showing three hero templates: Hero Template 1, Hero Template 2 with a video embed placeholder, and Hero Black Layout",
-    "caption": "Launch-ready hero sections with headline, subhead and CTA.",
+    "caption": "Hero sections ready for launch, with a headline, subhead, and CTA.",
     "kind": "screenshot",
     "rank": 10
   },
@@ -245,7 +245,7 @@
     "height": 784,
     "title": "Pros & Cons Generator",
     "alt": "Pros & Cons Generator template gallery with four styles including two-column green and red layouts and a Good and Bad layout with a Shopify logo, rating and Buy Now button",
-    "caption": "Honest pros and cons blocks that build reader trust.",
+    "caption": "Frank pros and cons blocks that earn readers' trust.",
     "kind": "screenshot",
     "rank": 11
   },
@@ -256,7 +256,7 @@
     "height": 784,
     "title": "Data tab",
     "alt": "Data tab with a Test data and Live data switch, a list of four tables, and the seven rows of the bills table with a search box and an Export button",
-    "caption": "See every table and its rows, in test data or live data.",
+    "caption": "Browse each table and its rows, using either test data or live data.",
     "kind": "mockup",
     "rank": 3
   },
@@ -267,7 +267,7 @@
     "height": 784,
     "title": "Build by chat",
     "alt": "Apps editor with a chat request for a Bills screen and the assistant's answer on the left, and the running Home Bills app on the right showing the Bills screen with three totals, a table of seven bills, and an Add a bill form",
-    "caption": "Ask for a screen in plain English and the running app appears beside the chat.",
+    "caption": "Request a screen in everyday language and the working app shows up next to the chat.",
     "kind": "mockup",
     "rank": 1
   },
@@ -278,7 +278,7 @@
     "height": 784,
     "title": "Edit on canvas",
     "alt": "Home Bills app in Browser View with Edit on canvas switched on and the heading 'My household bills' selected, with pencil, lightning bolt, and bin controls beside it",
-    "caption": "Turn the switch on, then click anything in the app to change it.",
+    "caption": "Flip the switch, then click any part of the app to alter it.",
     "kind": "mockup",
     "rank": 2
   },
@@ -289,7 +289,7 @@
     "height": 784,
     "title": "Files tab",
     "alt": "Files tab with the app's file tree on the left, including bills, sign-in, and sign-up folders, and app/page.tsx open in the code editor with a Save button",
-    "caption": "A file tree beside a code editor, with the app's own code open.",
+    "caption": "A file tree sits next to a code editor that shows the app's own code.",
     "kind": "mockup",
     "rank": 4
   },
@@ -300,7 +300,7 @@
     "height": 784,
     "title": "History",
     "alt": "History tab listing three saved changes, newest first: 'Changed the Bills heading' marked 'The app is here now', then two earlier changes that each have a Go back to here button",
-    "caption": "Every saved change, newest first, with Go back to here on each earlier point.",
+    "caption": "Earlier states are listed latest first, and each carries a Go back to here option.",
     "kind": "mockup",
     "rank": 5
   },
@@ -311,7 +311,7 @@
     "height": 784,
     "title": "Publish",
     "alt": "Publish window over the dimmed editor reading 'Your app goes live at its own web address', showing saved draft version 3, no published version yet, and a Publish button",
-    "caption": "One window and one button put the app online at its own web address.",
+    "caption": "A single window and one button publish the app to its own web address.",
     "kind": "mockup",
     "rank": 6
   },
@@ -322,7 +322,7 @@
     "height": 784,
     "title": "Affiliate review preview",
     "alt": "Blog post Preview Mode for a published affiliate review with a blue hero card showing a 10/10 score, five stars and the headline 'Stop Duct-Taping Your Business: Why One CRM Is the Undisputed King of Marketing Tools!'",
-    "caption": "Publish styled, conversion-ready review pages.",
+    "caption": "Publish review pages that are styled and built to convert.",
     "kind": "screenshot",
     "rank": 1,
     "featured": 1
@@ -334,7 +334,7 @@
     "height": 784,
     "title": "AI Writer campaign editor",
     "alt": "Blog Edit Campaign screen showing Research Sources (a URL and a YouTube video, 2 of 2 ready, 12,389 tokens) beside Generation Settings with number of posts, per-post formats (Article, Listicle), length and writing voice",
-    "caption": "Turn URLs and videos into a batch of on-brand posts.",
+    "caption": "Feed in URLs and videos to receive a set of posts in your brand's voice.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -345,7 +345,7 @@
     "height": 784,
     "title": "My Blogs",
     "alt": "Blog My Blogs page with three blog cards (Acme Asia marked Live, campaigns and Hello Word marked Draft), each with subdomain, Edit Blog and Visit buttons",
-    "caption": "Run several blogs from one account.",
+    "caption": "Manage several blogs under one account.",
     "kind": "screenshot",
     "rank": 10
   },
@@ -356,7 +356,7 @@
     "height": 784,
     "title": "Analytics",
     "alt": "Blog Analytics for the Trailhead Kitchen blog showing four KPI cards (18,808 page views up 34%, 9,759 unique visitors up 28%, 5,562 organic search visitors, 1,171 referral visitors) and a Traffic over time area chart for Aug 29 to Sep 27 with a tooltip on Sep 22 reading 818 page views and 506 visitors",
-    "caption": "See what readers read, with built-in tracking and no setup.",
+    "caption": "Find out what readers are reading, using built-in tracking that needs no setup.",
     "kind": "mockup",
     "rank": 2,
     "featured": 2
@@ -368,7 +368,7 @@
     "height": 784,
     "title": "Hosted blog",
     "alt": "Public Blog-hosted blog at demo.example.com in a warm serif theme showing 30 posts, with cards for 'CRM Review 2025' and '[Owner Name]: A Survivor's Guide to the Marketers Cruise'",
-    "caption": "Every blog goes live instantly on a hosted, fast site.",
+    "caption": "Every blog goes live right away on a fast, hosted site.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -379,7 +379,7 @@
     "height": 784,
     "title": "AI image generator",
     "alt": "Blog Media Library dialog on the AI tab with a detailed prompt for a campfire breakfast skillet and the finished AI-generated image of a cast-iron skillet with eggs and hash beside a campfire at an alpine lake, with alt text filled in and an Insert Image button",
-    "caption": "Describe an image and drop the result straight into your post.",
+    "caption": "Describe a picture and place the result directly into your post.",
     "kind": "mockup",
     "rank": 3,
     "featured": 3
@@ -391,7 +391,7 @@
     "height": 784,
     "title": "Post editor",
     "alt": "Blog Edit Post screen for 'CRM Review 2025' with a rich-text toolbar, Affiliate Pages embed button, Text View and Source toggles, and Move to Draft, Schedule, Saved and Publish actions",
-    "caption": "Edit, schedule and publish from one clean editor.",
+    "caption": "Edit, schedule, and publish from a single uncluttered editor.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -402,7 +402,7 @@
     "height": 784,
     "title": "Posts dashboard",
     "alt": "Blog Posts screen in grid view showing 33 posts with featured images, article labels and green Live status badges, plus search, status filter and blog selector",
-    "caption": "Every post, image and status in one visual grid.",
+    "caption": "All your posts, images, and statuses laid out in one visual grid.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -413,7 +413,7 @@
     "height": 784,
     "title": "Theme and style",
     "alt": "Blog Theme & Style page with layout templates (Minimalist, Magazine, Classic, Portfolio, News, Affiliate) and a live desktop preview of the Magazine layout featuring 'The Future of Artificial Intelligence in Everyday Life'",
-    "caption": "Pick a layout and preview it live before you apply it.",
+    "caption": "Choose a layout and watch a live preview before applying it.",
     "kind": "screenshot",
     "rank": 5,
     "featured": 4
@@ -425,7 +425,7 @@
     "height": 784,
     "title": "Writing Style Guide",
     "alt": "Blog Writing Style Guides page with the active 'Trailhead Kitchen House Voice' guide open, showing the Tone, Vocabulary and Formatting the AI learned plus the full style guide with voice summary, sentence structure and do/don't rules",
-    "caption": "See exactly what the AI learned about your voice.",
+    "caption": "Check precisely what the AI picked up about your voice.",
     "kind": "mockup",
     "rank": 4
   },
@@ -436,7 +436,7 @@
     "height": 784,
     "title": "Create Action Brief Conversation",
     "alt": "Brands Create Action Brief chat mid-way through an Email brief for a fictional coffee roaster: the assistant asks Question 6 of 9 about the target reader, the user describes repeat home-brew buyers, the assistant asks Question 7 of 9 about urgency, and the user is typing an early-access deadline answer next to the microphone and send buttons.",
-    "caption": "Answer 9 quick questions and get a brief AI can act on.",
+    "caption": "Answer 9 short questions to get a brief that AI can act on.",
     "kind": "mockup",
     "rank": 3,
     "featured": 3
@@ -448,7 +448,7 @@
     "height": 784,
     "title": "Brand Base Library",
     "alt": "Brands Brand Base Documents library showing a grid of named Brand Base cards for Acme Coaching Program, The CRM Platform, Affiliate Pages.com, Courses and Brands, with sort dropdown and Create Brand Base button.",
-    "caption": "Every brand you run, in one tidy shelf of AI-ready documents.",
+    "caption": "All your brands sit on one neat shelf of AI-ready documents.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -459,7 +459,7 @@
     "height": 784,
     "title": "27 Key Questions Wizard",
     "alt": "Brands Brand Base Wizard for The CRM Platform showing 20 of 27 answered, a progress bar, six section tiles with completion counts, question 21 'What keeps your customers up at night?' with a microphone button, and a Guidance panel explaining what the question means and why it matters for AI copy.",
-    "caption": "A built-in coach walks you through the 27 questions AI needs.",
+    "caption": "The 27 questions AI needs come with a coach that leads you through each one.",
     "kind": "screenshot",
     "rank": 1,
     "featured": 1
@@ -471,7 +471,7 @@
     "height": 784,
     "title": "Brand Kit Builder and Theme Library",
     "alt": "Edit Brand Kit screen for The Acme Coaching Program showing the Visual Guide in Simple mode with Library, Modify, Build, From Image and From URL options, theme cards like Luxury Sales and Tech Launch, and a live dark-mode Preview panel.",
-    "caption": "Choose a style and watch your brand preview update live.",
+    "caption": "Choose a style and see your brand preview change as you go.",
     "kind": "screenshot",
     "rank": 2,
     "featured": 2
@@ -483,7 +483,7 @@
     "height": 784,
     "title": "Brand Kit Library",
     "alt": "Brand Kits library with cards for The Acme Coaching Program and Brands, each with a gradient banner, color swatches, and a DESIGN.md active badge.",
-    "caption": "All your brand looks, saved and ready for every tool.",
+    "caption": "Your brand looks are all saved and available to every tool.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -494,7 +494,7 @@
     "height": 784,
     "title": "Brand Kit Overview",
     "alt": "Brand Kit view for a sample brand showing 8 Ideal Client Profiles ready, an Active DESIGN.md imported from a DESIGN.md file with the 'Professional Entrepreneurial' source of truth, and detected color tokens.",
-    "caption": "One kit holds your look, your buyers, and your design rules.",
+    "caption": "Your look, your buyers, and your design rules all live inside one kit.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 4
@@ -506,7 +506,7 @@
     "height": 784,
     "title": "Create Brand Base Start Options",
     "alt": "Brands Create Your Brand Base screen with three start paths (Use the wizard, marked Recommended and selected; Work in a document first; Upload a finished document) and the Start the guided wizard form filled in with the document name 'Harbor & Pine Coffee Roasters', a short brand description, and a Start Wizard button.",
-    "caption": "Start the way you already work: wizard, worksheet, or upload.",
+    "caption": "Choose the route that suits how you work: wizard, worksheet, or file upload.",
     "kind": "mockup",
     "rank": 6
   },
@@ -517,7 +517,7 @@
     "height": 784,
     "title": "4P Campaign Hooks",
     "alt": "4P Hooks tab for an Ideal Client Profile showing 32 saved Pain, Prize, Problems and Path hooks, with Pain hook cards like 'Bleeding Cash on Silent Tools' and 'Funnel Plumbing Paralysis' including takeaways.",
-    "caption": "32 ready-made campaign hooks for every buyer you target.",
+    "caption": "32 ready-to-use campaign hooks for each buyer you aim at.",
     "kind": "screenshot",
     "rank": 5
   },
@@ -528,7 +528,7 @@
     "height": 784,
     "title": "Ideal Client Profiles",
     "alt": "Ideal Client Profiles project with 8 profiles in a list (Bootstrapping Infopreneurs & Course Creators marked Recommended), the selected persona Maya Rivera, and a Workflow complete card showing ICP profiles and all 32 4P hooks ready.",
-    "caption": "Know exactly who you sell to, with profiles ready for campaigns.",
+    "caption": "Know precisely who your customers are, with profiles ready for use in campaigns.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -539,7 +539,7 @@
     "height": 784,
     "title": "Analytics dashboard",
     "alt": "Calendar Analytics Dashboard for the last 30 days with 7 bookings today, 10 this week, $6,240 revenue and a 41.8% conversion rate, a rising Booking Trends area chart and a Popular Time Slots bar chart peaking at 10 AM and 2 PM",
-    "caption": "See which days and times actually get booked.",
+    "caption": "Learn the days and times that people really book.",
     "kind": "mockup",
     "rank": 6
   },
@@ -550,7 +550,7 @@
     "height": 784,
     "title": "Calendar integrations",
     "alt": "Integrations page with four calendar connection cards (one connected and syncing), plus CRM CRM and automation cards",
-    "caption": "Sync Google, Outlook, Apple and more — no double bookings.",
+    "caption": "Sync with Google, Outlook, Apple, and more, with no double bookings.",
     "kind": "screenshot",
     "rank": 11
   },
@@ -561,7 +561,7 @@
     "height": 784,
     "title": "Confirmation email editor",
     "alt": "Edit Booking Confirmation Template modal with clickable merge variables, subject line 'Meeting Confirmed: {{eventTypeName}}', rich-text editor and a live preview addressed to John Smith",
-    "caption": "Branded confirmations that fill in every detail automatically.",
+    "caption": "Branded confirmations that populate every detail by themselves.",
     "kind": "screenshot",
     "rank": 3,
     "featured": 1
@@ -573,7 +573,7 @@
     "height": 784,
     "title": "Create meeting type form",
     "alt": "Calendar Create Meeting Type dialog filled in for a 45-minute 'Strategy Call' with a description, Zoom location, blue event color, $150 price and a Google work calendar selected under Save Events To",
-    "caption": "Name it, price it, pick a calendar: a new bookable meeting in under a minute.",
+    "caption": "Give it a name and a price, pick a calendar, and a new bookable meeting exists in under a minute.",
     "kind": "mockup",
     "rank": 1,
     "featured": 2
@@ -585,7 +585,7 @@
     "height": 784,
     "title": "Scheduling dashboard",
     "alt": "Calendar dashboard showing 6 bookings today, 27 this week, a 42% conversion rate and $4,850 total revenue, with quick actions, Google, Outlook and CalDAV calendars all connected, and the Recent Bookings list",
-    "caption": "Your whole scheduling day on one screen.",
+    "caption": "Your entire scheduling day laid out on one screen.",
     "kind": "mockup",
     "rank": 5
   },
@@ -596,7 +596,7 @@
     "height": 784,
     "title": "Full-page booking customizer",
     "alt": "Booking Links & Widgets modal on the Full Page tab with the shareable booking link, layout, width, background and logo toggles beside a live desktop preview of the booking page",
-    "caption": "Style your booking page and watch it update live.",
+    "caption": "Style your booking page and see it change live.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 4
@@ -608,7 +608,7 @@
     "height": 784,
     "title": "Public booking page",
     "alt": "Calendar public booking page for a strategy session showing a 60-minute Zoom event card and a list of upcoming days with 42, 38 and 29 open slots in New York time",
-    "caption": "Guests pick a time in seconds — no back-and-forth emails.",
+    "caption": "Guests choose a time within seconds, with no email back-and-forth.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -619,7 +619,7 @@
     "height": 784,
     "title": "Meeting types grid",
     "alt": "Meeting Types page in grid view showing live meeting cards with duration, location (Phone, Zoom), price, buffer times, on/off toggles and Edit, Duplicate, Preview and Links actions",
-    "caption": "Every meeting you offer, managed from one board.",
+    "caption": "Every meeting you offer, handled from a single board.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -630,7 +630,7 @@
     "height": 784,
     "title": "Unified calendar",
     "alt": "Calendar month view for September 2026 with color-coded Calendar bookings alongside Google, Outlook and CalDAV events, and Filter Calendars checkboxes for each source",
-    "caption": "Bookings and every connected calendar in one grid, so you see your real day.",
+    "caption": "Your bookings and all linked calendars appear together in one grid, showing your actual day.",
     "kind": "mockup",
     "rank": 2,
     "featured": 3
@@ -642,7 +642,7 @@
     "height": 784,
     "title": "Popup button widget builder",
     "alt": "Popup Button widget settings with button text 'Book a Meeting', purple background color, font size slider, live button preview and embed code",
-    "caption": "Drop a branded Book a Meeting button on any website.",
+    "caption": "Add a branded Book a Meeting button to any website you run.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -653,7 +653,7 @@
     "height": 784,
     "title": "Weekly availability",
     "alt": "Set Your Availability page showing Weekly Hours presets, America/New_York time zone and Monday with two time blocks totaling 12 hours",
-    "caption": "Set your hours once; Calendar guards your calendar.",
+    "caption": "Enter your hours one time; Calendar protects your schedule.",
     "kind": "screenshot",
     "rank": 10
   },
@@ -664,7 +664,7 @@
     "height": 784,
     "title": "Chat Analytics",
     "alt": "ChatAgent analytics for a chat agent: 36 total conversations, 40 messages, contact capture metrics, a Chats started line chart rising sharply to Sep 28, and chats by country led by United States (14), United Kingdom (7), Canada and Germany (5)",
-    "caption": "See how many people your bot helped, and where they came from.",
+    "caption": "Learn how many people the bot helped and which channel sent them.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 3
@@ -676,7 +676,7 @@
     "height": 784,
     "title": "Chat Logs",
     "alt": "ChatAgent chat logs split view: conversation list on the left with a selected 'cant publish page' thread (12 messages), and the full transcript on the right where the agent replies with a step-by-step checklist",
-    "caption": "Read every conversation your bot has, word for word.",
+    "caption": "Read each conversation your bot holds, word for word.",
     "kind": "screenshot",
     "rank": 5,
     "featured": 4
@@ -688,7 +688,7 @@
     "height": 784,
     "title": "Help Center Portal",
     "alt": "ChatAgent public Help Center portal in dark mode for a fictional outdoor store, with recent chats in the sidebar and an answered conversation: step-by-step instructions to change an order size, shipping timing, a link to the returns page, and a follow-up answer with live support hours and how to submit a ticket",
-    "caption": "A branded help center that answers from all your bots.",
+    "caption": "A branded help center that draws its answers from all your bots.",
     "kind": "mockup",
     "rank": 2,
     "featured": 2
@@ -700,7 +700,7 @@
     "height": 784,
     "title": "Playground",
     "alt": "ChatAgent Playground with a branded green chat widget for a fictional outdoor store: the agent answers a Canada shipping question with delivery time and free-shipping threshold, then answers a used-tent return question with a 60-day policy and a cited source page, with copy, play, and thumbs up or down actions and suggested message chips",
-    "caption": "Test your bot before anyone else sees it.",
+    "caption": "Try out your bot before anyone else gets to see it.",
     "kind": "mockup",
     "rank": 1,
     "featured": 1
@@ -712,7 +712,7 @@
     "height": 784,
     "title": "Training Files",
     "alt": "ChatAgent file sources list for the The CRM Platform Assistant with markdown knowledge files such as user guides, briefs, and plan documents, each showing size and type",
-    "caption": "Upload your docs once. Your bot answers from them.",
+    "caption": "Upload your documents once and your bot replies from them.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -723,7 +723,7 @@
     "height": 784,
     "title": "Website Crawl",
     "alt": "ChatAgent Website sources page after a finished crawl: a Crawl complete badge showing 34 pages found, a Link sources list grouped under one store domain with pages such as Shipping and Delivery Times, Returns and Used Gear Policy, and Tent Sizing Guide ticked, Preview Selected and Train Selected buttons, and a Sources panel showing 34 Links, 1.8 MB of 10 MB used, and Trained status",
-    "caption": "Point it at your site and it learns every page.",
+    "caption": "Aim it at your website and it learns each page.",
     "kind": "mockup",
     "rank": 3
   },
@@ -734,7 +734,7 @@
     "height": 784,
     "title": "4P Campaign Angles",
     "alt": "Pain, Problem, Path, Prize angles document with 32 reusable angles for the Passion-Project Course Creator, starting with the Pain angle 'The Creator Who Became a Part-Time Sysadmin' and its hook",
-    "caption": "32 ready-to-use Pain → Problem → Path → Prize angles for every buyer.",
+    "caption": "32 prepared Pain \u2192 Problem \u2192 Path \u2192 Prize angles are waiting for each type of buyer.",
     "kind": "screenshot",
     "rank": 14
   },
@@ -745,7 +745,7 @@
     "height": 784,
     "title": "Assets Shelf & Editor",
     "alt": "Campaign Artifacts drawer listing 21 final assets such as email series and replay page bullets with Final and HTML badges, next to a rich-text editor showing timestamped webinar replay bullets",
-    "caption": "21 finished assets on one shelf — open, edit, and export any of them.",
+    "caption": "All 21 finished assets are on a single shelf, where you can open, edit, and export them.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -756,7 +756,7 @@
     "height": 784,
     "title": "Brand Kit Library",
     "alt": "Brand Kit Library modal with kits for Atlas Care Plus Nursing Agency, FlightClub Coaching, Brands, ZK FIT and ClickCoach, each with color swatches and View and Duplicate actions",
-    "caption": "Save every brand once — colors, voice, and style reused everywhere.",
+    "caption": "Save each brand once, and its colors, voice, and style are reused everywhere.",
     "kind": "screenshot",
     "rank": 15
   },
@@ -767,7 +767,7 @@
     "height": 784,
     "title": "Generated Brand Website",
     "alt": "Preview of an AI-built brand website for Agentic Marketing with navigation and a serif hero reading 'Replace your $50k/month team with an coaching program' and a gold Apply for entry today button",
-    "caption": "From brand kit to a polished, multi-page site — built by AI.",
+    "caption": "The AI builds a polished multi-page site starting from your brand kit.",
     "kind": "screenshot",
     "rank": 5
   },
@@ -778,7 +778,7 @@
     "height": 784,
     "title": "Campaign Collaboration Workspace",
     "alt": "Collaboration workspace with specialist roster marked Done, a 100% progress bar with specialist avatars, and the Group Channel where Alex, the Campaign Manager, announces the campaign is complete with 20 assets created",
-    "caption": "Watch your AI team hand off work in real time — then ship.",
+    "caption": "Follow your AI team passing work along live, and then ship it.",
     "kind": "screenshot",
     "rank": 11
   },
@@ -789,7 +789,7 @@
     "height": 784,
     "title": "Campaign Overview",
     "alt": "Campaign Overview for the ClickCoach Webinar showing 100% progress, 9 specialists, 45 of 45 tasks complete, done in 3 minutes 25 seconds, and 45 assets generated",
-    "caption": "A full webinar campaign — 45 tasks, 9 specialists — finished in under 4 minutes.",
+    "caption": "An entire webinar campaign of 45 tasks across 9 specialists, done in under 4 minutes.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 4
@@ -799,9 +799,9 @@
     "src768": "/images/atlas/clickcampaigns/campaign-wizard-768.webp",
     "width": 1536,
     "height": 784,
-    "title": "Campaign Wizard — Choose Tasks",
+    "title": "Campaign Wizard \u2014 Choose Tasks",
     "alt": "Create Campaign wizard showing a category sidebar (Copywriting, Email & SMS, Paid Ads, SEO, Webinar and more) and an illustrated grid of funnel types including Discovery Call, Product Launch, Shock & Awe Launch, Book Funnel, Freemium, Membership, Evergreen Launch and Tripwire",
-    "caption": "Pick a funnel, tick the pages — the AI team builds the whole thing.",
+    "caption": "Choose a funnel, tick the pages, and the AI team builds the full thing.",
     "kind": "screenshot",
     "rank": 1,
     "featured": 1
@@ -813,7 +813,7 @@
     "height": 784,
     "title": "Landing Page HTML Preview",
     "alt": "Asset preview of a generated ClickCoach webinar registration page with headline 'Turn coaching results into proof you can show, sell, and keep', date and time, and bullet benefits, next to the artifact list with Download HTML, Export to Page Builder and Publish actions",
-    "caption": "Finished, on-brand landing pages — preview, download, or push to Page Builder.",
+    "caption": "On-brand landing pages that are done: preview them, download them, or send them to Page Builder.",
     "kind": "screenshot",
     "rank": 2,
     "featured": 2
@@ -825,7 +825,7 @@
     "height": 784,
     "title": "ICP Campaign Concepts",
     "alt": "The CRM Platform ICP Campaign Concepts run marked Done with 64 of 64 drafts, 2 of 2 concept maps, strategy context and specialists, and checklist rows for Landing Page Concepts and Sales Page / VSL Hooks & Headlines at 32 of 32",
-    "caption": "64 campaign concepts from one customer profile — in one run.",
+    "caption": "64 campaign concepts from a single customer profile in one run.",
     "kind": "screenshot",
     "rank": 12
   },
@@ -836,7 +836,7 @@
     "height": 784,
     "title": "Ideal Client Profiles",
     "alt": "Buyer Intelligence Studio showing the The CRM Platform project with four profiles and a completed workflow for Karen Mitchell - Passion-Project Course Creator, with ICP Profile, 4P Angles and Campaign Concepts tabs",
-    "caption": "Know exactly who you're selling to — four rich buyer profiles per project.",
+    "caption": "Understand your target customer precisely, with four in-depth buyer profiles per project.",
     "kind": "screenshot",
     "rank": 13
   },
@@ -847,7 +847,7 @@
     "height": 784,
     "title": "One-Click Webinar Funnel",
     "alt": "One-Click Webinar Funnel form filled in for the Evergreen Client Engine Masterclass, with chips promising 5 funnel pages including replay, an upgraded Presentation Kit for an AI slide tool, and 26 emails, and a ready-to-go Build My Webinar Funnel button",
-    "caption": "One form in, a whole webinar funnel out: 5 pages, a Presentation Kit, and 26 emails.",
+    "caption": "Fill in one form and receive a full webinar funnel: 5 pages, a Presentation Kit, and 26 emails.",
     "kind": "mockup",
     "rank": 3,
     "featured": 3
@@ -859,7 +859,7 @@
     "height": 784,
     "title": "Webinar Date, Time and Theme",
     "alt": "Webinar date and time step set to 11/12/2026 at 7:00 PM America/New York with a Black Friday event theme, above a checked replay expiration option recommended for urgency",
-    "caption": "Set the date once, and it flows into every page and all 26 emails.",
+    "caption": "A date entered one time shows up on each page and in all 26 emails.",
     "kind": "mockup",
     "rank": 7
   },
@@ -870,7 +870,7 @@
     "height": 784,
     "title": "Webinar Source Material",
     "alt": "Webinar source material step with an uploaded replay transcript and a green Timestamps found confirmation, an uploaded .pptx slide deck, and the Improve my presentation option selected",
-    "caption": "Upload the transcript and deck you already have, and the funnel speaks your webinar's language.",
+    "caption": "Hand over the transcript and deck you've got, and the funnel talks in your webinar's own words.",
     "kind": "mockup",
     "rank": 6
   },
@@ -881,7 +881,7 @@
     "height": 784,
     "title": "Website Workspace",
     "alt": "Brand website workspace for Acme Coaching Program Website marked Complete, showing 15 pages rendered, Preview/Mobile/Publish/Recipe/Developer tabs, a page picker and the live site header",
-    "caption": "A complete 15-page website, ready to preview and publish.",
+    "caption": "A finished 15-page website, ready for preview and publishing.",
     "kind": "screenshot",
     "rank": 10
   },
@@ -892,7 +892,7 @@
     "height": 784,
     "title": "Welcome Dashboard",
     "alt": "Campaigns welcome dashboard with quick-launch icons for New Campaign, Agents, Workspace, Campaigns, Brand Kits and ICPs, and stat tiles showing 35 active campaigns, 56 completed, 30 quick chats and 4,056 generated assets",
-    "caption": "Every campaign, chat, and asset at a glance — 4,000+ materials generated and counting.",
+    "caption": "Each campaign, chat, and asset in one view, with 4,000+ materials generated and still rising.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -903,7 +903,7 @@
     "height": 784,
     "title": "AI Curriculum Builder",
     "alt": "Courses AI Curriculum Builder on the Review step, with Details through Generate checked off, a generated Manual Mode Mastery curriculum of 6 modules, 54 lessons and 162 topics, Module 1 expanded to chapters, lessons and timed topics, a Sources used panel listing a YouTube replay, a blog URL, a Markdown file and pasted text under a 34K of 900K token budget, and Regenerate and Continue to Assessments buttons",
-    "caption": "Drop in your videos, pages, and notes. Get back a full course outline you can edit.",
+    "caption": "Hand over your videos, pages, and notes, and a full course outline comes back for you to edit.",
     "kind": "mockup",
     "rank": 1,
     "featured": 2
@@ -915,7 +915,7 @@
     "height": 784,
     "title": "Community Calendar",
     "alt": "Community calendar month view for September 2026 with weekly event dots on Fridays and a side panel showing the September 18 weekly session at 1:00 PM EDT with 2 going",
-    "caption": "Schedule weekly calls and events right inside the community.",
+    "caption": "Plan recurring calls and events without leaving the community.",
     "kind": "screenshot",
     "rank": 10
   },
@@ -926,7 +926,7 @@
     "height": 784,
     "title": "Community Directory",
     "alt": "Courses Discover Communities page with category filter chips, free/paid and language filters, and a Most popular public communities carousel showing Courses Accelerator, Evergreen YouTube Marketing, Courses GG Mastery, and Agentic Marketing Academy cards with member counts",
-    "caption": "Get discovered in a marketplace of 200+ public communities.",
+    "caption": "Get found in a marketplace holding 200+ public communities.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -937,7 +937,7 @@
     "height": 784,
     "title": "Community Landing Page",
     "alt": "Agentic Marketing Academy community landing page with large Acme Coaching Program banner, 187 members, and a membership card priced at $415.99 per month with an Enter Community button",
-    "caption": "A ready-made sales page for every community, with pricing built in.",
+    "caption": "Each community gets a sales page already made, with pricing included.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 4
@@ -949,7 +949,7 @@
     "height": 784,
     "title": "Course Player",
     "alt": "Courses course player with searchable module outline on the left and a September 18th 2026 session replay lesson showing an embedded YouTube video thumbnail, course progress bar, and Chat with this lesson button",
-    "caption": "Students learn in a clean player with search, progress, and video lessons.",
+    "caption": "Students learn in a tidy player featuring search, progress tracking, and video lessons.",
     "kind": "screenshot",
     "rank": 2,
     "featured": 1
@@ -961,7 +961,7 @@
     "height": 784,
     "title": "Creator Dashboard",
     "alt": "Courses Creator Dashboard showing 2 owned communities, 188 total members, 2 courses, stat cards for 38 new members in 30 days, 6 community growth in 7 days, 3 course enrollments, plus recently updated communities and courses lists",
-    "caption": "See your whole creator business at a glance: members, growth, and enrollments.",
+    "caption": "Your whole creator business in a single glance: members, growth, and enrollments.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -972,7 +972,7 @@
     "height": 784,
     "title": "Curriculum Builder",
     "alt": "Edit Curriculum screen with a module outline (Introduction, Welcome chapter, Start here lesson, Session Replays module) beside a lesson canvas showing a content block welcoming members to the Acme Coaching Program",
-    "caption": "Build courses module by module, with blocks inside every lesson.",
+    "caption": "Assemble courses module by module, placing blocks within each lesson.",
     "kind": "screenshot",
     "rank": 5
   },
@@ -983,7 +983,7 @@
     "height": 784,
     "title": "Chat With This Lesson",
     "alt": "Course Guide panel titled Chat with Agentic Marketing Academy, offering scopes for entire course, module, chapter, or lesson, with suggested prompts Summarize the key ideas, What should I do next, and Explain this more simply",
-    "caption": "Students ask AI questions answered only from your course content.",
+    "caption": "Students put questions to AI and get answers drawn only from your course material.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -994,7 +994,7 @@
     "height": 784,
     "title": "Sales Dashboard",
     "alt": "Courses Sales dashboard for the last 30 days showing $18,742.00 total revenue, 212 sales, 164 customers and an $88.41 average order value, all trending up, above a Recent Transactions table of paid membership plans and course sales marked Direct or Partner, paid by Stripe or PayPal",
-    "caption": "See every sale and which partner brought it in, all in one place.",
+    "caption": "Track every sale and the partner who referred it, all together.",
     "kind": "mockup",
     "rank": 3,
     "featured": 3
@@ -1006,7 +1006,7 @@
     "height": 784,
     "title": "Membership Plans",
     "alt": "Community Settings Plans tab with 16 settings sections, new member access selector, and a published The CRM Platform plan at $415/mo or $5000/yr with 1 course and 186 subscribers",
-    "caption": "Sell monthly or yearly plans and see subscribers per plan.",
+    "caption": "Offer monthly or yearly plans and check subscriber counts for each.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -1017,7 +1017,7 @@
     "height": 784,
     "title": "Unified Gallery",
     "alt": "Unified Gallery filtered to Thumbnail Studio showing 605 items as a grid of bold YouTube thumbnails, with filter chips for UGC videos, storyboards, infographics, mind maps and more",
-    "caption": "All your videos, thumbnails and visuals in one searchable gallery.",
+    "caption": "Every video, thumbnail, and visual stored in one gallery you can search.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -1028,7 +1028,7 @@
     "height": 784,
     "title": "Infographic Studio dashboard",
     "alt": "Infographic Studio dashboard showing Create New Infographic card, 16 collections, 24 total infographics, and collection previews including a funnel pricing diagram and a personal brand strategy infographic",
-    "caption": "Turn videos, articles and docs into shareable infographics.",
+    "caption": "Convert videos, articles, and docs into infographics ready to share.",
     "kind": "screenshot",
     "rank": 10
   },
@@ -1039,7 +1039,7 @@
     "height": 784,
     "title": "Mind map result",
     "alt": "Full-screen mind map titled Financial Freedom Strategy with four color-coded branches: Rethink Goals and Inflation, Increase Income, Optimize Spending and Savings, and Invest in Skills",
-    "caption": "Any video becomes a clear, color-coded mind map.",
+    "caption": "Any video can become a clear mind map coded by color.",
     "kind": "screenshot",
     "rank": 2,
     "featured": 2
@@ -1051,7 +1051,7 @@
     "height": 784,
     "title": "Process map result",
     "alt": "Full-screen process map titled The New Path to Financial Freedom showing numbered steps from Current Financial Reality to Achieve Financial Freedom with two sub-options",
-    "caption": "Explain any process with a polished step-by-step visual.",
+    "caption": "Walk through any process with a polished visual, step by step.",
     "kind": "screenshot",
     "rank": 3,
     "featured": 3
@@ -1063,7 +1063,7 @@
     "height": 784,
     "title": "Finished commercial",
     "alt": "Storyboard Studio production screen titled Ready for the spotlight for a camper commercial, showing a frame of a shouting toddler in a suit on the phone with campers outside, plus a Download commercial button",
-    "caption": "Your finished commercial, produced and ready to download.",
+    "caption": "Your commercial is finished, produced, and waiting to download.",
     "kind": "screenshot",
     "rank": 14
   },
@@ -1074,7 +1074,7 @@
     "height": 784,
     "title": "Storyboard Studio commercials",
     "alt": "Storyboard Studio list of seven commercials with storyboard thumbnails, durations of 15 and 60 seconds, and Ready to watch or Saved draft status",
-    "caption": "A whole slate of AI-produced commercials, ready to watch.",
+    "caption": "A full lineup of AI-produced commercials, ready for viewing.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -1085,7 +1085,7 @@
     "height": 784,
     "title": "Commercial plan on paper",
     "alt": "Storyboard plan for a 60-second, 16:9, four-scene commercial showing scene 01 Concerned Opener with its time range, direction, speaker and spoken words",
-    "caption": "Read the script scene by scene before a single frame is filmed.",
+    "caption": "Read through the script one scene at a time, long before anything is filmed.",
     "kind": "screenshot",
     "rank": 11
   },
@@ -1096,7 +1096,7 @@
     "height": 784,
     "title": "Studio app launcher",
     "alt": "Studio home screen with illustrated poster cards for Images, AI Video Studio, Storyboard Studio, UGC Studio, Thumbnail, Infographic, Mind Map and Process Map studios, plus a Unified Gallery button and credits balance",
-    "caption": "Every creative studio you need, one click away.",
+    "caption": "Each creative studio you could want sits one click away.",
     "kind": "screenshot",
     "rank": 1,
     "featured": 1
@@ -1108,7 +1108,7 @@
     "height": 784,
     "title": "Talent Scene Library",
     "alt": "Talent Scene Library with saved photos of a spokesperson in scenes such as Rooftop Terrace, Modern Kitchen and Home Office, with expiry and Saved badges",
-    "caption": "Reuse your favorite talent scenes and skip straight to the product.",
+    "caption": "Reuse the talent scenes you like best and jump straight to the product.",
     "kind": "screenshot",
     "rank": 13
   },
@@ -1119,7 +1119,7 @@
     "height": 784,
     "title": "Thumbnail collection variants",
     "alt": "Thumbnail collection showing the original video frame beside AI variants labeled 3D text popping out of image, Glowing outline around subject and Arrow pointing to hidden detail, with download, edit, optimize, favorite and delete actions on hover",
-    "caption": "From a plain frame to scroll-stopping styles in one pass.",
+    "caption": "Take a plain frame to eye-catching styles in a single pass.",
     "kind": "screenshot",
     "rank": 12
   },
@@ -1130,7 +1130,7 @@
     "height": 784,
     "title": "Thumbnail Studio dashboard",
     "alt": "Thumbnail Studio dashboard with collection cards each showing a 2x2 grid of generated YouTube thumbnails, plus Thumbnail Editor, Thumbnail Optimizer and Thumbnail Generator buttons",
-    "caption": "Turn one video into a whole set of click-worthy thumbnails.",
+    "caption": "Turn one video into a complete set of thumbnails that attract clicks.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -1141,7 +1141,7 @@
     "height": 784,
     "title": "UGC Studio talent casting",
     "alt": "UGC Studio step 1 Avatar with a Gallery of stock spokesperson portraits named Olivia, Hannah, Aaliyah, David and Andre, plus Upload Photo, Talent Scene Library and Describe Person tabs",
-    "caption": "Cast the perfect spokesperson for your ad in seconds.",
+    "caption": "Choose the ideal spokesperson for your ad within seconds.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 4
@@ -1153,7 +1153,7 @@
     "height": 784,
     "title": "Video model selector",
     "alt": "Video Selector with Quality priority selected and four recommended models showing price per second and estimated cost, plus Automatic model backup toggled on",
-    "caption": "Pick the right AI video model with clear prices and reasons.",
+    "caption": "Prices and reasons accompany each AI video model, which makes choosing simple.",
     "kind": "screenshot",
     "rank": 5
   },
@@ -1164,7 +1164,7 @@
     "height": 784,
     "title": "Video Studio starting paths",
     "alt": "AI Video Studio step 1 How would you like to start with five cinematic cards: Text to Video, Image to Video, Start + End Frames, Multiple References and Edit a Video",
-    "caption": "Five ways to start a video, from a prompt to a full edit.",
+    "caption": "Starting a video can happen five different ways, whether from a prompt or a full edit.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -1175,7 +1175,7 @@
     "height": 784,
     "title": "Infographic preview",
     "alt": "Full-screen preview of a vertical infographic titled The Funnel Tree: Your Revenue Multiplier, with a funnel diagram, upsell and downsell prices and a revenue chart",
-    "caption": "Data-rich infographics, ready to download and share.",
+    "caption": "Infographics packed with data, ready to download and share.",
     "kind": "screenshot",
     "rank": 15
   },
@@ -1186,7 +1186,7 @@
     "height": 784,
     "title": "Choose your document assistant",
     "alt": "Choose Your Document Assistant modal comparing Quick Draft (free, 8-12 question interview) with Professional Grade (recommended, in-depth interview covering edge cases, warranties, dispute resolution, credit-based)",
-    "caption": "Choose a fast Quick Draft or a deep, lawyer-grade AI interview.",
+    "caption": "Pick a fast Quick Draft or an in-depth, lawyer-grade AI interview.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -1197,7 +1197,7 @@
     "height": 784,
     "title": "Create a New Agreement",
     "alt": "Create a New Agreement screen with option cards for Use a Template and Create with AI Assistant (marked Recommended), each listing benefits, with Upload and scratch options below",
-    "caption": "Pick how you start: template, AI interview, your own PDF or a blank page.",
+    "caption": "Begin from a template, an AI interview, your own PDF, or an empty page.",
     "kind": "screenshot",
     "rank": 5
   },
@@ -1208,7 +1208,7 @@
     "height": 784,
     "title": "Dashboard",
     "alt": "Documents dashboard with four stat cards (Total Documents 4, Pending Signatures 0, Completed 3, This Month 0) above a Recent Documents list showing a Service Agreement draft and three completed agreements",
-    "caption": "See every agreement and its status the moment you sign in.",
+    "caption": "Every agreement and its status is visible the second you sign in.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -1219,7 +1219,7 @@
     "height": 784,
     "title": "Your Documents",
     "alt": "Your Documents list with search, sort, type and status filters, showing a Service Agreement draft at 0 of 2 signers and three completed agreements each at 2 of 2 signers with full progress bars",
-    "caption": "Track every document's signers and progress at a glance.",
+    "caption": "Check each document's signers and progress in one look.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -1230,7 +1230,7 @@
     "height": 784,
     "title": "Document editor",
     "alt": "Document Editor with a four-step progress bar (Select Template, Choose Profile, Edit Document, Generate & Sign), title field, formatting toolbar and a Professional Services Agreement in the editor, plus Preview, Save draft, PDF and Prepare Signing buttons",
-    "caption": "Edit any agreement like a doc, then send it for signing.",
+    "caption": "Edit any agreement the way you'd edit a doc, then send it out to be signed.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 4
@@ -1242,7 +1242,7 @@
     "height": 784,
     "title": "Pending Signatures",
     "alt": "Documents Pending Signatures page with counts for Awaiting Your Signature, Partially Signed and Total Items, a document ready for you to sign, and your sent agreements showing per-signer progress (2 of 3 signed), a 'Waiting on' callout naming the signer holding it up, and View and Cancel buttons",
-    "caption": "See exactly who is holding up each deal, then follow up with that one person.",
+    "caption": "Learn which person is stalling each deal, and nudge only them.",
     "kind": "mockup",
     "rank": 3,
     "featured": 3
@@ -1254,7 +1254,7 @@
     "height": 784,
     "title": "Reports & Analytics",
     "alt": "Documents Reports and Analytics page showing 68 documents sent, a 91% completion rate, 1.4-day average completion time and 112 active signers, a Document Types breakdown led by Service Agreements, Signing Performance bars (62 of 68 completed, 6 pending) with fastest, average and slowest times, and a Recent Activity feed",
-    "caption": "Know your completion rate and how fast deals get signed.",
+    "caption": "Learn your completion rate and how quickly deals get signed.",
     "kind": "mockup",
     "rank": 1,
     "featured": 1
@@ -1266,7 +1266,7 @@
     "height": 784,
     "title": "Agreement Template Library",
     "alt": "Agreement Template Library with an AI 'Draft New Document' banner, search bar, category filter chips (General Business, Employment & HR, Sales & Commerce, Real Estate, Financial and more) and template cards for Advertising, Affiliate and Amendment agreements",
-    "caption": "Start from a professionally drafted template in any category.",
+    "caption": "Begin with a professionally drafted template from any category.",
     "kind": "screenshot",
     "rank": 2,
     "featured": 2
@@ -1278,7 +1278,7 @@
     "height": 784,
     "title": "In-app User Guide",
     "alt": "Documents.ai user guide with a topic sidebar (Getting Started, Using Templates, AI Document Generation, Placing Signature Fields, Certificates & Downloads and more) and three quick-start cards",
-    "caption": "Step-by-step help is built right into the app.",
+    "caption": "Help with each step is built into the app itself.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -1289,7 +1289,7 @@
     "height": 784,
     "title": "Node performance table",
     "alt": "Funnel Mapping Node Performance tab: sortable table of every funnel step with visitors in and out, conversions, conversion %, revenue, costs, profit and a green Complete status badge.",
-    "caption": "Every step's numbers in one sortable table.",
+    "caption": "The numbers for every step in a single sortable table.",
     "kind": "screenshot",
     "rank": 10
   },
@@ -1300,7 +1300,7 @@
     "height": 784,
     "title": "Funnel Analytics overview",
     "alt": "Funnel Mapping Funnel Analytics dialog, Overview tab: Day 1 and Lifetime metrics cards (revenue $7.5K, AOV $364.32, profit $3.8K) above KPI tiles for traffic 4.0K, leads 1.0K, sales 22, revenue $7.5K, total costs $3.7K, ROI 104.5%, ROAS 2.27x and MER 2.04x.",
-    "caption": "See profit, ROI and ROAS before you spend a dollar on traffic.",
+    "caption": "Profit, ROI, and ROAS are visible before any money goes to traffic.",
     "kind": "screenshot",
     "rank": 1,
     "featured": 1
@@ -1312,7 +1312,7 @@
     "height": 784,
     "title": "Traffic source comparison",
     "alt": "Funnel Mapping Traffic Sources tab: table comparing Direct Traffic, YouTube Ads, Organic Search and Paid Ads by visitors, cost, CPC, revenue, profit, ROI and CPA, above a Revenue vs Cost bar chart per source.",
-    "caption": "Find out which traffic source actually makes money, and which one loses it.",
+    "caption": "Discover which traffic source brings in money and which one drains it.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 4
@@ -1324,7 +1324,7 @@
     "height": 784,
     "title": "Funnel editor canvas",
     "alt": "Funnel Mapping editor with the Funnel Components sidebar (Opt-In, Landing, Sales, VSL, Order pages) beside a connected funnel map: four traffic sources merging into a Landing Page, Sales Page, Order Page (with a page thumbnail), Upsell and Thank You Page.",
-    "caption": "Drag, drop and connect a complete funnel in minutes.",
+    "caption": "Drag, drop, and link up a full funnel within minutes.",
     "kind": "screenshot",
     "rank": 5
   },
@@ -1335,7 +1335,7 @@
     "height": 784,
     "title": "Dashboard projects and funnel cards",
     "alt": "Funnel Mapping dashboard with project folders (Default, Affiliate pages, The CRM Platform) and funnel cards showing mini map previews, node counts and Complete/Partial/Missing health badges.",
-    "caption": "Every funnel at a glance, with a live mini map and a health check.",
+    "caption": "Each funnel shows up at a glance, complete with a live mini map and a health check.",
     "kind": "screenshot",
     "rank": 11
   },
@@ -1346,7 +1346,7 @@
     "height": 784,
     "title": "Templates library",
     "alt": "Funnel Mapping Templates library: '23 pre-built funnels ready to customize', a search bar, category tabs (E-commerce, Events, Growth, High Ticket, Lead Generation, Product Launch, Recurring Revenue, SaaS, Sales) and template cards including Discovery Call, Product Launch (PLF) with Use This Template on hover, Shock & Awe Launch and Book Funnel.",
-    "caption": "Start from 23 proven funnel templates, not a blank canvas.",
+    "caption": "Begin with 23 tested funnel templates and skip the blank canvas.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -1357,7 +1357,7 @@
     "height": 784,
     "title": "Traffic node metrics",
     "alt": "Funnel Mapping Paid Ads Settings dialog on the Metrics tab: node name Paid Ads, a large Traffic Volume of 10000 visitors from this source, and a Cost Per Click of $1.20, with Save Changes and Cancel buttons.",
-    "caption": "Each node asks only for the numbers that matter. For traffic, that's volume and cost per click.",
+    "caption": "Every node requests only the numbers that count. For traffic, those are volume and cost per click.",
     "kind": "mockup",
     "rank": 7
   },
@@ -1368,7 +1368,7 @@
     "height": 784,
     "title": "Funnel manager",
     "alt": "Funnel Mapping Funnel Manager dialog with a New Funnel button and six funnel cards, including Spring Webinar Funnel and its copy, Product Launch (PLF), Free Book + Shipping, SaaS Free Trial and High-Ticket Discovery Call, each with a project folder, description or template source, created date, Public badge where shared, and duplicate and delete icons.",
-    "caption": "Switch, duplicate or start a funnel without leaving the editor.",
+    "caption": "Switch between funnels, duplicate one, or start another without leaving the editor.",
     "kind": "mockup",
     "rank": 8
   },
@@ -1379,7 +1379,7 @@
     "height": 784,
     "title": "Simulation running on the canvas",
     "alt": "Funnel Mapping canvas with the simulation on: four traffic sources (Organic Search, Paid Ads, YouTube Ads, Direct Traffic) feeding a Landing Page, Sales Page, Order Page, Upsell and Thank You Page, with visitor-count badges (500, 1.0K, 1.5K, 19) and animated dots along the connections.",
-    "caption": "Press play and watch visitors flow through your funnel.",
+    "caption": "Hit play and watch visitors move through your funnel.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -1390,7 +1390,7 @@
     "height": 784,
     "title": "What-If scenario builder",
     "alt": "Funnel Mapping What-If tab with order-page conversion rate slider at +50%, showing Current vs Projected: revenue $7.5K to $10.9K, profit $3.8K to $7.1K, ROI 104.5% to 187.5%, sales 22 to 32.",
-    "caption": "Drag one slider and watch what a better order page is worth.",
+    "caption": "Move a single slider to see what a stronger order page would be worth.",
     "kind": "screenshot",
     "rank": 2,
     "featured": 2
@@ -1402,7 +1402,7 @@
     "height": 784,
     "title": "Whiteboard annotations",
     "alt": "Funnel Mapping whiteboard mode: the Whiteboard sidebar with tools, history, colors and five sticky-note colors, beside a funnel map annotated with a red circle around the Order Page, a red arrow from a pink note about its 2.2% conversion rate, a blue box around YouTube Ads, and yellow, green, blue and purple sticky notes with plan ideas.",
-    "caption": "Circle the leak, drop a sticky note, and keep the strategy call's ideas on the map.",
+    "caption": "Mark up the leak with a circle, add a sticky note, and keep what came out of the strategy call on the map.",
     "kind": "mockup",
     "rank": 3,
     "featured": 3
@@ -1414,7 +1414,7 @@
     "height": 784,
     "title": "Analytics dashboard",
     "alt": "Analytics Dashboard with total tickets 1989, average response time, 91% resolution rate, a 7-day ticket volume bar chart and a priority distribution donut",
-    "caption": "Spot volume spikes and priority mix before they become backlogs.",
+    "caption": "Catch volume spikes and the priority mix before they pile up into backlogs.",
     "kind": "screenshot",
     "rank": 5
   },
@@ -1425,7 +1425,7 @@
     "height": 784,
     "title": "Helpdesk Report",
     "alt": "Helpdesk Report for the last 30 days with KPI cards (283 submitted, 254 resolved, 74% close rate, 1d first response, 3d resolution time), a daily ticket volume bar chart and a status mix donut chart",
-    "caption": "Thirty days of volume, close rate and response time on one page.",
+    "caption": "A single page covers thirty days of volume, close rate, and response time.",
     "kind": "screenshot",
     "rank": 1,
     "featured": 1
@@ -1437,7 +1437,7 @@
     "height": 784,
     "title": "Knowledge Base article editor",
     "alt": "HelpDesk Edit Article screen for 'How to reset your password' in the Account & Sign-in category, switched to Published, with the markdown editor and formatting toolbar (bold, italic, heading, link, list, quote, code) on the left and a live preview of the finished help article with numbered steps, a tip callout and a link to open a support thread on the right",
-    "caption": "Write a help article once, publish it, and let customers answer their own questions.",
+    "caption": "Write a help article a single time, publish it, and customers can find their own answers.",
     "kind": "mockup",
     "rank": 2,
     "featured": 2
@@ -1449,7 +1449,7 @@
     "height": 784,
     "title": "Live chat panel",
     "alt": "HelpDesk Live Chat panel slid open over the Chat History page, showing an active chat with a customer who started from the checkout page: the agent honors an expired discount code, the customer confirms 20% off applied and asks about shipping to Canada, and the agent types /ship to pull up premade answers like 'Shipping to Canada'",
-    "caption": "Answer while the customer is still there, with premade answers one slash away.",
+    "caption": "Reply while the customer is still around, using premade answers a slash away.",
     "kind": "mockup",
     "rank": 3,
     "featured": 3
@@ -1461,7 +1461,7 @@
     "height": 784,
     "title": "My Helpdesks",
     "alt": "My Helpdesks page with three helpdesk cards (ChatAgent Integration QA, Acme Support, TestTeam), each showing its subdomain, Team Access and Active status",
-    "caption": "Run several branded helpdesks from one account.",
+    "caption": "Operate several branded helpdesks from a single account.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -1472,7 +1472,7 @@
     "height": 784,
     "title": "Portal designer",
     "alt": "Helpdesk Settings Portal tab with Appearance controls (light/dark toggle, ten brand color swatches, custom color toggle) above a live preview of the Acme Support Portal",
-    "caption": "Pick your colors and see the customer portal update live.",
+    "caption": "Choose your colors and watch the customer portal change live.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 4
@@ -1484,7 +1484,7 @@
     "height": 784,
     "title": "Start a support thread form",
     "alt": "Start a New Support Thread modal on the customer portal with name, email, application, priority, description and attach file fields",
-    "caption": "Customers pick the app and priority so tickets land with the right team.",
+    "caption": "Tickets reach the right team because customers choose the app and priority themselves.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -1495,7 +1495,7 @@
     "height": 784,
     "title": "ChatAgent knowledge picker",
     "alt": "ChatAgent settings showing ChatAgent connected, an 'Available in ChatAgent' column with Help Centers and chatbots, and a 'Connected to this helpdesk' column with two Help Centers",
-    "caption": "Connect your ChatAgent Help Centers so AI answers from your own knowledge.",
+    "caption": "Link your ChatAgent Help Centers so the AI replies from your own knowledge.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -1506,7 +1506,7 @@
     "height": 784,
     "title": "Blueprint sales call script",
     "alt": "High Ticket Offers Sales Script conversation showing the heading 'Acme Coaching Program Sales Call Script' and section '1. Establish Connection (30 seconds)' with word-for-word opening lines",
-    "caption": "A complete, word-for-word sales call script built for your offer.",
+    "caption": "A full sales call script, word for word, written around your offer.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -1517,7 +1517,7 @@
     "height": 784,
     "title": "Brand to draft in three steps",
     "alt": "Dashboard lower section showing both tool cards and the 'From your brand to your next draft' strip: 1. Bring your context, 2. Make it yours, 3. Put it to work",
-    "caption": "Bring your context, refine it, put it to work.",
+    "caption": "Bring what you know, polish it, and use it.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -1528,7 +1528,7 @@
     "height": 784,
     "title": "Saved conversations",
     "alt": "High Ticket Offers Sales Script workspace with the left Conversations panel listing auto-titled scripts such as Apex Coach Close Script, Brightline Discovery Call, Summit Coaching Script and $12K Price Objections with dates, rename and delete icons, a search box and New conversation button, and the selected script open on the right at section '6. Uncover the Gap (5 minutes)'",
-    "caption": "Every script saved, auto-titled and one click from reopening.",
+    "caption": "Each script is saved with an automatic title and reopens in one click.",
     "kind": "mockup",
     "rank": 3,
     "featured": 3
@@ -1540,7 +1540,7 @@
     "height": 784,
     "title": "Export in five formats",
     "alt": "Export menu open over a VSL conversation, titled Download As, offering Plain Text, Markdown, PDF Document, Word Document and Rich Text",
-    "caption": "Export any draft to TXT, Markdown, PDF, Word or RTF.",
+    "caption": "Save any draft as TXT, Markdown, PDF, Word, or RTF.",
     "kind": "screenshot",
     "rank": 2,
     "featured": 2
@@ -1552,7 +1552,7 @@
     "height": 784,
     "title": "Offer stack section of a sales script",
     "alt": "Sales script section '12. Offer Stack' rendered as a formatted numbered list with bold item names such as Mandatory One-Day Intensive, Desktop AI Agency and Weekly Friday Live Implementation",
-    "caption": "Clean, formatted output: headings, lists and bold offer items, ready to use.",
+    "caption": "Tidy, formatted results, with headings, lists, and bolded offer items, ready for use.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -1563,7 +1563,7 @@
     "height": 784,
     "title": "Slide-by-slide VSL draft",
     "alt": "High Ticket Offers VSL Creator showing a generated video sales letter at Slide 3 with a 'Slide copy' section listing pain points, conversation history on the left and Copy chat, Export and Brand kit controls above",
-    "caption": "Your whole VSL, written slide by slide, ready to record.",
+    "caption": "The entire VSL is drafted slide by slide, so you can record straight away.",
     "kind": "screenshot",
     "rank": 5
   },
@@ -1574,7 +1574,7 @@
     "height": 784,
     "title": "Two-tool launchpad",
     "alt": "High Ticket Offers dashboard headed 'Good ideas. Compelling sales content.' with two cards: High Ticket VSL Creator and High Ticket Sales Script",
-    "caption": "Two focused tools: one for VSLs, one for sales calls.",
+    "caption": "There are two focused tools here: a VSL one and a sales call one.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 4
@@ -1586,7 +1586,7 @@
     "height": 784,
     "title": "Use Brands picker",
     "alt": "Use Brands dialog in High Ticket Offers listing brand documents Acme Coaching Program and Brands with a search field and an Open Brands link",
-    "caption": "Pull your brand knowledge straight from Brands in one click.",
+    "caption": "Bring in your brand knowledge from Brands with one click.",
     "kind": "screenshot",
     "rank": 1,
     "featured": 1
@@ -1598,7 +1598,7 @@
     "height": 784,
     "title": "Images Command Deck",
     "alt": "Images dashboard hero panel reading 'Make the next image the one they remember' with Start creating and Open library buttons and a Create, Refine, Scale, Connect strip",
-    "caption": "Log in and start making images in one click.",
+    "caption": "Sign in and begin creating images with a single click.",
     "kind": "screenshot",
     "rank": 5
   },
@@ -1609,7 +1609,7 @@
     "height": 784,
     "title": "Generation Mode Switcher",
     "alt": "Workspace mode menu grouping tools into Create and Edit, Campaign Assets, and YouTube and Portraits, plus a More cool apps link to Studio",
-    "caption": "Ten image tools, one menu, one workspace.",
+    "caption": "Ten image tools in one menu and one workspace.",
     "kind": "screenshot",
     "rank": 10
   },
@@ -1620,7 +1620,7 @@
     "height": 784,
     "title": "Text Art Style Picker",
     "alt": "Choose Text Art Style modal showing a grid of style presets including 80s Illustration, 90s Nostalgia, Abstract Organic, Analog Nostalgia, Anime, Art Brut, Art Deco, Art Poster, Aura and Avant Garde",
-    "caption": "Pick a look from dozens of art styles.",
+    "caption": "Dozens of art styles are on offer, so you can select a look.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -1631,7 +1631,7 @@
     "height": 784,
     "title": "Image-to-Image Edit Results",
     "alt": "Image-to-Image Edit sidebar beside a gallery entry whose multi-step edit prompt produced four cleaned-up, sunny variations of a travel trailer",
-    "caption": "Describe the fix in plain words. Get four clean versions back.",
+    "caption": "Explain the fix in plain words and receive four clean versions.",
     "kind": "screenshot",
     "rank": 2,
     "featured": 2
@@ -1643,7 +1643,7 @@
     "height": 784,
     "title": "Marketing Presets Gallery",
     "alt": "Marketing Presets style gallery with category tabs and example ads: Meta Feed Ad, Instagram Story Ad, Google Display Banner and TikTok Reels Ad Frame",
-    "caption": "25 campaign-ready ad styles, one click each.",
+    "caption": "25 ad styles built for campaigns, each a click away.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 4
@@ -1655,7 +1655,7 @@
     "height": 784,
     "title": "Mockup Template Picker",
     "alt": "Mockups step 1 Choose Mockups with category tabs All 32, Bundles, Boxes, Books, Devices and a grid of device and product bundle mockup templates",
-    "caption": "Put your design on 32 product mockups.",
+    "caption": "Your design can go onto 32 different product mockups.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -1666,7 +1666,7 @@
     "height": 784,
     "title": "Recent Generations",
     "alt": "Dashboard Recent Generations row of four AI-edited travel trailer photos, two with a professional spokesperson, above the Core tools section header",
-    "caption": "Your latest images wait right on the home screen.",
+    "caption": "Your newest images are waiting on the home screen.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -1677,7 +1677,7 @@
     "height": 784,
     "title": "Studio and YouTube Headshots",
     "alt": "Images Studio and YouTube Headshots workspace with three reference photos uploaded and a Generation Complete dialog showing 50 of 50 images done and a grid of navy-suit studio portraits and bold-color YouTube expression headshots of the same person",
-    "caption": "Three selfies in. Fifty pro headshots out: 25 studio portraits and 25 YouTube expressions.",
+    "caption": "Upload three selfies and receive fifty professional headshots, split between 25 studio portraits and 25 YouTube expressions.",
     "kind": "mockup",
     "rank": 3,
     "featured": 3
@@ -1689,7 +1689,7 @@
     "height": 784,
     "title": "Text-to-Image Workspace",
     "alt": "Images workspace with Text-to-Image sidebar (GPT Image 2.5 Flare model, prompt box, Enhance prompt, Images Style, aspect ratio, quality, number) beside a gallery showing 45 generations and 104 images",
-    "caption": "Type an idea, pick a model, get the image.",
+    "caption": "Enter an idea, choose a model, and get your image.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -1700,7 +1700,7 @@
     "height": 784,
     "title": "Tool Directory",
     "alt": "Grid of poster-style tool cards: Text-to-Image, Text Art, Image-to-Image Edit, Image Upscaler, Multi-Image Reference Transfer, Mockups and Marketing Presets",
-    "caption": "Pick a tool by the result you want.",
+    "caption": "Choose a tool according to the result you're after.",
     "kind": "screenshot",
     "rank": 1,
     "featured": 1
@@ -1712,7 +1712,7 @@
     "height": 784,
     "title": "Business Dashboard",
     "alt": "Invoices dashboard, Year to date view: KPI cards for $10,669.32 collected, $255.71 outstanding with a 97% collection rate, $0 upcoming and $255.71 past due by aging bucket, a monthly Revenue Trends area chart peaking near $7,000 in June, and an Invoice Status donut with 11 paid, 1 overdue and 1 draft.",
-    "caption": "What came in, what is owed, and what needs you, all on one screen.",
+    "caption": "What arrived, what's owed, and what needs your attention, on a single screen.",
     "kind": "screenshot",
     "rank": 1,
     "featured": 1
@@ -1724,7 +1724,7 @@
     "height": 784,
     "title": "Financial Summary",
     "alt": "Dashboard Financial tab with six metric cards: total $10,669.32, card payments $10,669.32 (100%), bank transfers $0, sales tax $0, platform fees $0.12 and net revenue $10,669.20. Below them, Profit Margins by category for Service, Software and TESt, with overall margin at 100%.",
-    "caption": "Card vs bank, tax, fees and net revenue, broken out for you.",
+    "caption": "Card and bank are shown separately, along with tax, fees, and net revenue.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -1735,7 +1735,7 @@
     "height": 784,
     "title": "Invoice Builder (Focus Mode)",
     "alt": "Create invoice screen in focus mode with the Invoice > Preview > Send step bar. Customer Cedar & Pine Landscaping is chosen, invoice INV-202609-2587 is auto-numbered with P.O. PO-4471 and Net 15 terms due 10/13/2026, and Credit Card, ACH and AutoPay are ticked. Three line items (Brand Refresh $2,400, Landing Page Build $1,650 and a taxed Care Plan $240) total $4,309.80, and the Total Due sidebar shows a green Ready to preview check with the Preview & continue button enabled.",
-    "caption": "Pick the customer, add your line items, and watch the total due update as you type.",
+    "caption": "Choose the customer, enter your line items, and the total due updates as you type.",
     "kind": "mockup",
     "rank": 2,
     "featured": 2
@@ -1747,7 +1747,7 @@
     "height": 784,
     "title": "Invoice Preview",
     "alt": "Invoice preview with a PAID watermark: line items for a service at $1,666.00 marked Payment 3 of 3, a subtotal, taxes and a $1,666.00 total, and an installment-terms notes section.",
-    "caption": "See exactly what your client will get before you send it.",
+    "caption": "Check exactly what your client will receive before you send it.",
     "kind": "screenshot",
     "rank": 6,
     "featured": 4
@@ -1759,7 +1759,7 @@
     "height": 784,
     "title": "Products & Services Catalogue",
     "alt": "Products & Services catalogue with stat cards for 4 total products, 1 low stock, 2 out of stock and $2.00 inventory value, category filter chips, and a table of products with category, price, cost, stock and status badges.",
-    "caption": "Save products once, track stock and cost, and bill faster.",
+    "caption": "Keep your products on file, watch stock and cost, and invoice more quickly.",
     "kind": "screenshot",
     "rank": 10
   },
@@ -1770,7 +1770,7 @@
     "height": 784,
     "title": "Recurring Invoice Templates",
     "alt": "Invoices page, Recurring tab, listing recurring invoice templates with created date, template number, customer, amount, platform fee, weekly, monthly, quarterly or annual frequency, stored payment method (card or checking account), and Active or Paused status toggles. A tooltip on the first row reads View Generated Invoices & Analytics.",
-    "caption": "Every repeat billing plan in one list, each with its schedule, saved payment method and on/off switch.",
+    "caption": "Each repeat billing plan appears in a single list with its schedule, saved payment method, and on/off switch.",
     "kind": "mockup",
     "rank": 4
   },
@@ -1781,7 +1781,7 @@
     "height": 784,
     "title": "Invoice Aging Report",
     "alt": "Invoice aging report showing $23,455.50 outstanding across 21 invoices, split into five buckets: $12,480 not yet due, $6,215.50 at 0-30 days, $2,940 at 31-60, $1,180 at 61-90 and $640 at 90+ days. A bar chart runs from green to dark red, and the table below lists the oldest invoices with days past due and color-coded bucket tags.",
-    "caption": "Late money sorted by how late, with the oldest invoices at the top.",
+    "caption": "Overdue money ordered by how overdue it is, oldest invoices first.",
     "kind": "mockup",
     "rank": 5
   },
@@ -1792,7 +1792,7 @@
     "height": 784,
     "title": "Revenue Report",
     "alt": "Reports page, Revenue tab, Year to date: gross revenue $10,667.39, net revenue $10,667.27, sales tax $0, platform fees $0.12 and refunds $0 across 16 paid transactions, above a weekly revenue area chart from January to September 2026.",
-    "caption": "Weekly revenue, net of tax and fees, with one-click CSV export.",
+    "caption": "Weekly revenue after tax and fees, with CSV export in one click.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -1803,7 +1803,7 @@
     "height": 784,
     "title": "Virtual Terminal",
     "alt": "Virtual Terminal with customer Cedar & Pine Landscaping selected, a $1,250.00 payment with the 2.9% platform fee added, and a breakdown showing a $1,286.25 total. The Card on File option (Visa ending 4242) is selected. On the right, the customer card shows spending statistics ($8,940 total, $7,440 from invoices and $1,500 through the terminal), contact details, and five recent paid transactions.",
-    "caption": "Charge a saved card on the spot, with the fee, the total and the customer's history in view first.",
+    "caption": "Take payment from a saved card right now, once the fee, total, and customer history are on screen.",
     "kind": "mockup",
     "rank": 3,
     "featured": 3
@@ -1815,7 +1815,7 @@
     "height": 784,
     "title": "Webform Payment Settings",
     "alt": "Webform Payments Settings tab: a Design your payment journey panel showing LIVE status, the hosted form URL, a Preview payment form button and a launch checklist, next to Payment Form Settings with an enable toggle, form title, subtitle and amount label.",
-    "caption": "Launch a branded payment form with a guided checklist.",
+    "caption": "A guided checklist walks you through starting a branded payment form.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -1826,7 +1826,7 @@
     "height": 784,
     "title": "At a Glance metrics",
     "alt": "Local SEO dashboard showing 24 total pages (14 published, 4 draft, 5 scheduled, 1 needs review), a 96% health score, 18 keyword clusters with 16 approved, 47 internal links with no orphan pages, Quick Actions buttons, an all-clear Risk Warnings panel, and two Recommended Actions.",
-    "caption": "One dashboard shows your health score, what's at risk, and the next best move.",
+    "caption": "Your health score, risks, and best next move all appear on one dashboard.",
     "kind": "mockup",
     "rank": 1,
     "featured": 2
@@ -1838,7 +1838,7 @@
     "height": 784,
     "title": "Service area and radius",
     "alt": "Location & Service Area step of the Local SEO setup wizard with primary location Boca Raton, Florida, a service radius slider set to 25 miles, a Find Nearby Places button, and removable service-area city chips like Delray Beach and Fort Lauderdale.",
-    "caption": "Set a radius and Local SEO finds the nearby towns worth ranking in.",
+    "caption": "Give a radius, and Local SEO identifies the neighboring towns that merit ranking efforts.",
     "kind": "screenshot",
     "rank": 2,
     "featured": 1
@@ -1850,7 +1850,7 @@
     "height": 784,
     "title": "Mobile page preview",
     "alt": "Local SEO Website Preview in mobile view, with a list of 14 published pages on the left and the selected 'CRM for Small Business in Delray Beach' page rendered at phone width inside a browser frame, showing its page type, headline, meta description, and local content.",
-    "caption": "Preview every page on desktop and phone before it goes live.",
+    "caption": "Both desktop and phone previews of every page are available before launch.",
     "kind": "mockup",
     "rank": 3,
     "featured": 3
@@ -1862,7 +1862,7 @@
     "height": 784,
     "title": "GBP post generator",
     "alt": "Local SEO GBP Tools on the Posts tab with 10 generated Google Business Profile posts (7 unused), each showing a title, ready-to-paste post text, a category badge like Update, Event or Tip, copy and mark-as-used buttons, and a Used badge on posted items.",
-    "caption": "Fresh Google Business Profile posts, Q&A, and review replies, ready to paste.",
+    "caption": "Ready-to-paste Google Business Profile posts, Q&A, and review replies, all freshly written.",
     "kind": "mockup",
     "rank": 5
   },
@@ -1873,7 +1873,7 @@
     "height": 784,
     "title": "Getting Started tracker",
     "alt": "Local SEO dashboard Getting Started checklist with business profile and keyword clusters completed, Approve clusters as the active step with a Start button, a progress bar about 40% full, and metric cards below showing 13 keyword clusters and a 100% health score.",
-    "caption": "A step-by-step checklist shows you what to do next, so you never guess.",
+    "caption": "A guided checklist always points to your next task, so guessing isn't needed.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -1884,7 +1884,7 @@
     "height": 784,
     "title": "In-page explainer",
     "alt": "Expanded 'About Content Generation' guide in Local SEO headed 'Turn Keywords Into Professional Web Pages', with AI Writing, Quality Check, SEO Built-In and Local Signals tiles, three benefit cards, a four-step How It Works strip, and a Pro tip.",
-    "caption": "Every tool explains itself in plain English. No SEO experience needed.",
+    "caption": "Plain-English explanations come with every tool, and you don't need any SEO background.",
     "kind": "mockup",
     "rank": 6
   },
@@ -1895,7 +1895,7 @@
     "height": 784,
     "title": "AI keyword clusters",
     "alt": "Local SEO Page Planning screen listing 13 review clusters such as 'SaaS marketing agency Fort Lauderdale' and 'CRM for small business Delray Beach', each with intent badge, Create Page recommendation, related keyword chips, monthly volume, competition level, and approve/reject thumbs.",
-    "caption": "See exactly what locals search for, with volume, intent, and a clear next step for every keyword.",
+    "caption": "Locals' real searches appear with volume, intent, and a clear next step attached to each keyword.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 4
@@ -1907,7 +1907,7 @@
     "height": 784,
     "title": "Internal link map",
     "alt": "Local SEO Internal Linking Link Map with 47 links between local pages, each row showing the source page, a two-way arrow, the target page, the anchor text badge, an Auto badge on generated links, and a delete control, with an Add Link button at the top.",
-    "caption": "Connect your pages so Google sees your whole local footprint, with no orphans.",
+    "caption": "Link your pages together so Google sees your full local footprint with no orphans.",
     "kind": "mockup",
     "rank": 8
   },
@@ -1918,7 +1918,7 @@
     "height": 784,
     "title": "Generated local pages",
     "alt": "Local SEO Content Generator listing 24 generated pages such as 'SaaS Marketing Agency in Fort Lauderdale' and 'CRM for Small Business in Delray Beach', each with slug, word count, page type, a Published, Scheduled or Needs Review status badge, and a color-coded risk score, plus a Publishing Plan button.",
-    "caption": "Approved keywords turn into full local pages, ready to review, schedule, and publish.",
+    "caption": "Keywords you've approved are turned into full local pages that wait for review, scheduling, and publishing.",
     "kind": "mockup",
     "rank": 7
   },
@@ -1929,7 +1929,7 @@
     "height": 784,
     "title": "Broadcast report",
     "alt": "Mail broadcast report showing 4,700 sent, 4,631 delivered, 27% open rate and 0.4% click rate, an engagement bar chart and a link performance table",
-    "caption": "Know exactly how every send performed.",
+    "caption": "Learn exactly how each send performed.",
     "kind": "screenshot",
     "rank": 10
   },
@@ -1940,7 +1940,7 @@
     "height": 784,
     "title": "List growth report",
     "alt": "Mail list analytics with 4,682 subscribers, +4,664 growth, 27% open rate, a growth-and-churn bar chart and broadcast engagement table",
-    "caption": "Watch your list grow and see what engages it.",
+    "caption": "Watch your list grow and find out what holds its attention.",
     "kind": "screenshot",
     "rank": 11
   },
@@ -1951,7 +1951,7 @@
     "height": 784,
     "title": "Automations list",
     "alt": "Mail automations list with Sales Suite recipes such as Lost deal re-engagement, Won deal onboarding and Deal stage to nurture tag, each showing its trigger and action",
-    "caption": "Turn CRM events into automatic follow-up.",
+    "caption": "Convert CRM events into automatic follow-ups.",
     "kind": "screenshot",
     "rank": 5,
     "featured": 4
@@ -1963,7 +1963,7 @@
     "height": 784,
     "title": "AI column mapping",
     "alt": "Mail import wizard step 2 of 4, Check the column mapping, where AI mapping at 96% confidence matched messy headers such as E-mail Address, First, Surname, Mobile # and Lead Source to email, first name, last name, phone and source, kept Company Name and Plan Tier as custom fields, and ignored two columns",
-    "caption": "Import any contact file and let AI map the columns.",
+    "caption": "Upload any contact file, and AI lines up the columns for you.",
     "kind": "mockup",
     "rank": 3
   },
@@ -1974,7 +1974,7 @@
     "height": 784,
     "title": "Mail dashboard",
     "alt": "Mail dashboard with quick links, an all-clear health banner, and stat cards showing 491,635 contacts, 29 lists, 32 broadcasts and 5 sequences",
-    "caption": "See your whole email operation at a glance.",
+    "caption": "Your whole email operation visible at a glance.",
     "kind": "screenshot",
     "rank": 13
   },
@@ -1985,7 +1985,7 @@
     "height": 784,
     "title": "Broadcasts list",
     "alt": "Mail broadcasts list with stat cards (32 broadcasts, 8 drafts, send readiness Ready) and a table of sent broadcasts to 4,700 recipients",
-    "caption": "Send one-time campaigns to thousands with confidence.",
+    "caption": "Send one-off campaigns to thousands with confidence.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -1996,7 +1996,7 @@
     "height": 784,
     "title": "Block email designer",
     "alt": "Mail block email designer with a block palette (hero, heading, text, image, button, social and more), a Season's Greetings hero block selected on the canvas, and its settings panel on the right",
-    "caption": "Drag in blocks and design branded emails without code.",
+    "caption": "Build branded emails by dragging in blocks, with no coding.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 3
@@ -2008,7 +2008,7 @@
     "height": 784,
     "title": "Lists overview",
     "alt": "Mail lists page with stat cards (29 lists, 67,001 subscribers, 200 unsubscribed) and a table of lists with opt-in type, visibility and subscriber counts",
-    "caption": "Organize every audience in one place.",
+    "caption": "Keep every audience organized in one location.",
     "kind": "screenshot",
     "rank": 14
   },
@@ -2019,7 +2019,7 @@
     "height": 784,
     "title": "Opt-in form templates",
     "alt": "Mail opt-in form template gallery with stacked form designs such as Lead Magnet Download, Webinar Registration, Event RSVP, Contact us and Get a quote",
-    "caption": "Pick a proven signup form and go live in minutes.",
+    "caption": "Choose a signup form with a track record and go live within minutes.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -2030,7 +2030,7 @@
     "height": 784,
     "title": "Professional template preview",
     "alt": "Mail preview of the Limited-Time Offer professional email template with a 20% OFF red banner, a SAVE20 coupon block and a Shop the sale button, plus device-size toggles",
-    "caption": "Launch-ready designs you can preview on any screen size.",
+    "caption": "Designs ready to launch that you can preview at any screen size.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -2041,7 +2041,7 @@
     "height": 784,
     "title": "Segment builder",
     "alt": "Mail segment builder for 'Engaged prospects, not yet customers' with two Include blocks joined by OR (newsletter or webinar subscribers who opened an email in the last 30 days, or anyone tagged Workshop Registrant or SEO Checklist) and an Exclude block removing contacts tagged Customer or Refunded",
-    "caption": "Target exactly the right people with visual rules. Exclusions always win.",
+    "caption": "Reach exactly the right people using visual rules. Exclusions always win.",
     "kind": "mockup",
     "rank": 1,
     "featured": 1
@@ -2053,7 +2053,7 @@
     "height": 784,
     "title": "Sequence journey builder",
     "alt": "Mail sequence builder canvas showing a trigger, a Send Email step, a Remove Tag step and a Conditional Split with branches, beside an action palette of emails, tags, list changes, delays and logic",
-    "caption": "Map out automated email journeys visually.",
+    "caption": "Lay out automated email journeys visually.",
     "kind": "screenshot",
     "rank": 12
   },
@@ -2064,7 +2064,7 @@
     "height": 784,
     "title": "Smart Form responses summary",
     "alt": "Mail Smart Form responses page for a client intake form, Summary tab, based on 68 responses in the last 30 days, with bar charts for how people heard about the business, website ratings from 1 to 5, services needed and monthly budget",
-    "caption": "See patterns in every answer, not just rows in a spreadsheet.",
+    "caption": "Patterns across answers show up, instead of a plain spreadsheet of rows.",
     "kind": "mockup",
     "rank": 2,
     "featured": 2
@@ -2076,7 +2076,7 @@
     "height": 784,
     "title": "Smart Forms template gallery",
     "alt": "Mail Smart Forms gallery with 149 templates, search and industry filters, showing Blank form, Contact request and Event registration previews",
-    "caption": "Start from 148 ready-made forms for any business.",
+    "caption": "148 forms, already made, are ready for any kind of business.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -2087,7 +2087,7 @@
     "height": 784,
     "title": "Store dashboard",
     "alt": "Store Dashboard for the last 30 days showing Total Revenue $48,392.60 up 18.2%, 612 orders up 12.6%, $79.07 average order value, 487 unique customers, and a Revenue Over Time area chart trending upward with a Sep 19 peak of $2,956.28",
-    "caption": "See revenue, orders and customers at a glance, with change versus last month.",
+    "caption": "Revenue, orders, and customers show at a glance, compared with last month.",
     "kind": "mockup",
     "rank": 1,
     "featured": 2
@@ -2099,7 +2099,7 @@
     "height": 784,
     "title": "Cart type chooser",
     "alt": "Store Cart and Checkout settings on the Cart tab with Full Page Cart, Skip Cart and selected Fly-Out Cart options and fly-out drawer toggles",
-    "caption": "Choose the cart style that converts best for your store.",
+    "caption": "Choose which cart style turns the most visitors into buyers for your store.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -2110,7 +2110,7 @@
     "height": 784,
     "title": "Email template editor",
     "alt": "Store Marketing Email tab with a list of customer, cart recovery and returns templates, an HTML code editor and a live preview of a Welcome email",
-    "caption": "Branded store emails with code editing, AI writing and live preview.",
+    "caption": "Store emails carry your branding and offer code editing, AI writing, and live preview.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 4
@@ -2122,7 +2122,7 @@
     "height": 784,
     "title": "Integrations board",
     "alt": "Store Integrations page with 2 active, category tabs, and cards for Stripe, PayPal, Courses, Mail (Connected), automation tools and Notion",
-    "caption": "Connect payments, email and your favorite tools in a click.",
+    "caption": "One click connects payments, email, and the tools you already use.",
     "kind": "screenshot",
     "rank": 10
   },
@@ -2133,7 +2133,7 @@
     "height": 784,
     "title": "Navigation menu builder",
     "alt": "Store Navigation Menu editor with a two-level drag-and-drop menu: Shop expanded to Men's, Women's and Accessories categories and a New Arrivals tag, plus an auto-populated Gear category, a Sale tag and an About page, beside a live header preview showing the Shop dropdown open",
-    "caption": "Build a nested store menu from products, categories, tags and pages, and preview it live.",
+    "caption": "Compose a nested store menu out of products, categories, tags, and pages, with a live preview.",
     "kind": "mockup",
     "rank": 5
   },
@@ -2144,7 +2144,7 @@
     "height": 784,
     "title": "Home page sections builder",
     "alt": "Store Customize Your Store Sections tab showing catalog layout toggles and a Build your home page list of 5 sections: Featured Products, Specials, Bundles, Recently Viewed and Our Story",
-    "caption": "Reorder, toggle and duplicate home page sections in seconds.",
+    "caption": "Home page sections can be reordered, switched on or off, and duplicated in seconds.",
     "kind": "screenshot",
     "rank": 11
   },
@@ -2155,7 +2155,7 @@
     "height": 784,
     "title": "Print-on-demand partners",
     "alt": "Store Print on Demand screen with provider cards for Printful, Printify, Gelato, Teescape, teelaunch, Lulu Direct and ShineOn, each with a Configure button",
-    "caption": "Sell custom products from 7 print-on-demand partners with no inventory.",
+    "caption": "Seven print-on-demand partners supply custom products that you sell without holding inventory.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -2166,7 +2166,7 @@
     "height": 784,
     "title": "Product variant options",
     "alt": "Store product editor Variants tab showing Color swatches (Blue, Green, Red, Black), Size presets XS to 5XL, a custom Waist option, and an Auto-generate Variants (180) button",
-    "caption": "Build every color and size combo automatically.",
+    "caption": "Every color and size combination is built for you automatically.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -2177,7 +2177,7 @@
     "height": 784,
     "title": "Specials overview",
     "alt": "Store Specials Overview with 6 active specials, $12,845 revenue, 23% average discount and 2 expiring soon, above a table of products sorted by biggest discount with Percentage, Sale Price and Fixed Off deal types, sale and original prices, and Active, Scheduled and Expired status badges",
-    "caption": "Every sale and promo in one sortable table, so you always know what ends when.",
+    "caption": "Specials and promos all sit in one table you can sort, so end dates are never a mystery.",
     "kind": "mockup",
     "rank": 3,
     "featured": 3
@@ -2189,7 +2189,7 @@
     "height": 784,
     "title": "Industry design gallery",
     "alt": "Store Store Design screen on the Industry tab showing 48 industry designs with category filters and preview cards for Bakery, Coffee Shop and Yoga Studio storefronts",
-    "caption": "Pick your industry and get a finished store design in one click.",
+    "caption": "Name your industry and a complete store design appears in a click.",
     "kind": "screenshot",
     "rank": 2,
     "featured": 1
@@ -2201,7 +2201,7 @@
     "height": 784,
     "title": "Live storefront home page",
     "alt": "The live AWESOME storefront home page with a full-width Heating and Cooling Experts hero, Shop Now button and an Our Story section with a photo",
-    "caption": "A polished, ready-to-sell storefront, no designer needed.",
+    "caption": "A polished storefront that's ready to sell, with no designer required.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -2212,7 +2212,7 @@
     "height": 784,
     "title": "AI chat builder",
     "alt": "Pages editor with an AI chat thread on the left showing several edit requests and replies, and a live preview of the ApexLeader executive-guide landing page on the right",
-    "caption": "Describe the change in plain English and watch the page update beside the chat.",
+    "caption": "Tell the AI what to change in everyday words, and the page updates alongside the chat.",
     "kind": "screenshot",
     "rank": 1,
     "featured": 1
@@ -2224,7 +2224,7 @@
     "height": 784,
     "title": "Block Mode",
     "alt": "Hero section selected on the canvas with a purple outline, a floating block toolbar with add, move up, move down, and delete controls, and a Body > Hero Section breadcrumb",
-    "caption": "Select any section to move, add, or remove it in one click.",
+    "caption": "Select any section to move it, add to it, or remove it in a click.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -2235,7 +2235,7 @@
     "height": 784,
     "title": "Blocks library",
     "alt": "Blocks browser filtered to Direct Response Heroes, showing the Benefit Stack Hero with an Insert button and the next hero block, The $10K Launch Challenge",
-    "caption": "Drop in proven hero, pricing, and opt-in sections in one click.",
+    "caption": "Hero, pricing, and opt-in sections that are known to work go in with a click.",
     "kind": "screenshot",
     "rank": 10
   },
@@ -2246,7 +2246,7 @@
     "height": 784,
     "title": "Clone a Site",
     "alt": "Pages Clone a Site wizard on its Clone Mode step, listing Exact Clone, Clone Design Rewrite Copy (selected), Clone Copy Apply Your Style Guide, and Full Rebrand, with 'Create theme and add to theme library?' checked, over the dimmed editor",
-    "caption": "Start from any public page, then keep it exact, rewrite the copy in your brand voice, restyle it, or fully rebrand it.",
+    "caption": "Take any public page as a start. Then keep it as is, rewrite the copy in your brand voice, restyle it, or rebrand it in full.",
     "kind": "mockup",
     "rank": 4,
     "featured": 4
@@ -2258,7 +2258,7 @@
     "height": 784,
     "title": "Elements with connected apps",
     "alt": "All Elements panel listing 44 elements, led by Mail Opt-in Form, Mail Smart Form, Quiz Quiz and Survey, and Webinar registration elements, next to the canvas",
-    "caption": "Drop in forms, quizzes, and webinar sign-ups from your other The CRM Platform apps.",
+    "caption": "Forms, quizzes, and webinar sign-ups from your other The CRM Platform apps can be dropped in.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -2269,7 +2269,7 @@
     "height": 784,
     "title": "Design System panel",
     "alt": "Design System panel with Themes, DESIGN.md, and Brands sources, an AI screen-design connection, and Theme Library swatch cards (Blush & Bloom, Bold Canvas, Build Strong) next to the live page",
-    "caption": "Pick a theme, DESIGN.md, or brand guide, and every AI edit follows it.",
+    "caption": "Select a theme, DESIGN.md, or brand guide and each AI edit sticks to it.",
     "kind": "screenshot",
     "rank": 11
   },
@@ -2280,7 +2280,7 @@
     "height": 784,
     "title": "Live canvas, mobile preview",
     "alt": "Pages editor with the chat panel open and the canvas switched to mobile width, showing the ApexLeader landing page inside a browser frame",
-    "caption": "Check every page on phone, tablet, and desktop without leaving the editor.",
+    "caption": "Phone, tablet, and desktop views of every page are available inside the editor.",
     "kind": "screenshot",
     "rank": 5
   },
@@ -2291,7 +2291,7 @@
     "height": 784,
     "title": "My Projects",
     "alt": "My Projects dashboard with Analytics, Templates, New Folder, and New Project buttons, the Pages Superpowers banner, search and sort controls, and project cards with page thumbnails and view counts",
-    "caption": "Every site you build, with live previews and view counts at a glance.",
+    "caption": "Live previews and view counts for every site you've built are visible right away.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -2302,7 +2302,7 @@
     "height": 784,
     "title": "Project analytics",
     "alt": "Analytics for the Clickcaoch-Templates project with the This year range: 1,751 page views, 1,367 unique visitors, top country US, top device Desktop, a traffic chart, and a devices donut",
-    "caption": "See views, visitors, and devices for every project.",
+    "caption": "Check views, visitors, and devices for each project.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -2313,7 +2313,7 @@
     "height": 784,
     "title": "Site popups",
     "alt": "New popup template gallery with 30 templates grouped by use case, including a home buyer's guide, a 10% off first-order coupon, and a cart-saved exit offer",
-    "caption": "Turn leaving visitors into subscribers with 30 ready popups.",
+    "caption": "Convert departing visitors into subscribers using 30 ready popups.",
     "kind": "screenshot",
     "rank": 3,
     "featured": 3
@@ -2325,7 +2325,7 @@
     "height": 784,
     "title": "Funnel templates",
     "alt": "Funnels library filtered to Automated Webinar, listing six webinar funnels with the four-page Evergreen Masterclass funnel previewing its registration page",
-    "caption": "Complete multi-page funnels for webinars, launches, and offers, ready to add.",
+    "caption": "Webinar, launch, and offer funnels spanning several pages are prepared and ready to add.",
     "kind": "screenshot",
     "rank": 2,
     "featured": 2
@@ -2337,7 +2337,7 @@
     "height": 784,
     "title": "Activities calendar",
     "alt": "September 2026 month calendar of CRM activities with color-coded calls, meetings and tasks, overdue items in red, completed items struck through, and today (the 28th) highlighted",
-    "caption": "Every call, meeting and task on one calendar, with overdue work in red.",
+    "caption": "One calendar holds every call, meeting, and task, and red marks the overdue ones.",
     "kind": "screenshot",
     "rank": 11
   },
@@ -2348,7 +2348,7 @@
     "height": 784,
     "title": "Ask the CRM agent",
     "alt": "Agent chat answering Which deals are stalling this week? with a table of three stalled deals (Mega Corp Store Operations Suite, Mega Corp Expansion, BlueSky Professional) showing value, stage, days in stage, next step and owner as linked records, plus notes and an offer to prepare follow-up tasks",
-    "caption": "Ask what's slipping and get the deals back as links you can open.",
+    "caption": "Ask what's slipping and receive the deals as links you can open.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -2359,7 +2359,7 @@
     "height": 784,
     "title": "Agent approvals with a drafted workflow",
     "alt": "Agent Approvals tab with 2 waiting proposals. The first is a drafted workflow, Proposal follow-up by text and task: it starts when a deal moves into the Proposal stage, sends a text with merge fields, waits 2 days, then creates a call task for the record owner, and its status reads Draft, switched off. The second is an email to Michael Chen about the Global Enterprises Package. Each card has an approval hash, an expiry countdown and Reject and Approve buttons",
-    "caption": "Describe an automation in one sentence. The agent drafts it switched off and waits for your OK.",
+    "caption": "Explain an automation in a sentence. The agent drafts it turned off and waits for your approval.",
     "kind": "mockup",
     "rank": 5
   },
@@ -2370,7 +2370,7 @@
     "height": 784,
     "title": "Contact conversation thread",
     "alt": "Contact page for Michael Chen at Global Enterprises, with the Conversation tab showing 7 messages in one thread: a proposal email and his emailed reply asking to split onboarding across two quarters, then texts back and forth about the updated schedule, procurement and a Tuesday call. Messages are grouped by day, with the team's messages on the right and his replies on the left, and Send email and Send text buttons below",
-    "caption": "Every email and text with a contact, both ways, in one thread.",
+    "caption": "Each email and text with a contact appears in a single thread, whichever direction it went.",
     "kind": "mockup",
     "rank": 4,
     "featured": 4
@@ -2382,7 +2382,7 @@
     "height": 784,
     "title": "Deal record",
     "alt": "Deal page for Global Enterprises Package, $85,000 and Open, with a pipeline progress bar at Proposal (65% likely), a details card (company, contact, owner, weighted value, age, expected close, tags) and a stage history timeline",
-    "caption": "One page tells you where a deal is, who owns it and how it got there.",
+    "caption": "Where a deal is, who owns it, and its history are all on one page.",
     "kind": "screenshot",
     "rank": 12
   },
@@ -2393,7 +2393,7 @@
     "height": 784,
     "title": "Deals table",
     "alt": "Deals table with search, pipeline, stage, status and owner filters, listing deals such as Global Enterprises Package ($85,000, Proposal) and Mega Corp Store Operations Suite ($450,000, Solution Design) with stage chips, Open/Won/Lost badges, weighted values, expected close dates and owners",
-    "caption": "Every deal in every pipeline, sortable and filterable in one table.",
+    "caption": "All deals across all pipelines in one table you can sort and filter.",
     "kind": "screenshot",
     "rank": 13
   },
@@ -2404,7 +2404,7 @@
     "height": 784,
     "title": "Pipeline board",
     "alt": "CRM pipeline board with colored Lead, Qualified, Proposal, Negotiation and Won stage columns, each holding deal cards with values, owner avatars, tags, rotting and overdue badges and close dates; header shows $538,000 open and $323,550 weighted across 8 deals",
-    "caption": "Every deal on one board, with a flag on the ones going cold.",
+    "caption": "The whole pipeline sits on one board, and deals going cold carry a flag.",
     "kind": "screenshot",
     "rank": 1,
     "featured": 1
@@ -2416,7 +2416,7 @@
     "height": 784,
     "title": "Sales dashboard",
     "alt": "Sales dashboard for the Sales Pipeline over the last 90 days: a Needs your attention strip (15 overdue activities, 2 deals with no next step, 3 rotting deals, 0 closing this week) above KPI tiles with sparklines for open pipeline $538,000, weighted pipeline $323,550, won $61,000, 67% win rate, 38-day sales cycle and $15,250 average deal",
-    "caption": "Know where your pipeline stands and what needs you today.",
+    "caption": "See the state of your pipeline and today's priorities.",
     "kind": "screenshot",
     "rank": 2,
     "featured": 2
@@ -2428,7 +2428,7 @@
     "height": 784,
     "title": "Edit stages",
     "alt": "Edit stages side panel over the pipeline board showing a colored stage preview strip and editable rows for Lead, Qualified, Proposal, Negotiation and Won, each with a color swatch, win percentage, rots-after days and reorder controls",
-    "caption": "Rename, recolor and reorder stages to match how you actually sell.",
+    "caption": "Rename, recolor, and reorder stages so they fit how you actually sell.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -2439,7 +2439,7 @@
     "height": 784,
     "title": "Template editor with live preview",
     "alt": "Edit email template dialog for Welcome after closing: subject, preview line and a rich-text body with contact, company and owner merge fields on the left, and a live preview on the right that renders the email as Welcome aboard, Dana with Acme Industries and Marcus Lee filled in",
-    "caption": "Write it once, see it filled in before anyone gets it.",
+    "caption": "Write the template once and preview it with real details filled in before it reaches anyone.",
     "kind": "screenshot",
     "rank": 3,
     "featured": 3
@@ -2451,7 +2451,7 @@
     "height": 784,
     "title": "Email templates",
     "alt": "Email templates gallery with category filters and cards for Re-engagement, Welcome after closing, Meeting confirmation, Proposal sent, Follow-up after a call and First introduction, each showing a subject and body preview with merge fields",
-    "caption": "A ready shelf of sales emails that fill in names and numbers for you.",
+    "caption": "Sales emails are ready on the shelf and put in names and numbers automatically.",
     "kind": "screenshot",
     "rank": 10
   },
@@ -2462,7 +2462,7 @@
     "height": 784,
     "title": "Workflow builder",
     "alt": "Workflow builder canvas for Chase a proposal after three days: a Deal stage changed trigger connected to a Wait 3 days delay and then a Create task action, with a step palette on the left and a details panel showing No problems on the right",
-    "caption": "Build follow-up automations by dragging steps onto a canvas.",
+    "caption": "Drag steps onto a canvas to put together follow-up automations.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -2473,7 +2473,7 @@
     "height": 784,
     "title": "Workflow templates",
     "alt": "Workflow Templates tab showing six recipe cards: New lead follow-up task, Deal won onboarding card and notification, Proposal chase after 3 days, High-value deal alert, Card reaches Review and Tag new contacts for nurture, each listing its trigger and steps with a Use this template button",
-    "caption": "Start from a ready-made recipe instead of a blank canvas.",
+    "caption": "Begin with a ready-made recipe and skip the blank canvas.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -2484,7 +2484,7 @@
     "height": 784,
     "title": "Agent approval card",
     "alt": "Lead Finder agent side panel beside the lead table, showing a conversation about 10 plumbers in Miami and a Search approval card with criteria chips, target list and an estimated cost of up to 250 credits",
-    "caption": "The agent shows the search and its cost. Nothing runs until you approve.",
+    "caption": "The agent lays out the search and its cost, and nothing starts without your approval.",
     "kind": "screenshot",
     "rank": 2,
     "featured": 2
@@ -2496,7 +2496,7 @@
     "height": 784,
     "title": "\"Who do you want to find?\" front door",
     "alt": "LeadFinder New Search page with a large 'Who do you want to find?' prompt box, quick chips for Find people, local businesses, companies and creators, three suggested prompts, and a Recent Conversations list",
-    "caption": "Describe your ideal lead in plain English. The agent does the rest.",
+    "caption": "Tell the agent about your ideal lead in plain English, and it takes it from there.",
     "kind": "screenshot",
     "rank": 1,
     "featured": 1
@@ -2508,7 +2508,7 @@
     "height": 784,
     "title": "AI Agents",
     "alt": "AI Agent page with twelve agent cards in Active, Paused and Draft states, each showing its action, connection and lead counts, daily, weekly, monthly or manual schedule, and pause, play and delete controls, with an All Statuses filter and a New AI Agent button",
-    "caption": "Automated prospecting pipelines that search, enrich and act for you.",
+    "caption": "Prospecting pipelines run on their own to search, enrich, and act on your behalf.",
     "kind": "mockup",
     "rank": 8
   },
@@ -2519,7 +2519,7 @@
     "height": 784,
     "title": "AI Assistant prompt templates",
     "alt": "AI Assistant page with a template being written using {name}, {title}, {company} and {location} variables, and a Your templates list of saved prompts such as Cold intro for local service owners, LinkedIn DM for marketing leaders and Discovery call prep brief, each with edit and delete buttons",
-    "caption": "Save your best prompts once and personalize them for every lead.",
+    "caption": "Your strongest prompts can be saved once, then tailored to each lead.",
     "kind": "mockup",
     "rank": 6
   },
@@ -2530,7 +2530,7 @@
     "height": 784,
     "title": "Bulk actions bar",
     "alt": "All 22 leads selected with a bulk bar offering Email, Phone and Score enrichment, label apply, copy or move to list, Remove, ScaleMail CSV, and send to Sales Suite or Mail",
-    "caption": "Select every lead and enrich, label or send them in one move.",
+    "caption": "Pick all the leads and enrich, label, or send them together.",
     "kind": "screenshot",
     "rank": 5
   },
@@ -2541,7 +2541,7 @@
     "height": 784,
     "title": "AI menu for each lead",
     "alt": "AI dropdown opened on a lead row listing Similar People, Direct Message, Summary, Subject Lines, Email Intro, Custom Prompt and Prompt Library",
-    "caption": "Research, messages and subject lines for any lead, on demand.",
+    "caption": "Whenever you need it, any lead gets research, messages, and subject lines.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -2552,7 +2552,7 @@
     "height": 784,
     "title": "Saved lists",
     "alt": "Saved lists page in grid view with twelve list cards across People, Local, Company, Domain and Influencer types, such as Dental practices in Austin, TX with 148 leads and 131 with email, plus type filter tabs with counts, list search, an Active/Archived toggle and a Create New button",
-    "caption": "Every search lands in a list you can enrich, score and send.",
+    "caption": "Every search results in a list you can enrich, score, and send.",
     "kind": "mockup",
     "rank": 7
   },
@@ -2563,7 +2563,7 @@
     "height": 784,
     "title": "Lead results table",
     "alt": "Lead list table of Florida salons with avatars, addresses, AI lead scores with Warm badges and reasons, AI menu, Send to Sales Suite and Mail buttons, business phone numbers and company links",
-    "caption": "Every lead scored, explained and one click from your CRM.",
+    "caption": "Each lead is scored and explained, and sits one click from your CRM.",
     "kind": "screenshot",
     "rank": 3,
     "featured": 3
@@ -2575,7 +2575,7 @@
     "height": 784,
     "title": "Search type cards with pricing",
     "alt": "Five search type rows: People, Local, Company, Domain and Influencer search, each listing the data you get, a clickable example prompt, and a per-result credit price",
-    "caption": "Five ways to find leads, with the price shown up front.",
+    "caption": "Five lead-finding methods appear with prices visible from the start.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 4
@@ -2587,7 +2587,7 @@
     "height": 784,
     "title": "Send a lead to CRM",
     "alt": "Add to Sales Suite popover on a salon lead with an Also create a deal toggle, a tags field and Cancel / Add lead buttons",
-    "caption": "Push a lead into your CRM as a contact, with a deal if you want one.",
+    "caption": "Send a lead to your CRM as a contact, adding a deal if you wish.",
     "kind": "screenshot",
     "rank": 10
   },
@@ -2598,7 +2598,7 @@
     "height": 784,
     "title": "Kanban board",
     "alt": "Projects Product Development board with Backlog, To Do, In Progress, Review and Done lists; cards show colored labels, red overdue and green completed due-date chips, comment and checklist counts, and member avatars.",
-    "caption": "See every task, owner and deadline on one board.",
+    "caption": "Check every task, its owner, and its deadline on one board.",
     "kind": "screenshot",
     "rank": 1,
     "featured": 1
@@ -2610,7 +2610,7 @@
     "height": 784,
     "title": "Board filtered to overdue",
     "alt": "Projects board filtered by the Overdue due-date filter, showing '5 of 12 cards' with only red overdue cards left in To Do, In Progress and Review, and empty Backlog and Done lists.",
-    "caption": "Filter to what is late in one click.",
+    "caption": "Narrow down to what's late with a click.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -2621,7 +2621,7 @@
     "height": 784,
     "title": "Boards gallery",
     "alt": "Projects Boards page with starred Favorites (Product Development, Marketing Campaigns) and All boards (Customer Onboarding, Sprint Planning, Content Calendar), each color-coded with list and card counts.",
-    "caption": "All your projects, organized and a click away.",
+    "caption": "All your projects are organized and just a click away.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -2632,7 +2632,7 @@
     "height": 784,
     "title": "Card checklists",
     "alt": "Deliverables checklist inside a Projects card with a 40 percent progress bar, two struck-through completed items and three open items, plus reorder controls and an empty attachments drop zone.",
-    "caption": "Break big work into steps and watch progress fill in.",
+    "caption": "Large jobs become steps, and a progress bar fills as you complete them.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -2643,7 +2643,7 @@
     "height": 784,
     "title": "Card detail window",
     "alt": "Projects card window for 'Design new dashboard layout' showing two members, Design and Priority labels, an overdue Sep 26 due date, a description, an Estimate custom field and a Deliverables checklist at 40 percent.",
-    "caption": "Everything about a task lives in one card.",
+    "caption": "All the details of a task live in one card.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 4
@@ -2655,7 +2655,7 @@
     "height": 784,
     "title": "Deal won to delivery board workflow",
     "alt": "Workflow builder showing a 'Deal won' trigger followed by 'Send notification' and 'Create card in Backlog' actions, so a won deal automatically starts an onboarding card.",
-    "caption": "Won a deal? The project card creates itself.",
+    "caption": "Closed a deal? The project card makes itself.",
     "kind": "screenshot",
     "rank": 5
   },
@@ -2666,7 +2666,7 @@
     "height": 784,
     "title": "Month calendar",
     "alt": "Projects September 2026 month calendar showing due cards from all boards as colored chips, red overdue items, struck-through completed items, timed meetings and the current day highlighted.",
-    "caption": "Every deadline and meeting across all your boards, in one month view.",
+    "caption": "Every deadline and meeting from all your boards, in a single monthly view.",
     "kind": "screenshot",
     "rank": 2,
     "featured": 2
@@ -2678,7 +2678,7 @@
     "height": 784,
     "title": "Created vs completed and work by board",
     "alt": "Projects dashboard charts: a 'Created against completed' line and bar chart for the last 30 days, and 'Work by board' stacked progress bars for five boards with overdue counts and percent done.",
-    "caption": "See where each project stands and whether the backlog is growing.",
+    "caption": "Each project's status is visible, including whether the backlog is growing.",
     "kind": "screenshot",
     "rank": 3,
     "featured": 3
@@ -2690,7 +2690,7 @@
     "height": 784,
     "title": "Quiz Builder: Quiz Basics",
     "alt": "Quiz builder with five-step stepper (Quiz Basics, Theme & Design, Lead Capture, Questions, Results) and the Quiz Basics step showing Quiz vs Survey mode and Points-Based, Category/Tally and Rule-Based Logic scoring choices",
-    "caption": "Pick quiz or survey and your scoring style in one step.",
+    "caption": "A single step sets quiz or survey and how it scores.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -2701,7 +2701,7 @@
     "height": 784,
     "title": "Dashboard Home",
     "alt": "Quiz dashboard greeting with four stat cards (Total Leads 0, Total Quizzes 6, Avg. Completion 0%, Monthly Growth 0%), Quick Actions for Create New Quiz, View Analytics and Manage Quizzes, a Recent Activity feed and a Top Performer card",
-    "caption": "See every quiz's leads, completion, and growth on one screen.",
+    "caption": "Check the leads, completion, and growth of every quiz on one screen.",
     "kind": "screenshot",
     "rank": 14
   },
@@ -2712,7 +2712,7 @@
     "height": 784,
     "title": "Quiz Flow Diagram",
     "alt": "Flow Diagram tab with a Branching Enabled badge, a Start node and question cards; Q1 and Q3 are highlighted with Branches badges and list Conditional Jumps such as 'Not enough qualified leads coming in' to Q4, with Default: Next Question arrows between cards",
-    "caption": "See the path every person takes through your quiz.",
+    "caption": "Follow the path each person takes through your quiz.",
     "kind": "mockup",
     "rank": 6
   },
@@ -2723,7 +2723,7 @@
     "height": 784,
     "title": "AI Follow-Up Series",
     "alt": "AI follow-up series panel switched on, Mail connected with a verified From address and sender selected, Number of emails set to 7, and Email 1 on Day 0 with a written purpose and the beats the email must hit",
-    "caption": "Send each lead a personal AI email series through Mail.",
+    "caption": "Every lead gets a personalized AI email series sent through Mail.",
     "kind": "mockup",
     "rank": 7
   },
@@ -2734,7 +2734,7 @@
     "height": 784,
     "title": "Lead Capture Settings",
     "alt": "Lead Capture step with Capture Position choices Before Results (selected, highest conversion rate) and Before Starting, plus required Name and Email form fields and an Add Field button",
-    "caption": "Ask for the email right when they want their result.",
+    "caption": "Request the email address at the moment they want their result.",
     "kind": "screenshot",
     "rank": 10
   },
@@ -2745,7 +2745,7 @@
     "height": 784,
     "title": "All Leads",
     "alt": "Quiz All Leads page with a search bar and Filters button above Recent Submissions (page 1 of 25), listing leads with avatar initials, name, email, the quiz they took, a score badge and date",
-    "caption": "Every lead from every quiz in one searchable list.",
+    "caption": "All leads from all quizzes collected in one list you can search.",
     "kind": "mockup",
     "rank": 5
   },
@@ -2756,7 +2756,7 @@
     "height": 784,
     "title": "Live Quiz",
     "alt": "Public quiz 'What type of marketer are you?' in a bold yellow high-contrast theme showing Question 1 of 16, 'What's your biggest business challenge right now?', with four answer options and a Next button",
-    "caption": "A bold, mobile-ready quiz your visitors want to finish.",
+    "caption": "A bold, mobile-friendly quiz that your visitors want to complete.",
     "kind": "screenshot",
     "rank": 13
   },
@@ -2767,7 +2767,7 @@
     "height": 784,
     "title": "Results & Outcomes",
     "alt": "Results step using Rule-Based Logic with outcome cards 'You're a digital marketer', 'You are an e-commerce master', 'You're an affiliate marketer' and 'You are a coach or consultant', each with Logic and Design buttons",
-    "caption": "Send each person to the result that fits them.",
+    "caption": "Each person lands on the result that matches them.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -2778,7 +2778,7 @@
     "height": 784,
     "title": "Public Template Library",
     "alt": "Public Quiz templates page with Filter by Job chips (All 32, Lead Capture, Viral & Social, Support, Feedback, E-commerce, Education, Health & Wellness, B2B Professional) above template cards",
-    "caption": "Browse 32 starting points by the job you need done.",
+    "caption": "Search 32 starting points organized by the job you want done.",
     "kind": "screenshot",
     "rank": 16
   },
@@ -2789,7 +2789,7 @@
     "height": 784,
     "title": "Questions Editor",
     "alt": "Questions step listing five multiple-choice questions such as 'What's your biggest business challenge right now?' and 'What's this problem currently costing your business?' with answer chips, reorder arrows and a Questions/Flow Diagram toggle",
-    "caption": "Build and reorder questions with every answer in view.",
+    "caption": "Questions can be built and reordered with all answers shown.",
     "kind": "screenshot",
     "rank": 11
   },
@@ -2800,7 +2800,7 @@
     "height": 784,
     "title": "Quiz Analytics",
     "alt": "Quiz Analytics page for 'What type of marketer are you?' with a 30-day date range and Export CSV, a Conversion Funnel of 1,284 starts, 902 completions and 541 leads (30% and 40% drop-off, 70.2% completion, 60.0% opt-in, 42.1% overall conversion), an Activity Trends chart of rising daily starts and leads, and Outcome Distribution and Summary cards",
-    "caption": "Find exactly where people drop off.",
+    "caption": "Pinpoint where people drop off.",
     "kind": "mockup",
     "rank": 3,
     "featured": 3
@@ -2812,7 +2812,7 @@
     "height": 784,
     "title": "My Quizzes Library",
     "alt": "My Quizzes grid showing quiz cards with scoring type, leads and conversion tiles, and buttons for Design Results Page, Preview, Analytics, Leads, Share and Embed, and Edit Quiz",
-    "caption": "Every quiz, its leads, and its next step in one library.",
+    "caption": "Every quiz is in one library with its leads and what comes next.",
     "kind": "screenshot",
     "rank": 15
   },
@@ -2823,7 +2823,7 @@
     "height": 784,
     "title": "Results Page Designer",
     "alt": "Results Page Designer with the Add Elements panel beside a canvas using the quiz theme: a headline with the {name} merge tag, a subheadline with {score} and {max_score}, and a selected speedometer Score Display at 82% (82 / 100) with move and delete controls",
-    "caption": "Drag in scores, AI insights, video, and offers to build your results page.",
+    "caption": "Scores, AI insights, video, and offers can be dragged in to assemble your results page.",
     "kind": "mockup",
     "rank": 4,
     "featured": 4
@@ -2835,7 +2835,7 @@
     "height": 784,
     "title": "Share & Embed",
     "alt": "Share & Embed page for 'What type of marketer are you?' with a Direct Link card, an iframe Embed Code card and a Completion Webhook field",
-    "caption": "Share by link, embed anywhere, or post every result to your webhook.",
+    "caption": "Share with a link, embed it anywhere, or have each result posted to your webhook.",
     "kind": "screenshot",
     "rank": 12
   },
@@ -2846,7 +2846,7 @@
     "height": 784,
     "title": "Template Gallery",
     "alt": "Create Quiz step 'Choose Template' with Quiz/Survey type filter, category list (All Templates 32, Lead Capture & Funnels, Viral Social Media, Support & Onboarding, Feedback, E-commerce, Education, Health & Wellness) and template cards like Lead Qualifier Quiz and Product Match Quiz",
-    "caption": "Start from 32 proven quiz and survey templates.",
+    "caption": "Begin with 32 tested quiz and survey templates.",
     "kind": "screenshot",
     "rank": 1,
     "featured": 1
@@ -2858,7 +2858,7 @@
     "height": 784,
     "title": "Theme & Design",
     "alt": "Theme & Design step with a Theme Library of presets (The Converter, The Minimalist, The Influencer, Standard, Nature, Luxury) beside a Live Preview of a sample question in a bold high-contrast style",
-    "caption": "Pick a look and watch your quiz change live.",
+    "caption": "Choose a look and see your quiz change live.",
     "kind": "screenshot",
     "rank": 2,
     "featured": 2
@@ -2870,7 +2870,7 @@
     "height": 784,
     "title": "Campaign command center",
     "alt": "Pay campaign dashboard for The CRM Platform with Draft/Test/Live switcher set to Live, Marketplace toggle on, a stats strip showing $497.00 revenue over 30 days, 1 order, EPC and refund rate, and tiles for Campaign Configuration, Sales Funnels and Check Out.",
-    "caption": "Every campaign gets one hub: stats, funnels, checkout and partners in a single view.",
+    "caption": "Each campaign gets a single hub, combining stats, funnels, checkout, and partners.",
     "kind": "screenshot",
     "rank": 5,
     "featured": 1
@@ -2882,7 +2882,7 @@
     "height": 784,
     "title": "Campaigns overview",
     "alt": "Pay Campaigns page with summary cards (5 total, 3 active, 2 draft) and a grid of campaign cards including The CRM Platform, Demo Campaign and QA Test Campaign with Live, Draft, In Marketplace and Not listed badges.",
-    "caption": "See every campaign, its status and marketplace listing at a glance.",
+    "caption": "Check each campaign, its status, and its marketplace listing at a glance.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -2893,7 +2893,7 @@
     "height": 784,
     "title": "Checkout designer",
     "alt": "Pay Checkout Settings with the Colors tab open showing a Modern Blue theme and a grid of twelve gradient color swatches beside a live preview of the Complete Your Purchase checkout page.",
-    "caption": "Brand your checkout with themes, colors and a live preview.",
+    "caption": "Brand the checkout with themes and colors and watch a live preview.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -2904,7 +2904,7 @@
     "height": 784,
     "title": "Affiliate leaderboards",
     "alt": "Pay Leaderboards page for the The CRM Platform campaign listing six contests with funnel, date range (including an ongoing evergreen board), Active or Inactive status, a /leaderboard/ permalink, and edit, embed code, activate and delete actions.",
-    "caption": "Run dated or evergreen affiliate contests, each with its own public page and embed code.",
+    "caption": "Contests for affiliates, whether dated or evergreen, each get a public page and embed code.",
     "kind": "mockup",
     "rank": 2,
     "featured": 3
@@ -2916,7 +2916,7 @@
     "height": 784,
     "title": "Offer marketplace",
     "alt": "Pay Marketplace sorted by Gravity (High to Low) with category and billing-type filters and a grid of fictional offer cards, each showing price, commission percentage, vendor, gravity score, APS, AM EPC, conversion and refund rate, plus Details and Promote buttons.",
-    "caption": "Affiliates pick offers on real data: gravity, EPC, conversion and refund rate, before they promote.",
+    "caption": "Before promoting, affiliates weigh offers by real data: gravity, EPC, conversion, and refund rate.",
     "kind": "mockup",
     "rank": 3
   },
@@ -2927,7 +2927,7 @@
     "height": 784,
     "title": "Promo area assets",
     "alt": "Pay Promo Area Assets editor for the The CRM Platform Default flow with asset tabs showing counts (Swipes 6, Blog Reviews 3, Articles 4, Banners 9, Thank You Page Ads 2, Logout Page Ads 2, Social Media 8) and a Swipes list of a five-day email series, each with an on/off switch, subject line with merge tags, Active or Inactive badge, and edit and delete buttons.",
-    "caption": "Load a full launch kit once: swipes, banners, articles, ads and social posts, ready for every affiliate to copy.",
+    "caption": "One launch kit, loaded once, holds swipes, banners, articles, ads, and social posts for each affiliate to copy.",
     "kind": "mockup",
     "rank": 1,
     "featured": 2
@@ -2939,7 +2939,7 @@
     "height": 784,
     "title": "Sales Funnel Builder",
     "alt": "Pay Sales Funnel Builder canvas with a The CRM Platform main product node showing Courses fulfillment, affiliate entry URL, $497.00 one-time price, affiliate commission and active checkouts, connected to an END node.",
-    "caption": "Map your funnel visually, from main offer to upsells and checkout.",
+    "caption": "Lay out your funnel visually, from the main offer through upsells to checkout.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -2950,7 +2950,7 @@
     "height": 784,
     "title": "Sales Proof widget",
     "alt": "Pay Tools page Sales Proof tab showing the Sales Proof Widget settings with campaign and position selectors and a copyable script embed code.",
-    "caption": "Drop one line of code to show recent-buyer popups that build trust.",
+    "caption": "Customers who've just bought are shown in popups from a single line of code, which builds trust.",
     "kind": "screenshot",
     "rank": 10
   },
@@ -2961,7 +2961,7 @@
     "height": 784,
     "title": "Revenue analytics",
     "alt": "Pay Reports Analytics tab set to All Time showing $2,485.00 total revenue, 5 orders, 0.0% refund rate, $497.00 average order value, a Revenue Over Time line chart with spikes in late August and early September, and Top Products and Top Affiliates panels.",
-    "caption": "Track revenue over time and see which products and partners drive it.",
+    "caption": "Revenue over time is tracked, and you can tell which products and partners lead to it.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -2972,7 +2972,7 @@
     "height": 784,
     "title": "Vendor dashboard",
     "alt": "Pay vendor dashboard filtered to the last 30 days showing $497.00 revenue, 1 order, $466.68 net, 0 refunds, a latest sales table with one completed The CRM Platform order and a recent campaigns list.",
-    "caption": "Revenue, orders, net and refunds the moment you log in.",
+    "caption": "Revenue, orders, net, and refunds are there when you log in.",
     "kind": "screenshot",
     "rank": 11
   },
@@ -2983,7 +2983,7 @@
     "height": 784,
     "title": "Add Context Menu",
     "alt": "Chat composer with the plus menu open listing Upload images, Upload file and Use Brands above an existing webinar-bullets answer",
-    "caption": "Drop in files, images, or your Brands docs right inside the chat.",
+    "caption": "Files, images, and your Brands docs can be added from inside the chat.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -2994,7 +2994,7 @@
     "height": 784,
     "title": "Create Custom Assistant",
     "alt": "GPTs Personal mode Create Custom tab where the Assistant Helper answers a request for weeknight family dinners on a $150 weekly budget with a vegetarian child: it notes Meal Planning Assistant and Grocery List Builder come close, then shows a drafted Family Budget Meal Planner with a description, a web search note and a Yes, Create It button",
-    "caption": "Say what you need in one sentence. The helper checks existing assistants, drafts a new one, and creates it with one click.",
+    "caption": "Give the helper one sentence of need. It reviews current assistants, drafts a new one, and builds it on a click.",
     "kind": "mockup",
     "rank": 1,
     "featured": 2
@@ -3006,7 +3006,7 @@
     "height": 784,
     "title": "All Chats",
     "alt": "All Chats page with a search bar and saved conversations such as AI Coaching Platform Features, Overcoming Autopilot Life Patterns and Webinar Slide Preparation Request, each showing the GPT used, message count, preview snippet and time",
-    "caption": "Every chat saved and searchable, so you can pick up where you left off.",
+    "caption": "Chats are all kept and searchable, which lets you continue from where you left.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -3017,7 +3017,7 @@
     "height": 784,
     "title": "Find the Right GPT",
     "alt": "Find the Right GPT tab with the query 'webinar follow-up emails' returning suggestion chips and three matched cards: Webinar Outline Wizard, Webinar Conversion Formula and Webinar Replay Bullet Maker, plus a Create GPT Manually prompt",
-    "caption": "Describe the job in plain words and get matched to the right GPT.",
+    "caption": "Say what the job is in plain words, and you're matched to the GPT that fits.",
     "kind": "screenshot",
     "rank": 2,
     "featured": 1
@@ -3029,7 +3029,7 @@
     "height": 784,
     "title": "GPT Builder",
     "alt": "Edit GPT screen for BrandKit to DESIGN.md showing Basic Information fields for name, short and full description, and the start of System Instructions, with Back and Save Changes buttons",
-    "caption": "Build your own GPT with a name, a purpose, and your exact instructions.",
+    "caption": "A name, a purpose, and your own instructions are all it takes to build a GPT.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 4
@@ -3041,7 +3041,7 @@
     "height": 784,
     "title": "Knowledge and Capabilities",
     "alt": "GPT builder lower section showing Use Brands, a knowledge file upload area with one attached file DESIGN MD spec.md, and Capabilities cards for Web Search, Image Generation and an enabled Code Interpreter and Data Analysis",
-    "caption": "Give your GPT your files and switch on web search, images, or code.",
+    "caption": "Your files go to your GPT, and you can enable web search, images, or code.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -3052,7 +3052,7 @@
     "height": 784,
     "title": "GPT Chat",
     "alt": "Webinar Replay Bullet Maker chat showing a timestamped list of persuasive webinar bullets with bold highlights, the Chat History sidebar listing saved conversations with message counts, and a message box with credit balance",
-    "caption": "Real, formatted answers from a GPT that already knows the job.",
+    "caption": "A GPT that has the job down gives you answers that are real and well formatted.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -3063,7 +3063,7 @@
     "height": 784,
     "title": "GPT Library",
     "alt": "GPTs GPT Tools page in grid view showing Browse GPTs and Find the Right GPT tabs, search and filter bar, stat tiles reading 47 Available and 47 Official GPTs, and Official-ribboned cards for Better Blog Post and Better Bullets with Start Chat buttons",
-    "caption": "47 ready-made AI specialists, each already trained for one job.",
+    "caption": "47 AI specialists are built and trained, one job apiece.",
     "kind": "screenshot",
     "rank": 5
   },
@@ -3074,7 +3074,7 @@
     "height": 784,
     "title": "GPT Library - List View",
     "alt": "GPTs library in list view with eight GPT rows including Better Blog Post, Brand In A Box, BrandKit to DESIGN.md, Business Compliance Research Assistant and Checkout Page and Order Page Maker Pro, each with category tag, capability badges like Web Search and Code Interpreter, and a Start Chat button",
-    "caption": "Scan every tool, its category, and its superpowers in one list.",
+    "caption": "A single list lets you scan each tool along with its category and superpowers.",
     "kind": "screenshot",
     "rank": 10
   },
@@ -3085,7 +3085,7 @@
     "height": 784,
     "title": "Personal Library Categories",
     "alt": "GPTs in Personal mode showing Browse Assistants with ten life-area tiles such as Parents and Kids, Caregivers and Aging Parents, Retirees, Pet Owners, First-Time Homebuyers, Students and Legal, each with an assistant count, and a Show all 56 button",
-    "caption": "56 personal assistants for everyday life, sorted by what you're going through.",
+    "caption": "56 personal assistants for daily life, grouped by what you're dealing with.",
     "kind": "screenshot",
     "rank": 3,
     "featured": 3
@@ -3097,7 +3097,7 @@
     "height": 784,
     "title": "In-App User Guide",
     "alt": "GPTs User Guide page with a purple header, section tabs from Getting Started to Tips and Help, and a Welcome to GPTs panel explaining what GPTs is",
-    "caption": "Step-by-step help lives right inside the app.",
+    "caption": "Help with each step lives inside the app.",
     "kind": "screenshot",
     "rank": 11
   },
@@ -3108,7 +3108,7 @@
     "height": 784,
     "title": "Cookie banner editor",
     "alt": "Edit Cookie Template dialog with Live Preview on, desktop/tablet/phone toggles, template name Acme, a design picker showing Gradient Banner (selected), Clean Minimal, Dark Modern and Green Accent, fields for cookie message and button labels, position and alignment, and a live banner preview at the bottom",
-    "caption": "Design your cookie banner and watch it update live as you edit.",
+    "caption": "Edits to your cookie banner show up live as you design it.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 4
@@ -3120,7 +3120,7 @@
     "height": 784,
     "title": "Dashboard",
     "alt": "Terms Docs dashboard with four quick-action cards (Create Document, Website Profile, Cookie Banner, Template Library), stat cards showing 14 total documents, 14 published, 0 drafts and 3 website profiles, and a Recent Documents list starting with Terms of Service - Courses",
-    "caption": "See every policy you have live, across every site, in one glance.",
+    "caption": "All the policies you have live, on every site, show up together.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -3131,7 +3131,7 @@
     "height": 784,
     "title": "Download in six formats",
     "alt": "Download menu open on a Terms of Service - Courses card listing PDF Document, Word Document (.docx), HTML File, Markdown (.md), Rich Text (.rtf) and Plain Text (.txt)",
-    "caption": "Download any policy as PDF, Word, HTML, Markdown, RTF or plain text.",
+    "caption": "Policies can be downloaded in PDF, Word, HTML, Markdown, RTF, or plain text.",
     "kind": "screenshot",
     "rank": 5
   },
@@ -3142,7 +3142,7 @@
     "height": 784,
     "title": "Rich text document editor",
     "alt": "Rich text editor open on Privacy Policy - The CRM Platform with a formatting toolbar (bold, italic, headings, lists, link, undo, Show Suggestions), a Saved status, and the policy text for [Company Name], LLC with effective date and policy URLs",
-    "caption": "Edit any policy in the browser. Changes save automatically.",
+    "caption": "Edit any policy in your browser. Changes save on their own.",
     "kind": "screenshot",
     "rank": 2,
     "featured": 2
@@ -3154,7 +3154,7 @@
     "height": 784,
     "title": "Embed code",
     "alt": "Embed Code dialog showing an HTML iframe embed code and a direct link for a Terms Docs document, Copy HTML Code and Copy Direct Link buttons, an 'I read the disclaimer' checkbox and a Click for Instructions button",
-    "caption": "Paste one embed code and your policy stays up to date on your site.",
+    "caption": "One embed code is all your site needs for the policy to remain up to date.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -3165,7 +3165,7 @@
     "height": 784,
     "title": "Generate a legal document",
     "alt": "Generate Legal Document dialog showing nine document types as buttons: Privacy Policy (selected), Terms of Service, Cookie Policy, GDPR Policy, Refund Policy, Affiliate Agreement, Disclaimer, EULA and DMCA Policy, with a Generate Document button",
-    "caption": "Pick a document type and Terms Docs fills it in with your business details.",
+    "caption": "Terms Docs completes the document you pick with your business details.",
     "kind": "screenshot",
     "rank": 1,
     "featured": 1
@@ -3177,7 +3177,7 @@
     "height": 784,
     "title": "Template Library",
     "alt": "Template Library grid of legal templates including Privacy Policy, Terms of Service, Cookie Policy, GDPR Privacy Notice, Refund Policy, Affiliate Agreement, Disclaimer, End User License Agreement and DMCA Policy, each with category tags, Preview and Create Document buttons",
-    "caption": "Nine ready-made legal templates, one click from a finished page.",
+    "caption": "Nine ready-made legal templates, each a click from a finished page.",
     "kind": "screenshot",
     "rank": 3,
     "featured": 3
@@ -3189,7 +3189,7 @@
     "height": 784,
     "title": "Template preview",
     "alt": "Preview: Privacy Policy dialog showing the template with a last-updated date, a quick summary, and a Data Controller Information section with bracketed placeholders like [Company Name] and [Company Address]",
-    "caption": "Read the full template before you create a document.",
+    "caption": "Read every word of the template ahead of creating a document.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -3200,7 +3200,7 @@
     "height": 784,
     "title": "Add New Video",
     "alt": "Add New Video panel with a pasted YouTube link verified by a green check, the title and description filled in, category Webinars and subcategory Replays, Published on, beside a live Editor View preview of the video thumbnail with a Click for Sound badge, play button, and branded indigo control bar",
-    "caption": "Paste a YouTube link and see your branded player before you save.",
+    "caption": "Your branded player appears after you paste a YouTube link, before saving.",
     "kind": "mockup",
     "rank": 3,
     "featured": 3
@@ -3212,7 +3212,7 @@
     "height": 784,
     "title": "Click for Sound and Play Button",
     "alt": "Overlays and Prompts settings with Show Click for Sound on and six badge designs (Speaker Icon, Muted Speaker, Click for Sound, Tap to Play, Click to Play, Unmute), Tada animation, beside a purple-themed player preview",
-    "caption": "Turn silent autoplay into sound-on viewers.",
+    "caption": "Convert silent autoplay into viewers with sound on.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -3223,7 +3223,7 @@
     "height": 784,
     "title": "Default Player Settings",
     "alt": "Settings page Appearance tab with brand primary color #0f766e, secondary color #5eead4, an uploaded Northwind Growth Co. logo as the default watermark, and watermark position Bottom Right",
-    "caption": "Set your brand colors and watermark once for every new video.",
+    "caption": "New videos all inherit the brand colors and watermark you set once.",
     "kind": "mockup",
     "rank": 5,
     "featured": 4
@@ -3235,7 +3235,7 @@
     "height": 784,
     "title": "Edit Video Panel with Live Preview",
     "alt": "Edit Video panel with a live YouTube-themed red player preview showing a Click for Sound badge beside Player Settings, with Theme and Colors open to the Default, YouTube, Vimeo, Wistia, and Custom presets",
-    "caption": "Brand your player and watch the preview update live.",
+    "caption": "Brand your player and see the preview update live.",
     "kind": "screenshot",
     "rank": 1,
     "featured": 1
@@ -3247,7 +3247,7 @@
     "height": 784,
     "title": "Leads List",
     "alt": "Leads page showing 1,284 total leads from 7 videos, and a Lead List table of email, first name, last name, source video, and capture date, with search, video filter, sort, and Export CSV controls",
-    "caption": "Every opt-in from your videos in one list, tagged with the video that won it.",
+    "caption": "All opt-ins from your videos appear together, each labeled with the video that captured it.",
     "kind": "mockup",
     "rank": 4
   },
@@ -3258,7 +3258,7 @@
     "height": 784,
     "title": "Performance Center",
     "alt": "Analytics dashboard with stat tiles for 8,788 views, 3,203 unique viewers, 447 plays and a 5.1% play rate above a 30-day traffic-over-time area chart",
-    "caption": "See views, viewers, and plays across your whole library at a glance.",
+    "caption": "Views, viewers, and plays for the whole library appear at a glance.",
     "kind": "screenshot",
     "rank": 2,
     "featured": 2
@@ -3270,7 +3270,7 @@
     "height": 784,
     "title": "Share and Embed",
     "alt": "Share and Embed tab with the Publish Video toggle on, a public videoplayer.gg watch URL, an iframe embed code box, and the original YouTube URL, each with copy and open buttons",
-    "caption": "Publish, copy a link or embed code, and go live.",
+    "caption": "Publish, then copy the link or embed code, and you're live.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -3281,7 +3281,7 @@
     "height": 784,
     "title": "Video Library Grid",
     "alt": "Video All Videos page showing 20 videos as a grid of custom thumbnail cards, each with a green Published badge, category tag, and view and unique-viewer counts",
-    "caption": "Every video, branded and organized in one library.",
+    "caption": "Videos sit organized and branded in one library.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -3292,7 +3292,7 @@
     "height": 784,
     "title": "Revenue tracking",
     "alt": "Webinar Analytics, Monetization tab: tracked revenue 297 USD, EPC 148.5 USD per click, EPA 9.28 USD per attendee, 50% conversion rate, and a conversion postbacks table with one live order.",
-    "caption": "Know exactly what every click and every attendee earns you.",
+    "caption": "Learn exactly what each click and each attendee earns you.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -3303,7 +3303,7 @@
     "height": 784,
     "title": "Engagement insights",
     "alt": "Webinar Analytics, Insights tab: totals of 98 registrations, 32 live attendees and 1 replay attendee; ring gauges for attended full webinar 3.1%, chatted 12.5%, clicked offer live 3.1% and replay 100%; watch-time cards and a poll results bar chart.",
-    "caption": "See who stayed, who chatted and who clicked, all in one place.",
+    "caption": "Who stayed, who chatted, and who clicked is all visible together.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -3314,7 +3314,7 @@
     "height": 784,
     "title": "Control Center",
     "alt": "Webinar Control Center for Grow to 7 Figures with Automated Webinars, moderating as Sam Ortiz with 186 connected on the 7:00 PM session with 412 registered: an amber Awaiting moderation queue with two messages and Accept, Accept as script and Reject buttons, a live chat stream with Q badges, a private moderator reply, and a hovered question showing edit, switch, mark answered, reply, shadow-ban and delete actions, canned-response chips, and a private reply being composed.",
-    "caption": "Moderate chat, approve messages and answer questions live from one screen.",
+    "caption": "Chat moderation, message approval, and live Q&A all happen on a single screen.",
     "kind": "mockup",
     "rank": 2,
     "featured": 2
@@ -3326,7 +3326,7 @@
     "height": 784,
     "title": "Home dashboard",
     "alt": "Webinar home dashboard greeting 'Welcome back, Dana' with totals of 9847 registrants and 21392 visitors, and 30-day activity area charts for registrants and visitors trending upward from late August to September 28, with a tooltip showing 269 registrants on 2026-09-21.",
-    "caption": "Your registrants, visitors and 30-day trend at a glance the moment you sign in.",
+    "caption": "On sign-in you get registrants, visitors, and the 30-day trend straight away.",
     "kind": "mockup",
     "rank": 3,
     "featured": 3
@@ -3338,7 +3338,7 @@
     "height": 784,
     "title": "Scripted live chat",
     "alt": "Webinar webinar setup, Engage step, Live Chat tab: a form to add timed chat lines above a list of scripted messages from Marcus, Priya, Host Team, Dana, Leo and Sofia with timestamps from 00:00:15 to 00:01:50, plus Import CSV and Export CSV buttons.",
-    "caption": "Script a lively chat that plays at exact timestamps, so every session feels live.",
+    "caption": "Chat can be scripted to play at exact timestamps, giving every session a live feel.",
     "kind": "screenshot",
     "rank": 1,
     "featured": 1
@@ -3350,7 +3350,7 @@
     "height": 784,
     "title": "Timed offers",
     "alt": "Webinar Engage step, Offers tab: form with offer name, headline, show-at and hide-at times, button text, offer link and toggles for price, urgency countdown and in-chat display, with a saved Founders Deal offer showing from 00:03:00 to the end.",
-    "caption": "Drop your offer at the perfect moment, with urgency countdowns built in.",
+    "caption": "Place your offer at the ideal moment, with urgency countdowns included.",
     "kind": "screenshot",
     "rank": 4,
     "featured": 4
@@ -3362,7 +3362,7 @@
     "height": 784,
     "title": "My Webinars",
     "alt": "Webinar Webinars list with totals of 6 webinars, 5 published and 9847 registrants, sorted by Most Registrants, showing cards with featured images for Grow to 7 Figures with Automated Webinars (3408 registrants), The 90-Day Client Acquisition Blueprint (2716) and Evergreen Funnel Masterclass (1954), each marked Published and Setup complete with Links and Edit buttons, plus a second row including a Draft.",
-    "caption": "Every webinar, its status and signups, in one clean view.",
+    "caption": "Each webinar, its status, and its signups in one clean view.",
     "kind": "mockup",
     "rank": 5
   },
@@ -3373,7 +3373,7 @@
     "height": 784,
     "title": "Registration page",
     "alt": "Webinar hosted registration page for Demo Webinar with presenter avatars for Demo Moderator and [Owner Name], a 'Happening now, join in progress' banner, a Register now button and an upcoming sessions list with a timezone picker.",
-    "caption": "A ready-to-go signup page with live sessions and local times.",
+    "caption": "A ready signup page showing live sessions and local times.",
     "kind": "screenshot",
     "rank": 10
   },
@@ -3384,7 +3384,7 @@
     "height": 784,
     "title": "Evergreen scheduling",
     "alt": "Webinar Schedule step with Recurring selected: repeats every week on every day at 11:00 AM, America/New York timezone, start and end date fields, and a never-ending schedule toggle switched on.",
-    "caption": "Set it once and sessions keep running on autopilot, forever.",
+    "caption": "Configure it one time and sessions continue on autopilot indefinitely.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -3395,7 +3395,7 @@
     "height": 784,
     "title": "11-step webinar setup",
     "alt": "Webinar Webinar setup wizard with an 11-step sidebar (Details, Video, Presenters, Schedule, Engage, Notifications, Integrations, Post Webinar, Pages, Customizations, Links and Publish), all checked, and the Details step showing title, description, language and featured image upload.",
-    "caption": "A guided 11-step setup takes you from idea to live webinar.",
+    "caption": "A guided 11-step setup leads from an idea to a live webinar.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -3406,7 +3406,7 @@
     "height": 784,
     "title": "Outbox review screen",
     "alt": "Outreach Agent Outbox showing a first email to Taylor Chen at Harbor HVAC for review, the queue of waiting emails on the left, and the lead, the checked address and the findings used on the right, with Approve, Edit and Reject buttons",
-    "caption": "One email at a time, with the findings it used beside it.",
+    "caption": "One email per screen, with the findings it relied on beside it.",
     "kind": "screenshot",
     "rank": 1,
     "featured": true
@@ -3418,7 +3418,7 @@
     "height": 784,
     "title": "Draft with its real footer",
     "alt": "Outbox draft for Taylor Chen with the opt-out line, sender name, company and postal address shown under the email body exactly as they will be sent",
-    "caption": "The footer shows exactly as it will be sent.",
+    "caption": "The footer appears exactly as it will go out.",
     "kind": "screenshot",
     "rank": 2
   },
@@ -3429,7 +3429,7 @@
     "height": 784,
     "title": "Today",
     "alt": "Today page with leads added, emails sent, conversations and waiting-on-you counts and 14-day trend lines, a list of what needs a decision, and a panel explaining that the agent is waiting for quiet hours to end",
-    "caption": "What the agent did, and what is waiting on you.",
+    "caption": "What the agent did, and what's waiting for you.",
     "kind": "screenshot",
     "rank": 3,
     "featured": true
@@ -3441,7 +3441,7 @@
     "height": 784,
     "title": "Conversation that needs you",
     "alt": "Conversation with Quinn Rivera at Bluebird Dental marked Needs you because the reply asks about a contract, with the sent first email, the reply, a stage picker and a Hand back to the agent button",
-    "caption": "Contract questions come to you, with nothing sent.",
+    "caption": "Contract questions reach you, and nothing is sent.",
     "kind": "screenshot",
     "rank": 4,
     "featured": true
@@ -3453,7 +3453,7 @@
     "height": 784,
     "title": "Leads",
     "alt": "Leads table listing people and companies with verified and risky address badges, statuses such as waiting to be written, emailed, replied and blocked do-not-contact, finding counts and campaigns",
-    "caption": "Every lead, with its address check and status.",
+    "caption": "Each lead appears with its address check and status.",
     "kind": "screenshot",
     "rank": 5
   },
@@ -3464,7 +3464,7 @@
     "height": 784,
     "title": "Lead page",
     "alt": "Lead page for Sam Chen at Harbor HVAC showing an opted-out notice, two Lead Finder findings with evidence links, the recorded opt-out reply, and contact details with a verified address",
-    "caption": "The findings the email can use, and why a lead is not emailed.",
+    "caption": "The findings the email can draw on, and the reason a lead isn't emailed.",
     "kind": "screenshot",
     "rank": 6
   },
@@ -3475,7 +3475,7 @@
     "height": 784,
     "title": "Your offer",
     "alt": "Your company page on the Offer tab with the current free offer, a box to change it, and offer ideas built from findings on the leads",
-    "caption": "One free offer, worded by you.",
+    "caption": "A single free offer, worded by you.",
     "kind": "screenshot",
     "rank": 7
   },
@@ -3486,7 +3486,7 @@
     "height": 784,
     "title": "What the agent knows about you",
     "alt": "Your company training fields for what you sell, who buys it, what it does for them, pricing and the problems it solves, filled in for a sample booking software company",
-    "caption": "The writer only knows what you teach it.",
+    "caption": "The writer knows only what you teach it.",
     "kind": "screenshot",
     "rank": 8
   },
@@ -3497,7 +3497,7 @@
     "height": 784,
     "title": "Campaigns",
     "alt": "Campaigns list with lead, waiting, emailing, sent, replies and interested counts for two sample campaigns, and writing settings for fit score, risky addresses and website findings",
-    "caption": "Each campaign, who it goes to and how it is doing.",
+    "caption": "Each campaign, its audience, and how it's performing.",
     "kind": "screenshot",
     "rank": 9
   },
@@ -3508,7 +3508,7 @@
     "height": 784,
     "title": "Campaign settings",
     "alt": "Trades in Texas campaign with lead, sent, reply and opt-out counts, sequence settings for follow-up days and first-email-only, and checkboxes for the mailboxes it sends from",
-    "caption": "Choose the follow-up timing and which mailboxes send.",
+    "caption": "Pick the follow-up timing and the mailboxes that send.",
     "kind": "screenshot",
     "rank": 10
   },
@@ -3519,7 +3519,7 @@
     "height": 784,
     "title": "Mailboxes",
     "alt": "Two connected sending mailboxes on example domains, each showing sent today, daily limit, warmup day, readiness and buttons to test, pause, edit or remove",
-    "caption": "Each mailbox with its limit, warmup and readiness.",
+    "caption": "Every mailbox shows its limit, warmup, and readiness.",
     "kind": "screenshot",
     "rank": 11
   },
@@ -3530,7 +3530,7 @@
     "height": 784,
     "title": "Readiness check",
     "alt": "Readiness check for a sending domain listing SPF, DKIM, MX, domain age, blocklist and bounce rate passes, a missing DMARC record, and a Not ready badge",
-    "caption": "SPF, DKIM, DMARC and more, checked before real volume.",
+    "caption": "Before real volume goes out, SPF, DKIM, DMARC, and other checks run.",
     "kind": "screenshot",
     "rank": 12
   },
@@ -3541,7 +3541,7 @@
     "height": 784,
     "title": "Approval or autopilot",
     "alt": "Sending settings with bounce pause rules, per-mailbox totals for today, and the Approval or autopilot section showing approval mode on and a box to type autopilot",
-    "caption": "Every email waits for you until you type autopilot.",
+    "caption": "Each email holds until you type autopilot.",
     "kind": "screenshot",
     "rank": 13
   },
@@ -3552,7 +3552,7 @@
     "height": 784,
     "title": "Compliance",
     "alt": "Compliance settings with the You are the sender confirmation, the opt-out line and the postal address used in the footer of every cold email",
-    "caption": "You are the sender. The app adds the footer.",
+    "caption": "The sender is you, and the app puts in the footer.",
     "kind": "screenshot",
     "rank": 15
   },
@@ -3563,7 +3563,7 @@
     "height": 784,
     "title": "Activity",
     "alt": "Activity log filtered to the last 30 days, with entries for writing a sequence, approving a first email and sorting a reply as interested, each with its reason",
-    "caption": "Everything the agent and your team did, and why.",
+    "caption": "Everything done by the agent and your team appears with the reasoning.",
     "kind": "screenshot",
     "rank": 16
   },
@@ -3574,7 +3574,7 @@
     "height": 784,
     "title": "Usage",
     "alt": "Usage page with today's AI budget, 30-day task and token totals, a bar chart by day and a breakdown by task",
-    "caption": "How much AI work the agent did, and on what.",
+    "caption": "The AI work the agent did is counted, along with what it covered.",
     "kind": "screenshot",
     "rank": 17
   }

@@ -7,209 +7,209 @@
 
 module.exports = {
   "/integrations-and-automations/": {
-    heading: "Ten The CRM Platform apps now connect through Zapier.",
-    intro: "Build Zapier workflows around Mail, Pay, Courses, CRM, Webinar, Quiz, Calendar, Store, Invoices, and Video. Your products and workspaces appear automatically.",
+    heading: "Zapier now links to ten The CRM Platform apps.",
+    intro: "Set up Zapier workflows that run on Mail, Pay, Courses, CRM, Webinar, Quiz, Calendar, Store, Invoices, and Video. Your products and workspaces show up on their own.",
     items: [
-      { title: "Start from real business moments", body: "Trigger Zaps from purchases, bookings, webinar attendance, completed quizzes, paid invoices, captured leads, and video engagement." },
-      { title: "Act inside The CRM Platform apps", body: "Organize contacts, move leads, grant course access, register webinar attendees, and create invoices from the tools you already use." },
-      { title: "Mail listens to the whole suite", body: "Mail automations can start from activity in CRM, Webinar, Quiz, Calendar, Store, Invoices, Video, Pay, and Courses.", link: { href: "/mail/", label: "See Mail" } },
-      { title: "Sell courses on any checkout", body: "Courses access webhooks connect plans to any checkout.", link: { href: "/courses/", label: "See Courses" } },
-      { title: "Connect your chatbot anywhere", body: "Every ChatAgent chatbot and help center has a developer connection for voice agents, phone systems, support desks, and custom apps.", link: { href: "/chatagent/", label: "See ChatAgent" } },
-      { title: "Send campaign assets out", body: "Campaigns can prepare actions in apps connected through Composio, such as Google Docs, Notion, or X, for an owner to approve.", link: { href: "/campaigns/", label: "See Campaigns" } }
+      { title: "Begin with moments that matter", body: "Fire a Zap when someone buys, books, attends a webinar, finishes a quiz, pays an invoice, becomes a lead, or watches a video." },
+      { title: "Take action inside the apps", body: "Sort contacts, advance leads, give out course access, sign up webinar guests, and issue invoices without leaving the tools you already use." },
+      { title: "Mail hears the entire suite", body: "Mail automations can kick off from anything that happens in CRM, Webinar, Quiz, Calendar, Store, Invoices, Video, Pay, and Courses.", link: { href: "/mail/", label: "See Mail" } },
+      { title: "Use any checkout for courses", body: "Access webhooks in Courses tie each plan to whichever checkout you prefer.", link: { href: "/courses/", label: "See Courses" } },
+      { title: "Plug your chatbot in anywhere", body: "Each ChatAgent chatbot and help center comes with a developer connection for voice agents, phone systems, support desks, and custom apps.", link: { href: "/chatagent/", label: "See ChatAgent" } },
+      { title: "Push campaign assets elsewhere", body: "Through Composio, Campaigns can line up actions in connected apps like Google Docs, Notion, or X, which an owner then approves.", link: { href: "/campaigns/", label: "See Campaigns" } }
     ]
   },
   "/campaigns/": {
-    heading: "Your AI team got faster and sharper.",
-    intro: "New ways to turn customer research into campaigns, and to put finished work where you use it.",
+    heading: "Your AI team is quicker and more precise.",
+    intro: "Fresh options for turning customer research into campaigns and for sending the finished work to the apps you rely on.",
     items: [
-      { title: "Up to 10 jobs at once", body: "Alex now runs independent jobs side by side. Pages, emails, funnels, ads, and social content no longer wait in line, while ordered work like wireframe, copy, and design still happens in sequence." },
-      { title: "Ideal client profiles your way", body: "Create 1, 2, 4, 6, or 8 profiles. Let AI pick each audience or direct it yourself, add another profile later, upload one as Markdown, or bring in the profiles linked to your Brands Brand Kit." },
-      { title: "ICP Campaign Workspace", body: "Turn one profile into 4P hooks, then into editable drafts across 12 formats: emails, affiliate swipes, YouTube scripts, short-form video, social ads, landing pages, VSL hooks, webinar big ideas, lead magnets, course lessons, and radio or TV concepts." },
-      { title: "Send assets to your connected apps", body: "A new Connected Apps tab lets you ask your agent to organize emails in Google Docs, save content in Notion, or prepare an X post. An owner or admin approves the plan before anything goes out." },
-      { title: "A newer, faster AI engine", body: "Alex and the specialist team run on our newest AI engine for faster, more consistent output, with automatic failover if a connection becomes unavailable." }
+      { title: "Ten jobs in parallel", body: "Alex can now handle separate jobs simultaneously. Pages, emails, funnels, ads, and social posts stop queuing behind each other, while dependent steps such as wireframe, copy, and design still run in order." },
+      { title: "Choose how you build ideal client profiles", body: "Make 1, 2, 4, 6, or 8 profiles. Have AI select every audience or steer it yourself, add a profile afterward, upload one as Markdown, or pull in the profiles tied to your Brands Brand Kit." },
+      { title: "ICP Campaign Workspace", body: "Convert a single profile into 4P hooks and then into editable drafts in 12 formats: emails, affiliate swipes, YouTube scripts, short-form video, social ads, landing pages, VSL hooks, webinar big ideas, lead magnets, course lessons, and radio or TV concepts." },
+      { title: "Hand assets to your connected apps", body: "The new Connected Apps tab lets your agent arrange emails in Google Docs, store content in Notion, or line up an X post. Nothing is sent until an owner or admin signs off on the plan." },
+      { title: "A newer AI engine with more speed", body: "Alex and the specialist team now use our latest AI engine, which gives quicker and steadier results and switches over automatically if a connection drops." }
     ]
   },
   "/pages/": {
-    heading: "Bring your sites. Build whole websites. Fewer steps.",
-    intro: "Recent Pages updates let you import the sites you already have, build a whole website in one request, and start from a bigger library.",
+    heading: "Import your sites. Build full websites. Skip steps.",
+    intro: "Recent Pages changes let you bring in the sites you already own, create an entire website from one request, and start from a larger library.",
     items: [
-      { title: "Import your existing sites", body: "Bring a site from another page builder into Pages in a few clicks. Choose the pages or funnel folders you want, and they arrive looking the same and much lighter, with their images copied over." },
-      { title: "Build a whole website in one request", body: "Describe the site in chat and the AI builds every page, with one header and footer shared across all of them. Click anything to fine-tune it, then publish to your own address." },
-      { title: "A much larger template library", body: "Browse complete website templates, funnels, single pages, and thousands of blocks. Designs arrive in their original form, and the AI can rewrite the copy or adapt the layout for your offer." },
-      { title: "Buttons that open popups", body: "Point any button at a popup with a contact form, signup form, or any HTML, script, or iframe embed. Several buttons can share one popup, and visitors never leave the page." },
-      { title: "Update many pages in one request", body: "With SuperPowers, ask the agent to fix headers, footers, navigation, mobile layout, SEO, or AEO across several pages at once. Review every change before it saves; publishing stays separate." },
-      { title: "AI that sees your references", body: "Upload a screenshot or visual reference and the AI uses it while it builds, so your layout and style ideas carry into the page." }
+      { title: "Bring in sites you already have", body: "Move a site from a different page builder into Pages with a few clicks. Pick the pages or funnel folders to keep, and they land looking the same, far lighter, with their images copied across." },
+      { title: "One request builds the whole site", body: "Tell the chat what the site should be and the AI creates every page, all sharing a single header and footer. Click any element to adjust it, then publish to your own address." },
+      { title: "A far bigger template library", body: "Look through full website templates, funnels, individual pages, and thousands of blocks. Designs come in as originally made, and the AI can rework the copy or reshape the layout to fit your offer." },
+      { title: "Buttons that launch popups", body: "Link any button to a popup holding a contact form, a signup form, or any HTML, script, or iframe embed. Multiple buttons can use the same popup, and visitors stay on the page." },
+      { title: "Edit many pages with one ask", body: "Using SuperPowers, tell the agent to repair headers, footers, navigation, mobile layout, SEO, or AEO on several pages together. You look over each change before it is saved, and publishing is a separate step." },
+      { title: "AI that works from your references", body: "Add a screenshot or other visual reference, and the AI draws on it as it builds, carrying your layout and style ideas into the page." }
     ]
   },
   "/courses/": {
-    heading: "Teach, certify, and sell with less busywork.",
-    intro: "Courses added certification, drip scheduling, outside checkouts, and a course you can talk to.",
+    heading: "Teach, certify, and sell without the grunt work.",
+    intro: "Courses now offers certification, drip scheduling, third-party checkouts, and a course you can chat with.",
     items: [
-      { title: "AI certification builder", body: "Generate quiz questions from your lessons and YouTube transcripts, set passing scores, time and attempt limits, and award verifiable certifications learners can share with a public link. You approve every question." },
-      { title: "Drip content", body: "Release a course, module, or lesson immediately, after days or weeks, on a set date, after members finish something else, or only for selected plans. Choose what members see before it opens." },
-      { title: "Sell on any checkout", body: "Connect each plan to any platform with an access webhook. Purchases, renewals, cancellations, and refunds update access automatically." },
-      { title: "Chat with your course", body: "Learners ask questions about the whole course or the lesson they are on. The Course Guide answers from your lessons, summaries, and transcripts, with references." },
-      { title: "Your own domain and branding", body: "Put your community on its own domain or subdomain with a guided setup, then personalize the sign-in page members see." },
-      { title: "12 learner languages", body: "Learners choose from 12 interface languages for navigation, progress, lesson controls, transcripts, and quizzes. Your course content stays exactly as you wrote it." },
-      { title: "Public, unlisted, or private", body: "Choose who can find each course. Unlisted courses open by direct link; private courses stay with current students and managers." },
-      { title: "AI lesson tools", body: "Create explanations, checklists, FAQs, and reflection questions from a lesson, generate a module of 1 to 10 lessons, or build an AI quiz, then edit before anything is added." },
-      { title: "A livelier community", body: "Polls, drafts, scheduled posts, pinned posts, @mentions, GIPHY, a welcome or VSL video on your public page, and targeted broadcasts you can send now or schedule." }
+      { title: "AI certification builder", body: "Turn your lessons and YouTube transcripts into quiz questions, choose passing scores plus time and attempt limits, and issue verifiable certifications that learners can share through a public link. Every question needs your approval." },
+      { title: "Drip content", body: "Unlock a course, module, or lesson right away, after a number of days or weeks, on a chosen date, once members complete something else, or just for certain plans. Decide what members can see before it opens." },
+      { title: "Sell through any checkout", body: "Link every plan to any platform using an access webhook. Access updates by itself when someone purchases, renews, cancels, or gets a refund." },
+      { title: "Talk to your course", body: "Learners can put questions about the full course or the current lesson. The Course Guide replies using your lessons, summaries, and transcripts, and cites its sources." },
+      { title: "Your domain, your branding", body: "Host your community on a separate domain or subdomain through a guided setup, and customize the sign-in page that members land on." },
+      { title: "12 languages for learners", body: "Learners can pick from 12 interface languages covering navigation, progress, lesson controls, transcripts, and quizzes. The course content itself stays word for word as you wrote it." },
+      { title: "Public, unlisted, or private", body: "Decide who is able to discover each course. Unlisted courses are reached by direct link, and private courses are limited to current students and managers." },
+      { title: "AI lesson tools", body: "From any lesson, produce explanations, checklists, FAQs, and reflection questions, generate a module with 1 to 10 lessons, or create an AI quiz, and edit everything before it gets added." },
+      { title: "A more active community", body: "Polls, drafts, scheduled and pinned posts, @mentions, GIPHY, a welcome or VSL video on your public page, and targeted broadcasts that go out immediately or at a set time." }
     ]
   },
   "/mail/": {
-    heading: "Automations that follow the whole customer journey.",
-    intro: "Mail now listens to your other The CRM Platform products and shares customer details with your CRM.",
+    heading: "Automations that track the full customer journey.",
+    intro: "Mail now responds to your other The CRM Platform products and passes customer details along to your CRM.",
     items: [
-      { title: "Triggers from across the suite", body: "Start automations from CRM, Webinar, Quiz, Calendar, Store, Invoices, Video, Pay, and Courses: a booking, purchase, webinar, quiz, invoice, video, or deal." },
-      { title: "Conditions in plain language", body: "Choose the product first, then pick Has or Does not have, Did or Did not, Is or Is not. You only see the apps included with your account." },
-      { title: "Sync with CRM", body: "Choose contacts by list, tag, segment, pipeline, or stage and preview before syncing. Five ready recipes turn form fills and clicks into opportunities and start follow-up when deals change or close." },
-      { title: "Smart Forms", body: "Build registrations, applications, intake, and service requests from ten templates, with file uploads, multi-step logic, response views, and spreadsheet export.", link: { href: "/features/smart-forms/", label: "See Smart Forms" } }
+      { title: "Triggers from every corner of the suite", body: "Kick off automations from CRM, Webinar, Quiz, Calendar, Store, Invoices, Video, Pay, and Courses, whether it is a booking, a purchase, a webinar, a quiz, an invoice, a video, or a deal." },
+      { title: "Plain-language conditions", body: "Start by picking the product, then select Has or Does not have, Did or Did not, Is or Is not. Only the apps that come with your account are shown." },
+      { title: "Sync with CRM", body: "Select contacts by list, tag, segment, pipeline, or stage, and preview the result before you sync. Five ready-made recipes convert form fills and clicks into opportunities and begin follow-up when deals change or close." },
+      { title: "Smart Forms", body: "Create registrations, applications, intake forms, and service requests from ten templates, complete with file uploads, multi-step logic, response views, and spreadsheet export.", link: { href: "/features/smart-forms/", label: "See Smart Forms" } }
     ]
   },
   "/store/": {
-    heading: "More ways to sell, and a better store to shop.",
-    intro: "Recent Store updates add printed books, a flexible home page, and clearer product choices.",
+    heading: "New ways to sell, plus an easier store to browse.",
+    intro: "Latest Store changes bring printed books, a customizable home page, and more obvious product options.",
     items: [
-      { title: "Printed books with Lulu", body: "Connect your Lulu account, upload print-ready files, and sell printed books next to digital products. Paid orders go to Lulu automatically, with live shipping, tracking, and delivery estimates." },
-      { title: "A home page with 30 sections", body: "Add, arrange, duplicate, and hide up to 30 sections, including product collections, rich text with an image, and custom HTML." },
-      { title: "Variants your way", body: "Show options as dropdowns or as buttons and swatches, and assign a photo to each variant so shoppers see exactly what they chose through cart and checkout." },
-      { title: "Live print-on-demand shipping", body: "Checkout calculates live Printful and Printify delivery options once the shipping address is entered." },
-      { title: "Richer product content", body: "Format descriptions with links, lists, images, tables, and highlights, or switch to HTML. Upload a separate logo for dark themes." }
+      { title: "Printed books through Lulu", body: "Link your Lulu account, upload files that are ready to print, and offer printed books alongside your digital products. Lulu receives paid orders on its own, with live shipping rates, tracking, and delivery estimates." },
+      { title: "A home page of up to 30 sections", body: "Add, reorder, copy, and hide as many as 30 sections, such as product collections, rich text beside an image, and custom HTML." },
+      { title: "Flexible product variants", body: "Present options as dropdowns or as buttons and swatches, and attach a photo to every variant so shoppers see what they picked all the way through cart and checkout." },
+      { title: "Live shipping for print-on-demand", body: "Once a shipping address is entered, checkout pulls live delivery options from Printful and Printify." },
+      { title: "Fuller product descriptions", body: "Style descriptions with links, lists, images, tables, and highlights, or move to HTML. You can also upload a second logo for dark themes." }
     ]
   },
   "/invoices/": {
-    heading: "Get paid by more customers, more clearly.",
-    intro: "Invoices now handles international customers and gives payers clearer guidance at checkout.",
+    heading: "Collect from more customers, with clearer steps.",
+    intro: "Invoices now supports customers abroad and offers payers better direction at checkout.",
     items: [
-      { title: "Customers worldwide", body: "Payment forms, customer profiles, and company settings accept addresses from 250 countries and territories in each region's own format." },
-      { title: "International card payments", body: "Eligible businesses outside the United States can connect Stripe through secure onboarding and accept cards directly." },
-      { title: "Branded payment buttons", body: "Set the label and colors of every Webform payment button, show the amount on the button, and apply one header color to your logo, details, and invoice title." },
-      { title: "Refunds where you work", body: "Refund completed card payments right from Webform Payments, with a confirmation showing the amount and a synced transaction history." },
-      { title: "Clearer payment problems", body: "Customers see what went wrong, such as security code, billing ZIP, or expiration date, with a practical next step, and uncertain results are flagged before anyone pays twice." },
-      { title: "A sharper Virtual Terminal", body: "The selected payment source is obvious, ACH appears when enabled, and you can require staff to add a description to every charge." }
+      { title: "Customers in any country", body: "Payment forms, customer profiles, and company settings take addresses from 250 countries and territories, each in its local format." },
+      { title: "Card payments from abroad", body: "Qualifying businesses outside the United States can link Stripe through secure onboarding and take card payments directly." },
+      { title: "Payment buttons with your branding", body: "Pick the text and colors for each Webform payment button, display the amount on it, and use one header color across your logo, details, and invoice title." },
+      { title: "Refund from the place you work", body: "Return completed card payments straight from Webform Payments, with a confirmation that shows the amount and a transaction history that stays in sync." },
+      { title: "Plainer explanations when payments fail", body: "Customers learn what went wrong, such as the security code, billing ZIP, or expiration date, along with a sensible next step, and unclear results get flagged so nobody pays twice." },
+      { title: "An improved Virtual Terminal", body: "You can tell at a glance which payment source is selected, ACH shows up when turned on, and you can make staff enter a description on every charge." }
     ]
   },
   "/blog/": {
-    heading: "Know what works, and publish on your schedule.",
-    intro: "Blog added real traffic data, automatic SEO plumbing, and finer publishing control.",
+    heading: "See what performs, and publish when you choose.",
+    intro: "Blog now includes true traffic data, automated SEO groundwork, and tighter control over publishing.",
     items: [
-      { title: "Real traffic analytics", body: "See page views, unique visitors, sources, referring sites, and top posts compared with the previous period, then export a CSV. Tracking starts automatically." },
-      { title: "Automatic sitemaps", body: "Every published blog gets an always-current sitemap and robots discovery. Copy it from Settings and submit it once to Google or Bing." },
-      { title: "Clean post URLs", body: "Use yourblog.com/post-name instead of /posts/post-name. Old links keep working, and a preview address stays available for review." },
-      { title: "Draft and schedule precisely", body: "Move published posts back to draft, alone or in bulk, and schedule any post for an exact date and time." },
-      { title: "Control trust badges", body: "Hide the Affiliate theme's review and trust badges when they don't fit your brand, without touching your posts." }
+      { title: "Genuine traffic analytics", body: "View page views, unique visitors, traffic sources, referring sites, and top posts against the prior period, and download a CSV. Tracking begins on its own." },
+      { title: "Sitemaps that maintain themselves", body: "Each published blog receives an up-to-date sitemap and robots discovery. Copy it from Settings and submit it to Google or Bing one time." },
+      { title: "Tidy post URLs", body: "Use yourblog.com/post-name rather than /posts/post-name. Earlier links still work, and a preview address remains available for reviewing." },
+      { title: "Exact drafting and scheduling", body: "Return published posts to draft one by one or in bulk, and set any post to go live at a precise date and time." },
+      { title: "Switch off trust badges", body: "Turn off the review and trust badges in the Affiliate theme when they clash with your brand, and leave your posts untouched." }
     ]
   },
   "/video/": {
-    heading: "Host anywhere. Play beautifully.",
-    intro: "Video is no longer limited to YouTube links, and playback got smoother for every viewer.",
+    heading: "Host wherever you like. Play it well.",
+    intro: "Video no longer depends on YouTube links alone, and playback runs more smoothly for all viewers.",
     items: [
-      { title: "Your own Mux account", body: "Upload straight from your computer or import videos already in Mux. Uploads resume if your connection drops, and your overlays, calls to action, and opt-in forms still work. Mux's free tier covers about 100,000 viewing minutes a month." },
-      { title: "Vertical video and Shorts", body: "Choose Portrait 9:16 and vertical videos fill a matching frame with no empty side bars, in previews, shared pages, and embeds." },
-      { title: "Smoother playback", body: "Custom thumbnails load correctly, a play click is remembered while the video loads, dragging the progress bar previews the new spot, and changing quality keeps your place." }
+      { title: "Connect your own Mux account", body: "Upload directly from your computer or bring in videos that already live in Mux. Uploads pick up again after a dropped connection, and your overlays, calls to action, and opt-in forms keep working. Mux's free tier includes roughly 100,000 viewing minutes per month." },
+      { title: "Vertical video and Shorts", body: "Select Portrait 9:16 and vertical videos fill a frame that matches, without empty bars at the sides, across previews, shared pages, and embeds." },
+      { title: "Playback that flows better", body: "Custom thumbnails now load properly, a click on play is remembered while the video loads, dragging the progress bar shows a preview of the new position, and switching quality keeps your spot." }
     ]
   },
   "/chatagent/": {
-    heading: "Let customers type, talk, or reach you anywhere.",
-    intro: "ChatAgent added voice, a developer connection for every bot, and more control over what it knows.",
+    heading: "Let customers type, speak, or find you anywhere.",
+    intro: "ChatAgent gained voice, a developer connection for each bot, and finer control over what it knows.",
     items: [
-      { title: "Voice agents", body: "Offer chat, voice, or both. Visitors tap the microphone, see the transcript, and hear the answer. Choose from 13 voices, set the speaking speed, and write a shorter greeting for voice." },
-      { title: "Connect your bot to other tools", body: "Every chatbot and help center is ready for voice agents, phone systems, support desks, automations, and custom apps. Create private keys, copy examples, or hand an AI coding agent everything with Copy Markdown for Agents." },
-      { title: "Learns from your support team", body: "Connect HelpDesk and your team's helpful replies become screened, reviewable knowledge for the chatbots you choose." },
-      { title: "Easier knowledge upkeep", body: "Import large sitemaps in batches, edit or delete saved text sources, copy answers in one click, and let visitors open a larger, resizable chat window." }
+      { title: "Voice agents", body: "Provide chat, voice, or both. Visitors press the microphone, read the transcript, and listen to the reply. Pick from 13 voices, adjust the speaking pace, and write a briefer greeting for voice." },
+      { title: "Link your bot with other tools", body: "Each chatbot and help center can work with voice agents, phone systems, support desks, automations, and custom apps. Generate private keys, copy sample code, or give an AI coding agent the full picture with Copy Markdown for Agents." },
+      { title: "Learns from your support staff", body: "Link HelpDesk and the useful replies from your team turn into screened, reviewable knowledge for whichever chatbots you select." },
+      { title: "Simpler knowledge maintenance", body: "Bring in large sitemaps in batches, edit or remove saved text sources, copy answers with one click, and let visitors expand the chat window and resize it." }
     ]
   },
   "/helpdesk/": {
-    heading: "Clear a rush of tickets in one conversation.",
-    intro: "HelpDesk added an AI agent, ChatAgent-powered replies, and fuller customer context.",
+    heading: "Handle a flood of tickets in a single chat.",
+    intro: "HelpDesk now includes an AI agent, replies powered by ChatAgent, and a fuller view of each customer.",
     items: [
-      { title: "Help Desk Agent", body: "Ask it to find every ticket about an outage, summarize common requests, and draft one reply for everyone affected. Replies and closures happen only after you approve them." },
-      { title: "Answers from your knowledge base", body: "Connect up to five ChatAgent help centers or chatbots, and Emily drafts ready-to-review replies. She can also answer before a ticket waits in line, while sensitive questions go straight to your team." },
-      { title: "Train your chatbots from replies", body: "Mark a reply to train your chatbot. After the ticket closes, useful guidance is screened for personal information and synced every 7 or 30 days, or on demand." },
-      { title: "Customer context on every ticket", body: "See matched purchases, refunds, email activity, CRM details, and open deals from Pay, Mail, and Sales Suite without leaving the ticket." },
-      { title: "Faster day-to-day handling", body: "Star the tickets you're working, share links by ticket number, and let customers reopen a closed ticket or start a new one when they reply." }
+      { title: "Help Desk Agent", body: "Tell it to locate every ticket about an outage, sum up the usual requests, and write a single reply for all affected customers. Nothing is sent or closed until you approve it." },
+      { title: "Replies drawn from your knowledge base", body: "Link up to five ChatAgent help centers or chatbots and Emily writes replies ready for your review. She can also respond before a ticket sits in the queue, and sensitive questions go directly to your team." },
+      { title: "Teach your chatbots with replies", body: "Flag a reply as training for your chatbot. Once the ticket is closed, helpful guidance is screened for personal information and synced every 7 or 30 days, or whenever you ask." },
+      { title: "Customer background on each ticket", body: "View matched purchases, refunds, email activity, CRM details, and open deals from Pay, Mail, and Sales Suite while staying on the ticket." },
+      { title: "Quicker everyday handling", body: "Star the tickets you are handling, share links using the ticket number, and let customers reopen a closed ticket or begin a new one when they respond." }
     ]
   },
   "/studio/": {
-    heading: "The best video models, with fewer retakes.",
-    intro: "Studio keeps adding top video models and a simpler path from idea to finished ad.",
+    heading: "Top video models, and fewer do-overs.",
+    intro: "Studio keeps bringing in leading video models and a shorter route from concept to finished ad.",
     items: [
-      { title: "Storyboard Studio commercials", body: "Share an idea, review the script, and let AI Director produce a 15-, 30-, or 60-second commercial with the same character in every scene. Download the full kit to finish elsewhere if you prefer." },
-      { title: "Top video models in one place", body: "Choose from leading models, including Seedance 2.5 for 30-second takes, MiniMax H3 for 2K with stereo sound, H3 Max for near-instant drafts, FLUX.3 for natural people, and Gemini Omni 1.1 Flash up to 4K." },
-      { title: "Costs before you create", body: "Compare video models with upfront cost estimates. If a scene hits a recoverable model problem, a compatible alternative can take over without losing your script or finished scenes." },
-      { title: "Your own Fal.ai key or credits", body: "Pay for images with your own Fal.ai balance at wholesale rates or with built-in credits. If your key has a billing problem, credits provide a backup attempt." },
-      { title: "One gallery with Images", body: "Images and videos from Studio and Images share a gallery, and Pages can use them directly." }
+      { title: "Storyboard Studio commercials", body: "Share a concept, check the script, and AI Director produces a 15-, 30-, or 60-second commercial that keeps the same character in each scene. Prefer to finish elsewhere? Download the complete kit." },
+      { title: "Leading video models together", body: "Pick from top models, including Seedance 2.5 for 30-second takes, MiniMax H3 for 2K with stereo sound, H3 Max for near-instant drafts, FLUX.3 for lifelike people, and Gemini Omni 1.1 Flash up to 4K." },
+      { title: "Know the price first", body: "Weigh video models with cost estimates shown in advance. When a scene runs into a recoverable model issue, a compatible substitute can step in with your script and completed scenes intact." },
+      { title: "Use your Fal.ai key or credits", body: "Cover image costs from your own Fal.ai balance at wholesale rates, or use built-in credits. If your key runs into a billing issue, credits make a fallback attempt." },
+      { title: "A gallery shared with Images", body: "Studio and Images keep their images and videos in a common gallery, and Pages can use them directly." }
     ]
   },
   "/images/": {
-    heading: "Choose how you pay for every image.",
-    intro: "Images now shares its connection and gallery with Studio.",
+    heading: "Decide how every image gets paid for.",
+    intro: "Images now has the same connection and gallery as Studio.",
     items: [
-      { title: "Bring your own Fal.ai key", body: "Use your own Fal.ai balance with no monthly fee and wholesale pricing, or keep using built-in credits. Your key is stored securely and never shown again." },
-      { title: "Automatic backup attempt", body: "If your Fal.ai account hits a balance, billing, or key problem, built-in credits make one backup attempt so your work keeps moving." },
-      { title: "A shared gallery", body: "Images from Images and Studio live in one gallery, ready to use in Pages pages." }
+      { title: "Use your own Fal.ai key", body: "Draw on your own Fal.ai balance at wholesale prices with no monthly fee, or stay with built-in credits. Your key is kept securely and is never displayed again." },
+      { title: "Fallback attempt built in", body: "When your Fal.ai account runs into a balance, billing, or key issue, built-in credits try once more so your work doesn't stall." },
+      { title: "One shared gallery", body: "Images made in Images and Studio sit together in a single gallery, ready for use in Pages pages." }
     ]
   },
   "/calendar/": {
-    heading: "Easier booking pages and fewer missed changes.",
-    intro: "Calendar got a refreshed workspace and new ways to present and track your meetings.",
+    heading: "Simpler booking pages, fewer overlooked changes.",
+    intro: "Calendar received a refreshed workspace along with new ways to show and follow your meetings.",
     items: [
-      { title: "Full-page booking pages", body: "Customize a full booking page with grid or list dates, layout, width, background, logo, and welcome message, with desktop and mobile previews. Your booking link stays the same." },
-      { title: "Booking and cancellation alerts", body: "Get one email whenever a meeting is booked or canceled, including cancellations from a connected calendar." },
-      { title: "Find and manage meetings", body: "Search, filter, and sort meetings, export booked meetings as CSV or calendar files, and review a bulk cancellation before confirming." },
-      { title: "Your email provider", body: "Send confirmations, reminders, and notifications through Resend or SendGrid, and test the connection first." }
+      { title: "Booking pages that fill the screen", body: "Shape a full booking page with grid or list dates, layout, width, background, logo, and welcome message, and check desktop and mobile previews. The booking link you share does not change." },
+      { title: "Alerts for bookings and cancellations", body: "Receive an email each time a meeting is booked or canceled, including cancellations made from a linked calendar." },
+      { title: "Locate and handle meetings", body: "Search, filter, and sort your meetings, export booked ones as CSV or calendar files, and check a bulk cancellation before you confirm it." },
+      { title: "Bring your email provider", body: "Deliver confirmations, reminders, and notifications via Resend or SendGrid, with a test of the connection beforehand." }
     ]
   },
   "/brands/": {
-    heading: "Ideal client profiles from your Brand Kit.",
-    intro: "Brands now reads the work you've done and suggests who you should be talking to.",
+    heading: "Ideal client profiles drawn from your Brand Kit.",
+    intro: "Brands now studies the work you have completed and recommends who to speak to.",
     items: [
-      { title: "Suggested customer types", body: "Brands proposes the ideal clients that fit your business and points out which one to focus on first." },
-      { title: "Full profiles in plain language", body: "Each profile covers what they struggle with, what they want, what keeps them stuck, and the words they use to describe the problem." },
-      { title: "Ready for every campaign", body: "Edit, clone, download, or delete profiles. Campaigns can import them with your Brand Kit, so every message starts from the same customer." }
+      { title: "Customer types it recommends", body: "Brands suggests the ideal clients that suit your business and flags which of them to go after first." },
+      { title: "Complete profiles, no jargon", body: "Every profile describes their struggles, their wishes, what holds them back, and the words they use for the problem." },
+      { title: "Usable in every campaign", body: "Edit, clone, download, or remove profiles. Campaigns can bring them in with your Brand Kit, so each message starts from one shared customer." }
     ]
   },
   "/crm/": {
-    heading: "Marketing and sales finally share the same customer.",
-    intro: "CRM now works hand in hand with Mail, and the agent can act for you once you approve.",
+    heading: "Marketing and sales at last see the same customer.",
+    intro: "CRM now works closely with Mail, and the agent can take action for you after you approve.",
     items: [
-      { title: "Add to Mail", body: "Put a contact, everyone at a company, or a selection from your contacts list onto a Mail list, tag, or sequence in one click. The marketing readiness card shows consent, lists, and the last click before you reach out." },
-      { title: "Mail steps in workflows", body: "Enroll a contact in a sequence, add a tag, subscribe them to a list, or hand Mail an event, right inside a workflow. Something happening in Mail can start a workflow here too." },
-      { title: "Sales Suite Agent", body: "Ask about deals, contacts, and follow-ups. It prepares stage moves, activities, emails, texts, and Mail hand-offs, drafts whole workflows from one sentence, and works from Claude Code, Codex, or Cursor. Nothing runs until you approve it." }
+      { title: "Add to Mail", body: "With one click, place a contact, all the people at a company, or a chosen group from your contacts list on a Mail list, tag, or sequence. Before you reach out, the marketing readiness card displays consent, lists, and the most recent click." },
+      { title: "Mail steps inside workflows", body: "Within a workflow, enroll a contact in a sequence, apply a tag, subscribe them to a list, or pass an event to Mail. Activity in Mail can also kick off a workflow in CRM." },
+      { title: "Sales Suite Agent", body: "Ask it about deals, contacts, and follow-ups. It prepares stage moves, activities, emails, texts, and Mail hand-offs, writes full workflows from a single sentence, and runs from Claude Code, Codex, or Cursor. Nothing happens until you approve." }
     ]
   },
   "/leadfinder/": {
-    heading: "Describe your prospect. Review before anything moves.",
-    intro: "A new agent turns a plain description of your ideal prospect into an organized lead search.",
+    heading: "Say who your prospect is. Check it before anything moves.",
+    intro: "A new agent converts a plain-English picture of your ideal prospect into a structured lead search.",
     items: [
-      { title: "Search by conversation", body: "Answer a few questions to refine who you want, then inspect, enrich, and score the leads you select." },
-      { title: "Costs shown first", body: "See the expected credit cost before a paid search or enrichment begins." },
-      { title: "Clean CRM transfers", body: "Preview exactly which records move into CRM, including duplicates, incomplete records, and skipped leads, before you approve." }
+      { title: "Search through conversation", body: "Respond to a handful of questions to sharpen who you are after, then look over, enrich, and score the leads you pick." },
+      { title: "Prices appear up front", body: "The expected credit cost is displayed before any paid search or enrichment starts." },
+      { title: "Tidy handoffs to CRM", body: "Before approving, preview precisely which records go into CRM, including duplicates, incomplete records, and skipped leads." }
     ]
   },
   "/testing/": {
-    heading: "Plan split tests by talking them through.",
-    intro: "Testing now has its own built-in agent and works with SuperPowers in Codex and Claude Code.",
+    heading: "Set up split tests by discussing them.",
+    intro: "Testing now has a built-in agent of its own and runs with SuperPowers in Codex and Claude Code.",
     items: [
-      { title: "Agent-native testing", body: "Ask about your projects and tests, explore headline or page variations, and get installation guidance from the built-in agent or from Codex and Claude Code." },
-      { title: "Pick the goal that pays", body: "Measure registrations, attendance, purchases, or revenue per visitor, so a test that wins sign-ups but loses sales doesn't fool you." },
-      { title: "You approve every launch", body: "Proposals and installation instructions are never a live launch. Consequential changes still wait for your approval." }
+      { title: "Agent-native testing", body: "Question the built-in agent, or Codex and Claude Code, about your projects and tests, try out headline or page variations, and get help with installation." },
+      { title: "Select the goal that earns money", body: "Track registrations, attendance, purchases, or revenue per visitor, so a test that gains sign-ups yet loses sales can't mislead you." },
+      { title: "Every launch needs your approval", body: "A proposal or set of installation instructions never counts as a live launch. Changes with consequences still wait for you to approve them." }
     ]
   },
   "/webinar/": {
-    heading: "Keep the conversation going after the webinar.",
-    intro: "Webinar events now drive the rest of your The CRM Platform stack.",
+    heading: "Continue the conversation once the webinar ends.",
+    intro: "Webinar events now power the other parts of your The CRM Platform stack.",
     items: [
-      { title: "Automate from attendance", body: "Use registrations and attendance to start Mail automations, so attendees and no-shows each get the right follow-up." },
-      { title: "Zapier workflows", body: "Register attendees or react to webinar attendance in Zapier, alongside the other apps you already use.", link: { href: "/integrations-and-automations/", label: "See integrations" } }
+      { title: "Automate based on attendance", body: "Let registrations and attendance trigger Mail automations, so attendees and no-shows each receive suitable follow-up." },
+      { title: "Zapier workflows", body: "In Zapier, sign up attendees or respond to webinar attendance, together with the other apps you already run.", link: { href: "/integrations-and-automations/", label: "See integrations" } }
     ]
   },
   "/quiz/": {
-    heading: "Every completed quiz can start the next step.",
-    intro: "Quiz results now flow into the rest of your stack.",
+    heading: "Each finished quiz can launch what comes next.",
+    intro: "Quiz results now reach the rest of your stack.",
     items: [
-      { title: "Mail automations", body: "A completed quiz can start a Mail automation that organizes the contact and sends the right follow-up." },
-      { title: "Zapier workflows", body: "Send completed quizzes to Zapier to update your CRM, notify your team, or start work in other apps.", link: { href: "/integrations-and-automations/", label: "See integrations" } }
+      { title: "Mail automations", body: "Finishing a quiz can launch a Mail automation that sorts the contact and delivers the appropriate follow-up." },
+      { title: "Zapier workflows", body: "Pass finished quizzes to Zapier to refresh your CRM, alert your team, or begin tasks in other apps.", link: { href: "/integrations-and-automations/", label: "See integrations" } }
     ]
   }
 };
