@@ -46,8 +46,8 @@ document.addEventListener("DOMContentLoaded", () => {
     content.innerHTML = `
       <div class="not-found">
         <h1>App not found</h1>
-        <p>The application you're looking for doesn't exist.</p>
-        <a href="../" class="hero-cta">&larr; Back to Home</a>
+        <p>We couldn’t find the application you asked for.</p>
+        <a href="../" class="hero-cta">&larr; Return home</a>
       </div>
     `;
     return;

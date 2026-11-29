@@ -8,6 +8,13 @@ thank-you flow.
 It ships with the neutral placeholder brand **"The CRM Platform"**. You (or your coding
 agent) rebrand it with the onboarding quiz below.
 
+> **Before you launch, rewrite the copy in your own voice.** Every white-label customer
+> starts from this same template. If you publish it with the wording unchanged, your site
+> is a near-copy of every other customer's site, and search engines treat duplicate pages
+> as low value: they pick one version to rank and bury the rest. The quiz's brand-voice questions and
+> [section 6](#6-make-the-copy-your-own-required-before-launch) walk your coding agent
+> through a full rewrite.
+
 > **License:** proprietary, not open source. Only current, active, paying white-label
 > customers of Monarch Labs may use these pages. See [LICENSE](LICENSE).
 
@@ -21,6 +28,7 @@ file server. There is nothing to install with npm.
 ```bash
 git clone https://github.com/MonarchLabsLLC/scalegg-white-label.git
 cd scalegg-white-label
+git tag template-baseline   # marks the untouched template, used by the copy-overlap check
 npm start
 # open http://localhost:4321
 ```
@@ -102,8 +110,9 @@ This repo is built to be customized by an AI coding agent (Claude Code, Codex, C
    > Read README.md and DESIGN.md in this repo. Then run the **Onboarding quiz** in
    > section 4 with me, one question at a time. Save my answers to `BRAND.md`. When the
    > quiz is done, show me a plan, then apply it, working through the **Customization
-   > checklist** in section 5. Rebuild the generated pages, run the site locally, and
-   > give me the URL to review.
+   > checklist** in section 5. Then rewrite all of the site's copy in my brand voice,
+   > following section 6, until `node scripts/check-copy-overlap.mjs` passes. Rebuild the
+   > generated pages, run the site locally, and give me the URL to review.
 
 3. Answer the questions. The agent does the edits.
 
@@ -117,6 +126,9 @@ This repo is built to be customized by an AI coding agent (Claude Code, Codex, C
   the Atlas. Keep URLs lowercase and hyphenated (`/email-marketing/`); display names use spaces.
 - Never hand-edit generated files (`feature-atlas/**/index.html`, `sitemap.xml`, `llms.txt`,
   `compare/*`, `solutions/*`). Edit their sources and rebuild.
+- Rewrite every page's copy in the buyer's brand voice before launch (section 6). The
+  template wording is shared by every white-label customer; shipping it unchanged creates
+  duplicate content. Same facts and offers, new words.
 - Never commit secrets, API keys, or `.env` files.
 - Leave the login links (`/login/`, `https://app.example.com`) for the platform team
   unless told otherwise.
@@ -169,9 +181,23 @@ Ask one at a time. Offer the default in brackets. Record answers in `BRAND.md`.
     paste the embed code or checkout link.
 17. Refund policy and plan limits to show in the pricing FAQ?
 
+**Brand voice and copy** (needed for the rewrite in section 6, which is required)
+18. Who is your ideal customer, in one or two sentences? (e.g. "solo coaches with a
+    small online course business")
+19. Describe your brand voice in three words. (e.g. warm, direct, practical)
+20. Formal or casual? "You" or "we"? Any reading level target?
+21. Words or phrases you always use, and words you never want on your site?
+22. Paste a sample of copy you like, or a URL of a site whose tone you want to be close to.
+    [none: the agent proposes a voice from answers 18–21]
+23. Anything the copy must stress that the template undersells (niche, guarantee,
+    support, done-for-you service, local market)?
+    Record a short **Voice guide** in `BRAND.md` from these answers. Then show the buyer
+    a rewritten homepage hero and one app page section in that voice and get a yes before
+    rewriting the rest.
+
 **Launch**
-18. Analytics or tracking code to add (Google Analytics, Meta Pixel …)? [none]
-19. Where will you host it?
+24. Analytics or tracking code to add (Google Analytics, Meta Pixel …)? [none]
+25. Where will you host it?
 
 ---
 
@@ -193,9 +219,61 @@ Ask one at a time. Offer the default in brackets. Record answers in `BRAND.md`.
 - [ ] Videos: keep, replace, or hide
 - [ ] Footer: company name, address, copyright line, social links
 - [ ] Design system / colors / fonts (DESIGN.md + `css/flagship.css`)
+- [ ] **All copy rewritten in your brand voice** (section 6); `node scripts/check-copy-overlap.mjs` passes
 - [ ] Analytics
 - [ ] Search for leftovers: `grep -rniE "example\.com|\[Owner Name\]|\[Company Name\]|\[Add your" --include=*.html .`
 - [ ] Final click-through on desktop and mobile
+
+---
+
+## 6. Make the copy your own (required before launch)
+
+Every customer receives the same template. Rewrite the wording so your site is not a
+duplicate of anyone else's. The goal is **the same message in your words**: keep every
+fact, offer, price, product name and page, and change how it is said.
+
+**What to rewrite:** every headline, eyebrow, paragraph, list item, card, button label,
+FAQ question and answer, `<title>`, meta description, Open Graph / Twitter text, and
+JSON-LD descriptions and FAQ text (keep JSON-LD FAQs word-for-word in sync with the
+visible FAQ).
+
+**What to keep exactly:** markup, classes, links and routes; product and app names (as
+chosen in the quiz); prices, numbers, limits and dates; in-app UI labels the copy refers
+to (button names, menu paths); third-party names; `alt` text may be rewritten but is not
+required.
+
+**Where the copy lives** (edit the sources, then rebuild; never hand-edit generated HTML):
+
+| Copy | Source | Rebuild |
+| --- | --- | --- |
+| Home, app pages, pricing, about, articles, other hand-written pages | `**/index.html` (not the generated folders below) | none |
+| Header, menus, footer, product cards, plan text | `js/site-data.js`, `js/data.js`, other `js/*.js` string literals | none |
+| Feature Atlas (2,900+ pages) | `feature-atlas/data/<app>.json` (`tagline`, `elevator_pitch`, `summary`, `description`, `feature`, `advantage`, `benefit`, `promised_land`), `feature-atlas/data/screenshots.json` captions, template text in `scripts/build-feature-atlas.mjs` | `node scripts/build-feature-atlas.mjs` |
+| Compare pages | `scripts/compare-data.js`, template text in `scripts/build-compare-pages.js` | `node scripts/build-compare-pages.js` |
+| Solution pages | `scripts/solution-content.js`, template text in `scripts/generate-solution-pages.js` | `node scripts/generate-solution-pages.js` |
+| Video library | `videos/library.json`, template text in `scripts/build-video-library.mjs` | `node scripts/build-video-library.mjs` |
+| "Recently added" blocks and some product FAQs | `scripts/product-updates-content.js`, `scripts/product-answer-content.js` (mirror the same new wording into the matching block on each product page) | none |
+
+**How the agent should work:**
+1. Write the Voice guide in `BRAND.md` (quiz questions 18–23) and get the buyer's OK on
+   a sample.
+2. Rewrite in this order: homepage, pricing/checkout/thank-you, app pages, data files
+   and generators, articles and the rest. Parallel sub-agents work well; give each one a
+   group of files and the Voice guide so the tone stays consistent.
+3. Rewrite each sentence for real. Change structure and openings, not one word in
+   five. Keep roughly the same length so the layout holds, and keep headlines short.
+   Do not invent new claims, features, numbers or testimonials.
+4. Rebuild the generated pages, then run:
+
+   ```bash
+   node scripts/check-copy-overlap.mjs   # compares with the template-baseline tag
+   ```
+
+   It measures the template's sentences still on your pages and lists the pages with the
+   most left. It passes when the whole site is under 20% and no page is at 40% or more
+   (it exits non-zero until then); names, UI labels and prices keep a little overlap, and
+   that is fine. No baseline tag? Use `--ref <commit you cloned>`.
+5. Click through the site on desktop and at 390px wide to check nothing wraps badly.
 
 ---
 

@@ -15,16 +15,16 @@
 
   var TABS = [
     { id: "grok", label: "Grokbot (Cursor)", glyph: "◐", skin: "grok", accent: "#8b7cf6", bot: "Rook",
-      note: "Shown in Grokbot (Cursor). Paste the prompt into any agent that can open a link, or download the files and hand them over." },
+      note: "Shown in Grokbot (Cursor). Drop the prompt into any agent that can open a link, or download the files and give them to it." },
     { id: "claude", label: "Claude Code desktop", glyph: "✻", skin: "claudedesk", accent: "#d9673f", bot: "Claude",
-      note: "Shown in Claude Code desktop. Paste the prompt into any agent that can open a link, or download the files and hand them over." },
+      note: "Shown in Claude Code desktop. Drop the prompt into any agent that can open a link, or download the files and give them to it." },
     { id: "codex", label: "ChatGPT (Codex) Desktop", glyph: "◎", skin: "codex", accent: "#10a37f", bot: "Codex",
-      note: "Shown in ChatGPT (Codex) Desktop. Paste the prompt into any agent that can open a link, or download the files and hand them over." }
+      note: "Shown in ChatGPT (Codex) Desktop. Drop the prompt into any agent that can open a link, or download the files and give them to it." }
   ];
 
   var STAGES = ["Copy the prompt", "Paste it in", "It reads the template", "It builds your pages", "Preview and ship"];
 
-  var PROMPT = "Build my funnel from this Pages template: Lumen Coaching Funnel (5 steps). Keep the layout and design. Rewrite every step for my 6-week sleep program. Template files: app.example.com/api/public/agent-export/7f3a… (private link, 24 hours)";
+  var PROMPT = "Use this Pages template to build my funnel: Lumen Coaching Funnel (5 steps). Leave the layout and design as they are. Rewrite each step to fit my 6-week sleep program. Template files: app.example.com/api/public/agent-export/7f3a… (private link, 24 hours)";
 
   /* Story beats. Types: note (muted line), ask (typed request), say (assistant line),
      step (spinner then check), card (html), pv (set the preview pane: library, copied, blank, 1-5, done). */
@@ -33,7 +33,7 @@
       { t: "pv", v: "library" },
       { t: "note", text: "In Pages: Premium Funnels → Lumen Coaching Funnel → For your agent" },
       { t: "pv", v: "copied", wait: 1600 },
-      { t: "note", text: "Prompt copied, with a private link to all five steps." }
+      { t: "note", text: "The prompt is copied, along with a private link covering all five steps." }
     ],
     [
       { t: "pv", v: "copied" },
@@ -43,7 +43,7 @@
       { t: "pv", v: "blank" },
       { t: "step", label: "Open the template link", meta: "5 pages · HTML · DESIGN.md" },
       { t: "step", label: "Read DESIGN.md", meta: "colors, fonts, spacing, rules" },
-      { t: "say", html: "Got it. <b>Five pages</b>: opt-in, sales, checkout, upsell and thank-you. I’ll keep the design exactly and write the copy for your sleep program." }
+      { t: "say", html: "Understood. <b>Five pages</b>: opt-in, sales, checkout, upsell and thank-you. The design stays untouched, and I’ll write fresh copy for your sleep program." }
     ],
     [
       { t: "step", label: "Write app/page.tsx", meta: "opt-in" },
@@ -58,7 +58,7 @@
     [
       { t: "step", label: "Start the preview", meta: "localhost:3000" },
       { t: "pv", v: "done" },
-      { t: "say", html: "<b>Your funnel is ready.</b> Same premium design, every step written for your offer. Want me to deploy it?" },
+      { t: "say", html: "<b>The funnel is built.</b> It keeps the premium design, with each step written around your offer. Should I deploy it?" },
       { t: "card", html: '<ul class="pad-pages"><li>Opt-in</li><li>Sales</li><li>Checkout</li><li>Upsell</li><li>Thank-you</li></ul>' }
     ]
   ];

@@ -38,43 +38,43 @@ function getAppHref(id) {
 function buildMegaMenu() {
   // Column 1: Marketing & Content
   const col1 = [
-    { id: "clickcampaigns", name: "Campaigns", desc: "AI-powered ads + email campaigns built for you" },
-    { id: "pagebuilder", name: "Pages", desc: "Brand-aware AI page builder using real guidelines" },
-    { id: "blogbaser", name: "Blog", desc: "SEO-ready blogs written and published with AI" },
-    { id: "localsparkseo", name: "Local SEO", desc: "AI-generated local business pages for any city" },
-    { id: "creatorstudio", name: "Studio", desc: "Viral UGC ads & YouTube thumbnails, studio-free" },
-    { id: "imager", name: "Images", desc: "AI images & videos from simple text prompts" },
-    { id: "brandbaser", name: "Brands", desc: "Consistent brand content across all channels" }
+    { id: "clickcampaigns", name: "Campaigns", desc: "Ad and email campaigns that AI builds for you" },
+    { id: "pagebuilder", name: "Pages", desc: "An AI page builder that follows your brand guidelines" },
+    { id: "blogbaser", name: "Blog", desc: "AI writes and publishes blog posts ready for search" },
+    { id: "localsparkseo", name: "Local SEO", desc: "Local business pages for any city, written by AI" },
+    { id: "creatorstudio", name: "Studio", desc: "UGC-style ads and YouTube thumbnails, no studio needed" },
+    { id: "imager", name: "Images", desc: "Images and videos generated from short text prompts" },
+    { id: "brandbaser", name: "Brands", desc: "On-brand content that stays consistent on every channel" }
   ];
 
   // Column 2: Funnels & Conversion
   const col2 = [
-    { id: "quizfunnels", name: "Quiz", desc: "Interactive quizzes that capture & qualify leads" },
-    { id: "funnelmapper", name: "Funnel Mapping", desc: "Visual funnel planning & journey optimization" },
-    { id: "affiliatepages", name: "Affiliate Pages", desc: "High-converting affiliate pages with AI content" },
-    { id: "videoplayer", name: "Video", desc: "Distraction-free branded video experiences" },
-    { id: "mystore", name: "Store", desc: "Creator-friendly ecommerce that is ready to sell" }
+    { id: "quizfunnels", name: "Quiz", desc: "Interactive quizzes that collect and qualify leads" },
+    { id: "funnelmapper", name: "Funnel Mapping", desc: "Plan funnels visually and refine the customer journey" },
+    { id: "affiliatepages", name: "Affiliate Pages", desc: "Affiliate pages with AI-written copy built to convert" },
+    { id: "videoplayer", name: "Video", desc: "Branded video pages with nothing to distract viewers" },
+    { id: "mystore", name: "Store", desc: "Ecommerce for creators, set up and ready to sell" }
   ];
 
   // Column 3: Sales, Support & Operations
   const col3Sales = [
-    { id: "pipeleads-finder", name: "LeadFinder", desc: "AI prospecting & outreach automation" },
-    { id: "pipeleads-crm", name: "CRM", desc: "Pipeline, deals, and automation in one place" },
-    { id: "highticketgpt", name: "High Ticket Offers", desc: "High-ticket sales copy & offer creation" }
+    { id: "pipeleads-finder", name: "LeadFinder", desc: "AI-driven prospecting and automated outreach" },
+    { id: "pipeleads-crm", name: "CRM", desc: "Your pipeline, deals and automation together in one place" },
+    { id: "highticketgpt", name: "High Ticket Offers", desc: "Write high-ticket sales copy and shape your offers" }
   ];
 
   const col3CX = [
-    { id: "chatbaser", name: "ChatAgent", desc: "AI chatbots trained on your business" },
-    { id: "hdhelpdesk", name: "HelpDesk", desc: "Support tickets, live chat & knowledge base" }
+    { id: "chatbaser", name: "ChatAgent", desc: "AI chatbots that learn your business" },
+    { id: "hdhelpdesk", name: "HelpDesk", desc: "Tickets, live chat and a knowledge base for support" }
   ];
 
   const col3Ops = [
-    { id: "calendarbug", name: "Calendar", desc: "Scheduling without back-and-forth" },
-    { id: "invoicer", name: "Invoices", desc: "Billing & payment automation" },
-    { id: "docsigner", name: "Documents", desc: "AI contracts + e-signatures" },
-    { id: "projectbaser", name: "Projects", desc: "Project & task management for teams" },
-    { id: "courses", name: "Courses", desc: "Courses & communities with zero upfront cost" },
-    { id: "tosdocs", name: "Terms Docs", desc: "Legal templates for websites & businesses" }
+    { id: "calendarbug", name: "Calendar", desc: "Book meetings without the email ping-pong" },
+    { id: "invoicer", name: "Invoices", desc: "Automated billing and payment collection" },
+    { id: "docsigner", name: "Documents", desc: "Contracts drafted by AI, signed electronically" },
+    { id: "projectbaser", name: "Projects", desc: "Manage projects and tasks across your team" },
+    { id: "courses", name: "Courses", desc: "Launch courses and communities with no upfront cost" },
+    { id: "tosdocs", name: "Terms Docs", desc: "Ready-made legal templates for sites and businesses" }
   ];
 
   function renderItem(item) {
@@ -180,12 +180,12 @@ function renderFooter() {
     <div class="ft-top">
       <div class="ft-top-inner">
         <div class="ft-top-text">
-          <strong>The CRM Platform — Your All-In-One AI-Powered Business Suite</strong>
-          <p>Build content, generate leads, close deals, and run your business — all from one platform.</p>
+          <strong>The CRM Platform — One AI-Powered Suite for Your Whole Business</strong>
+          <p>Create content, find leads, win deals and run daily operations, all on a single platform.</p>
         </div>
         <div class="ft-top-cta">
           <a href="${ROOT}pricing/" class="ft-cta-btn">See Pricing</a>
-          <span class="ft-cta-note">One plan. Everything included. $99/month.</span>
+          <span class="ft-cta-note">A single plan with everything in it. $99/month.</span>
         </div>
       </div>
     </div>
@@ -195,7 +195,7 @@ function renderFooter() {
       <div class="ft-main-inner">
         <div class="ft-col ft-col-brand">
           <a href="${ROOT}" class="ft-logo"><img src="/images/logo/logo-white.svg" alt="The CRM Platform" class="ft-logo-img" width="612" height="198"></a>
-          <p class="ft-brand-desc">The CRM Platform is an AI-powered business platform that helps creators, marketers, and teams build, scale, and operate online — without complexity.</p>
+          <p class="ft-brand-desc">The CRM Platform is an AI-driven business platform for creators, marketers and teams who want to build, grow and run their business online without the complexity.</p>
           <span class="ft-trust">Built by [Company Name]</span>
         </div>
 

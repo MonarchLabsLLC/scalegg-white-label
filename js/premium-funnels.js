@@ -158,7 +158,7 @@
           setTimeout(function () { fetchPreview(job, attempt + 1); }, PREVIEW_RETRIES[attempt]);
           return;
         }
-        job.frame.srcdoc = '<!doctype html><html><body style="margin:0;display:grid;place-items:center;height:100vh;background:#f4f4f6;color:#6b6b76;font:600 42px/1.3 system-ui,sans-serif;text-align:center">Preview unavailable<br><span style="font-weight:400;font-size:30px">Open the template to see it</span></body></html>';
+        job.frame.srcdoc = '<!doctype html><html><body style="margin:0;display:grid;place-items:center;height:100vh;background:#f4f4f6;color:#6b6b76;font:600 42px/1.3 system-ui,sans-serif;text-align:center">No preview available<br><span style="font-weight:400;font-size:30px">Open the template to see it</span></body></html>';
         finishPreview();
       });
   }
@@ -233,7 +233,7 @@
       '<p class="pfg-card-meta">', escapeHtml(meta), '</p>',
       '<p class="pfg-card-desc">', escapeHtml(template.description), '</p>',
       '<div class="pfg-card-foot"><span class="pfg-swatches" aria-hidden="true">', swatches(template), '</span>',
-      '<button type="button" class="pfg-card-link" data-pf-open="', escapeHtml(template.id), '">', template.kind === "funnel" ? "See all steps" : "Preview", ' <span aria-hidden="true">&rarr;</span></button></div>',
+      '<button type="button" class="pfg-card-link" data-pf-open="', escapeHtml(template.id), '">', template.kind === "funnel" ? "View every step" : "Preview", ' <span aria-hidden="true">&rarr;</span></button></div>',
       '</div></article>',
     ].join("");
   }
@@ -268,7 +268,7 @@
       self.render();
       fillCounts(catalog);
     }).catch(function () {
-      self.el.innerHTML = '<div class="pfg-error">The funnel gallery could not load. Please refresh the page.</div>';
+      self.el.innerHTML = '<div class="pfg-error">We couldn’t load the funnel gallery. Try reloading the page.</div>';
     });
     this.el.addEventListener("click", function (event) { self.onClick(event); });
     this.el.addEventListener("change", function (event) {
@@ -334,7 +334,7 @@
       '<div class="pfg-main">',
       '<div class="pfg-bar">',
       compact ? '<div class="pfg-pills" data-pf-pills role="group" aria-label="Template type"></div>'
-        : '<label class="pfg-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" data-pf-search placeholder="Search funnels and landing pages..." aria-label="Search funnels and landing pages"></label>',
+        : '<label class="pfg-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" data-pf-search placeholder="Find funnels and landing pages..." aria-label="Find funnels and landing pages"></label>',
       '<span class="pfg-count" data-pf-count-label aria-live="polite"></span>',
       '</div>',
       compact ? "" : '<div class="pfg-mobile-filters" data-pf-mobile-filters></div>',
@@ -401,7 +401,7 @@
     var grid = this.el.querySelector("[data-pf-grid]");
     grid.innerHTML = shown.length
       ? shown.map(function (template) { return cardHtml(self, template); }).join("")
-      : '<div class="pfg-empty"><strong>No templates match.</strong><button type="button" data-pf-clear>Clear filters</button></div>';
+      : '<div class="pfg-empty"><strong>Nothing matches these filters.</strong><button type="button" data-pf-clear>Clear filters</button></div>';
     grid.querySelectorAll("[data-pf-thumb]").forEach(function (box) {
       var frame = box.querySelector("iframe");
       if (frame) frame.addEventListener("load", function () { box.classList.add("is-loaded"); }, { once: true });
@@ -447,7 +447,7 @@
       '<div class="pfg-steps-title" data-pf-steps-title>Steps</div>',
       '<ol class="pfg-steps" data-pf-steps></ol>',
       '<div class="pfg-rail-foot"><a class="pfg-cta" data-pf-cta href="/pricing">Get started</a>',
-      '<p>Arrives exactly as shown in Pages and Campaigns. Restyle it on the canvas.</p></div>',
+      '<p>It lands in Pages and Campaigns just as you see it here. Change the styling on the canvas.</p></div>',
       '</aside>',
       '<div class="pfg-stage">',
       '<div class="pfg-toolbar">',
@@ -494,7 +494,7 @@
       return catalog.industryLabels.get(id) ? "<span>" + escapeHtml(catalog.industryLabels.get(id)) + "</span>" : "";
     })).join("");
     modal.querySelector("[data-pf-colors]").innerHTML = swatches(template);
-    modal.querySelector("[data-pf-steps-title]").textContent = funnel ? "Steps in this funnel" : "Page";
+    modal.querySelector("[data-pf-steps-title]").textContent = funnel ? "Every step in this funnel" : "Page";
     modal.querySelector("[data-pf-steps]").innerHTML = template.pages.map(function (page, index) {
       return '<li><button type="button" data-pf-page="' + escapeHtml(page.id) + '"><b>' + (index + 1) + '</b><span><strong>' + escapeHtml(page.name) + '</strong><em>' + escapeHtml(String(page.pageType || "").replace(/-/g, " ")) + "</em></span></button></li>";
     }).join("");

@@ -115,15 +115,15 @@
         controls.className = "template-category-panel";
         controls.setAttribute("data-template-gallery-filters", "");
         controls.innerHTML = [
-          '<div class="template-category-intro"><div><span class="template-category-kicker">Explore the complete collection</span>',
-          '<strong>Browse ', catalog.length, ' templates by category</strong></div>',
+          '<div class="template-category-intro"><div><span class="template-category-kicker">See the full collection</span>',
+          '<strong>Go through ', catalog.length, ' templates, sorted by category</strong></div>',
           '<span class="template-category-summary" data-template-gallery-summary></span></div>',
-          '<div class="template-category-controls"><div class="template-category-pills" role="group" aria-label="Filter templates by category">',
+          '<div class="template-category-controls"><div class="template-category-pills" role="group" aria-label="Narrow templates by category">',
           '<button type="button" class="is-active" data-template-gallery-category="all" aria-pressed="true">All <span>', catalog.length, "</span></button>",
           categories.map(function (category) {
             return '<button type="button" data-template-gallery-category="' + escapeHtml(category.id) + '" aria-pressed="false">' + escapeHtml(category.label) + " <span>" + category.count + "</span></button>";
           }).join(""),
-          '</div><label class="template-category-select"><span>Category</span><select data-template-gallery-select aria-label="Filter templates by category">',
+          '</div><label class="template-category-select"><span>Category</span><select data-template-gallery-select aria-label="Narrow templates by category">',
           categorySelectOptions(catalog),
           "</select></label></div>",
         ].join("");
@@ -134,7 +134,7 @@
           var visible = filtered.slice(0, limit);
           gallery.innerHTML = visible.length
             ? visible.map(templateCard).join("")
-            : '<div class="template-gallery-empty">No templates are available in this category yet.</div>';
+            : '<div class="template-gallery-empty">This category has no templates yet.</div>';
           controls.querySelector("[data-template-gallery-summary]").textContent =
             "Showing " + visible.length + (visible.length === filtered.length ? "" : " of " + filtered.length);
         }
@@ -161,7 +161,7 @@
       });
     }).catch(function () {
       galleries.forEach(function (gallery) {
-        gallery.innerHTML = '<div class="template-gallery-error">The template gallery could not load. Please refresh the page.</div>';
+        gallery.innerHTML = '<div class="template-gallery-error">We couldn’t load the template gallery. Try reloading the page.</div>';
       });
     });
   }
@@ -174,12 +174,12 @@
       '<div class="template-browser-shell">',
       '<button type="button" class="template-browser-close" data-template-close aria-label="Close template browser">&times;</button>',
       '<aside class="template-browser-rail"><div class="template-browser-rail-head"><strong>Campaign Templates</strong>',
-      '<input class="template-browser-search" data-template-search type="search" placeholder="Search templates..." aria-label="Search templates">',
-      '<label class="template-browser-category"><span>Category</span><select data-template-category aria-label="Filter templates by category"><option value="all">All categories</option></select></label>',
+      '<input class="template-browser-search" data-template-search type="search" placeholder="Find templates..." aria-label="Find templates">',
+      '<label class="template-browser-category"><span>Category</span><select data-template-category aria-label="Narrow templates by category"><option value="all">All categories</option></select></label>',
       '<div class="template-browser-rail-summary" data-template-rail-summary></div></div>',
       '<div class="template-browser-rail-list" data-template-rail></div></aside>',
       '<section class="template-browser-stage"><div class="template-browser-toolbar">',
-      '<div class="template-browser-title-row"><div class="template-browser-name"><h2 data-template-name>Choose a template</h2><p data-template-description></p>',
+      '<div class="template-browser-title-row"><div class="template-browser-name"><h2 data-template-name>Pick a template</h2><p data-template-description></p>',
       '<div class="template-browser-badges"><span>Premium</span><span data-template-page-count>Preview</span></div></div>',
       '<div class="template-browser-actions"><div class="template-device-switcher" aria-label="Preview width">',
       '<button type="button" class="template-device-button is-active" data-template-device="desktop">Desktop</button>',
@@ -188,7 +188,7 @@
       '<button type="button" class="template-full-button" data-template-full>Full</button></div></div>',
       '<div class="template-page-tabs" data-template-pages></div></div>',
       '<div class="template-preview-stage"><div class="template-preview-frame" data-template-frame>',
-      '<div class="template-preview-status" data-template-status>Selecting template...</div>',
+      '<div class="template-preview-status" data-template-status>Picking a template...</div>',
       '<iframe data-template-iframe sandbox="" title="Campaign template preview" hidden></iframe>',
       '</div></div></section></div></div>',
       '<div class="template-full-overlay" data-template-full-overlay><button type="button" class="template-full-close" data-template-full-close>Close Full Preview</button>',
@@ -251,7 +251,7 @@
         '<button type="button" class="template-rail-item', pack.id === selectedId ? ' is-selected' : '', '" data-template-rail-id="', escapeHtml(pack.id), '">',
         '<img src="', escapeHtml(pack.thumbnail), '" alt="" width="640" height="420" loading="lazy" decoding="async"><span class="template-rail-copy"><em>', escapeHtml(categoryLabel(pack)), '</em><b>', escapeHtml(pack.name), '</b><span>', escapeHtml(pack.description), '</span></span></button>',
       ].join("");
-    }).join("") || '<div class="template-rail-empty">No templates match these filters.</div>';
+    }).join("") || '<div class="template-rail-empty">Nothing matches these filters.</div>';
     modal.querySelector("[data-template-rail-summary]").textContent = filtered.length + (filtered.length === 1 ? " template" : " templates") + " shown";
     var selected = rail.querySelector(".is-selected");
     if (selected) selected.scrollIntoView({ block: "nearest" });
@@ -276,11 +276,11 @@
     activePageId = null;
     renderRail();
     var pack = packs.find(function (item) { return item.id === id; });
-    modal.querySelector("[data-template-name]").textContent = pack ? pack.name : "Loading template...";
+    modal.querySelector("[data-template-name]").textContent = pack ? pack.name : "Opening template...";
     modal.querySelector("[data-template-description]").textContent = pack ? pack.description : "";
     modal.querySelector("[data-template-page-count]").textContent = "Loading pages";
     modal.querySelector("[data-template-pages]").innerHTML = "";
-    setStatus("Loading website preview...");
+    setStatus("Preparing the website preview...");
     detailFor(id).then(function (detail) {
       if (selectedId !== id) return;
       selectedDetail = detail;
@@ -293,7 +293,7 @@
       renderPageTabs();
       renderPreview();
     }).catch(function () {
-      if (selectedId === id) setStatus("This template preview could not load.");
+      if (selectedId === id) setStatus("We couldn’t load a preview of this template.");
     });
   }
 
@@ -331,7 +331,7 @@
 
   function renderPreview() {
     var page = activePage();
-    if (!page) return setStatus("A live preview is not available for this template yet.");
+    if (!page) return setStatus("This template has no live preview yet.");
     var previousIframe = modal.querySelector("[data-template-iframe]");
     var status = modal.querySelector("[data-template-status]");
     var iframe = document.createElement("iframe");
@@ -345,7 +345,7 @@
       iframe.hidden = false;
       status.hidden = true;
     }, { once: true });
-    status.textContent = "Loading website preview...";
+    status.textContent = "Preparing the website preview...";
     status.hidden = false;
     previousIframe.replaceWith(iframe);
     iframe.srcdoc = buildSrcDoc(page);

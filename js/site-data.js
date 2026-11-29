@@ -15,11 +15,11 @@
       status: "available",
       flagship: false,
       theme: "lilac",
-      eyebrow: "Know your business",
-      tagline: "Answer 27 questions once. Give every campaign the same brand truth.",
-      description: "Turn your voice, offers, audience, and visual direction into one reusable source of truth you can review before any campaign uses it.",
-      features: ["27-question brand knowledgebase", "Ideal client profiles and positioning", "Reusable brand kits for connected workflows"],
-      workflow: ["Answer the 27 questions", "Review the brand and buyer intelligence", "Reuse only what you approve"],
+      eyebrow: "Start with your business",
+      tagline: "Respond to 27 questions one time and every campaign draws on the same brand facts.",
+      description: "Your voice, offers, audience, and look become a single reusable reference, and you check it before any campaign relies on it.",
+      features: ["Brand knowledgebase built from 27 questions", "Positioning and ideal client profiles", "Brand kits that connected workflows can reuse"],
+      workflow: ["Work through the 27 questions", "Check the brand and buyer findings", "Carry forward only what you sign off on"],
       related: ["clickcampaigns", "pagebuilder", "creatorstudio"]
     },
     {
@@ -33,11 +33,11 @@
       status: "available",
       flagship: true,
       theme: "lime",
-      eyebrow: "Plan the campaign",
-      tagline: "Give one brief to an AI campaign team that keeps the whole launch connected.",
-      description: "Alex—the AI Campaign Marketing Strategist built into Campaigns—coordinates 20+ software specialist roles inside one editable, versioned campaign workspace.",
-      features: ["AI Campaign Manager plus 20+ specialist roles", "Campaign Wizard and conversational CoWork", "Editable, versioned campaign artifacts"],
-      workflow: ["Give Alex the campaign objective", "Approve the plan and assignments", "Review every artifact before it leaves"],
+      eyebrow: "Map out the campaign",
+      tagline: "Hand a single brief to an AI campaign team that holds the entire launch together.",
+      description: "Built into Campaigns, Alex is the AI Campaign Marketing Strategist, directing 20+ software specialist roles in a single editable campaign workspace that keeps versions.",
+      features: ["An AI Campaign Manager and 20+ specialist roles", "Campaign Wizard and chat-style CoWork", "Campaign artifacts you can edit, with version history"],
+      workflow: ["Tell Alex what the campaign should achieve", "Sign off on the plan and who does what", "Check each artifact before it goes out"],
       related: ["brandbaser", "pagebuilder", "imager"]
     },
     {
@@ -51,11 +51,11 @@
       status: "available",
       flagship: false,
       theme: "cream",
-      eyebrow: "Publish the offer",
-      tagline: "Build a brand-aware website with AI—then keep the files.",
-      description: "Choose an art-directed design system, apply your brand and offer, edit by chat, visual controls, or code, then export the finished files.",
-      features: ["75 bundled design systems", "108 blocks across 18 categories", "Visual, conversational, and code editing"],
-      workflow: ["Choose a complete design system", "Build with active brand context", "Review mobile, SEO, and every file"],
+      eyebrow: "Put the offer online",
+      tagline: "Let AI build a website that knows your brand, and the files are yours to keep.",
+      description: "Pick an art-directed design system, add your brand and offer, refine it through chat, visual controls, or code, and export the finished files.",
+      features: ["75 design systems included", "108 blocks in 18 categories", "Edit visually, by chat, or in code"],
+      workflow: ["Pick a full design system", "Build with your brand context loaded", "Check mobile, SEO, and each file"],
       related: ["clickcampaigns", "brandbaser", "courses"]
     },
     {
@@ -69,11 +69,11 @@
       status: "available",
       flagship: false,
       theme: "lilac",
-      eyebrow: "Build the application",
-      tagline: "Describe the app you need. Get a working one, with sign-in and a database.",
-      description: "Describe an app in plain English and an AI assistant builds a working web application with sign-in, its own database, email, file uploads, and payments already in place.",
-      features: ["Sign-in and a database in every new app", "The preview is the real running app", "One-button publishing with hosting included"],
-      workflow: ["Describe the app in plain English", "Click through the running app as it is built", "Publish it to its own address"],
+      eyebrow: "Create the application",
+      tagline: "Say what app you want and receive a working one, complete with sign-in and a database.",
+      description: "Explain an app in everyday language and an AI assistant produces a functioning web application. Sign-in, a dedicated database, email, file uploads, and payments come already set up.",
+      features: ["Every new app starts with sign-in and a database", "What you preview is the live app itself", "Publish with one button, hosting included"],
+      workflow: ["Explain the app in everyday words", "Try the live app while it is being built", "Launch it at its own web address"],
       related: ["pagebuilder", "mailbaser", "scalegg"]
     },
     {
@@ -87,11 +87,11 @@
       status: "available",
       flagship: false,
       theme: "coral",
-      eyebrow: "Deliver the transformation",
-      tagline: "Turn your source material into an editable course with AI.",
-      description: "Use the Courses AI builder to organize approved source material into a curriculum, edit every layer, then teach through courses, community, quizzes, certificates, and live sessions.",
-      features: ["AI-assisted curriculum structure", "Courses, community, and live sessions", "Quizzes, certificates, and progress"],
-      workflow: ["Choose one of five source paths", "Edit the generated curriculum", "Teach and improve the course"],
+      eyebrow: "Deliver the results",
+      tagline: "AI turns your source material into a course you can edit.",
+      description: "The Courses AI builder arranges your approved source material into a curriculum. You edit every level, then teach with courses, community, quizzes, certificates, and live sessions.",
+      features: ["Curriculum structure drafted with AI", "Courses, community, and live sessions together", "Quizzes, certificates, and progress tracking"],
+      workflow: ["Pick from five source paths", "Revise the generated curriculum", "Teach it, then improve it"],
       related: ["pagebuilder", "videoplayer", "mystore"]
     },
     {
@@ -105,11 +105,11 @@
       status: "available",
       flagship: false,
       theme: "navy",
-      eyebrow: "Create the visuals",
-      tagline: "Create, edit, compare, and finish campaign images in one AI workspace.",
-      description: "Use 10 focused tools to generate, edit, compare, package, mock up, and upscale campaign images without rebuilding the job across separate apps.",
-      features: ["10 native visual tools", "34 styles and 64 presets", "Mockups, upscaling, and handoff"],
-      workflow: ["Start with a prompt or reference", "Compare and refine the result", "Approve and package the image"],
+      eyebrow: "Make the visuals",
+      tagline: "Generate, edit, compare, and finalize campaign images in a single AI workspace.",
+      description: "Ten dedicated tools cover generating, editing, comparing, packaging, mocking up, and upscaling campaign images, so you never redo the job across different apps.",
+      features: ["10 built-in visual tools", "34 styles with 64 presets", "Mockups, upscaling, and handoff options"],
+      workflow: ["Begin from a prompt or a reference", "Compare results and refine them", "Sign off and package the image"],
       related: ["creatorstudio", "clickcampaigns", "pagebuilder"]
     },
     {
@@ -123,11 +123,11 @@
       status: "available",
       flagship: false,
       theme: "pink",
-      eyebrow: "Produce every format",
-      tagline: "Create seven campaign-ready media formats without starting over.",
-      description: "Create AI video, UGC ads, storyboards, YouTube thumbnails, infographics, mind maps, and process maps in seven focused studios with one shared gallery.",
-      features: ["Seven purpose-built production studios", "Model-aware AI video workflows", "Studio and Images asset handoff"],
-      workflow: ["Choose the exact media job", "Direct the studio built for it", "Review and save the result"],
+      eyebrow: "Cover every format",
+      tagline: "Make seven kinds of campaign-ready media without starting from scratch each time.",
+      description: "Seven dedicated studios, with one shared gallery, produce AI video, UGC ads, storyboards, YouTube thumbnails, infographics, mind maps, and process maps.",
+      features: ["Seven studios, each built for one job", "AI video workflows that know the model", "Assets pass between Studio and Images"],
+      workflow: ["Pick the specific media task", "Work in the studio made for it", "Check the output and save it"],
       related: ["imager", "clickcampaigns", "videoplayer"]
     },
     {
@@ -141,11 +141,11 @@
       status: "available",
       flagship: false,
       theme: "mint",
-      eyebrow: "Full email marketing",
-      tagline: "Write it. Send it. Automate what happens next.",
-      description: "Build broadcasts, forms, audience segments, sequences, and visual automations in one email-marketing workspace.",
-      features: ["Broadcasts, templates, and a visual email builder", "Contacts, lists, tags, and live audience segments", "Sequences, automations, forms, and analytics"],
-      workflow: ["Organize the audience", "Build the message and rules", "Review, send, and measure"],
+      eyebrow: "Complete email marketing",
+      tagline: "Write the email, send it, and automate whatever follows.",
+      description: "One email-marketing workspace holds your broadcasts, forms, audience segments, sequences, and visual automations.",
+      features: ["Broadcasts, templates, plus a drag-and-drop email builder", "Contacts, lists, tags, and audience segments that update live", "Sequences, automations, forms, and reporting"],
+      workflow: ["Sort out the audience", "Create the message and set the rules", "Check it, send it, and track results"],
       related: ["clickcampaigns", "brandbaser", "courses"]
     },
     {
@@ -159,11 +159,11 @@
       status: "available",
       flagship: false,
       theme: "lime",
-      eyebrow: "Open the store",
-      tagline: "Open the store. Run the business behind it.",
-      description: "Launch a designed storefront, build the catalog, take configured payments, manage orders, recover carts, and connect available fulfillment providers.",
-      features: ["Six storefront templates and 17 themes", "Products, promotions, checkout, and orders", "Analytics, recovery, and fulfillment workflows"],
-      workflow: ["Design the storefront", "Add products and payment options", "Manage orders and fulfillment"],
+      eyebrow: "Launch the store",
+      tagline: "Launch the storefront and manage the business that sits behind it.",
+      description: "Go live with a designed storefront, set up your catalog, accept payments you have configured, handle orders, win back abandoned carts, and link the fulfillment providers on offer.",
+      features: ["17 themes and six storefront templates", "Products, promotions, checkout, and order handling", "Analytics, cart recovery, and fulfillment workflows"],
+      workflow: ["Style the storefront", "Load products and payment options", "Handle orders and fulfillment"],
       related: ["courses", "invoicer", "pagebuilder"]
     },
     {
@@ -177,11 +177,11 @@
       status: "available",
       flagship: false,
       theme: "cream",
-      eyebrow: "Invoice and payment operations",
-      tagline: "Send the bill. Take the payment. Reconcile what happened.",
-      description: "Create and send invoices, accept configured online payments, reuse customer and item records, track transactions, and organize recurring billing.",
-      features: ["Customer, item, invoice, PDF, and email workflows", "Online payment and transaction records", "Recurring invoice templates"],
-      workflow: ["Build and send the invoice", "Give the client a payment path", "Track the transaction record"],
+      eyebrow: "Invoicing and payment handling",
+      tagline: "Issue the invoice, collect the money, and match up the records.",
+      description: "Draft and deliver invoices, take the online payments you have set up, reuse saved customer and item records, follow transactions, and arrange recurring billing.",
+      features: ["Workflows for customers, items, invoices, PDFs, and email", "Records of online payments and transactions", "Templates for recurring invoices"],
+      workflow: ["Prepare and send the invoice", "Show the client how to pay", "Follow the transaction record"],
       related: ["projectbaser", "calendarbug", "pipeleads-crm"]
     },
     {
@@ -195,11 +195,11 @@
       status: "available",
       flagship: false,
       theme: "cream",
-      eyebrow: "Build the publication",
-      tagline: "Turn real source material into an AI-assisted publishing system.",
-      description: "Research, draft, schedule, and publish with reusable Voice DNA, Affiliate Writer, evergreen and news automation, plus the complete Local SEO module.",
-      features: ["Research campaigns and reusable Voice DNA", "Affiliate and automated editorial workflows", "Local SEO inside Blog"],
-      workflow: ["Add the source material", "Choose the editorial workflow", "Review, schedule, and publish"],
+      eyebrow: "Set up the publication",
+      tagline: "Convert genuine source material into a publishing system powered by AI.",
+      description: "Research, write, schedule, and publish using reusable Voice DNA, Affiliate Writer, evergreen and news automation, and the full Local SEO module.",
+      features: ["Research campaigns plus reusable Voice DNA", "Affiliate workflows and automated editorial ones", "Local SEO within Blog"],
+      workflow: ["Supply the source material", "Select the editorial workflow", "Check, schedule, and publish"],
       related: ["brandbaser", "mailbaser", "pagebuilder"]
     },
     {
@@ -213,11 +213,11 @@
       status: "available",
       flagship: false,
       theme: "navy",
-      eyebrow: "Turn video into a campaign",
-      tagline: "The video is the content. The player is the campaign.",
-      description: "Wrap a YouTube video in your own branded player, then add timed calls to action, lead capture, embeds, playback controls, and viewing analytics.",
-      features: ["Branded, responsive YouTube player", "Timed conversion and lead-capture layers", "Views, plays, completions, and watch time"],
-      workflow: ["Add the YouTube source", "Design the player and timeline", "Publish and review viewer data"],
+      eyebrow: "Make a video the campaign",
+      tagline: "Your video supplies the content, and the player turns it into the campaign.",
+      description: "Put a YouTube video inside your own branded player, then layer on timed calls to action, lead capture, embeds, playback controls, and viewing analytics.",
+      features: ["Responsive YouTube player with your branding", "Timed conversion and lead-capture overlays", "Views, plays, completions, and time watched"],
+      workflow: ["Bring in the YouTube video", "Style the player and set the timeline", "Go live and study viewer data"],
       related: ["creatorstudio", "courses", "pagebuilder"]
     },
     {
@@ -231,11 +231,11 @@
       status: "available",
       flagship: false,
       theme: "mint",
-      eyebrow: "Knowledge-grounded AI agents",
-      tagline: "Build an AI agent that answers from your approved knowledge.",
-      description: "Give an AI agent one job, approved files or text, clear instructions, and a defined identity. Test it in the playground, then improve it from chat logs and analytics.",
-      features: ["Agent purpose, instructions, personality, and appearance", "File and direct-text knowledge management", "Playground, persistent conversations, logs, analytics, and export"],
-      workflow: ["Define and ground the agent", "Test the real conversation", "Inspect weak answers and refine"],
+      eyebrow: "AI agents grounded in your knowledge",
+      tagline: "Create an AI agent that replies using only knowledge you have approved.",
+      description: "Assign an AI agent a single job, approved files or text, precise instructions, and a clear identity. Try it out in the playground, then sharpen it using chat logs and analytics.",
+      features: ["Agent purpose, instructions, personality, and look", "Knowledge managed through files and typed text", "Playground, saved conversations, logs, analytics, and export"],
+      workflow: ["Set up the agent and ground it in knowledge", "Try a realistic conversation", "Find weak answers and improve them"],
       related: ["hdhelpdesk", "scalegpts", "brandbaser"]
     },
     {
@@ -249,11 +249,11 @@
       status: "available",
       flagship: false,
       theme: "lilac",
-      eyebrow: "Ticketing and live support",
-      tagline: "Route every support request to a clear owner and next step.",
-      description: "Run branded helpdesks with ticket assignment, real-time chat, customer portals, team roles, canned responses, audit trails, and performance analytics.",
-      features: ["Ticket lifecycle, priority, assignment, tags, notes, and audit trail", "Real-time live chat and branded customer portals", "Team roles, canned responses, 15 themes, and support analytics"],
-      workflow: ["Capture and assign the request", "Respond with the full context", "Resolve it and review performance"],
+      eyebrow: "Tickets and live support",
+      tagline: "Give every support request a named owner and a defined next step.",
+      description: "Operate branded helpdesks that include ticket assignment, real-time chat, customer portals, team roles, canned responses, audit trails, and performance analytics.",
+      features: ["Ticket lifecycle, priority, assignment, tags, notes, and an audit trail", "Live chat in real time and customer portals with your branding", "Team roles, canned responses, 15 themes, and support reporting"],
+      workflow: ["Log the request and assign it", "Answer with the whole picture", "Close it out and look at performance"],
       related: ["chatbaser", "projectbaser", "courses"]
     },
     {
@@ -267,11 +267,11 @@
       status: "available",
       flagship: false,
       theme: "coral",
-      eyebrow: "Interactive segmentation",
-      tagline: "Ask the question that changes the next step.",
-      description: "Build branching quizzes and surveys with 12 question types, three outcome systems, tailored result pages, lead capture, embeds, webhooks, and funnel analytics.",
-      features: ["12 question types and conditional paths", "Points, category, and rule-based outcomes", "Result pages, lead capture, embeds, webhooks, and analytics"],
-      workflow: ["Build the questions and branches", "Design each result path", "Publish and review funnel data"],
+      eyebrow: "Segmentation through interaction",
+      tagline: "Pose the question that decides what happens next.",
+      description: "Create branching quizzes and surveys using 12 question types, three outcome systems, customized result pages, lead capture, embeds, webhooks, and funnel analytics.",
+      features: ["12 question types with conditional paths", "Outcomes based on points, categories, or rules", "Result pages, lead capture, embeds, webhooks, and reporting"],
+      workflow: ["Write the questions and set the branches", "Shape each result path", "Go live and check funnel data"],
       related: ["clickcampaigns", "funnelmapper", "mailbaser"]
     },
     {
@@ -285,11 +285,11 @@
       status: "available",
       flagship: false,
       theme: "cream",
-      eyebrow: "Visual funnel architecture",
-      tagline: "See the campaign before you pay to build it.",
-      description: "Map 69 funnel components, test traffic and conversion assumptions, then share or export the complete customer journey before anyone builds it.",
-      features: ["69 visual components in 10 categories", "Traffic, conversion, cost, pricing, and LTV simulation", "Whiteboard, 14+ templates, sharing, import, and PDF export"],
-      workflow: ["Map the complete funnel", "Test the numbers you entered", "Share or export the plan"],
+      eyebrow: "Funnel design on a canvas",
+      tagline: "Preview the campaign before spending money to build it.",
+      description: "Lay out 69 funnel components, try your traffic and conversion assumptions, and share or export the whole customer journey before anyone starts building.",
+      features: ["69 visual components across 10 categories", "Simulate traffic, conversion, cost, pricing, and LTV", "A whiteboard, 14+ templates, sharing, import, and PDF export"],
+      workflow: ["Chart the full funnel", "Try out the numbers you entered", "Send or export the plan"],
       related: ["clickcampaigns", "pagebuilder", "quizfunnels"]
     },
     {
@@ -303,11 +303,11 @@
       status: "available",
       flagship: false,
       theme: "lime",
-      eyebrow: "Brand-grounded affiliate pages",
-      tagline: "Build an affiliate recommendation page from real product knowledge.",
-      description: "Train the product source, choose a page structure, generate through 14 focused section workflows, keep affiliate links attached, and save the assembled page.",
-      features: ["Brand Directory with five knowledge-source types", "Fourteen focused section-generation workflows", "Template, section order, compilation, preview, and saved pages"],
-      workflow: ["Train the product source", "Build and verify each section", "Compile, test, and publish"],
+      eyebrow: "Affiliate pages rooted in your brand",
+      tagline: "Produce an affiliate recommendation page based on genuine product knowledge.",
+      description: "Teach the tool the product source, select a page structure, generate it through 14 section workflows, keep your affiliate links in place, and save the finished page.",
+      features: ["Brand Directory supporting five kinds of knowledge source", "Fourteen section-generation workflows, each with one focus", "Templates, section ordering, compiling, previews, and saved pages"],
+      workflow: ["Teach it the product source", "Create and check each section", "Compile, test, and go live"],
       related: ["pagebuilder", "blogbaser", "clickcampaigns"]
     },
     {
@@ -321,11 +321,11 @@
       status: "available",
       flagship: false,
       theme: "navy",
-      eyebrow: "Prospecting intelligence",
-      tagline: "Find, enrich, and score the prospects your offer was built to serve.",
-      description: "Search people, local businesses, companies, domains, or influencers. Enrich selected records, score fit against your business context, and organize the list for human review.",
-      features: ["Five prospecting search modes", "Knowledge-based lead scoring and AI actions", "Saved lists, labels, enrichment, agents, and CSV"],
-      workflow: ["Define the market", "Enrich and score selected records", "Review the next-action draft"],
+      eyebrow: "Prospecting insight",
+      tagline: "Locate, enrich, and rate the prospects your offer is meant for.",
+      description: "Look up people, local businesses, companies, domains, or influencers. Enrich the records you pick, rate how well they fit your business context, and arrange the list for a person to review.",
+      features: ["Five ways to search for prospects", "Lead scoring from your knowledge, plus AI actions", "Saved lists, labels, enrichment, agents, and CSV files"],
+      workflow: ["Pin down the market", "Enrich and rate the records you chose", "Look over the next-action draft"],
       related: ["pipeleads-crm", "calendarbug", "highticketgpt"]
     },
     {
@@ -339,11 +339,11 @@
       status: "available",
       flagship: false,
       theme: "coral",
-      eyebrow: "AI sales rep for cold email",
-      tagline: "An AI sales rep that writes, sends and follows up on your cold email.",
-      description: "Writes each lead a short personal email sequence from real findings, sends it from your own mailbox after you approve it, handles the replies, and hands interested people to CRM.",
-      features: ["Three short emails per lead, written from real findings about them", "Every email waits for your approval unless you turn on autopilot", "Replies sorted and answered, and interested people handed to CRM"],
-      workflow: ["Send leads from Lead Finder", "Approve the emails in the Outbox", "Work the replies and hand off the interested"],
+      eyebrow: "An AI sales rep for cold email",
+      tagline: "An AI sales rep that drafts your cold email, sends it, and chases the replies.",
+      description: "It composes a short, personal email sequence for each lead from real findings, sends it from your own mailbox once you approve, deals with the replies, and passes interested people to CRM.",
+      features: ["Three short emails for every lead, based on real findings about that person", "Each email waits for your approval unless autopilot is switched on", "Replies are sorted and answered, and interested people go to CRM"],
+      workflow: ["Pass leads over from Lead Finder", "Sign off on the emails in the Outbox", "Handle the replies and pass on interested people"],
       related: ["pipeleads-finder", "pipeleads-crm", "calendarbug"]
     },
     {
@@ -357,11 +357,11 @@
       status: "available",
       flagship: false,
       theme: "mint",
-      eyebrow: "Pipeline CRM",
-      tagline: "Move companies, contacts, activities, and deals through one visual pipeline.",
-      description: "A pipeline CRM that follows up for you: workflows on 27 triggers, two-way email and texts, Calendar booking, and an AI agent that prepares changes you approve.",
-      features: ["A pipeline board with your own stages, win odds, and stale-deal flags", "Workflows with 27 triggers, waits, email, texts, and Mail steps", "An AI agent that answers questions and prepares changes you approve"],
-      workflow: ["Capture the relationship", "Let the workflow follow up", "Approve the next move"],
+      eyebrow: "CRM built around a pipeline",
+      tagline: "Carry companies, contacts, activities, and deals along a single visual pipeline.",
+      description: "A pipeline CRM that does the follow-up: workflows driven by 27 triggers, two-way email and texts, Calendar booking, and an AI agent that drafts changes for your approval.",
+      features: ["A pipeline board with stages you define, win odds, and flags for stale deals", "Workflows built on 27 triggers, with waits, email, texts, and Mail steps", "An AI agent that answers questions and drafts changes for you to approve"],
+      workflow: ["Record the relationship", "Leave the follow-up to the workflow", "Sign off on the next step"],
       related: ["pipeleads-finder", "calendarbug", "projectbaser"]
     },
     {
@@ -375,11 +375,11 @@
       status: "available",
       flagship: false,
       theme: "lilac",
-      eyebrow: "Delivery boards with an agent",
-      tagline: "Turn the work into a board everyone can see.",
-      description: "Boards, cards, a calendar, and a dashboard for delivery work, with workflows that start the job when a deal is won and an AI agent that prepares card changes you approve.",
-      features: ["Boards and cards with checklists, files, custom fields, and meetings", "Workflows that hand won deals to a board and guard due dates", "An AI agent that answers questions and prepares card changes you approve"],
-      workflow: ["Build the project board", "Let the workflow hand off the work", "Review progress on the calendar and dashboard"],
+      eyebrow: "Delivery boards plus an agent",
+      tagline: "Put the work on a board the whole team can see.",
+      description: "Boards, cards, a calendar, and a dashboard for delivery work. Workflows kick off the job when a deal is won, and an AI agent drafts card changes for you to approve.",
+      features: ["Boards and cards that hold checklists, files, custom fields, and meetings", "Workflows that send won deals to a board and watch due dates", "An AI agent that answers questions and drafts card changes for your approval"],
+      workflow: ["Set up the project board", "Have the workflow pass along the work", "Follow progress on the calendar and dashboard"],
       related: ["pipeleads-crm", "invoicer", "docsigner"]
     },
     {
@@ -393,11 +393,11 @@
       status: "available",
       flagship: false,
       theme: "coral",
-      eyebrow: "Branded scheduling",
-      tagline: "Make the calendar sell the meeting.",
-      description: "Create meeting types, protect your availability, share branded booking pages, manage appointments, and review scheduling activity.",
-      features: ["Purpose-built meeting types and share links", "Branded public booking experience", "Availability, appointment management, and analytics"],
-      workflow: ["Define the meeting", "Publish the booking path", "Manage and review appointments"],
+      eyebrow: "Scheduling with your brand",
+      tagline: "Let the calendar do the selling for the meeting.",
+      description: "Set up meeting types, guard your availability, share booking pages with your branding, handle appointments, and look back at scheduling activity.",
+      features: ["Meeting types made for the job, with share links", "Public booking experience with your branding", "Availability, appointment handling, and reporting"],
+      workflow: ["Set up the meeting", "Put the booking path live", "Handle and look over appointments"],
       related: ["pipeleads-crm", "invoicer", "projectbaser"]
     },
     {
@@ -411,11 +411,11 @@
       status: "available",
       flagship: false,
       theme: "cream",
-      eyebrow: "Document and signature workflows",
-      tagline: "From ‘we need an agreement’ to ‘everyone signed.’",
-      description: "Use AI-assisted discovery or 50+ templates, prepare or upload the document, assign fields and signer order, then send, track, and retain the completion record.",
-      features: ["AI Discovery, guided interview, and 50+ templates", "Company autofill, signer fields, and sequential or parallel order", "Mobile signing, tracking, certificate, and audit trail"],
-      workflow: ["Prepare or upload the document", "Assign fields and signer order", "Send and retain the record"],
+      eyebrow: "Workflows for documents and signatures",
+      tagline: "From ‘we need an agreement’ to ‘all parties signed.’",
+      description: "Begin with AI-assisted discovery or one of 50+ templates, prepare or upload the document, set fields and signer order, then send it, follow its progress, and keep the completion record.",
+      features: ["AI Discovery, a guided interview, and 50+ templates", "Company autofill, signer fields, and signing in sequence or in parallel", "Signing on mobile, tracking, a certificate, and an audit trail"],
+      workflow: ["Prepare the document or upload it", "Set the fields and signer order", "Send it and keep the record"],
       related: ["projectbaser", "invoicer", "tosdocs"]
     },
     {
@@ -429,11 +429,11 @@
       status: "available",
       flagship: false,
       theme: "navy",
-      eyebrow: "Specialized GPT tools",
-      tagline: "Give every repeatable job a focused AI tool.",
-      description: "Use 40+ official GPTs across 14 categories, modify trusted starting points, or build private AI tools with your own instructions, knowledge, and enabled capabilities.",
-      features: ["40+ official GPTs across 14 categories", "Custom and modified GPTs with files, instructions, tools, and starters", "Streaming chat, voice, documents, images, code, web, and community discovery"],
-      workflow: ["Choose or build the specialist", "Attach its approved knowledge and tools", "Test, refine, and control sharing"],
+      eyebrow: "Specialist GPT tools",
+      tagline: "Match each recurring job with its own AI tool.",
+      description: "Choose from 40+ official GPTs in 14 categories, adapt trusted starting points, or create private AI tools with your own instructions, knowledge, and the capabilities you switch on.",
+      features: ["40+ official GPTs in 14 categories", "Custom and adapted GPTs with files, instructions, tools, and starters", "Chat that streams, voice, documents, images, code, web access, and community discovery"],
+      workflow: ["Pick or create the specialist", "Connect its approved knowledge and tools", "Test it, refine it, and control who can share"],
       related: ["chatbaser", "brandbaser", "highticketgpt"]
     },
     {
@@ -447,11 +447,11 @@
       status: "available",
       flagship: false,
       theme: "pink",
-      eyebrow: "VSL and sales-script workflows",
-      tagline: "Build the sales argument with the offer in the room.",
-      description: "Build a high-ticket VSL through a guided AI workflow or adapt an existing sales script from your brand intake while preserving its source structure.",
-      features: ["Focused VSL Generator and Sales Script workflows", "PDF, DOC, DOCX, TXT, CSV, and JSON context files", "Persistent, organized conversations for iterative copy development"],
-      workflow: ["Choose the VSL or script workflow", "Attach the offer and source files", "Develop and verify every claim"],
+      eyebrow: "Workflows for VSLs and sales scripts",
+      tagline: "Make the sales case with the offer right in front of you.",
+      description: "Create a high-ticket VSL through a guided AI workflow, or reshape an existing sales script using your brand intake while keeping its original structure.",
+      features: ["VSL Generator and Sales Script workflows, each with one focus", "Context files in PDF, DOC, DOCX, TXT, CSV, and JSON", "Saved, organized conversations for developing copy over several passes"],
+      workflow: ["Select the VSL or script workflow", "Add the offer and source files", "Write it and check every claim"],
       related: ["clickcampaigns", "pipeleads-finder", "calendarbug"]
     },
     {
@@ -465,11 +465,11 @@
       status: "available",
       flagship: false,
       theme: "mint",
-      eyebrow: "Website documents and cookie banners",
-      tagline: "Keep the business details connected to the documents.",
-      description: "Create website profiles, generate and edit nine template-driven document types, export six formats, embed documents, and configure cookie banners from 10+ templates.",
-      features: ["Nine template-driven document types and rich editing", "HTML, PDF, DOCX, RTF, Markdown, and Plain Text export", "Multiple website profiles, document embeds, and 10+ cookie banner templates"],
-      workflow: ["Create the website profile", "Generate, edit, and obtain legal review", "Export, embed, or configure the banner"],
+      eyebrow: "Site documents and cookie banners",
+      tagline: "Tie your business details to your documents.",
+      description: "Set up website profiles, generate and edit nine template-based document types, export in six formats, embed documents, and configure cookie banners from 10+ templates.",
+      features: ["Nine template-based document types with rich editing", "Export to HTML, PDF, DOCX, RTF, Markdown, and Plain Text", "Several website profiles, document embeds, and 10+ cookie banner templates"],
+      workflow: ["Set up the website profile", "Generate, edit, and get legal review", "Export, embed, or set up the banner"],
       related: ["docsigner", "projectbaser", "mystore"]
     },
     {
@@ -483,11 +483,11 @@
       status: "available",
       flagship: false,
       theme: "lime",
-      eyebrow: "Checkout + your own affiliate program",
-      tagline: "Sell on your own Stripe or PayPal. Build an army of affiliates.",
-      description: "Build products, sales funnels, and checkouts that charge through your own Stripe or PayPal—then give approved affiliates tracked links and promo assets, and pay them from one payout ledger.",
-      features: ["Products, sales funnels, checkout, and order bumps on your own Stripe or PayPal", "Affiliate portals, tracking links, promo assets, and commissions", "Vendor and affiliate dashboards with marketplace discovery"],
-      workflow: ["Connect Stripe or PayPal and build the sales funnel", "Publish checkout and affiliate tools", "Pay affiliates and review revenue"],
+      eyebrow: "Checkout plus your own affiliate program",
+      tagline: "Take payments through your own Stripe or PayPal and recruit a large affiliate team.",
+      description: "Set up products, sales funnels, and checkouts that charge through your own Stripe or PayPal. Approved affiliates then get tracked links and promo assets, and you pay them from one payout ledger.",
+      features: ["Products, sales funnels, checkout, and order bumps running on your own Stripe or PayPal", "Portals for affiliates, tracking links, promo assets, and commission payouts", "Dashboards for vendors and affiliates, plus marketplace discovery"],
+      workflow: ["Link Stripe or PayPal and create the sales funnel", "Put checkout and affiliate tools live", "Pay your affiliates and check revenue"],
       related: ["courses", "clickcampaigns", "mailbaser"]
     },
     {
@@ -501,11 +501,11 @@
       status: "available",
       flagship: false,
       theme: "coral",
-      eyebrow: "Automated + simulated-live webinars",
-      tagline: "Turn one presentation into a complete webinar campaign.",
-      description: "Build registration pages, schedule automated or simulated-live sessions, configure audience moments, send reminders and follow-up, publish replays, and review engagement.",
-      features: ["Automated, simulated-live, and replay webinar experiences", "Registration, reminders, polls, offers, and presenter controls", "Watch-time, attendance, engagement, and replay analytics"],
-      workflow: ["Build the event path", "Schedule the automated experience", "Follow up and review engagement"],
+      eyebrow: "Automated and simulated-live webinars",
+      tagline: "Make a full webinar campaign out of one presentation.",
+      description: "Create registration pages, schedule automated or simulated-live sessions, set up audience moments, send reminders and follow-ups, post replays, and look at engagement.",
+      features: ["Automated, simulated-live, and replay webinar formats", "Sign-up, reminders, polls, offers, and controls for the presenter", "Analytics on watch time, attendance, engagement, and replays"],
+      workflow: ["Create the event path", "Set the schedule for the automated session", "Follow up and look at engagement"],
       related: ["mailbaser", "clickcampaigns", "videoplayer"]
     },
     {
@@ -519,45 +519,45 @@
       status: "available",
       flagship: false,
       theme: "lilac",
-      eyebrow: "Practical conversion testing",
-      tagline: "Stop guessing which page, link, or idea works better.",
-      description: "Compare full pages, individual page elements, tracked links, and traffic routes with lift, confidence, attribution health, and a plain-English recommendation.",
-      features: ["Full-page split tests across two or more URLs", "Headline, button, color, font, and image experiments", "Tracked links, rotators, conversion pixels, and plain-English results"],
-      workflow: ["Choose the variant and conversion", "Route traffic and record results", "Review the evidence and decide"],
+      eyebrow: "Hands-on conversion testing",
+      tagline: "No more guessing which page, link, or idea performs best.",
+      description: "Compare entire pages, single page elements, tracked links, and traffic routes using lift, confidence, attribution health, and a recommendation in plain English.",
+      features: ["Split tests of whole pages across two or more URLs", "Experiments on headlines, buttons, colors, fonts, and images", "Tracked links, rotators, conversion pixels, and results in plain English"],
+      workflow: ["Select the variant and the conversion", "Send traffic and log the results", "Weigh the evidence and choose"],
       related: ["pagebuilder", "clickcampaigns", "funnelmapper"]
     }
   ];
 
   const productMetadata = {
-    brandbaser: { appUrl: "https://app.example.com/dashboard", visualSource: "html-ui-composition", aiMechanism: "Source-grounded brand intelligence, ICP, hooks, and visual-direction generation", menuGroup: "campaigns", icon: "brand", menuOrder: 20, navDetail: "Reusable brand and audience intelligence" },
-    clickcampaigns: { appUrl: "https://app.example.com/api/login?returnTo=%2Fwelcome", visualSource: "verified-ui-composition", aiMechanism: "Alex coordinates 20+ software specialist roles through editable campaign artifacts", menuGroup: "campaigns", icon: "campaigns", menuOrder: 10, navDetail: "Your AI campaign team" },
-    pagebuilder: { appUrl: "https://app.example.com/", visualSource: "html-ui-composition", aiMechanism: "Brand-aware AI drafting inside visual, block, and code editing workflows", menuGroup: "websites", icon: "page", menuOrder: 10, navDetail: "Brand-aware pages and funnels" },
-    appbuilder: { appUrl: "https://app.example.com/", visualSource: "copy-only-pending-capture", aiMechanism: "An AI assistant writes the screens, logic, and database tables of a standard Next.js application from a plain-English description", menuGroup: "websites", icon: "appbuilder", menuOrder: 15, navDetail: "Working apps from a description" },
-    courses: { appUrl: "https://app.example.com/dashboard", visualSource: "html-ui-composition", aiMechanism: "AI curriculum generation from five supported source types with human review", menuGroup: "commerce", icon: "courses", menuOrder: 10, navDetail: "AI course builder, community, and live learning" },
-    imager: { appUrl: "https://app.example.com/dashboard", visualSource: "existing-art-directed-assets", aiMechanism: "Model-aware image generation, editing, reference transfer, presets, and comparison", menuGroup: "media", icon: "image", menuOrder: 20, navDetail: "AI campaign visuals and editing" },
-    creatorstudio: { appUrl: "https://app.example.com/", visualSource: "existing-art-directed-assets", aiMechanism: "Seven guided AI production studios for video and visual content formats", menuGroup: "media", icon: "studio", menuOrder: 10, navDetail: "Seven focused AI content studios" },
-    mailbaser: { appUrl: "https://app.example.com/login", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Email creation plus rules-based forms, sequences, segmentation, and automation", menuGroup: "campaigns", icon: "mail", menuOrder: 45, navDetail: "Email marketing, forms, and automation" },
-    mystore: { appUrl: "https://app.example.com/admin", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Commerce workflow inside the AI-powered suite; no native generative-AI claim approved", menuGroup: "commerce", icon: "store", menuOrder: 20, navDetail: "Storefront, checkout, and orders" },
-    invoicer: { appUrl: "https://app.example.com/app", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Billing workflow inside the AI-powered suite; no native generative-AI claim approved", menuGroup: "leads", icon: "invoice", menuOrder: 50, navDetail: "Invoices, payments, and records" },
-    blogbaser: { appUrl: "https://app.example.com/", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "AI research, drafting, voice, evergreen/news automation, and Local SEO workflows", menuGroup: "websites", icon: "blog", menuOrder: 20, navDetail: "Automated AI publishing and local SEO" },
-    videoplayer: { appUrl: "https://app.example.com/", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Conversion and analytics workflow inside the AI-powered suite; no native generative-AI claim approved", menuGroup: "media", icon: "video", menuOrder: 30, navDetail: "Turn video into a campaign" },
-    chatbaser: { appUrl: "https://app.example.com/dashboard", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Configurable AI agents grounded in approved file and direct-text knowledge", menuGroup: "operations", icon: "chat", menuOrder: 10, navDetail: "Knowledge-grounded AI agents" },
-    hdhelpdesk: { appUrl: "https://app.example.com/my-helpdesks", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Support workflow inside the AI-powered suite; newer AI assistance remains held", menuGroup: "operations", icon: "help", menuOrder: 20, navDetail: "Tickets, live chat, and customer portals" },
-    quizfunnels: { appUrl: "https://app.example.com/dashboard", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Branching and outcome logic; newer AI Insight remains held", menuGroup: "campaigns", icon: "quiz", menuOrder: 40, navDetail: "Quizzes that guide the next step" },
-    funnelmapper: { appUrl: "https://app.example.com/dashboard", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Deterministic funnel simulation from user-entered assumptions, not generative AI", menuGroup: "campaigns", icon: "funnel", menuOrder: 30, navDetail: "Map and simulate the customer journey" },
-    affiliatepages: { appUrl: "https://app.example.com/scaleplus", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Brand-grounded AI generation across 14 focused affiliate-page section workflows", menuGroup: "commerce", icon: "affiliate", menuOrder: 40, navDetail: "AI affiliate recommendation pages" },
-    "pipeleads-finder": { appUrl: "https://app.example.com/lead-search/new-search", visualSource: "verified-ui-composition-pending-capture", socialImage: "/images/social/pipeleads.webp", aiMechanism: "Five search modes plus optional enrichment, knowledge-based scoring, and per-lead AI actions", menuGroup: "leads", icon: "leads", menuOrder: 10, navDetail: "Find, enrich, score, and organize leads" },
-    "pipeleads-outreach-agent": { appUrl: "https://app.example.com/", visualSource: "verified-local-capture-sample-workspace", socialImage: "/images/social/pipeleads.webp", aiMechanism: "Writes each lead a three-email sequence on the customer's own AI plan through a desktop helper, checks every email with fixed rules before it can be sent, sorts replies and drafts answers; nothing is sent without approval unless autopilot is on", menuGroup: "leads", icon: "outreach", menuOrder: 15, navDetail: "AI cold email that waits for your approval" },
-    "pipeleads-crm": { appUrl: "https://app.example.com/", visualSource: "verified-ui-screenshots", socialImage: "/images/social/pipeleads.webp", aiMechanism: "Sales Suite Agent answers questions over live CRM data, prepares changes a person approves, and drafts switched-off workflows; workflows run on 27 triggers", menuGroup: "leads", icon: "pipeline", menuOrder: 20, navDetail: "Visual sales pipeline and client records" },
-    projectbaser: { appUrl: "https://app.example.com/pm/boards", visualSource: "verified-ui-screenshots", aiMechanism: "Sales Suite Agent answers questions about boards and cards, prepares card changes a person approves, and drafts switched-off workflows", menuGroup: "operations", icon: "project", menuOrder: 30, navDetail: "Boards, cards, and delivery workflows" },
-    calendarbug: { appUrl: "https://app.example.com/dashboard", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Scheduling workflow inside the AI-powered suite; no native generative-AI claim approved", menuGroup: "leads", icon: "calendar", menuOrder: 30, navDetail: "Branded scheduling and booking" },
-    docsigner: { appUrl: "https://app.example.com/dashboard", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "AI-assisted document discovery and interviews with user-controlled preparation and signing", menuGroup: "leads", icon: "signer", menuOrder: 40, navDetail: "AI documents and signatures" },
-    scalegpts: { appUrl: "https://app.example.com/", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Focused and custom GPT tools with knowledge, capabilities, and persistent conversations", menuGroup: "operations", icon: "gpts", menuOrder: 40, navDetail: "Focused AI tools for repeatable jobs" },
-    highticketgpt: { appUrl: "https://app.example.com/dashboard", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "AI-guided VSL generation and source-preserving sales-script customization", menuGroup: "media", icon: "copy", menuOrder: 40, navDetail: "AI VSL and sales-script workflows" },
-    tosdocs: { appUrl: "https://app.example.com/dashboard", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Template-driven document workflow; no legal-compliance or native generative-AI claim approved", menuGroup: "operations", icon: "legal", menuOrder: 50, navDetail: "Website documents and cookie banners" },
-    scalegg: { appUrl: "https://app.example.com", visualSource: "html-ui-composition", aiMechanism: "Commerce and affiliate workflow inside the AI-powered suite; no native generative-AI claim approved", menuGroup: "commerce", icon: "commerce", menuOrder: 30, navDetail: "Checkout, funnels, and your affiliates" },
-    webinarbaser: { appUrl: "https://app.example.com/login", visualSource: "html-ui-composition", aiMechanism: "Automated and simulated-live webinar workflow; no true-live or generative-AI claim approved", menuGroup: "media", icon: "webinar", menuOrder: 50, navDetail: "Automated webinar campaigns" },
-    "ab-lincoln": { appUrl: "https://app.example.com/login", visualSource: "html-ui-composition", aiMechanism: "Rules and statistics-based testing; not a generative-AI product", menuGroup: "operations", icon: "split", menuOrder: 60, navDetail: "Pages, links, and split tests" }
+    brandbaser: { appUrl: "https://app.example.com/dashboard", visualSource: "html-ui-composition", aiMechanism: "Source-grounded brand intelligence, ICP, hooks, and visual-direction generation", menuGroup: "campaigns", icon: "brand", menuOrder: 20, navDetail: "Brand and audience insight you can reuse" },
+    clickcampaigns: { appUrl: "https://app.example.com/api/login?returnTo=%2Fwelcome", visualSource: "verified-ui-composition", aiMechanism: "Alex coordinates 20+ software specialist roles through editable campaign artifacts", menuGroup: "campaigns", icon: "campaigns", menuOrder: 10, navDetail: "An AI team for your campaigns" },
+    pagebuilder: { appUrl: "https://app.example.com/", visualSource: "html-ui-composition", aiMechanism: "Brand-aware AI drafting inside visual, block, and code editing workflows", menuGroup: "websites", icon: "page", menuOrder: 10, navDetail: "Pages and funnels that know your brand" },
+    appbuilder: { appUrl: "https://app.example.com/", visualSource: "copy-only-pending-capture", aiMechanism: "An AI assistant writes the screens, logic, and database tables of a standard Next.js application from a plain-English description", menuGroup: "websites", icon: "appbuilder", menuOrder: 15, navDetail: "Apps built from a description" },
+    courses: { appUrl: "https://app.example.com/dashboard", visualSource: "html-ui-composition", aiMechanism: "AI curriculum generation from five supported source types with human review", menuGroup: "commerce", icon: "courses", menuOrder: 10, navDetail: "AI course builder, community, live learning" },
+    imager: { appUrl: "https://app.example.com/dashboard", visualSource: "existing-art-directed-assets", aiMechanism: "Model-aware image generation, editing, reference transfer, presets, and comparison", menuGroup: "media", icon: "image", menuOrder: 20, navDetail: "AI visuals and editing for campaigns" },
+    creatorstudio: { appUrl: "https://app.example.com/", visualSource: "existing-art-directed-assets", aiMechanism: "Seven guided AI production studios for video and visual content formats", menuGroup: "media", icon: "studio", menuOrder: 10, navDetail: "Seven AI studios for content" },
+    mailbaser: { appUrl: "https://app.example.com/login", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Email creation plus rules-based forms, sequences, segmentation, and automation", menuGroup: "campaigns", icon: "mail", menuOrder: 45, navDetail: "Email, forms, and automation" },
+    mystore: { appUrl: "https://app.example.com/admin", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Commerce workflow inside the AI-powered suite; no native generative-AI claim approved", menuGroup: "commerce", icon: "store", menuOrder: 20, navDetail: "Storefront, checkout, orders" },
+    invoicer: { appUrl: "https://app.example.com/app", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Billing workflow inside the AI-powered suite; no native generative-AI claim approved", menuGroup: "leads", icon: "invoice", menuOrder: 50, navDetail: "Invoices, payments, records" },
+    blogbaser: { appUrl: "https://app.example.com/", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "AI research, drafting, voice, evergreen/news automation, and Local SEO workflows", menuGroup: "websites", icon: "blog", menuOrder: 20, navDetail: "AI publishing on autopilot, plus local SEO" },
+    videoplayer: { appUrl: "https://app.example.com/", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Conversion and analytics workflow inside the AI-powered suite; no native generative-AI claim approved", menuGroup: "media", icon: "video", menuOrder: 30, navDetail: "Make a video the campaign" },
+    chatbaser: { appUrl: "https://app.example.com/dashboard", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Configurable AI agents grounded in approved file and direct-text knowledge", menuGroup: "operations", icon: "chat", menuOrder: 10, navDetail: "AI agents grounded in your knowledge" },
+    hdhelpdesk: { appUrl: "https://app.example.com/my-helpdesks", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Support workflow inside the AI-powered suite; newer AI assistance remains held", menuGroup: "operations", icon: "help", menuOrder: 20, navDetail: "Tickets, live chat, customer portals" },
+    quizfunnels: { appUrl: "https://app.example.com/dashboard", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Branching and outcome logic; newer AI Insight remains held", menuGroup: "campaigns", icon: "quiz", menuOrder: 40, navDetail: "Quizzes that point to the next step" },
+    funnelmapper: { appUrl: "https://app.example.com/dashboard", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Deterministic funnel simulation from user-entered assumptions, not generative AI", menuGroup: "campaigns", icon: "funnel", menuOrder: 30, navDetail: "Chart and simulate the customer journey" },
+    affiliatepages: { appUrl: "https://app.example.com/scaleplus", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Brand-grounded AI generation across 14 focused affiliate-page section workflows", menuGroup: "commerce", icon: "affiliate", menuOrder: 40, navDetail: "AI pages that recommend affiliate products" },
+    "pipeleads-finder": { appUrl: "https://app.example.com/lead-search/new-search", visualSource: "verified-ui-composition-pending-capture", socialImage: "/images/social/pipeleads.webp", aiMechanism: "Five search modes plus optional enrichment, knowledge-based scoring, and per-lead AI actions", menuGroup: "leads", icon: "leads", menuOrder: 10, navDetail: "Find, enrich, score, and sort leads" },
+    "pipeleads-outreach-agent": { appUrl: "https://app.example.com/", visualSource: "verified-local-capture-sample-workspace", socialImage: "/images/social/pipeleads.webp", aiMechanism: "Writes each lead a three-email sequence on the customer's own AI plan through a desktop helper, checks every email with fixed rules before it can be sent, sorts replies and drafts answers; nothing is sent without approval unless autopilot is on", menuGroup: "leads", icon: "outreach", menuOrder: 15, navDetail: "AI cold email held for your approval" },
+    "pipeleads-crm": { appUrl: "https://app.example.com/", visualSource: "verified-ui-screenshots", socialImage: "/images/social/pipeleads.webp", aiMechanism: "Sales Suite Agent answers questions over live CRM data, prepares changes a person approves, and drafts switched-off workflows; workflows run on 27 triggers", menuGroup: "leads", icon: "pipeline", menuOrder: 20, navDetail: "A visual sales pipeline with client records" },
+    projectbaser: { appUrl: "https://app.example.com/pm/boards", visualSource: "verified-ui-screenshots", aiMechanism: "Sales Suite Agent answers questions about boards and cards, prepares card changes a person approves, and drafts switched-off workflows", menuGroup: "operations", icon: "project", menuOrder: 30, navDetail: "Boards, cards, and workflows for delivery" },
+    calendarbug: { appUrl: "https://app.example.com/dashboard", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Scheduling workflow inside the AI-powered suite; no native generative-AI claim approved", menuGroup: "leads", icon: "calendar", menuOrder: 30, navDetail: "Scheduling and booking with your brand" },
+    docsigner: { appUrl: "https://app.example.com/dashboard", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "AI-assisted document discovery and interviews with user-controlled preparation and signing", menuGroup: "leads", icon: "signer", menuOrder: 40, navDetail: "AI-drafted documents and signatures" },
+    scalegpts: { appUrl: "https://app.example.com/", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Focused and custom GPT tools with knowledge, capabilities, and persistent conversations", menuGroup: "operations", icon: "gpts", menuOrder: 40, navDetail: "AI tools for recurring jobs" },
+    highticketgpt: { appUrl: "https://app.example.com/dashboard", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "AI-guided VSL generation and source-preserving sales-script customization", menuGroup: "media", icon: "copy", menuOrder: 40, navDetail: "AI workflows for VSLs and sales scripts" },
+    tosdocs: { appUrl: "https://app.example.com/dashboard", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Template-driven document workflow; no legal-compliance or native generative-AI claim approved", menuGroup: "operations", icon: "legal", menuOrder: 50, navDetail: "Site documents and cookie banners" },
+    scalegg: { appUrl: "https://app.example.com", visualSource: "html-ui-composition", aiMechanism: "Commerce and affiliate workflow inside the AI-powered suite; no native generative-AI claim approved", menuGroup: "commerce", icon: "commerce", menuOrder: 30, navDetail: "Checkout, funnels, and affiliates" },
+    webinarbaser: { appUrl: "https://app.example.com/login", visualSource: "html-ui-composition", aiMechanism: "Automated and simulated-live webinar workflow; no true-live or generative-AI claim approved", menuGroup: "media", icon: "webinar", menuOrder: 50, navDetail: "Webinar campaigns on autopilot" },
+    "ab-lincoln": { appUrl: "https://app.example.com/login", visualSource: "html-ui-composition", aiMechanism: "Rules and statistics-based testing; not a generative-AI product", menuGroup: "operations", icon: "split", menuOrder: 60, navDetail: "Page, link, and split tests" }
   };
 
   const generatedProductPages = new Set(["scalegg", "mailbaser", "webinarbaser", "ab-lincoln"]);
@@ -571,35 +571,35 @@
   });
 
   const productGroups = [
-    { id: "campaigns", tone: "coral", icon: "campaign", title: "Campaigns & strategy", helper: "Plan what to say", order: 10 },
-    { id: "websites", tone: "lilac", icon: "websites", title: "Websites & audience", helper: "Publish and follow up", order: 20 },
-    { id: "media", tone: "navy", icon: "media", title: "Content & media", helper: "Create and present", order: 30 },
-    { id: "commerce", tone: "lime", icon: "learning", title: "Courses & commerce", helper: "Teach, sell and get paid", order: 40 },
-    { id: "leads", tone: "peach", icon: "leads", title: "Leads & clients", helper: "Find and serve customers", order: 50 },
-    { id: "operations", tone: "mint", icon: "operations", title: "AI & operations", helper: "Keep the work moving", order: 60 }
+    { id: "campaigns", tone: "coral", icon: "campaign", title: "Campaigns & strategy", helper: "Decide the message", order: 10 },
+    { id: "websites", tone: "lilac", icon: "websites", title: "Websites & audience", helper: "Go live and follow up", order: 20 },
+    { id: "media", tone: "navy", icon: "media", title: "Content & media", helper: "Make it and show it", order: 30 },
+    { id: "commerce", tone: "lime", icon: "learning", title: "Courses & commerce", helper: "Teach, sell, collect payment", order: 40 },
+    { id: "leads", tone: "peach", icon: "leads", title: "Leads & clients", helper: "Reach and serve customers", order: 50 },
+    { id: "operations", tone: "mint", icon: "operations", title: "AI & operations", helper: "Keep things running", order: 60 }
   ];
 
   const featurePages = [
     {
-      slug: "ideal-client-profile-generator", name: "Ideal Client Profile", route: "/ideal-client-profile/", parentSlug: "clickcampaigns", tier: "included", status: "available", category: "Campaigns & Strategy", menuGroup: "campaigns", icon: "profile", menuOrder: 15, theme: "lilac", visualSource: "verified-ui-composition-pending-authenticated-capture", officialSite: "https://app.example.com/ideal-client-profiles/how-it-works", aiMechanism: "Source-grounded Buyer Intelligence: proposed customer contexts, editable profiles, 32 4P angles, and campaign concepts", navDetail: "Buyer Intelligence inside Campaigns", eyebrow: "Buyer Intelligence inside Campaigns", tagline: "Turn saved brand knowledge into buyer profiles, 4P angles, and campaign ideas.", description: "Start from an approved Campaigns BrandKit, imported BrandBase document, or Brands ICP project. Review the customer-profile hypotheses, edit all 32 Pain–Problem–Path–Prize angles, then expand only the concepts worth testing.", features: ["Four proposed contexts in the direct creation path", "32 saved 4P angles for a completed set", "12 concept formats with editable, expandable artifacts"], workflow: ["Choose the approved source", "Edit the profile and 4P angles", "Expand only the concepts worth testing"]
+      slug: "ideal-client-profile-generator", name: "Ideal Client Profile", route: "/ideal-client-profile/", parentSlug: "clickcampaigns", tier: "included", status: "available", category: "Campaigns & Strategy", menuGroup: "campaigns", icon: "profile", menuOrder: 15, theme: "lilac", visualSource: "verified-ui-composition-pending-authenticated-capture", officialSite: "https://app.example.com/ideal-client-profiles/how-it-works", aiMechanism: "Source-grounded Buyer Intelligence: proposed customer contexts, editable profiles, 32 4P angles, and campaign concepts", navDetail: "Buyer Intelligence within Campaigns", eyebrow: "Buyer Intelligence within Campaigns", tagline: "Convert stored brand knowledge into buyer profiles, 4P angles, and campaign ideas.", description: "Begin with an approved Campaigns BrandKit, an imported BrandBase document, or a Brands ICP project. Look over the customer-profile hypotheses, revise all 32 Pain–Problem–Path–Prize angles, and develop only the concepts that merit a test.", features: ["Four suggested contexts on the direct creation path", "32 stored 4P angles in a finished set", "12 concept formats, with artifacts you can edit and expand"], workflow: ["Pick the approved source", "Revise the profile and 4P angles", "Develop just the concepts worth a test"]
     },
     {
-      slug: "click-ads", name: "Ads", route: "/ads/", parentSlug: "clickcampaigns", tier: "included", status: "available", category: "Campaigns & Strategy", menuGroup: "campaigns", icon: "clickads", menuOrder: 16, theme: "magenta", visualSource: "verified-local-capture-sample-campaign", officialSite: "https://app.example.com/api/login?returnTo=%2Fads", aiMechanism: "An 11-step guided wizard that writes the Ideal Client Profile, Unique Mechanism, No-Fail Offer, lead magnet titles, headlines and ad copy, places each ad on a proven image design, and builds the landing page and optional follow-up emails", navDetail: "Facebook ad campaigns inside Campaigns", eyebrow: "Facebook ads inside Campaigns", tagline: "Turn your brand into a ready-to-run Facebook ad campaign, one step at a time.", description: "Start from your brand kit. Ads walks you through 11 plain-English steps: your product, the one person you speak to, the reason it works, an offer that is easy to say yes to, headlines, ad copy, ad pictures from a gallery of proven designs, the landing page and optional follow-up emails.", features: ["11 guided steps with a green check on each", "A gallery of 263 ready-made image ad designs", "Landing page export and optional follow-up emails"], workflow: ["Bring in your brand kit", "Pick the copy and pictures you like", "Export the page and launch the ads"]
+      slug: "click-ads", name: "Ads", route: "/ads/", parentSlug: "clickcampaigns", tier: "included", status: "available", category: "Campaigns & Strategy", menuGroup: "campaigns", icon: "clickads", menuOrder: 16, theme: "magenta", visualSource: "verified-local-capture-sample-campaign", officialSite: "https://app.example.com/api/login?returnTo=%2Fads", aiMechanism: "An 11-step guided wizard that writes the Ideal Client Profile, Unique Mechanism, No-Fail Offer, lead magnet titles, headlines and ad copy, places each ad on a proven image design, and builds the landing page and optional follow-up emails", navDetail: "Facebook ad campaigns within Campaigns", eyebrow: "Facebook ads within Campaigns", tagline: "Step by step, shape your brand into a Facebook ad campaign that is ready to run.", description: "Your brand kit is the starting point. Ads guides you through 11 plain-English steps: your product, the single person you address, why it works, an offer that is easy to accept, headlines, ad copy, ad images from a gallery of proven designs, the landing page, and optional follow-up emails.", features: ["11 guided steps, each marked with a green check", "263 ready-made image ad designs in a gallery", "Landing page export with optional follow-up emails"], workflow: ["Load your brand kit", "Choose the copy and images you prefer", "Export the page and start the ads"]
     },
     {
-      slug: "forms", name: "Forms", route: "/forms/", parentSlug: "mailbaser", tier: "included", status: "available", category: "Websites & Audience", menuGroup: "websites", icon: "forms", menuOrder: 45, theme: "mint", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Rules-based audience capture inside Mail; not a separate generative-AI product", navDetail: "Forms inside Mail", eyebrow: "Audience capture inside Mail", tagline: "Collect the lead and trigger the right Mail action.", description: "Start from 25 templates or a blank canvas. Publish a hosted or embedded form, then connect each submission to the supported lists, tags, sequences, notifications, and redirects you choose.", features: ["25 starting templates plus blank canvas", "Hosted and embedded form paths", "Opt-in actions and submission reporting"], workflow: ["Design the form", "Choose the opt-in action", "Publish and review submissions"]
+      slug: "forms", name: "Forms", route: "/forms/", parentSlug: "mailbaser", tier: "included", status: "available", category: "Websites & Audience", menuGroup: "websites", icon: "forms", menuOrder: 45, theme: "mint", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Rules-based audience capture inside Mail; not a separate generative-AI product", navDetail: "Forms within Mail", eyebrow: "Audience capture within Mail", tagline: "Capture the lead and set off the right Mail action.", description: "Pick from 25 templates or begin with a blank canvas. Publish a hosted or embedded form, then link every submission to the supported lists, tags, sequences, notifications, and redirects of your choice.", features: ["25 starter templates and a blank canvas", "Hosted forms and embedded forms", "Opt-in actions and reports on submissions"], workflow: ["Style the form", "Select the opt-in action", "Go live and read submissions"]
     },
     {
-      slug: "automations", name: "Automations", route: "/automations/", parentSlug: "mailbaser", tier: "included", status: "available", category: "Campaigns & Strategy", menuGroup: "campaigns", icon: "automation", menuOrder: 47, theme: "lilac", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Visual trigger, condition, delay, and action workflows inside Mail; not a separate generative-AI product", navDetail: "Automations inside Mail", eyebrow: "Visual workflows inside Mail", tagline: "Make the next audience action happen for a clear reason.", description: "Build visible Mail workflows from supported triggers, conditions, delays, and actions. Activate the path only after you can explain exactly why each contact moves.", features: ["Supported trigger and action nodes", "Conditions, delays, and branching", "Run history and workflow control"], workflow: ["Choose the trigger", "Build and validate the path", "Activate and inspect each run"]
+      slug: "automations", name: "Automations", route: "/automations/", parentSlug: "mailbaser", tier: "included", status: "available", category: "Campaigns & Strategy", menuGroup: "campaigns", icon: "automation", menuOrder: 47, theme: "lilac", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Visual trigger, condition, delay, and action workflows inside Mail; not a separate generative-AI product", navDetail: "Automations within Mail", eyebrow: "Visual workflows within Mail", tagline: "Have each audience action follow from a reason you can state.", description: "Assemble Mail workflows you can see, using supported triggers, conditions, delays, and actions. Switch the path on only once you can say precisely why each contact advances.", features: ["Nodes for supported triggers and actions", "Conditions, delays, and branches", "Run history and control over the workflow"], workflow: ["Select the trigger", "Create and validate the path", "Switch on and examine each run"]
     },
     {
-      slug: "dynamic-sequencing-follow-up", name: "Sequences", route: "/sequences/", parentSlug: "mailbaser", tier: "included", status: "available", category: "Campaigns & Strategy", menuGroup: "campaigns", icon: "sequence", menuOrder: 50, theme: "cream", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Behavior-aware sequence rules and follow-up timing inside Mail", navDetail: "Sequences inside Mail", eyebrow: "Behavior-aware sequences inside Mail", tagline: "Follow up from what the contact did—not just the date.", description: "Build reusable email sequences, set the delays, and use supported list, tag, form, and condition rules to control the next message or audience action.", features: ["Reusable multi-step email sequences", "Timing and supported behavior rules", "Connected contact, tag, and automation state"], workflow: ["Build the email and delay steps", "Set entry and branch rules", "Activate and review execution"]
+      slug: "dynamic-sequencing-follow-up", name: "Sequences", route: "/sequences/", parentSlug: "mailbaser", tier: "included", status: "available", category: "Campaigns & Strategy", menuGroup: "campaigns", icon: "sequence", menuOrder: 50, theme: "cream", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Behavior-aware sequence rules and follow-up timing inside Mail", navDetail: "Sequences within Mail", eyebrow: "Behavior-aware sequences within Mail", tagline: "Base the follow-up on what the contact did, not only on the calendar.", description: "Create email sequences you can reuse, set the delays, and apply supported list, tag, form, and condition rules to decide the next message or audience action.", features: ["Multi-step email sequences you can reuse", "Timing plus supported behavior rules", "Linked contact, tag, and automation status"], workflow: ["Create the email and delay steps", "Define entry and branch rules", "Switch on and review how it runs"]
     },
     {
-      slug: "localsparkseo", name: "Local SEO", route: "/local-seo/", parentSlug: "blogbaser", tier: "included", status: "available", category: "Websites & Audience", menuGroup: "websites", icon: "local", menuOrder: 25, theme: "peach", visualSource: "verified-ui-composition-pending-capture", officialSite: "https://app.example.com/", aiMechanism: "AI local keyword clustering, local page drafting, and AI quality scoring inside Blog", navDetail: "Local search pages inside Blog", eyebrow: "Local search pages inside Blog", tagline: "Turn one business profile into a full set of reviewed local pages.", description: "Set up the business once. Local SEO researches local keyword clusters, drafts a page for each one you approve, scores every draft for thin or duplicate content, and schedules the pages you trust.", features: ["Five-step business setup and AI keyword clusters", "Complete local pages with FAQs, local signals, and schema", "Quality scoring, a 30% publishing gate, and drip scheduling"], workflow: ["Describe the business and service area", "Approve the keyword clusters worth a page", "Score, preview, and schedule each page"]
+      slug: "localsparkseo", name: "Local SEO", route: "/local-seo/", parentSlug: "blogbaser", tier: "included", status: "available", category: "Websites & Audience", menuGroup: "websites", icon: "local", menuOrder: 25, theme: "peach", visualSource: "verified-ui-composition-pending-capture", officialSite: "https://app.example.com/", aiMechanism: "AI local keyword clustering, local page drafting, and AI quality scoring inside Blog", navDetail: "Local search pages within Blog", eyebrow: "Local search pages within Blog", tagline: "One business profile becomes a complete set of local pages you have reviewed.", description: "Enter the business details one time. Local SEO researches local keyword clusters, writes a page for each cluster you approve, checks every draft for thin or duplicate content, and schedules the pages you trust.", features: ["Five-step business setup with AI keyword clusters", "Full local pages with FAQs, local signals, and schema", "Quality scores, a 30% publishing gate, and drip scheduling"], workflow: ["Outline the business and its service area", "Approve the keyword clusters that deserve a page", "Score each page, preview it, and schedule it"]
     },
     {
-      slug: "proof-widget", name: "Proof Widget", route: "/proof-widget/", parentSlug: "scalegg", tier: "included", status: "available", category: "Courses & Commerce", menuGroup: "commerce", icon: "proof", menuOrder: 35, theme: "coral", visualSource: "verified-ui-composition-pending-privacy-review", aiMechanism: "Rules-based recent-sale display using completed sales; not a generative-AI product", navDetail: "Real-sale proof inside Pay", eyebrow: "Recent-sale proof inside Pay", tagline: "Show real completed-sale activity without fake notifications.", description: "Turn eligible Pay sales records into a privacy-safe site notification with an anonymized first name and last initial. Real data only, and no publishing before privacy and legal approval.", features: ["Completed-sale activity only", "First-name and last-initial anonymization", "Site widget controls subject to privacy review"], workflow: ["Connect eligible completed sales", "Choose the anonymized display", "Publish only after required review"]
+      slug: "proof-widget", name: "Proof Widget", route: "/proof-widget/", parentSlug: "scalegg", tier: "included", status: "available", category: "Courses & Commerce", menuGroup: "commerce", icon: "proof", menuOrder: 35, theme: "coral", visualSource: "verified-ui-composition-pending-privacy-review", aiMechanism: "Rules-based recent-sale display using completed sales; not a generative-AI product", navDetail: "Real-sale proof within Pay", eyebrow: "Recent-sale proof within Pay", tagline: "Display genuine completed-sale activity with no fabricated notifications.", description: "Eligible Pay sales records become a privacy-safe notification on your site, showing an anonymized first name and last initial. Only real data is used, and nothing goes live before privacy and legal sign-off.", features: ["Completed sales only", "Anonymized by first name and last initial", "Site widget settings that depend on privacy review"], workflow: ["Link eligible completed sales", "Select the anonymized display", "Go live only after the required review"]
     }
   ];
 
@@ -621,16 +621,16 @@
       monthly: 99,
       annual: null,
       creditsMonthly: null,
-      billingNote: "Billed monthly",
-      description: "Every app, Agent Native, and Superpowers, included in one plan.",
+      billingNote: "Charged monthly",
+      description: "One plan covers every app, Agent Native, and Superpowers.",
       platformItems: [
-        "Every app in The CRM Platform",
-        "Agent-native apps and the Superpowers plugin",
-        "Included in your plan"
+        "All apps in The CRM Platform",
+        "Agent-native apps plus the Superpowers plugin",
+        "Part of your plan"
       ],
       inherits: null,
       products: allProductSlugs,
-      cta: "Get The CRM Platform",
+      cta: "Choose The CRM Platform",
       ctaDestination: "/pricing/",
       featured: true,
       visibility: "public"
@@ -652,12 +652,12 @@
     lastVerified: "2026-11-18",
     availableNow: 30,
     listedTotal: 30,
-    exactCountSentence: "All 30 The CRM Platform apps are available now."
+    exactCountSentence: "Every one of the 30 The CRM Platform apps is available today."
   };
 
   const routes = {
     public: ["/", "/products/", "/solutions/", "/premium-templates/", "/pricing/", "/integrations-and-automations/", "/features/smart-forms/", "/team-and-workspaces/", "/plugins/", "/plugins/developers/", "/agent-native/", "/platform-services/", "/compare/", "/about/", "/articles/", "/articles/winning-with-ai-business-operating-system/", "/articles/ai-tool-sprawl-connected-marketing-workflow/", "/articles/winning-with-ai-modern-marketing-team/", "/articles/90-day-ai-adoption-roadmap-small-business/", "/brand-kit/"],
-    productChooser: { route: "/sales-suite/", purpose: "Choose between LeadFinder, Outreach Agent and CRM", indexable: true },
+    productChooser: { route: "/sales-suite/", purpose: "Decide among LeadFinder, Outreach Agent and CRM", indexable: true },
     private: [],
     previews: [],
     legacy: [],
@@ -684,8 +684,8 @@
         "title": "Core Applications",
         "tone": "coral",
         "icon": "campaign",
-        "headline": "Your everyday essentials.",
-        "description": "Plan the campaign, make the sale, and keep the business moving.",
+        "headline": "The tools you use daily.",
+        "description": "Map the campaign, close the sale, and keep the business running.",
         "slugs": [
           "scalegg",
           "mailbaser",
@@ -704,8 +704,8 @@
         "title": "Sales & Marketing",
         "tone": "peach",
         "icon": "funnel",
-        "headline": "Turn attention into action.",
-        "description": "Build the offer, grow your audience, and give every customer a next step.",
+        "headline": "Convert interest into action.",
+        "description": "Shape the offer, grow your audience, and point every customer to a next step.",
         "slugs": [
           "scalegg",
           "pagebuilder",
@@ -725,8 +725,8 @@
         "title": "CRM & Client Services",
         "tone": "mint",
         "icon": "leads",
-        "headline": "From first hello to happy client.",
-        "description": "Find the right people, keep the conversation moving, and deliver the work.",
+        "headline": "From the first hello to a satisfied client.",
+        "description": "Locate the right people, keep conversations going, and do the work.",
         "slugs": [
           "pipeleads-finder",
           "pipeleads-outreach-agent",
@@ -742,8 +742,8 @@
         "title": "Websites & Blogs",
         "tone": "coral",
         "icon": "websites",
-        "headline": "Give your ideas a home.",
-        "description": "Create your website, publish useful content, and help the right people find it.",
+        "headline": "Give your ideas a place to live.",
+        "description": "Make your website, publish helpful content, and let the right people discover it.",
         "slugs": [
           "clickcampaigns",
           "pagebuilder",
@@ -757,8 +757,8 @@
         "title": "Content & Creative",
         "tone": "lilac",
         "icon": "media",
-        "headline": "Make something worth seeing.",
-        "description": "Create campaigns, apps, articles, images, and video with a clear direction.",
+        "headline": "Create something worth a look.",
+        "description": "Produce campaigns, apps, articles, images, and video with a clear sense of direction.",
         "slugs": [
           "clickcampaigns",
           "click-ads",
@@ -774,8 +774,8 @@
         "title": "AI Tools & Branding",
         "tone": "navy",
         "icon": "studio",
-        "headline": "Bring your brand to every job.",
-        "description": "Give your AI the context, voice, and tools to make the work yours.",
+        "headline": "Carry your brand into every task.",
+        "description": "Supply your AI with the context, voice, and tools to make the work your own.",
         "slugs": [
           "clickcampaigns",
           "appbuilder",
@@ -792,8 +792,8 @@
         "title": "Help Desk & Ops",
         "tone": "mint",
         "icon": "operations",
-        "headline": "Take care of what comes next.",
-        "description": "Answer questions, support customers, and keep the team moving together.",
+        "headline": "Handle whatever comes next.",
+        "description": "Reply to questions, support customers, and keep the team working in step.",
         "slugs": [
           "chatbaser",
           "hdhelpdesk",
@@ -807,8 +807,8 @@
         "title": "Marketing",
         "tone": "coral",
         "icon": "campaign",
-        "headline": "What are you working on?",
-        "description": "Start with the job. Find the app that helps you finish it.",
+        "headline": "What are you tackling?",
+        "description": "Begin with the task, then find the app that gets it done.",
         "items": [
           {
             "id": "mailbaser",
@@ -952,8 +952,8 @@
         "title": "Sell & Get Paid",
         "tone": "lime",
         "icon": "commerce",
-        "headline": "Turn your offer into income.",
-        "description": "Choose the selling, course, affiliate, or billing job in front of you.",
+        "headline": "Make your offer pay.",
+        "description": "Pick the selling, course, affiliate, or billing task at hand.",
         "items": [
           {
             "id": "sell-digital",
@@ -1022,8 +1022,8 @@
         "title": "Websites & Blogs",
         "tone": "coral",
         "icon": "websites",
-        "headline": "Build your home on the web.",
-        "description": "Create the pages, publish the content, and grow your presence.",
+        "headline": "Make your home on the web.",
+        "description": "Make the pages, post the content, and build your presence.",
         "items": [
           {
             "id": "brand-website",
@@ -1093,8 +1093,8 @@
         "title": "Content & Creative",
         "tone": "lilac",
         "icon": "media",
-        "headline": "Bring your ideas to life.",
-        "description": "Make the images, video, and creative your next campaign needs.",
+        "headline": "Make your ideas real.",
+        "description": "Produce the images, video, and creative that your next campaign calls for.",
         "items": [
           {
             "id": "ai-images",
@@ -1157,8 +1157,8 @@
         "title": "Sales & CRM",
         "tone": "peach",
         "icon": "leads",
-        "headline": "Move the conversation forward.",
-        "description": "Find prospects, manage deals, book meetings, and get the paperwork signed.",
+        "headline": "Keep the conversation advancing.",
+        "description": "Find prospects, handle deals, book meetings, and collect signatures on the paperwork.",
         "items": [
           {
             "id": "find-prospects",
@@ -1209,8 +1209,8 @@
         "title": "Your Help Desk",
         "tone": "mint",
         "icon": "help",
-        "headline": "Be there for your customers.",
-        "description": "Help people find answers and give your support team a clear next step.",
+        "headline": "Stand by your customers.",
+        "description": "Help people get answers and give your support team a clear next step.",
         "items": [
           {
             "id": "site-chatbot",
@@ -1243,8 +1243,8 @@
         "title": "Brand & AI Tools",
         "tone": "navy",
         "icon": "studio",
-        "headline": "Make the work sound like you.",
-        "description": "Build brand context, use AI assistants, and organize the work.",
+        "headline": "Have the work sound like you.",
+        "description": "Set up brand context, put AI assistants to work, and keep the work organized.",
         "items": [
           {
             "id": "brand-dna",

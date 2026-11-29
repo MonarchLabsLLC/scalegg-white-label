@@ -86,7 +86,7 @@ function picture(video, loading) {
 
 function player(video) {
   if (!video.live) {
-    return `<div class="vl-soon${video.poster ? " vl-soon--poster" : ""}">${video.poster ? picture(video, 'loading="eager" fetchpriority="high"') : ""}<p class="vl-soon-note"><span class="vl-soon-badge">Coming soon</span><strong>This video is on its way.</strong><span>It will play right here as soon as it is published.</span></p></div>`;
+    return `<div class="vl-soon${video.poster ? " vl-soon--poster" : ""}">${video.poster ? picture(video, 'loading="eager" fetchpriority="high"') : ""}<p class="vl-soon-note"><span class="vl-soon-badge">Coming soon</span><strong>This video is not ready yet.</strong><span>It will appear in this spot once it goes live.</span></p></div>`;
   }
   const playPos = [video.playX ? `--vc-play-x: ${esc(video.playX)}` : "", video.playY ? `--vc-play-y: ${esc(video.playY)}` : ""].filter(Boolean).join("; ");
   const playAt = playPos ? ` style="${playPos}"` : "";
@@ -96,7 +96,7 @@ function player(video) {
 function stage(video) {
   const meta = video.live ? `${esc(video.group)} · ${esc(video.duration)}` : `${esc(video.group)} · Coming soon`;
   const pageLink = video.page ? `<a class="button button-secondary" href="${esc(video.page)}">${esc(video.pageLabel || `Explore ${video.name}`)} <span aria-hidden="true">→</span></a>` : "";
-  const next = video.next ? `<a class="button vl-next" href="${video.next.route}" data-vl-link><span class="vl-next-label">Next video</span><span class="vl-next-name">${esc(video.next.name)}</span><span aria-hidden="true">→</span></a>` : "";
+  const next = video.next ? `<a class="button vl-next" href="${video.next.route}" data-vl-link><span class="vl-next-label">Up next</span><span class="vl-next-name">${esc(video.next.name)}</span><span aria-hidden="true">→</span></a>` : "";
   const prev = video.prev ? `<a class="vl-prev" href="${video.prev.route}" data-vl-link><span aria-hidden="true">←</span> Previous: ${esc(video.prev.name)}</a>` : "";
   return `<article class="vl-stage" data-vl-stage data-vl-slug="${video.slug}">
         ${player(video)}
@@ -116,7 +116,7 @@ function rail(current) {
     return `<section class="vl-group" aria-labelledby="vl-group-${index}"><h2 id="vl-group-${index}">${esc(group.title)}</h2><ul>${items}</ul></section>`;
   }).join("");
   return `<aside class="vl-rail" data-vl-rail>
-        <button class="vl-picker" type="button" aria-expanded="false" aria-controls="vl-nav" data-vl-picker><span><small>Choose a video</small><strong data-vl-picker-name>${esc(current.name)}</strong></span><i aria-hidden="true"></i></button>
+        <button class="vl-picker" type="button" aria-expanded="false" aria-controls="vl-nav" data-vl-picker><span><small>Pick a video</small><strong data-vl-picker-name>${esc(current.name)}</strong></span><i aria-hidden="true"></i></button>
         <nav class="vl-nav" id="vl-nav" aria-label="Videos">${groups}</nav>
       </aside>`;
 }
@@ -127,8 +127,8 @@ function page(video) {
   const canonical = `${SITE}${video.route}`;
   const title = `${video.title} — The CRM Platform Video Library`;
   const description = video.live
-    ? `Watch ${video.title} (${video.duration}). ${video.description}`
-    : `${video.title} is coming soon to The CRM Platform Video Library. ${video.description}`;
+    ? `${video.title} (${video.duration}) is ready to watch. ${video.description}`
+    : `${video.title} will join The CRM Platform Video Library soon. ${video.description}`;
   // The site's social cards are 1200x630; posters are 16:9, so pages share the products card.
   const image = `${SITE}/images/social/products.jpg?v=20260726og1`;
   const alt = `Branded The CRM Platform page preview for ${title}.`;
@@ -180,7 +180,7 @@ ${video.live ? "" : '  <meta name="robots" content="noindex, follow">\n'}  <link
   <main id="main-content" class="vl">
     <div class="site-wrap vl-head">
       <p class="eyebrow">Video Library</p>
-      <p class="vl-head-line">See the platform in action. <span>${liveCount} videos, about two minutes each.</span></p>
+      <p class="vl-head-line">Watch the platform at work. <span>${liveCount} videos, around two minutes apiece.</span></p>
     </div>
     <div class="site-wrap vl-layout">
       ${rail(video)}

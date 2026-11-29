@@ -91,8 +91,8 @@ const appsFor = (cap) => [{ app: cap.app, route: cap.route }, ...(cap.more || []
 // Plain-language caveat for The CRM Platform rows that are not simply included.
 function scaleCaveatFor(caps) {
   const notes = [];
-  if (caps.some((cap) => scaleStatus(cap) === "addon")) notes.push("Agency client sub-accounts are a paid add-on.");
-  if (caps.some((cap) => scaleStatus(cap) === "preview")) notes.push("The Plugin Store is in preview.");
+  if (caps.some((cap) => scaleStatus(cap) === "addon")) notes.push("Agency client sub-accounts cost extra as a paid add-on.");
+  if (caps.some((cap) => scaleStatus(cap) === "preview")) notes.push("The Plugin Store is still in preview.");
   return notes.length ? ` ${notes.join(" ")}` : "";
 }
 // The order The CRM Platform apps are named in when answering "does The CRM Platform do what they do?"
@@ -173,12 +173,12 @@ function tabs(current) {
 }
 
 function footnotes(list) {
-  const owners = `${listText(list.map((comp) => comp.name))} and ${list.length > 1 ? "their logos are trademarks" : "its logo are trademarks"} of their respective owners`;
+  const owners = `${listText(list.map((comp) => comp.name))} and ${list.length > 1 ? "their logos are trademarks" : "its logo are trademarks"} held by their respective owners`;
   // comp.sources stay in compare-data.js as our research record; they are never rendered as links.
   return `<div class="cmp-notes">
-      <p>*The CRM Platform is one plan at $99 a month with every app included. Where a yearly comparison is shown, it is twelve months at $99.</p>
-      <p>Competitor prices were checked ${esc(checkedLabel)}, from each company’s public pricing page. A yearly figure uses the published annual price where there is one, otherwise twelve monthly payments. Feature notes describe the plan shown on each page.</p>
-      <p>All product names, logos, and brands are property of their respective owners and are used here only to identify the products being compared. ${esc(owners)}. The CRM Platform is not affiliated with, sponsored by, or endorsed by any of them.</p>
+      <p>*The CRM Platform costs $99 a month on a single plan that bundles every app. Any yearly figure shown for it is twelve months at $99.</p>
+      <p>Competitor prices reflect each company’s public pricing page as of ${esc(checkedLabel)}. Yearly figures use the published annual price when one exists, and twelve monthly payments when none does. Feature notes describe the plan shown on each page.</p>
+      <p>Every product name, logo and brand belongs to its owner and appears here only to identify what is being compared. ${esc(owners)}. The CRM Platform has no affiliation with, sponsorship from, or endorsement by any of them.</p>
     </div>`;
 }
 
@@ -197,7 +197,7 @@ function capTable(comp, view) {
     }).join("");
     return `<tbody><tr class="cmp-group-row cmp-tone-${group.tone}" data-empty="${allYes}"><th colspan="3" scope="colgroup"><span>${esc(group.title)}</span></th></tr>${body}</tbody>`;
   }).join("");
-  return `<table class="cmp-table"><caption class="cmp-sr">The CRM Platform compared with ${esc(comp.name)}, ${view === "app" ? "by app" : "by solution"}</caption><colgroup><col class="cmp-col-label"><col class="cmp-col-scale"><col></colgroup><thead><tr><th scope="col">${view === "app" ? "Capability" : "What you want to do"}</th><th scope="col"><span class="cmp-th-brand">${scaleLogo(30)}The CRM Platform</span></th><th scope="col"><span class="cmp-th-brand">${compLogo(comp, 30)}${esc(comp.name)}</span></th></tr></thead>${bodies}</table>`;
+  return `<table class="cmp-table"><caption class="cmp-sr">The CRM Platform compared with ${esc(comp.name)}, ${view === "app" ? "by app" : "by solution"}</caption><colgroup><col class="cmp-col-label"><col class="cmp-col-scale"><col></colgroup><thead><tr><th scope="col">${view === "app" ? "Capability" : "What you need done"}</th><th scope="col"><span class="cmp-th-brand">${scaleLogo(30)}The CRM Platform</span></th><th scope="col"><span class="cmp-th-brand">${compLogo(comp, 30)}${esc(comp.name)}</span></th></tr></thead>${bodies}</table>`;
 }
 
 function legend(includeScaleOnly = true) {
@@ -224,29 +224,29 @@ function faqItems(comp) {
   const diff = plan.annual - scale.annual;
   const missingList = missingCaps(comp);
   const missing = missingList.map((cap) => lc(cap.label));
-  const price = `The CRM Platform is $99 a month, $99 a month`;
+  const price = `The CRM Platform costs $99 a month`;
   const parity = PARITY.map((id) => capById[id]).filter((cap) => fullCaps(comp).includes(cap)).slice(0, 5);
   return [
     diff > 0
       ? {
-        q: `Is The CRM Platform cheaper than ${comp.name}?`,
-        a: `Yes. ${price}. ${comp.name} ${plan.name} is ${money(plan.annual)} a year at its published price, so The CRM Platform saves you ${money(diff)} a year and adds ${missingList.length} capabilities ${comp.name} doesn’t include.`
+        q: `Does The CRM Platform cost less than ${comp.name}?`,
+        a: `Yes. ${price}. At its published price, ${comp.name} ${plan.name} runs ${money(plan.annual)} a year. Switching saves you ${money(diff)} annually and brings ${missingList.length} capabilities that ${comp.name} lacks.`
       }
       : {
-        q: `Why choose The CRM Platform over ${comp.name}?`,
-        a: `Because ${comp.name} leaves out ${missingList.length} of the ${TOTAL} capabilities on this page, including ${listText(missing.slice(0, 4))}, so you end up buying them somewhere else. ${price}, with all ${scale.apps} apps and AI usage included. ${comp.name} ${plan.name} is ${money(plan.annual)} a year at its published price, before those extra tools.`
+        q: `Why pick The CRM Platform instead of ${comp.name}?`,
+        a: `Because ${comp.name} doesn’t cover ${missingList.length} of the ${TOTAL} capabilities listed here, among them ${listText(missing.slice(0, 4))}, you end up paying another vendor for them. ${price}, with all ${scale.apps} apps and AI usage included. By comparison, ${comp.name} ${plan.name} costs ${money(plan.annual)} a year at its published price before you add those extra tools.`
       },
     {
-      q: `What does The CRM Platform have that ${comp.name} doesn’t?`,
-      a: `${missingList.length} of the ${TOTAL} capabilities on this page aren’t part of ${comp.name} ${plan.name}, including ${listText(missing.slice(0, 6))}. The CRM Platform covers every one, and the grid links each to the app that does it.${scaleCaveatFor(missingList)}`
+      q: `Which capabilities does The CRM Platform add beyond ${comp.name}?`,
+      a: `${comp.name} ${plan.name} leaves out ${missingList.length} of the ${TOTAL} capabilities compared here, such as ${listText(missing.slice(0, 6))}. The CRM Platform handles all of them, and each row in the grid points to the app responsible.${scaleCaveatFor(missingList)}`
     },
     {
-      q: `Does The CRM Platform do what ${comp.name} does?`,
-      a: `Yes. Everything ${comp.name} ${plan.name} includes in full has The CRM Platform app behind it, including ${listText(parity.map((cap) => `${lc(cap.label)} in ${listText(appsFor(cap).map((item) => item.app))}`))}.${scaleCaveatFor(fullCaps(comp))}`
+      q: `Can The CRM Platform replace what ${comp.name} does?`,
+      a: `Yes. Each capability that ${comp.name} ${plan.name} fully includes has a matching The CRM Platform app, for example ${listText(parity.map((cap) => `${lc(cap.label)} in ${listText(appsFor(cap).map((item) => item.app))}`))}.${scaleCaveatFor(fullCaps(comp))}`
     },
     {
-      q: `Can I move from ${comp.name} to The CRM Platform?`,
-      a: "Yes. Moving is easy. We have AI agents that help you move."
+      q: `Can I switch from ${comp.name} to The CRM Platform?`,
+      a: "Yes. Switching is simple, and our AI agents help you make the move."
     }
   ];
 }
@@ -263,15 +263,15 @@ function competitorPage(comp) {
   const url = `/compare/${comp.slug}/`;
   const others = competitors.filter((item) => item.slug !== comp.slug);
   const stat = save.direction === "save"
-    ? `<span>Save</span><strong>${money(save.diff)}</strong><span>a year · ${missing.length} more capabilities</span>`
-    : `<strong>${missing.length}</strong><span>capabilities ${esc(comp.name)} doesn’t include</span>`;
+    ? `<span>Save</span><strong>${money(save.diff)}</strong><span>per year · plus ${missing.length} more capabilities</span>`
+    : `<strong>${missing.length}</strong><span>capabilities missing from ${esc(comp.name)}</span>`;
 
   const picker = comp.plans.length > 1
     ? `<div class="cmp-plan-picker" role="group" aria-label="${esc(comp.name)} plan">${comp.plans.map((item) => `<button type="button" data-cmp-plan data-name="${esc(item.name)}" data-annual="${item.annual}" data-sub="${esc(item.sub)}" data-note="${esc(item.note || "")}" aria-pressed="${item.id === plan.id}">${esc(item.name)}</button>`).join("")}</div>`
     : "";
 
   const schema = [
-    { "@context": "https://schema.org", "@type": "WebPage", name: `The CRM Platform vs ${comp.name}`, url: `https://example.com${url}`, description: `Price, savings, and ${TOTAL} capabilities compared between The CRM Platform and ${comp.name}.`, dateModified: data.checked, isPartOf: { "@type": "WebSite", name: "The CRM Platform", url: "https://example.com/" } },
+    { "@context": "https://schema.org", "@type": "WebPage", name: `The CRM Platform vs ${comp.name}`, url: `https://example.com${url}`, description: `A comparison of price, savings and ${TOTAL} capabilities for The CRM Platform and ${comp.name}.`, dateModified: data.checked, isPartOf: { "@type": "WebSite", name: "The CRM Platform", url: "https://example.com/" } },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
       { "@type": "ListItem", position: 1, name: "Compare", item: "https://example.com/compare/" },
       { "@type": "ListItem", position: 2, name: `The CRM Platform vs ${comp.name}`, item: `https://example.com${url}` }
@@ -280,30 +280,30 @@ function competitorPage(comp) {
   ];
 
   return head({
-    title: `The CRM Platform vs ${comp.name}: Price & Features Compared (2026) | The CRM Platform`,
+    title: `${comp.name} vs The CRM Platform: Pricing and Feature Comparison (2026) | The CRM Platform`,
     description: save.direction === "save"
-      ? `The CRM Platform vs ${comp.name} ${plan.name}: save ${money(save.diff)} a year and get the ${missing.length} capabilities ${comp.name} doesn’t include. All ${TOTAL} side by side.`
-      : `The CRM Platform vs ${comp.name} ${plan.name}: the ${missing.length} capabilities ${comp.name} doesn’t include, the yearly price, and all ${TOTAL} side by side.`,
+      ? `Compare The CRM Platform with ${comp.name} ${plan.name}. Save ${money(save.diff)} a year, gain the ${missing.length} capabilities ${comp.name} lacks, and view all ${TOTAL} in one grid.`
+      : `Compare The CRM Platform with ${comp.name} ${plan.name}: the ${missing.length} capabilities ${comp.name} lacks, the yearly price, and all ${TOTAL} in one grid.`,
     canonical: url,
     ogTitle: `The CRM Platform vs ${comp.name}`,
-    ogDescription: save.direction === "save" ? `Save ${money(save.diff)} a year and get ${missing.length} capabilities ${comp.name} doesn’t include.` : `${missing.length} capabilities ${comp.name} doesn’t include, under one The CRM Platform login.`,
+    ogDescription: save.direction === "save" ? `Spend ${money(save.diff)} less per year and gain ${missing.length} capabilities that ${comp.name} lacks.` : `${missing.length} capabilities missing from ${comp.name}, all available under a single The CRM Platform login.`,
     image: `/images/social/compare-${comp.slug}.jpg?v=20261107cmp1`,
     imageAlt: `The CRM Platform vs ${comp.name} price and feature comparison.`,
     schema
   }) + `  <main id="main-content">
     <section class="page-hero cmp-hero"><div class="site-wrap">
       <div class="cmp-faceoff" aria-hidden="true">${scaleLogo()}<span class="cmp-vs">vs</span>${compLogo(comp)}</div>
-      <span class="eyebrow">Compare to ${esc(comp.name)}</span>
+      <span class="eyebrow">Head to head with ${esc(comp.name)}</span>
       <h1>The CRM Platform vs ${esc(comp.name)}</h1>
       <p>${esc(comp.pitch)}</p>
       <div class="cmp-hero-stat">${stat}</div>
-      <div class="button-row"><a class="button" href="${scale.checkout}">Get The CRM Platform for $99/month</a><a class="button button-secondary" href="#grid">See all ${TOTAL} side by side</a></div>
+      <div class="button-row"><a class="button" href="${scale.checkout}">Join The CRM Platform for $99/month</a><a class="button button-secondary" href="#grid">View all ${TOTAL} in one grid</a></div>
     </div></section>
 
     <section class="cmp-tabs-section"><div class="site-wrap">${tabs(url)}</div></section>
 
     <section class="section-tight" id="price"><div class="site-wrap">
-      <div class="cmp-head"><div><span class="eyebrow">The price</span><h2 class="section-title">$99 a month. Every app.</h2></div><p>${comp.plans.length > 1 ? `Pick the ${esc(comp.name)} plan you pay for. The numbers update.` : `${esc(comp.name)} sells one main plan. Here is a year of it next to a year of The CRM Platform.`}</p></div>
+      <div class="cmp-head"><div><span class="eyebrow">The price</span><h2 class="section-title">Every app for $99 a month.</h2></div><p>${comp.plans.length > 1 ? `Choose the ${esc(comp.name)} plan you’re on and the figures adjust.` : `${esc(comp.name)} offers one main plan. Below, a year of it sits beside a year of The CRM Platform.`}</p></div>
       <div class="cmp-price" data-cmp-pricing data-scale-annual="${scale.annual}" data-competitor="${esc(comp.name)}" data-missing="${missing.length}" data-apps="${scale.apps}" data-credits="${esc(scale.credits)}">
         <article class="cmp-price-card">
           <div class="cmp-price-head">${compLogo(comp, 48, `${comp.name} logo`)}<div><strong>${esc(comp.name)}</strong><small>Plan: <span data-cmp-plan-name>${esc(plan.name)}</span></small></div></div>
@@ -315,8 +315,8 @@ function competitorPage(comp) {
         <article class="cmp-price-card cmp-price-card-scale">
           <div class="cmp-price-head">${scaleLogo(48)}<div><strong>The CRM Platform</strong><small>Plan: Everything included</small></div></div>
           <p class="cmp-price-amount">$99<small>/month</small></p>
-          <p class="cmp-price-sub">$99/month, everything included</p>
-          <p class="cmp-price-note">All ${scale.apps} apps and the built-in features on this page, with AI usage included.</p>
+          <p class="cmp-price-sub">$99/month with everything bundled in</p>
+          <p class="cmp-price-note">Every one of the ${scale.apps} apps and the built-in features listed here, plus AI usage.</p>
         </article>
         <div class="cmp-savings" data-cmp-savings data-direction="${save.direction}">
           <div class="cmp-savings-figure"><small data-cmp-savings-label>${esc(save.label)}</small><strong data-cmp-savings-amount>${esc(save.amount)}</strong><span data-cmp-savings-detail>${esc(save.detail)}</span></div>
@@ -327,7 +327,7 @@ function competitorPage(comp) {
         </div>
       </div>
       <div class="cmp-score reveal">
-        <div><h3>The CRM Platform covers all ${TOTAL}. ${esc(comp.name)} covers ${c.yes} in full.</h3><p>${missing.length} of these aren’t part of ${esc(comp.name)} ${esc(plan.name)} at all${c.partial ? `, and ${c.partial} more are only partly there` : ""}${c.addon ? `. ${c.addon === 1 ? "One more costs" : `${c.addon} more cost`} extra` : ""}. The CRM Platform covers every one${scaleCaveat()}.</p></div>
+        <div><h3>The CRM Platform has all ${TOTAL}. ${esc(comp.name)} fully has ${c.yes}.</h3><p>${missing.length} of them are absent from ${esc(comp.name)} ${esc(plan.name)} entirely${c.partial ? `, and ${c.partial} more are only partly covered` : ""}${c.addon ? `. ${c.addon === 1 ? "One more costs" : `${c.addon} more cost`} extra` : ""}. The CRM Platform handles every one${scaleCaveat()}.</p></div>
         <div class="cmp-score-bars">
           <div class="cmp-score-row"><small><span>The CRM Platform</span><span>${TOTAL}/${TOTAL}</span></small>${stack([["yes", sc.yes || 0], ["addon", sc.addon || 0], ["preview", sc.preview || 0]])}</div>
           <div class="cmp-score-row"><small><span>${esc(comp.name)} ${esc(plan.name)}</span><span>${c.yes + c.partial + c.addon}/${TOTAL}</span></small>${stack([["yes", c.yes], ["partial", c.partial], ["addon", c.addon]])}</div>
@@ -337,43 +337,43 @@ function competitorPage(comp) {
     </div></section>
 
     <section class="section" id="grid"><div class="site-wrap" data-cmp-scope>
-      <div class="cmp-head"><div><span class="eyebrow">Feature by feature</span><h2 class="section-title">Everything The CRM Platform does, next to ${esc(comp.name)}.</h2></div><p>See it by app, or by the job you need done. Every The CRM Platform row links to the app that does it.</p></div>
+      <div class="cmp-head"><div><span class="eyebrow">Capability by capability</span><h2 class="section-title">All The CRM Platform does, set beside ${esc(comp.name)}.</h2></div><p>Browse by app or by the job you want done. Each The CRM Platform row links to the app behind it.</p></div>
       <div class="cmp-controls">
         <div class="cmp-switch" role="group" aria-label="Compare by"><button type="button" data-cmp-view="app" aria-pressed="true">By app</button><button type="button" data-cmp-view="solution" aria-pressed="false">By solution</button></div>
-        <label class="cmp-filter"><input type="checkbox" data-cmp-missing>Only show what ${esc(comp.name)} is missing</label>
+        <label class="cmp-filter"><input type="checkbox" data-cmp-missing>Show only what ${esc(comp.name)} lacks</label>
       </div>
       <div data-cmp-panel="app">${capTable(comp, "app")}</div>
       <div data-cmp-panel="solution" hidden>${capTable(comp, "solution")}</div>
     </div></section>
 
     <section class="section-tight" id="why-scale"><div class="site-wrap" data-cmp-close data-addon="${gap.annual}">
-      <div class="cmp-head"><div><span class="eyebrow">Why switch</span><h2 class="section-title">Why The CRM Platform wins.</h2></div><p>Every gap in ${esc(comp.name)} has The CRM Platform app that fills it. Here’s what you get, and what it costs.</p></div>
+      <div class="cmp-head"><div><span class="eyebrow">Reasons to switch</span><h2 class="section-title">Where The CRM Platform comes out ahead.</h2></div><p>For each gap in ${esc(comp.name)}, there is a The CRM Platform app that fills it. Here is what you get and what it costs.</p></div>
       <div class="cmp-wins">
-        <article class="cmp-win-card is-scale reveal"><h3>${scaleLogo(40)}<span>Where The CRM Platform wins</span></h3><ul>${comp.scaleWins.map((item) => `<li>${icon("yes")}<span>${rich(item)}</span></li>`).join("")}</ul><div class="cmp-win-foot"><span class="cmp-win-price"><b>$99</b><small>a month, everything included</small></span><span><b>All ${TOTAL}</b>capabilities on this page</span><span><b>${scale.apps}</b>apps</span><span><b>${scale.credits}</b>AI credits a month</span></div></article>
-        <article class="cmp-win-card is-short reveal"><h3>${compLogo(comp, 40)}<span>Where ${esc(comp.name)} falls short</span></h3><ul>${comp.fallsShort.map((item) => `<li>${icon("no")}<span>${esc(item)}</span></li>`).join("")}</ul><div class="cmp-win-foot"><span class="cmp-win-price"><b data-cmp-plan-annual>${money(plan.annual)}</b><small>a year for <em data-cmp-plan-name>${esc(plan.name)}</em></small></span><span><b>${missing.length}</b>not included</span><span><b>${c.partial}</b>only partly there</span>${c.addon ? `<span><b>${c.addon}</b>${c.addon === 1 ? "costs" : "cost"} extra</span>` : ""}</div>${gap.count ? `<p class="cmp-win-extra">Then you buy ${gap.count} more ${gap.count === 1 ? "tool" : "tools"} to fill the gaps: at least ${money(gap.annual)} a year. <a href="${DIY_ROUTE}">See every price</a></p>` : ""}</article>
+        <article class="cmp-win-card is-scale reveal"><h3>${scaleLogo(40)}<span>Where The CRM Platform leads</span></h3><ul>${comp.scaleWins.map((item) => `<li>${icon("yes")}<span>${rich(item)}</span></li>`).join("")}</ul><div class="cmp-win-foot"><span class="cmp-win-price"><b>$99</b><small>a month, all of it included</small></span><span><b>All ${TOTAL}</b>capabilities listed here</span><span><b>${scale.apps}</b>apps</span><span><b>${scale.credits}</b>AI credits a month</span></div></article>
+        <article class="cmp-win-card is-short reveal"><h3>${compLogo(comp, 40)}<span>Where ${esc(comp.name)} comes up short</span></h3><ul>${comp.fallsShort.map((item) => `<li>${icon("no")}<span>${esc(item)}</span></li>`).join("")}</ul><div class="cmp-win-foot"><span class="cmp-win-price"><b data-cmp-plan-annual>${money(plan.annual)}</b><small>per year for <em data-cmp-plan-name>${esc(plan.name)}</em></small></span><span><b>${missing.length}</b>not included</span><span><b>${c.partial}</b>only partly covered</span>${c.addon ? `<span><b>${c.addon}</b>${c.addon === 1 ? "costs" : "cost"} extra</span>` : ""}</div>${gap.count ? `<p class="cmp-win-extra">Filling those gaps means buying ${gap.count} more ${gap.count === 1 ? "tool" : "tools"}, at least ${money(gap.annual)} a year. <a href="${DIY_ROUTE}">Check every price</a></p>` : ""}</article>
       </div>
       <div class="cmp-close reveal">
         <div class="cmp-close-copy">
-          <span class="eyebrow">The bottom line</span>
-          <div data-cmp-close-mode="save"${save.direction === "save" ? "" : " hidden"}><h3>Save <span data-cmp-close-amount>${money(Math.max(save.diff, 0))}</span> a year.</h3><p>Move from ${esc(comp.name)} <span data-cmp-plan-name>${esc(plan.name)}</span> to The CRM Platform. Pay less, and get the ${missing.length} capabilities it leaves out. Put the savings into ads, offers and growth.</p></div>
-          <div data-cmp-close-mode="more"${save.direction === "more" ? "" : " hidden"}><h3>All of it for <span>$99</span> a month.</h3><p>${esc(comp.name)} <span data-cmp-plan-name>${esc(plan.name)}</span> is <span data-cmp-plan-annual>${money(plan.annual)}</span> a year. Add the ${gap.count} other ${gap.count === 1 ? "tool" : "tools"} you need, and the bill is at least <span data-cmp-close-total>${money(plan.annual + gap.annual)}</span> a year. The CRM Platform does all of those jobs.</p></div>
+          <span class="eyebrow">In short</span>
+          <div data-cmp-close-mode="save"${save.direction === "save" ? "" : " hidden"}><h3>Cut <span data-cmp-close-amount>${money(Math.max(save.diff, 0))}</span> from your yearly bill.</h3><p>Switch from ${esc(comp.name)} <span data-cmp-plan-name>${esc(plan.name)}</span> to The CRM Platform. You pay less and gain the ${missing.length} capabilities it lacks. Spend the difference on ads, offers and growth.</p></div>
+          <div data-cmp-close-mode="more"${save.direction === "more" ? "" : " hidden"}><h3>Everything for <span>$99</span> a month.</h3><p>${esc(comp.name)} <span data-cmp-plan-name>${esc(plan.name)}</span> is <span data-cmp-plan-annual>${money(plan.annual)}</span> a year. Include the ${gap.count} other ${gap.count === 1 ? "tool" : "tools"} you need and the total reaches at least <span data-cmp-close-total>${money(plan.annual + gap.annual)}</span> a year. The CRM Platform covers all of those jobs.</p></div>
         </div>
-        <div class="cmp-close-cta"><p>Check out The CRM Platform today.</p><a class="button" href="${scale.checkout}">Get The CRM Platform for $99/month</a></div>
+        <div class="cmp-close-cta"><p>Try The CRM Platform today.</p><a class="button" href="${scale.checkout}">Join The CRM Platform for $99/month</a></div>
       </div>
     </div></section>
 
     <section class="section-tight"><div class="site-wrap"><div class="cmp-move reveal">
-      <div><span class="eyebrow">Switching from ${esc(comp.name)}?</span><h2>Moving is easy. We have AI agents that help you move.</h2><div class="button-row"><a class="button" href="${scale.checkout}">Get The CRM Platform for $99/month</a><a class="button button-secondary" href="/agent-native/">Meet the AI agents</a></div></div>
-      <ol class="cmp-move-steps"><li>Start The CRM Platform</li><li>Tell the AI agents what you run on ${esc(comp.name)}</li><li>Let them help you move it over</li></ol>
+      <div><span class="eyebrow">Leaving ${esc(comp.name)}?</span><h2>Switching is simple. Our AI agents help you make the move.</h2><div class="button-row"><a class="button" href="${scale.checkout}">Join The CRM Platform for $99/month</a><a class="button button-secondary" href="/agent-native/">Meet our AI agents</a></div></div>
+      <ol class="cmp-move-steps"><li>Sign up for The CRM Platform</li><li>Describe your ${esc(comp.name)} setup to the AI agents</li><li>They help carry it across</li></ol>
     </div></div></section>
 
     <section class="section-tight"><div class="site-wrap">
-      <div class="cmp-head"><div><span class="eyebrow">Common questions</span><h2 class="section-title">The CRM Platform vs ${esc(comp.name)}, answered.</h2></div></div>
+      <div class="cmp-head"><div><span class="eyebrow">Questions people ask</span><h2 class="section-title">Your questions about The CRM Platform and ${esc(comp.name)}.</h2></div></div>
       <div class="cmp-faq">${faqs.map((item) => `<details><summary>${esc(item.q)}</summary><p>${esc(item.a)}</p></details>`).join("")}</div>
     </div></section>
 
     <section class="section-tight"><div class="site-wrap">
-      <div class="cmp-head"><div><span class="eyebrow">Keep comparing</span><h2 class="section-title">See how the others stack up.</h2></div></div>
+      <div class="cmp-head"><div><span class="eyebrow">More comparisons</span><h2 class="section-title">Check the other platforms.</h2></div></div>
       ${cards(others)}
       ${footnotes([comp])}
     </div></section>
@@ -386,11 +386,11 @@ function cards(list, { withDiy = true } = {}) {
   const card = (comp) => {
     const plan = planOf(comp);
     const diff = plan.annual - scale.annual;
-    const save = diff > 0 ? `<span class="cmp-card-save"><b>${money(diff)}</b>saved a year vs ${esc(plan.name)}</span>` : `<span class="cmp-card-save"><b>+${missingCaps(comp).length}</b>capabilities ${esc(comp.name)} doesn’t include</span>`;
-    return `<a class="cmp-card" href="/compare/${comp.slug}/"><span class="cmp-card-top">${compLogo(comp, 44)}<span><strong>${esc(comp.name)}</strong><small>${esc(comp.kind)}</small></span></span>${save}<span class="cmp-card-gap">Falls short on ${TOTAL - counts(comp).yes} of ${TOTAL}</span></a>`;
+    const save = diff > 0 ? `<span class="cmp-card-save"><b>${money(diff)}</b>saved yearly against ${esc(plan.name)}</span>` : `<span class="cmp-card-save"><b>+${missingCaps(comp).length}</b>capabilities missing from ${esc(comp.name)}</span>`;
+    return `<a class="cmp-card" href="/compare/${comp.slug}/"><span class="cmp-card-top">${compLogo(comp, 44)}<span><strong>${esc(comp.name)}</strong><small>${esc(comp.kind)}</small></span></span>${save}<span class="cmp-card-gap">Missing ${TOTAL - counts(comp).yes} of ${TOTAL}</span></a>`;
   };
-  const all = `<a class="cmp-card cmp-card-all" href="/compare/all/"><span class="cmp-card-all-logos">${scaleLogo(34)}${competitors.map((comp) => compLogo(comp, 34)).join("")}</span><h3>Compare all ${competitors.length} side by side.</h3><span class="cmp-card-gap">Every platform, every capability, one grid</span></a>`;
-  const diyCard = `<a class="cmp-card cmp-card-diy" href="${DIY_ROUTE}"><span class="cmp-card-diy-top"><small>Build it yourself</small><b>${money(diyTotal)}<i>/yr</i></b></span><h3>${diyTools} separate tools, or The CRM Platform at ${money(scale.annual)}.</h3><span class="cmp-card-gap">See every tool and its price</span></a>`;
+  const all = `<a class="cmp-card cmp-card-all" href="/compare/all/"><span class="cmp-card-all-logos">${scaleLogo(34)}${competitors.map((comp) => compLogo(comp, 34)).join("")}</span><h3>See all ${competitors.length} head to head.</h3><span class="cmp-card-gap">All platforms and capabilities in a single grid</span></a>`;
+  const diyCard = `<a class="cmp-card cmp-card-diy" href="${DIY_ROUTE}"><span class="cmp-card-diy-top"><small>Build it yourself</small><b>${money(diyTotal)}<i>/yr</i></b></span><h3>${diyTools} standalone tools, or The CRM Platform at ${money(scale.annual)}.</h3><span class="cmp-card-gap">View each tool and what it costs</span></a>`;
   return `<div class="cmp-cards">${list.map(card).join("")}${all}${withDiy ? diyCard : ""}</div>`;
 }
 
@@ -401,7 +401,7 @@ function matrix(view) {
     : solutionGroups.map((group) => ({ group, rows: solutions.filter((item) => item.group === group.id).map((item) => ({ label: item.label, cap: capById[item.cap] })) }));
   const cell = (status, note, who) => `<td${who === "scale" ? ' class="cmp-col-scale"' : ""} title="${esc(LABELS[status] + (note ? `: ${note}` : ""))}">${icon(status)}<span class="cmp-sr">${esc(LABELS[status] + (note ? `: ${note}` : ""))}</span></td>`;
   const bodies = rowsFor.filter((entry) => entry.rows.length).map(({ group, rows }) => `<tbody><tr class="cmp-group-row cmp-tone-${group.tone}"><th scope="colgroup" colspan="${competitors.length + 2}"><span>${esc(group.title)}</span></th></tr>${rows.map(({ label, cap }) => `<tr><th scope="row">${esc(label)}</th>${cell(scaleStatus(cap), cap.note, "scale")}${competitors.map((comp) => { const s = compStatus(comp, cap.id); return cell(s.status, s.note); }).join("")}</tr>`).join("")}</tbody>`).join("");
-  const header = `<thead><tr><th scope="col">${view === "app" ? "Capability" : "What you want to do"}</th><th scope="col" class="cmp-col-scale"><span class="cmp-matrix-head">${scaleLogo(38)}The CRM Platform<small>$99/month</small></span></th>${competitors.map((comp) => `<th scope="col"><a class="cmp-matrix-head" href="/compare/${comp.slug}/">${compLogo(comp, 38)}${esc(comp.name)}<small>${esc(planOf(comp).name)}</small></a></th>`).join("")}</tr></thead>`;
+  const header = `<thead><tr><th scope="col">${view === "app" ? "Capability" : "What you need done"}</th><th scope="col" class="cmp-col-scale"><span class="cmp-matrix-head">${scaleLogo(38)}The CRM Platform<small>$99/month</small></span></th>${competitors.map((comp) => `<th scope="col"><a class="cmp-matrix-head" href="/compare/${comp.slug}/">${compLogo(comp, 38)}${esc(comp.name)}<small>${esc(planOf(comp).name)}</small></a></th>`).join("")}</tr></thead>`;
   const footer = `<tfoot><tr><th scope="row">Included<small>of ${TOTAL} capabilities</small></th><td class="cmp-col-scale">${TOTAL}<small>all</small></td>${competitors.map((comp) => { const c = counts(comp); return `<td>${c.yes}<small>+${c.partial} partly</small></td>`; }).join("")}</tr></tfoot>`;
   return `<div class="cmp-matrix-wrap" tabindex="0" role="region" aria-label="Every platform compared ${view === "app" ? "by app" : "by solution"}"><table class="cmp-matrix"><caption class="cmp-sr">The CRM Platform and ${competitors.length} other platforms compared ${view === "app" ? "by app" : "by solution"}</caption>${header}${bodies}${footer}</table></div>`;
 }
@@ -415,23 +415,23 @@ function allPage() {
       const plan = planOf(comp);
       const diff = plan.annual - scale.annual;
       const c = counts(comp);
-      return `<a class="cmp-board-row" href="/compare/${comp.slug}/"><span class="cmp-board-name">${compLogo(comp, 40)}<span><strong>${esc(comp.name)}</strong><small>${esc(plan.name)} · ${c.yes} of ${TOTAL}</small></span></span><span class="cmp-bar-track"><span class="cmp-bar-fill" style="--w:${Math.max(3, (plan.annual / max) * 100)}%"></span></span><span class="cmp-board-cost"><strong>${money(plan.annual)}/yr</strong>${diff > 0 ? `<small>Save ${money(diff)} with The CRM Platform</small>` : `<small class="is-more">Missing ${missingCaps(comp).length} of ${TOTAL}</small>`}</span></a>`;
+      return `<a class="cmp-board-row" href="/compare/${comp.slug}/"><span class="cmp-board-name">${compLogo(comp, 40)}<span><strong>${esc(comp.name)}</strong><small>${esc(plan.name)} · ${c.yes} of ${TOTAL}</small></span></span><span class="cmp-bar-track"><span class="cmp-bar-fill" style="--w:${Math.max(3, (plan.annual / max) * 100)}%"></span></span><span class="cmp-board-cost"><strong>${money(plan.annual)}/yr</strong>${diff > 0 ? `<small>Keep ${money(diff)} with The CRM Platform</small>` : `<small class="is-more">Missing ${missingCaps(comp).length} of ${TOTAL}</small>`}</span></a>`;
     })
   ].join("");
   const totalSave = sorted.filter((comp) => planOf(comp).annual > scale.annual).length;
   const schema = [
-    { "@context": "https://schema.org", "@type": "WebPage", name: "Compare The CRM Platform with every all-in-one platform", url: "https://example.com/compare/all/", description: `The CRM Platform compared side by side with ${competitors.map((comp) => comp.name).join(", ")}.`, dateModified: data.checked, isPartOf: { "@type": "WebSite", name: "The CRM Platform", url: "https://example.com/" } },
+    { "@context": "https://schema.org", "@type": "WebPage", name: "Compare The CRM Platform with every all-in-one platform", url: "https://example.com/compare/all/", description: `A side-by-side look at The CRM Platform and ${competitors.map((comp) => comp.name).join(", ")}.`, dateModified: data.checked, isPartOf: { "@type": "WebSite", name: "The CRM Platform", url: "https://example.com/" } },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
       { "@type": "ListItem", position: 1, name: "Compare", item: "https://example.com/compare/" },
       { "@type": "ListItem", position: 2, name: "Compare all", item: "https://example.com/compare/all/" }
     ] }
   ];
   return head({
-    title: "Compare The CRM Platform vs GoHighLevel, ClickFunnels, Kajabi & More | The CRM Platform",
-    description: `The CRM Platform side by side with ${competitors.map((comp) => comp.name).join(", ")}: yearly price, savings, and ${TOTAL} capabilities in one grid.`,
+    title: "The CRM Platform Against GoHighLevel, ClickFunnels, Kajabi and More | The CRM Platform",
+    description: `See The CRM Platform next to ${competitors.map((comp) => comp.name).join(", ")}, with yearly pricing, savings and ${TOTAL} capabilities laid out in one grid.`,
     canonical: "/compare/all/",
-    ogTitle: "The CRM Platform vs every all-in-one",
-    ogDescription: `${competitors.length} platforms, ${TOTAL} capabilities, one grid. See what a year really costs.`,
+    ogTitle: "The CRM Platform against every all-in-one",
+    ogDescription: `${competitors.length} platforms and ${TOTAL} capabilities in a single grid, plus the true cost of a year.`,
     image: "/images/social/compare-all.jpg?v=20261107cmp1",
     imageAlt: "The CRM Platform compared with eight marketing platforms in one grid.",
     schema
@@ -439,21 +439,21 @@ function allPage() {
     <section class="page-hero cmp-hero"><div class="site-wrap">
       <div class="cmp-faceoff" aria-hidden="true">${scaleLogo()}<span class="cmp-vs">vs</span><span class="cmp-card-all-logos" style="max-width:260px;justify-content:center">${competitors.map((comp) => compLogo(comp, 44)).join("")}</span></div>
       <span class="eyebrow">Compare all</span>
-      <h1>The CRM Platform vs every <span class="cmp-nowrap">all-in-one.</span></h1>
-      <p>${competitors.length} platforms and ${TOTAL} capabilities in one grid. See what a year of each really costs, and what you still have to buy somewhere else.</p>
-      <div class="cmp-hero-stat"><strong>${totalSave} of ${competitors.length}</strong><span>cost more per year than The CRM Platform at $99/month</span></div>
-      <div class="button-row"><a class="button" href="${scale.checkout}">Get The CRM Platform for $99/month</a><a class="button button-secondary" href="#matrix">Jump to the grid</a></div>
+      <h1>The CRM Platform against every <span class="cmp-nowrap">all-in-one.</span></h1>
+      <p>One grid covers ${competitors.length} platforms and ${TOTAL} capabilities. Check what a year of each actually costs and what you’d still need to buy elsewhere.</p>
+      <div class="cmp-hero-stat"><strong>${totalSave} of ${competitors.length}</strong><span>charge more each year than The CRM Platform at $99/month</span></div>
+      <div class="button-row"><a class="button" href="${scale.checkout}">Join The CRM Platform for $99/month</a><a class="button button-secondary" href="#matrix">Go to the grid</a></div>
     </div></section>
 
     <section class="cmp-tabs-section"><div class="site-wrap">${tabs("/compare/all/")}</div></section>
 
     <section class="section-tight" id="yearly-cost"><div class="site-wrap">
-      <div class="cmp-head"><div><span class="eyebrow">The price</span><h2 class="section-title">What a year really costs.</h2></div><p>Each platform on the plan compared on its own page. Tap one to change the plan and see every row it’s missing.</p></div>
+      <div class="cmp-head"><div><span class="eyebrow">The price</span><h2 class="section-title">The real cost of a year.</h2></div><p>Every platform is shown on the plan used for its own comparison page. Tap one to switch plans and see each row it lacks.</p></div>
       <div class="cmp-board reveal">${board}</div>
     </div></section>
 
     <section class="section" id="matrix"><div class="site-wrap" data-cmp-scope>
-      <div class="cmp-head"><div><span class="eyebrow">Feature by feature</span><h2 class="section-title">Every platform. Every capability.</h2></div><p>Switch between apps and solutions. Hover or tap a mark to read the note behind it.</p></div>
+      <div class="cmp-head"><div><span class="eyebrow">Capability by capability</span><h2 class="section-title">All platforms. All capabilities.</h2></div><p>Toggle between apps and solutions. Hover over or tap a mark for its note.</p></div>
       <div class="cmp-controls">
         <div class="cmp-switch" role="group" aria-label="Compare by"><button type="button" data-cmp-view="app" aria-pressed="true">By app</button><button type="button" data-cmp-view="solution" aria-pressed="false">By solution</button></div>
         ${legend()}
@@ -463,12 +463,12 @@ function allPage() {
     </div></section>
 
     <section class="section-tight"><div class="site-wrap"><div class="cmp-move reveal">
-      <div><span class="eyebrow">Ready to switch?</span><h2>Moving is easy. We have AI agents that help you move.</h2><div class="button-row"><a class="button" href="${scale.checkout}">Get The CRM Platform for $99/month</a><a class="button button-secondary" href="/agent-native/">Meet the AI agents</a></div></div>
-      <ol class="cmp-move-steps"><li>Start The CRM Platform</li><li>Tell the AI agents what you use today</li><li>Let them help you move it over</li></ol>
+      <div><span class="eyebrow">Ready to move?</span><h2>Switching is simple. Our AI agents help you make the move.</h2><div class="button-row"><a class="button" href="${scale.checkout}">Join The CRM Platform for $99/month</a><a class="button button-secondary" href="/agent-native/">Meet our AI agents</a></div></div>
+      <ol class="cmp-move-steps"><li>Sign up for The CRM Platform</li><li>Tell the AI agents which tools you use now</li><li>They help carry it across</li></ol>
     </div></div></section>
 
     <section class="section-tight"><div class="site-wrap">
-      <div class="cmp-head"><div><span class="eyebrow">One at a time</span><h2 class="section-title">Pick one platform to compare.</h2></div></div>
+      <div class="cmp-head"><div><span class="eyebrow">Individually</span><h2 class="section-title">Choose a single platform.</h2></div></div>
       ${cards(competitors).replace(/<a class="cmp-card cmp-card-all"[\s\S]*?<\/a>/, "")}
       ${footnotes(competitors)}
     </div></section>
@@ -485,9 +485,9 @@ function hubBlock() {
     ${aloneSection()}
 
     <section class="section-tight" id="compare-to"><div class="site-wrap">
-      <div class="cmp-head"><div><span class="eyebrow">Compare to</span><h2 class="section-title">Pick the platform you use today.</h2></div><p>See a year of their plan next to The CRM Platform at $99/month, what they’re missing, and every capability side by side.</p></div>
+      <div class="cmp-head"><div><span class="eyebrow">Compare to</span><h2 class="section-title">Choose the platform you’re on now.</h2></div><p>Compare a year of their plan with The CRM Platform at $99/month, see what they lack, and view every capability together.</p></div>
       ${cards(competitors)}
-      <p class="cmp-notes" style="border:0;padding-top:16px">*The CRM Platform is $99 a month with everything included. Competitor prices come from their public pricing pages, checked ${esc(checkedLabel)}. All product names and logos belong to their owners and are used only to identify the products compared.</p>
+      <p class="cmp-notes" style="border:0;padding-top:16px">*The CRM Platform costs $99 a month with everything included. Competitor prices are taken from their public pricing pages, checked ${esc(checkedLabel)}. Product names and logos are owned by their respective holders and appear only to identify the products compared.</p>
     </div></section>
     <!-- compare-to:end -->`;
 }
@@ -512,20 +512,20 @@ function diyFaqs() {
   const extras = diy.notCounted.filter((item) => !item.onBoth).map((item) => capById[item.cap]);
   return [
     {
-      q: "How much does it cost to buy every tool yourself?",
-      a: `About ${money(diyTotal)} a year for one user. That is ${diyTools} separate tools, billed yearly at the regular price, checked ${diy.checkedLabel}. The CRM Platform does the same jobs for $99 a month, $99 a month, so you keep ${money(diyKeep)}.`
+      q: "What would it cost to buy every tool on your own?",
+      a: `Roughly ${money(diyTotal)} a year for one user, spread across ${diyTools} separate tools billed yearly at the regular price, as checked ${diy.checkedLabel}. The CRM Platform handles the same jobs for $99 a month, so you keep ${money(diyKeep)}.`
     },
     {
-      q: "Why is this the low estimate?",
-      a: `Every price is for one user on the lowest plan that does the job. Seats, contacts and traffic push many of them higher. The total also leaves out ${extras.length} things The CRM Platform includes: ${listText(extras.map((cap) => `${lc(cap.label)} (${cap.app})`))}.`
+      q: "Why call this a low estimate?",
+      a: `Each price covers one user on the cheapest plan that gets the job done. Extra seats, contacts and traffic raise many of them. The total also omits ${extras.length} things that The CRM Platform includes: ${listText(extras.map((cap) => `${lc(cap.label)} (${cap.app})`))}.`
     },
     {
-      q: "Which tools does The CRM Platform replace?",
-      a: `${listText(diyToolNames)}. The table pairs each one with The CRM Platform app that does the job.`
+      q: "What does The CRM Platform stand in for?",
+      a: `${listText(diyToolNames)}. The table matches each one to the app in The CRM Platform that does the same job.`
     },
     {
-      q: "Can I move my work into The CRM Platform?",
-      a: "Yes. Moving is easy. We have AI agents that help you move."
+      q: "Can I bring my work over to The CRM Platform?",
+      a: "Yes. Switching is simple, and our AI agents help you make the move."
     }
   ];
 }
@@ -535,21 +535,21 @@ function diyPage() {
   const included = diy.notCounted.filter((item) => !item.onBoth);
   const both = diy.notCounted.filter((item) => item.onBoth).map((item) => capById[item.cap]);
   const schema = [
-    { "@context": "https://schema.org", "@type": "WebPage", name: "Build it yourself vs The CRM Platform", url: `https://example.com${DIY_ROUTE}`, description: `What a separate tool for every The CRM Platform app costs a year for one user, next to The CRM Platform at $99 a month.`, dateModified: diy.checked, isPartOf: { "@type": "WebSite", name: "The CRM Platform", url: "https://example.com/" } },
+    { "@context": "https://schema.org", "@type": "WebPage", name: "Build it yourself vs The CRM Platform", url: `https://example.com${DIY_ROUTE}`, description: `The yearly cost for one user of buying a standalone tool for each The CRM Platform app, compared with The CRM Platform at $99 a month.`, dateModified: diy.checked, isPartOf: { "@type": "WebSite", name: "The CRM Platform", url: "https://example.com/" } },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
       { "@type": "ListItem", position: 1, name: "Compare", item: "https://example.com/compare/" },
       { "@type": "ListItem", position: 2, name: "Build it yourself", item: `https://example.com${DIY_ROUTE}` }
     ] },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((item) => ({ "@type": "Question", name: item.q, acceptedAnswer: { "@type": "Answer", text: item.a } })) }
   ];
-  const owners = `${listText(diyToolNames)} and their logos are trademarks of their respective owners`;
+  const owners = `${listText(diyToolNames)} and their logos are trademarks held by their respective owners`;
 
   return head({
-    title: `Build It Yourself vs The CRM Platform: ${diyTools} Tools Cost ${money(diyTotal)} a Year | The CRM Platform`,
-    description: `A separate tool for every The CRM Platform app costs ${money(diyTotal)} a year for one user. The CRM Platform does every job for $99 a month. See all ${diyTools} tools and prices, line by line.`,
+    title: `Build It Yourself or The CRM Platform: ${diyTools} Tools Run ${money(diyTotal)} a Year | The CRM Platform`,
+    description: `Buying a standalone tool for each The CRM Platform app comes to ${money(diyTotal)} a year for one user, while The CRM Platform covers every job for $99 a month. Browse all ${diyTools} tools and prices line by line.`,
     canonical: DIY_ROUTE,
     ogTitle: "Build it yourself vs The CRM Platform",
-    ogDescription: `${diyTools} separate tools cost ${money(diyTotal)} a year. The CRM Platform is $99 a month.`,
+    ogDescription: `${diyTools} standalone tools add up to ${money(diyTotal)} a year. The CRM Platform costs $99 a month.`,
     image: "/images/social/compare-build-it-yourself.jpg?v=20261107diy1",
     imageAlt: `Buying ${diyTools} separate tools costs ${money(diyTotal)} a year, next to The CRM Platform.`,
     schema
@@ -557,48 +557,48 @@ function diyPage() {
     <section class="page-hero cmp-hero"><div class="site-wrap">
       <div class="cmp-faceoff" aria-hidden="true">${scaleLogo()}<span class="cmp-vs">vs</span><span class="diy-pile"><b>${diyTools}</b>tools</span></div>
       <span class="eyebrow">Build it yourself</span>
-      <h1>Buy every tool yourself? That’s ${money(diyTotal)} a year.</h1>
-      <p>We priced a separate tool for each job The CRM Platform does, for one user on yearly billing. Here’s the bill, line by line, next to The CRM Platform at $99 a month.</p>
-      <div class="cmp-hero-stat"><span>You keep</span><strong>${money(diyKeep)}</strong><span>a year with The CRM Platform at $99/month</span></div>
-      <div class="button-row"><a class="button" href="${scale.checkout}">Get The CRM Platform for $99/month</a><a class="button button-secondary" href="#bill">See the full bill</a></div>
+      <h1>Buying every tool on your own comes to ${money(diyTotal)} a year.</h1>
+      <p>We priced one standalone tool per job that The CRM Platform handles, for a single user on yearly billing. The bill below runs line by line, beside The CRM Platform at $99 a month.</p>
+      <div class="cmp-hero-stat"><span>You keep</span><strong>${money(diyKeep)}</strong><span>each year on The CRM Platform at $99/month</span></div>
+      <div class="button-row"><a class="button" href="${scale.checkout}">Join The CRM Platform for $99/month</a><a class="button button-secondary" href="#bill">View the full bill</a></div>
     </div></section>
 
     <section class="cmp-tabs-section"><div class="site-wrap">${tabs(DIY_ROUTE)}</div></section>
 
     <section class="section-tight" id="bill"><div class="site-wrap">
-      <div class="cmp-head"><div><span class="eyebrow">The bill, line by line</span><h2 class="section-title">One tool for every job.</h2></div><p>Each row pairs The CRM Platform app with a stand-alone tool for the same job, priced for one user on yearly billing. Where one plan already covers two jobs, it’s counted once.</p></div>
+      <div class="cmp-head"><div><span class="eyebrow">Itemized bill</span><h2 class="section-title">A separate tool per job.</h2></div><p>Every row sets a The CRM Platform app beside the standalone tool for the same job, priced for one user on yearly billing. A plan that already covers two jobs is counted once.</p></div>
       ${diyTable()}
     </div></section>
 
     <section class="section-tight" id="total"><div class="site-wrap">
       <div class="diy-total reveal">
-        <div class="diy-total-side is-diy"><small>Build it yourself</small><strong>${money(diyTotal)}<span>/year</span></strong><p>${diyTools} tools, ${diyTools} bills and ${diyTools} logins, priced for one user.</p></div>
-        <div class="diy-total-side is-scale"><small>${scaleLogo(26)}The CRM Platform</small><strong>$99<span>/month</span></strong><p>$99/month. All ${scale.apps} apps, one bill, one login.</p></div>
-        <div class="diy-total-keep"><small>You keep</small><strong>${money(diyKeep)}</strong><span>every year with The CRM Platform</span></div>
+        <div class="diy-total-side is-diy"><small>Build it yourself</small><strong>${money(diyTotal)}<span>/year</span></strong><p>${diyTools} tools, ${diyTools} bills, ${diyTools} logins, all priced for one user.</p></div>
+        <div class="diy-total-side is-scale"><small>${scaleLogo(26)}The CRM Platform</small><strong>$99<span>/month</span></strong><p>$99/month for all ${scale.apps} apps, with one bill and one login.</p></div>
+        <div class="diy-total-keep"><small>You keep</small><strong>${money(diyKeep)}</strong><span>each year on The CRM Platform</span></div>
       </div>
       <div class="diy-fine">
-        <div class="diy-fine-card reveal"><h3>This is the low estimate.</h3><p>Every price is for one user, billed yearly at the regular price, on the lowest plan that does the job. Add teammates, contacts or traffic, and many of these bills go up.</p><p>When one plan already does two jobs, we count it once: ${listText(diyRows.filter((row) => row.covered).map((row) => row.once))}.</p></div>
-        <div class="diy-fine-card reveal"><h3>The CRM Platform includes these too. None are in the total.</h3><ul class="diy-left-out">${included.map((item) => { const cap = capById[item.cap]; return `<li>${icon("yes")}<span><a href="${cap.route}">${esc(cap.app)}</a> · ${esc(item.text)}</span></li>`; }).join("")}</ul><p class="diy-both">Left out of both sides: ${both.map((cap) => (scaleStatus(cap) === "addon" ? `${cap.app}, a paid add-on` : `the ${cap.app}, which is in preview`)).join(", and ")}.</p></div>
+        <div class="diy-fine-card reveal"><h3>Treat this as a low estimate.</h3><p>Each price is for one user, billed yearly at the regular rate, on the cheapest plan that does the job. Adding teammates, contacts or traffic pushes many of these bills up.</p><p>If one plan already handles two jobs, we count it a single time: ${listText(diyRows.filter((row) => row.covered).map((row) => row.once))}.</p></div>
+        <div class="diy-fine-card reveal"><h3>The CRM Platform also includes these. None are counted in the total.</h3><ul class="diy-left-out">${included.map((item) => { const cap = capById[item.cap]; return `<li>${icon("yes")}<span><a href="${cap.route}">${esc(cap.app)}</a> · ${esc(item.text)}</span></li>`; }).join("")}</ul><p class="diy-both">Excluded from both sides: ${both.map((cap) => (scaleStatus(cap) === "addon" ? `${cap.app}, a paid add-on` : `the ${cap.app}, which is in preview`)).join(", and ")}.</p></div>
       </div>
     </div></section>
 
     <section class="section-tight"><div class="site-wrap"><div class="cmp-move reveal">
-      <div><span class="eyebrow">One membership</span><h2>Trade ${diyTools} bills for one.</h2><p>The CRM Platform is $99 a month, $99 a month. You keep ${money(diyKeep)} for ads, offers and growth.</p><div class="button-row"><a class="button" href="${scale.checkout}">Get The CRM Platform for $99/month</a><a class="button button-secondary" href="/agent-native/">Meet the AI agents</a></div></div>
-      <ol class="cmp-move-steps"><li>Start The CRM Platform</li><li>Let the AI agents help you move your work over</li><li>Cancel the tools you no longer need</li></ol>
+      <div><span class="eyebrow">A single membership</span><h2>Swap ${diyTools} bills for one.</h2><p>The CRM Platform costs $99 a month. That leaves ${money(diyKeep)} for ads, offers and growth.</p><div class="button-row"><a class="button" href="${scale.checkout}">Join The CRM Platform for $99/month</a><a class="button button-secondary" href="/agent-native/">Meet our AI agents</a></div></div>
+      <ol class="cmp-move-steps"><li>Sign up for The CRM Platform</li><li>Have the AI agents help carry your work across</li><li>Drop the tools you don’t need anymore</li></ol>
     </div></div></section>
 
     <section class="section-tight"><div class="site-wrap">
-      <div class="cmp-head"><div><span class="eyebrow">Common questions</span><h2 class="section-title">Building it yourself, answered.</h2></div></div>
+      <div class="cmp-head"><div><span class="eyebrow">Questions people ask</span><h2 class="section-title">Questions about doing it yourself.</h2></div></div>
       <div class="cmp-faq">${faqs.map((item) => `<details><summary>${esc(item.q)}</summary><p>${esc(item.a)}</p></details>`).join("")}</div>
     </div></section>
 
     <section class="section-tight"><div class="site-wrap">
-      <div class="cmp-head"><div><span class="eyebrow">Keep comparing</span><h2 class="section-title">Or compare an all-in-one.</h2></div></div>
+      <div class="cmp-head"><div><span class="eyebrow">More comparisons</span><h2 class="section-title">Or look at an all-in-one.</h2></div></div>
       ${cards(competitors, { withDiy: false })}
       <div class="cmp-notes">
-        <p>*The CRM Platform is one plan at $99 a month with every app included. Where a yearly comparison is shown, it is twelve months at $99.</p>
-        <p>Tool prices were checked ${esc(diy.checkedLabel)}, from each company’s public pricing page: one user, yearly billing (twelve monthly payments where there is no yearly plan), and regular prices rather than intro deals, before taxes, card fees and usage charges. Where one plan already covers two jobs, it is counted once. Plan notes describe the plan shown in each row.</p>
-        <p>All product names, logos, and brands are property of their respective owners and are used here only to identify the products being compared. ${esc(owners)}. The CRM Platform is not affiliated with, sponsored by, or endorsed by any of them.</p>
+        <p>*The CRM Platform costs $99 a month on a single plan that bundles every app. Any yearly figure shown for it is twelve months at $99.</p>
+        <p>Tool prices reflect each company’s public pricing page as of ${esc(diy.checkedLabel)}. They assume one user and yearly billing (twelve monthly payments if no yearly plan exists), at regular prices instead of intro deals, and exclude taxes, card fees and usage charges. A plan that already covers two jobs is counted once. Plan notes refer to the plan listed in each row.</p>
+        <p>Every product name, logo and brand belongs to its owner and appears here only to identify what is being compared. ${esc(owners)}. The CRM Platform has no affiliation with, sponsorship from, or endorsement by any of them.</p>
       </div>
     </div></section>
   </main>
@@ -617,19 +617,19 @@ function boardSection({ hub = false } = {}) {
     const diff = plan.annual - scale.annual;
     const yes = counts(comp).yes;
     const trueBill = plan.annual + gapTools(comp).annual;
-    return `<a class="hc-row" href="/compare/${comp.slug}/"><span class="hc-name"><span class="hc-logo"><img src="${comp.logo}" alt="" width="256" height="256" loading="lazy" decoding="async"></span><span><strong>${esc(comp.name)}</strong><small>${esc(plan.name)} · ${yes} of ${TOTAL}</small></span></span><span class="hc-meter" aria-hidden="true"><i style="--w:${(yes / TOTAL) * 100}%"></i></span><span class="hc-cost"><strong>${money(plan.annual)}/yr</strong>${diff > 0 ? `<small>Save ${money(diff)} with The CRM Platform</small>` : `<small class="is-more">${money(trueBill)}+/yr with the tools it lacks</small>`}</span></a>`;
+    return `<a class="hc-row" href="/compare/${comp.slug}/"><span class="hc-name"><span class="hc-logo"><img src="${comp.logo}" alt="" width="256" height="256" loading="lazy" decoding="async"></span><span><strong>${esc(comp.name)}</strong><small>${esc(plan.name)} · ${yes} of ${TOTAL}</small></span></span><span class="hc-meter" aria-hidden="true"><i style="--w:${(yes / TOTAL) * 100}%"></i></span><span class="hc-cost"><strong>${money(plan.annual)}/yr</strong>${diff > 0 ? `<small>Keep ${money(diff)} with The CRM Platform</small>` : `<small class="is-more">${money(trueBill)}+/yr once you add the tools it lacks</small>`}</span></a>`;
   };
   const best = Math.max(...competitors.map((comp) => counts(comp).yes));
   const note = hub
-    ? `Bars show how many of the ${TOTAL} capabilities each plan includes. A plan cheaper than The CRM Platform also shows its bill once you add the separate tools for the jobs it leaves out. Prices and sources are in the notes below.`
-    : `Bars show how many of the ${TOTAL} capabilities each plan includes. A plan cheaper than The CRM Platform also shows its bill once you add the separate tools for the jobs it leaves out. *The CRM Platform is $99 a month. Competitor prices come from their public pricing pages, checked ${esc(checkedLabel)}. Names and logos belong to their owners and are used only to identify the products compared.`;
+    ? `Each bar shows how many of the ${TOTAL} capabilities a plan includes. For a plan priced below The CRM Platform, we also show its bill after adding separate tools for the jobs it skips. Prices and sources appear in the notes below.`
+    : `Each bar shows how many of the ${TOTAL} capabilities a plan includes. For a plan priced below The CRM Platform, we also show its bill after adding separate tools for the jobs it skips. *The CRM Platform costs $99 a month. Competitor prices are taken from their public pricing pages, checked ${esc(checkedLabel)}. Names and logos belong to their owners and appear only to identify the compared products.`;
   return `<section class="hc-section${hub ? " hc-section--hub" : ""}" id="compare-platforms" aria-labelledby="hc-compare-title"><div class="site-wrap">
-      <div class="hc-head reveal"><div><span class="eyebrow">Compare</span><h2 id="hc-compare-title">Does more.<br> Costs less.</h2></div><p>The CRM Platform covers all ${TOTAL} capabilities in our comparison for $99 a month. None of these ${competitors.length} all-in-ones covers more than ${best}. Even the cheapest end up costing more once you buy the tools they leave out.</p></div>
+      <div class="hc-head reveal"><div><span class="eyebrow">Compare</span><h2 id="hc-compare-title">Offers more.<br> Costs less.</h2></div><p>For $99 a month, The CRM Platform includes all ${TOTAL} capabilities we compared. Not one of these ${competitors.length} all-in-ones offers more than ${best}. Even the cheapest cost more once you add the tools they omit.</p></div>
       <div class="hc-board reveal">
-        <div class="hc-row is-scale"><span class="hc-name"><span class="hc-logo"><img src="/images/logo/mark.svg?v=20260721mark1" alt="" width="64" height="64"></span><span><strong>The CRM Platform</strong><small>$99/month · all ${TOTAL} of ${TOTAL}</small></span></span><span class="hc-meter" aria-hidden="true"><i style="--w:100%"></i></span><span class="hc-cost"><strong>$99/mo</strong><small>$99/month</small></span></div>
+        <div class="hc-row is-scale"><span class="hc-name"><span class="hc-logo"><img src="/images/logo/logo.svg" alt="The CRM Platform" width="64" height="64"></span><span><strong>The CRM Platform</strong><small>$99/month · all ${TOTAL} of ${TOTAL}</small></span></span><span class="hc-meter" aria-hidden="true"><i style="--w:100%"></i></span><span class="hc-cost"><strong>$99/mo</strong><small>$99/month</small></span></div>
         ${sorted.map(row).join("\n        ")}
       </div>
-      <div class="hc-foot reveal"><a class="button" href="/compare/all/">Compare all side by side</a><p>${note}</p></div>
+      <div class="hc-foot reveal"><a class="button" href="/compare/all/">See every plan in one view</a><p>${note}</p></div>
     </div></section>`;
 }
 
@@ -637,16 +637,16 @@ function aloneSection() {
   const top = byCost.slice(0, 6);
   return `<section class="hc-alone" id="go-it-alone" aria-labelledby="hc-alone-title"><div class="site-wrap"><div class="hc-alone-panel reveal">
       <div class="hc-alone-copy">
-        <span class="eyebrow">Thinking of doing it alone?</span>
-        <h2 id="hc-alone-title">Price it out first. It’s ${money(diyTotal)} a year.</h2>
-        <p>Buy a separate tool for each job The CRM Platform does, and you’ll pay for ${diyTools} subscriptions and juggle ${diyTools} logins. For one user, the bills come to ${money(diyTotal)} a year. The CRM Platform does every one of those jobs for ${money(scale.annual)}. You keep ${money(diyKeep)} for ads, offers and growth.</p>
-        <div class="button-row"><a class="button" href="${DIY_ROUTE}">See the full bill</a><a class="button button-secondary" href="${scale.checkout}">Get The CRM Platform for $99/month</a></div>
+        <span class="eyebrow">Considering a DIY stack?</span>
+        <h2 id="hc-alone-title">Run the numbers first: ${money(diyTotal)} a year.</h2>
+        <p>Pick up a separate tool for every job The CRM Platform handles and you’re paying for ${diyTools} subscriptions and managing ${diyTools} logins. For a single user that totals ${money(diyTotal)} a year. The CRM Platform covers all of those jobs for ${money(scale.annual)}, which leaves ${money(diyKeep)} for ads, offers and growth.</p>
+        <div class="button-row"><a class="button" href="${DIY_ROUTE}">View the full bill</a><a class="button button-secondary" href="${scale.checkout}">Join The CRM Platform for $99/month</a></div>
       </div>
-      <div class="hc-receipt" role="group" aria-label="The do-it-yourself bill">
-        <small class="hc-receipt-title">The do-it-yourself bill</small>
+      <div class="hc-receipt" role="group" aria-label="Your do-it-yourself bill">
+        <small class="hc-receipt-title">Your do-it-yourself bill</small>
         <ul>${top.map((item) => `<li><span>${esc(item.tool)} ${esc(item.plan)}</span><b>${money(item.annual)}</b></li>`).join("")}</ul>
-        <p class="hc-receipt-more">+ ${diyTools - top.length} more tools</p>
-        <div class="hc-receipt-total"><span>Total, one user</span><strong>${money(diyTotal)}/yr</strong></div>
+        <p class="hc-receipt-more">+ ${diyTools - top.length} other tools</p>
+        <div class="hc-receipt-total"><span>One-user total</span><strong>${money(diyTotal)}/yr</strong></div>
         <div class="hc-receipt-scale"><span>The CRM Platform</span><strong>$99/mo</strong></div>
       </div>
     </div></div></section>`;
