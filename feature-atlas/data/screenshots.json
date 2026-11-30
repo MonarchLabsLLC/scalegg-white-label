@@ -3654,5 +3654,170 @@
     "caption": "Narration in your own cloned voice.",
     "kind": "screenshot",
     "rank": 7
+  },
+  "tube-hero/home": {
+    "src": "/images/atlas/tube-hero/home.webp",
+    "src768": "/images/atlas/tube-hero/home-768.webp",
+    "width": 1080,
+    "height": 800,
+    "title": "Home",
+    "alt": "Home screen with the ways to start, the start box and the list of videos that need you, with sample data",
+    "caption": "What needs you, the next video, and the last ones.",
+    "kind": "screenshot",
+    "rank": 1
+  },
+  "tube-hero/free-flow": {
+    "src": "/images/atlas/tube-hero/free-flow.webp",
+    "src768": "/images/atlas/tube-hero/free-flow-768.webp",
+    "width": 1080,
+    "height": 800,
+    "title": "Free Flow",
+    "alt": "Free Flow page with the words Tell me about your video and the start box",
+    "caption": "Say it the way you would say it to a producer.",
+    "kind": "screenshot",
+    "rank": 2
+  },
+  "tube-hero/start-context": {
+    "src": "/images/atlas/tube-hero/start-context.webp",
+    "src768": "/images/atlas/tube-hero/start-context-768.webp",
+    "width": 1080,
+    "height": 800,
+    "title": "Add context",
+    "alt": "Start box with the context form open for notes, links and files",
+    "caption": "Notes, links and files, each with what it is for.",
+    "kind": "screenshot",
+    "rank": 3
+  },
+  "tube-hero/auto-mode": {
+    "src": "/images/atlas/tube-hero/auto-mode.webp",
+    "src768": "/images/atlas/tube-hero/auto-mode-768.webp",
+    "width": 1080,
+    "height": 800,
+    "title": "How to work",
+    "alt": "End of the plan with the quality goals, of which 90 and 95 are marked Coming, the Auto mode tick and the spending limit",
+    "caption": "Quality goal, ideas first, Auto mode and the limit.",
+    "kind": "screenshot",
+    "rank": 5
+  },
+  "tube-hero/script-beats": {
+    "src": "/images/atlas/tube-hero/script-beats.webp",
+    "src768": "/images/atlas/tube-hero/script-beats-768.webp",
+    "width": 1080,
+    "height": 800,
+    "title": "The script",
+    "alt": "Script step with numbered lines, section roles, times and a source under a line",
+    "caption": "Numbered lines with their sources.",
+    "kind": "screenshot",
+    "rank": 6
+  },
+  "tube-hero/edit-line": {
+    "src": "/images/atlas/tube-hero/edit-line.webp",
+    "src768": "/images/atlas/tube-hero/edit-line-768.webp",
+    "width": 1080,
+    "height": 800,
+    "title": "Edit the words",
+    "alt": "A script line open for editing in place",
+    "caption": "Change the sentence where it stands.",
+    "kind": "screenshot",
+    "rank": 7
+  },
+  "tube-hero/flags-panel": {
+    "src": "/images/atlas/tube-hero/flags-panel.webp",
+    "src768": "/images/atlas/tube-hero/flags-panel-768.webp",
+    "width": 1080,
+    "height": 800,
+    "title": "Flags",
+    "alt": "Flags panel with rows for copied words, hot topic, facts and original value",
+    "caption": "Early warnings. You decide.",
+    "kind": "screenshot",
+    "rank": 8
+  },
+  "tube-hero/busy-row": {
+    "src": "/images/atlas/tube-hero/busy-row.webp",
+    "src768": "/images/atlas/tube-hero/busy-row-768.webp",
+    "width": 1080,
+    "height": 800,
+    "title": "Busy line",
+    "alt": "Video screen with the line Writing the script, the time so far and a Stop button",
+    "caption": "What it does now and how long it has been.",
+    "kind": "screenshot",
+    "rank": 9
+  },
+  "tube-hero/voice-player": {
+    "src": "/images/atlas/tube-hero/voice-player.webp",
+    "src768": "/images/atlas/tube-hero/voice-player-768.webp",
+    "width": 1080,
+    "height": 800,
+    "title": "Listen to the script",
+    "alt": "Approved script with the voice player and real times",
+    "caption": "Hear it before the pictures are made.",
+    "kind": "screenshot",
+    "rank": 10
+  },
+  "tube-hero/stop": {
+    "src": "/images/atlas/tube-hero/stop.webp",
+    "src768": "/images/atlas/tube-hero/stop-768.webp",
+    "width": 1080,
+    "height": 800,
+    "title": "Stop and Continue",
+    "alt": "Video step after a stop, with a Continue button",
+    "caption": "Stop anytime and keep what was made.",
+    "kind": "screenshot",
+    "rank": 11
+  },
+  "tube-hero/finish-step": {
+    "src": "/images/atlas/tube-hero/finish-step.webp",
+    "src768": "/images/atlas/tube-hero/finish-step-768.webp",
+    "width": 1080,
+    "height": 800,
+    "title": "Finish",
+    "alt": "Finish step with the film, the check and three thumbnails shown as sample pictures",
+    "caption": "Everything for the upload on one page.",
+    "kind": "screenshot",
+    "rank": 12
+  },
+  "tube-hero/titles": {
+    "src": "/images/atlas/tube-hero/titles.webp",
+    "src768": "/images/atlas/tube-hero/titles-768.webp",
+    "width": 1080,
+    "height": 800,
+    "title": "Titles",
+    "alt": "Three titles in Finish with their reasons and copy buttons",
+    "caption": "Three titles that differ, each with its reason.",
+    "kind": "screenshot",
+    "rank": 13
+  },
+  "tube-hero/chapters": {
+    "src": "/images/atlas/tube-hero/chapters.webp",
+    "src768": "/images/atlas/tube-hero/chapters-768.webp",
+    "width": 1080,
+    "height": 800,
+    "title": "Chapters, captions and tags",
+    "alt": "End of Finish with the chapters, the captions file and the tags",
+    "caption": "Chapters, captions and tags, ready to copy.",
+    "kind": "screenshot",
+    "rank": 14
+  },
+  "tube-hero/output-states": {
+    "src": "/images/atlas/tube-hero/output-states.webp",
+    "src768": "/images/atlas/tube-hero/output-states-768.webp",
+    "width": 1080,
+    "height": 800,
+    "title": "From an older version",
+    "alt": "Finish parts marked From an older version with an Update button",
+    "caption": "A part that is older than the film says so.",
+    "kind": "screenshot",
+    "rank": 15
+  },
+  "tube-hero/settings-page": {
+    "src": "/images/atlas/tube-hero/settings-page.webp",
+    "src768": "/images/atlas/tube-hero/settings-page-768.webp",
+    "width": 1080,
+    "height": 800,
+    "title": "Settings",
+    "alt": "Settings page with the quality goal, spending limits by length and the tools on this computer",
+    "caption": "Quality goal, spending limits and tools.",
+    "kind": "screenshot",
+    "rank": 16
   }
 }

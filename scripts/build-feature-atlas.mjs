@@ -41,7 +41,7 @@ const ASSET_VERSION = "20260928sync1";
 // Bump when js/feature-atlas.js changes (Cloudflare caches each ?v= URL as immutable).
 const ATLAS_JS_VERSION = "20260929ask1";
 // Bump when css/feature-atlas.css changes.
-const ATLAS_CSS_VERSION = "20261008vid1";
+const ATLAS_CSS_VERSION = "20261130use1";
 const SITE_JS_VERSION = "20261123pay1";
 const FLAGSHIP_JS_VERSION = "20261127wlpop1";
 const FLAGSHIP_CSS_VERSION = "20261127wlpop1";
@@ -110,8 +110,8 @@ const shotData = (shot, fallback = {}) => ({
   kind: shot.kind || "screenshot", rank: shot.rank || 99, featured: shot.featured || 0
 });
 function shotFigure(shot, { sizes = "(min-width: 1100px) 640px, (min-width: 760px) 48vw, 100vw", link = "" } = {}) {
-  const srcset = shot.src768 !== shot.src ? ` srcset="${esc(shot.src768)} 768w, ${esc(shot.src)} 1536w" sizes="${sizes}"` : "";
-  return `<figure class="shot" data-shot><button class="shot-frame" type="button" aria-label="${esc(`View larger: ${shot.title || shot.alt}`)}"><span class="shot-chrome" aria-hidden="true"><i></i><i></i><i></i></span><img src="${esc(shot.src768)}"${srcset} width="${shot.width}" height="${shot.height}" alt="${esc(shot.alt)}" loading="lazy" decoding="async" data-full="${esc(shot.src)}"><span class="shot-glint" aria-hidden="true"></span></button><figcaption>${shot.title ? `<strong>${esc(shot.title)}</strong>` : ""}${shot.caption ? `<span>${esc(shot.caption)}</span>` : ""}${link}</figcaption></figure>`;
+  const srcset = shot.src768 !== shot.src ? ` srcset="${esc(shot.src768)} 768w, ${esc(shot.src)} ${shot.width}w" sizes="${sizes}"` : "";
+  return `<figure class="shot" data-shot><button class="shot-frame" type="button" aria-label="${esc(`View larger: ${shot.title || shot.alt}`)}"><span class="shot-chrome" aria-hidden="true"><i></i><i></i><i></i></span><img src="${esc(shot.src768)}"${srcset} width="${shot.width}" height="${shot.height}"${shot.width * 784 === shot.height * 1536 ? "" : ` style="aspect-ratio: ${shot.width} / ${shot.height}"`} alt="${esc(shot.alt)}" loading="lazy" decoding="async" data-full="${esc(shot.src)}"><span class="shot-glint" aria-hidden="true"></span></button><figcaption>${shot.title ? `<strong>${esc(shot.title)}</strong>` : ""}${shot.caption ? `<span>${esc(shot.caption)}</span>` : ""}${link}</figcaption></figure>`;
 }
 
 // Reuse the exact app icons drawn for the Products menu.
@@ -244,6 +244,11 @@ for (const app of apps) {
         advantage: cleanCopy(raw.advantage, where),
         benefit: cleanCopy(raw.benefit, where),
         promisedLand: stripWhichMeans(cleanCopy(raw.promised_land, where)),
+        // Optional practical lines. A map without them builds exactly the same page as before.
+        how: cleanCopy(raw.how, where),
+        cost: cleanCopy(raw.cost, where),
+        limits: cleanCopy(raw.limits, where),
+        relatedSlugs: Array.isArray(raw.related) ? raw.related : [],
         tags: [...new Set((raw.tags || []).map((t) => cleanCopy(t, where).toLowerCase()).filter(Boolean))],
         children: []
       };
@@ -265,6 +270,9 @@ for (const app of apps) {
     app.areas.push(area);
   });
   app.shortlist = new Set(map.screenshot_shortlist || []);
+  // Planned work is a plain list on the app page. It is never a feature: no page, no count, no search item.
+  app.planned = (map.planned || []).map((p) => ({ name: cleanCopy(p.name, `${app.slug}.planned`), what: cleanCopy(p.what, `${app.slug}.planned`) })).filter((p) => p.name);
+  app.plannedNote = cleanCopy(map.planned_note || "", `${app.slug}.planned_note`);
 }
 
 // Reading order inside each app powers prev/next.
@@ -280,6 +288,7 @@ const totalAreas = apps.reduce((sum, app) => sum + app.areas.length, 0);
 function related(node, limit = 6) {
   const picks = [];
   const add = (candidate) => { if (candidate && candidate !== node && !picks.includes(candidate) && !isAncestor(candidate, node) && !isAncestor(node, candidate) && picks.length < limit) picks.push(candidate); };
+  node.relatedSlugs.forEach((slug) => add(node.app.features.find((f) => f.slug === slug)));
   const siblings = node.parent ? node.parent.children : node.area.features;
   siblings.forEach(add);
   const scored = allFeatures
@@ -472,6 +481,11 @@ function storyHtml(node) {
           ${pull}
         </section>`;
 }
+function practicalHtml(node) {
+  const rows = [["How to use it", node.how], ["What it costs", node.cost], ["Limits", node.limits]].filter(([, text]) => text);
+  if (!node.how && !node.limits) return "";
+  return `<section class="atlas-use" id="use" aria-label="How to use it">${rows.map(([label, text]) => `<div class="atlas-why"><h2>${label}</h2><p>${esc(text)}</p></div>`).join("")}</section>`;
+}
 // A compact, unlabeled preview of one feature (Atlas home and app landing pages).
 function spotlightHtml(node, { kicker, id }) {
   const headline = headlineOf(node) || node.name;
@@ -506,7 +520,11 @@ const crumbJson = (list) => ({ "@type": "BreadcrumbList", itemListElement: list.
 const atlasCrumb = { name: "Feature Atlas", url: ATLAS };
 
 // Atlas CTAs point to the app's The CRM Platform page and to pricing. Never "free" and never a plan name.
+// An app whose marketing page is not in the site yet gets no button to it; the next build adds it.
+const hasSitePage = (app) => fs.existsSync(path.join(root, app.route.replace(/^\/|\/$/g, ""), "index.html"));
+const aboutUrl = (app) => `${SITE}${hasSitePage(app) ? app.route : `${ATLAS}${app.slug}/`}`;
 function ctaButtons(app) {
+  if (!hasSitePage(app) && app.platform) return "";
   // Platform entries (not apps) are not sold as a plan, so they carry no pricing button.
   return `<div class="button-row atlas-cta-row"><a class="button" href="${app.route}">Check out ${esc(app.name)} <span aria-hidden="true">→</span></a>${app.platform ? "" : `<a class="button button-secondary" href="${registry.pricingUrl || "/pricing/"}">See pricing</a>`}</div>`;
 }
@@ -527,12 +545,12 @@ function featurePage(node) {
   const title = `${node.name} — ${app.name} Feature | The CRM Platform Feature Atlas`;
   const description = trimTo(node.description || node.feature || `${node.name} in ${app.name}.`, 158);
   const jsonLd = { "@context": "https://schema.org", "@graph": [
-    { "@type": "WebPage", "@id": `${SITE}${node.url}#webpage`, name: `${node.name} in ${app.name}`, url: `${SITE}${node.url}`, description, isPartOf: { "@id": `${SITE}${ATLAS}#atlas` }, about: { "@type": "SoftwareApplication", name: app.name, url: `${SITE}${app.route}`, applicationCategory: "BusinessApplication" }, keywords: node.tags.join(", ") },
+    { "@type": "WebPage", "@id": `${SITE}${node.url}#webpage`, name: `${node.name} in ${app.name}`, url: `${SITE}${node.url}`, description, isPartOf: { "@id": `${SITE}${ATLAS}#atlas` }, about: { "@type": "SoftwareApplication", name: app.name, url: aboutUrl(app), applicationCategory: "BusinessApplication" }, keywords: node.tags.join(", ") },
     crumbJson(crumbs)
   ] };
   const headline = headlineOf(node);
   const plainLine = node.feature || node.description;
-  const onPage = [(node.advantage || node.promisedLand) ? ["why", "What sets it apart"] : null, node.screenshot ? ["screen", "In the product"] : null, node.children.length ? ["inside", "Inside this feature"] : null, rel.length ? ["related", "Related features"] : null].filter(Boolean);
+  const onPage = [(node.advantage || node.promisedLand) ? ["why", "What sets it apart"] : null, node.how || node.limits ? ["use", "How to use it"] : null, node.screenshot ? ["screen", "In the product"] : null, node.children.length ? ["inside", "Inside this feature"] : null, rel.length ? ["related", "Related features"] : null].filter(Boolean);
   const body = `${atlasBar(crumbs)}
     <div class="atlas-docs">
 ${railHtml(app, node)}
@@ -545,11 +563,12 @@ ${railHtml(app, node)}
           <div class="atlas-where"><span class="atlas-where-label">Where to find it in ${esc(app.name)}</span><ol class="atlas-where-path">${navPath.map((p) => `<li>${esc(p)}</li>`).join("")}</ol>${node.route ? `<code class="atlas-route">${esc(node.route)}</code>` : ""}</div>
           ${fixtureNote(app)}
         </header>
-        ${storyHtml(node)}
+        ${storyHtml(node)}${practicalHtml(node) ? `
+        ${practicalHtml(node)}` : ""}
         ${node.screenshot ? `<section class="atlas-shot-section" id="screen" aria-labelledby="screen-title"><div class="atlas-section-head"><p class="atlas-kicker">In the product</p><h2 id="screen-title">How it looks in ${esc(app.name)}.</h2></div><div class="shots shots--single" data-shots>${shotFigure(node.screenshot, { sizes: "(min-width: 1200px) 760px, (min-width: 900px) 62vw, 100vw" })}</div></section>` : ""}
         ${node.children.length ? `<section class="atlas-inside" id="inside" aria-labelledby="inside-title"><div class="atlas-section-head"><p class="atlas-kicker">Inside this feature</p><h2 id="inside-title">${plural(node.children.length, "part")} that ${node.children.length === 1 ? "powers" : "power"} it.</h2></div><div class="atlas-card-grid">${node.children.map((c) => featureCard(c)).join("")}</div></section>` : ""}
         ${rel.length ? `<section class="atlas-related" id="related" aria-labelledby="related-title"><div class="atlas-section-head"><p class="atlas-kicker">Related features</p><h2 id="related-title">Pairs well with.</h2></div><div class="atlas-card-grid">${rel.map((r) => featureCard(r, { showApp: r.app !== app })).join("")}</div></section>` : ""}
-        <section class="atlas-doc-cta" aria-labelledby="doc-cta-title"><div><p class="atlas-kicker">${esc(app.name)}</p><h2 id="doc-cta-title">Start using ${esc(node.name.length > 42 ? "this feature" : node.name)}.</h2><p>${esc(app.tagline || app.description || "")}</p></div>${ctaButtons(app)}</section>
+        ${ctaButtons(app) ? `<section class="atlas-doc-cta" aria-labelledby="doc-cta-title"><div><p class="atlas-kicker">${esc(app.name)}</p><h2 id="doc-cta-title">Start using ${esc(node.name.length > 42 ? "this feature" : node.name)}.</h2><p>${esc(app.tagline || app.description || "")}</p></div>${ctaButtons(app)}</section>` : ""}
         <nav class="atlas-pager" aria-label="More ${esc(app.name)} features">${node.prev ? `<a class="atlas-pager-prev" href="${node.prev.url}"><small>Previous</small><span>${esc(node.prev.name)}</span></a>` : "<span></span>"}${node.next ? `<a class="atlas-pager-next" href="${node.next.url}"><small>Next</small><span>${esc(node.next.name)}</span></a>` : "<span></span>"}</nav>
       </article>
       <aside class="atlas-aside" aria-label="About this feature">
@@ -587,7 +606,7 @@ function appPage(app) {
     ? `All of ${app.name} in one place: what each feature does, where it lives, and why it matters. ${plural(app.features.length, "feature")} across ${plural(app.areas.length, "area")}.`
     : `Take a look at ${app.name} in The CRM Platform Feature Atlas: ${app.tagline || app.description}`, 158);
   const jsonLd = { "@context": "https://schema.org", "@graph": [
-    { "@type": "CollectionPage", "@id": `${SITE}${route}#page`, name: `${app.name} features`, url: `${SITE}${route}`, description, isPartOf: { "@id": `${SITE}${ATLAS}#atlas` }, about: { "@type": "SoftwareApplication", name: app.name, url: `${SITE}${app.route}`, applicationCategory: "BusinessApplication" },
+    { "@type": "CollectionPage", "@id": `${SITE}${route}#page`, name: `${app.name} features`, url: `${SITE}${route}`, description, isPartOf: { "@id": `${SITE}${ATLAS}#atlas` }, about: { "@type": "SoftwareApplication", name: app.name, url: aboutUrl(app), applicationCategory: "BusinessApplication" },
       ...(app.mapped ? { mainEntity: { "@type": "ItemList", numberOfItems: app.areas.reduce((n, a) => n + a.features.length, 0), itemListElement: app.areas.flatMap((a) => a.features).map((f, i) => ({ "@type": "ListItem", position: i + 1, name: f.name, url: `${SITE}${f.url}` })) } } : {}) },
     crumbJson(crumbs)
   ] };
@@ -620,7 +639,8 @@ ${railHtml(app, null)}
         ${video}
         ${spotlight ? spotlightHtml(spotlight, { kicker: "Start here", id: "spotlight-title" }) : ""}
         ${appShots.length ? `<section class="atlas-shot-section atlas-app-shots" id="screens" aria-labelledby="screens-title"><div class="atlas-section-head"><p class="atlas-kicker">In the product</p><h2 id="screens-title">Watch ${esc(app.name)} in action.</h2></div><div class="shots" data-shots>${appShots.map((f) => shotFigure(f.screenshot, { link: `<a href="${f.url}">Explore ${esc(f.name)} <span aria-hidden="true">→</span></a>` })).join("")}</div></section>` : ""}
-        ${areas}
+        ${areas}${app.planned?.length ? `
+        <section class="atlas-planned" id="coming" aria-labelledby="coming-title"><div class="atlas-section-head"><p class="atlas-kicker">Coming</p><h2 id="coming-title">Planned, not built.</h2></div>${app.plannedNote ? `<p class="atlas-planned-note">${esc(app.plannedNote)}</p>` : ""}<ul class="atlas-planned-list">${app.planned.map((p) => `<li><b>${esc(p.name)}</b><span>${esc(p.what)}</span></li>`).join("")}</ul></section>` : ""}
       </article>
     </div>`;
   return page({ route, title, description, jsonLd, body, noindex: false, footerCta: true, bodyClass: "atlas-body-app", video: Boolean(video) });
