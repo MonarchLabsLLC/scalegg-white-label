@@ -1,0 +1,362 @@
+{
+  "app": "Screencast Producer",
+  "slug": "screencast-producer",
+  "site_page": "/screencast-producer/",
+  "tagline": "Line up your camera, screen and microphone, then record takes you can trust.",
+  "elevator_pitch": "Screencast Producer is a desktop recording studio for lessons, walkthroughs, demos and sales videos. Your camera, chosen display, microphone level and computer audio are all visible before you start. Inputs sit in one column on the left, scenes switch with a click, a teleprompter keeps your script in view, and every take is filed in a named project. It handles several monitors and runs on Mac and Windows. It is part of the $99 plan.",
+  "areas": [
+    {
+      "name": "Inputs and previews",
+      "slug": "sources-and-previews",
+      "nav_path": "Studio > Sources",
+      "summary": "Pick what the scene records and see each input working before the take begins.",
+      "features": [
+        {
+          "name": "Live camera view",
+          "slug": "camera-preview",
+          "route": "/screencast-producer/",
+          "nav_path": "Studio > Sources > Camera",
+          "description": "The chosen camera's picture appears in the studio as soon as you select it.",
+          "feature": "The Camera tile and the large preview in the middle both show the feed from the camera you picked.",
+          "advantage": "Framing, lighting and focus can be fixed while nothing is being recorded.",
+          "benefit": "The first frame of the take looks the way you planned.",
+          "promised_land": "Which means no more starting over because the lens was aimed at the ceiling.",
+          "tags": [
+            "camera",
+            "preview",
+            "video"
+          ]
+        },
+        {
+          "name": "Microphone picker",
+          "slug": "microphone-selector",
+          "route": "/screencast-producer/",
+          "nav_path": "Studio > Sources > Microphone",
+          "description": "Choose which microphone the scene listens to.",
+          "feature": "The Microphone tile lists every audio input your computer can see, so you can pick the right one by name.",
+          "advantage": "Sound set-up sits right next to the camera set-up instead of hiding in system settings.",
+          "benefit": "Each take uses the microphone you meant to use.",
+          "promised_land": "Which means you stop learning after the fact that the laptop's built-in mic did the recording.",
+          "tags": [
+            "microphone",
+            "audio",
+            "device"
+          ]
+        },
+        {
+          "name": "Screen preview",
+          "slug": "screen-preview",
+          "route": "/screencast-producer/",
+          "nav_path": "Studio > Sources > Screen",
+          "description": "A thumbnail shows exactly which display will be captured.",
+          "feature": "The Screen tile shows a small live image of the chosen display, and the main preview blends it with the camera.",
+          "advantage": "You can confirm what viewers will see on screen before you start talking.",
+          "benefit": "The audience gets the window or workspace you intended.",
+          "promised_land": "Which means your demo opens on the right screen every time.",
+          "tags": [
+            "screen",
+            "desktop",
+            "preview"
+          ]
+        },
+        {
+          "name": "Multi-monitor capture",
+          "slug": "multiple-display-capture",
+          "route": "/screencast-producer/",
+          "nav_path": "Studio > Sources > Screen > Display picker",
+          "description": "Every connected display can be chosen as its own screen input.",
+          "feature": "The display picker names each monitor, so the built-in screen and any external screens are separate choices.",
+          "advantage": "A desk with several monitors no longer turns into a guessing game.",
+          "benefit": "You record the display that actually holds the work.",
+          "promised_land": "Which means extra monitors help your productions instead of tripping them up.",
+          "tags": [
+            "multiple displays",
+            "monitors",
+            "screen capture"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sound checks",
+      "slug": "audio-monitoring",
+      "nav_path": "Studio > Audio",
+      "summary": "See the microphone reacting and decide whether the computer's own sound belongs in the recording.",
+      "features": [
+        {
+          "name": "Moving level meter",
+          "slug": "microphone-level-meter",
+          "route": "/screencast-producer/",
+          "nav_path": "Studio > Sources > Microphone",
+          "description": "Green bars rise and fall as the selected microphone picks up sound.",
+          "feature": "The microphone tile shows animated level bars and a Listening label whenever the input is live.",
+          "advantage": "You get visual proof that your voice is reaching the app.",
+          "benefit": "A muted or unplugged microphone is caught before the take.",
+          "promised_land": "Which means you never again record ten minutes of silence.",
+          "tags": [
+            "audio meter",
+            "levels",
+            "listening",
+            "microphone"
+          ]
+        },
+        {
+          "name": "Computer audio capture",
+          "slug": "system-sound",
+          "route": "/screencast-producer/",
+          "nav_path": "Studio > Sources > System Sound",
+          "description": "Bring the sound your computer is playing into the recording when a scene calls for it.",
+          "feature": "The System Sound tile shows whether audio from the computer will be part of the take.",
+          "advantage": "Walkthroughs can include the clicks, alerts and playback from the software you are showing.",
+          "benefit": "Viewers hear the whole demonstration, not just your voice.",
+          "promised_land": "Which means you never have to describe a sound nobody can hear.",
+          "tags": [
+            "system sound",
+            "desktop audio",
+            "audio capture"
+          ]
+        },
+        {
+          "name": "Status lights for every input",
+          "slug": "active-source-feedback",
+          "route": "/screencast-producer/",
+          "nav_path": "Studio > Sources",
+          "description": "Green indicators show which inputs are live and ready.",
+          "feature": "Camera and microphone tiles light up when active, and the screen and computer audio tiles show their current capture state.",
+          "advantage": "The column of inputs tells you whether you are ready without any digging.",
+          "benefit": "One glance confirms the whole set-up.",
+          "promised_land": "Which means nothing about the capture surprises you once recording starts.",
+          "tags": [
+            "status",
+            "feedback",
+            "recording readiness"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Scenes and delivery",
+      "slug": "scenes-and-delivery",
+      "nav_path": "Studio > Scenes",
+      "summary": "Switch between saved layouts for each part of a recording and keep your script in view while you speak.",
+      "features": [
+        {
+          "name": "Starter scenes",
+          "slug": "preset-scenes",
+          "route": "/screencast-producer/",
+          "nav_path": "Studio > Scenes",
+          "description": "Ready-made scenes for camera, screen and presentation recordings.",
+          "feature": "The scene list starts with Opening, Main idea and Closing, each already paired with a sensible mix of inputs.",
+          "advantage": "You have a structure to work from before you set anything up.",
+          "benefit": "You get from set-up to speaking faster.",
+          "promised_land": "Which means each recording has a clear start, middle and finish.",
+          "tags": [
+            "scenes",
+            "presets",
+            "layouts"
+          ]
+        },
+        {
+          "name": "Build your own scene",
+          "slug": "custom-scenes",
+          "route": "/screencast-producer/",
+          "nav_path": "Studio > Scenes > Add",
+          "description": "Make a scene with exactly the inputs and layout you want.",
+          "feature": "Add a scene, choose its camera, screen, microphone and computer audio, and open it again from the scene list whenever you need it.",
+          "advantage": "The studio adapts to how you teach, demo or pitch.",
+          "benefit": "A set-up that works once can be reused instead of rebuilt.",
+          "promised_land": "Which means your favourite set-up is ready whenever you are.",
+          "tags": [
+            "custom scenes",
+            "scene builder",
+            "layouts"
+          ]
+        },
+        {
+          "name": "Built-in teleprompter",
+          "slug": "teleprompter",
+          "route": "/screencast-producer/",
+          "nav_path": "Studio > Scene Inspector > Teleprompter",
+          "description": "Your script for the scene stays on screen while you record.",
+          "feature": "The scene panel holds the script for whichever scene is open and shows it beside the live preview.",
+          "advantage": "Your talking points live in the same window as your inputs.",
+          "benefit": "You can keep your eyes near the lens and stay on message.",
+          "promised_land": "Which means a smooth delivery without memorising the whole script.",
+          "tags": [
+            "teleprompter",
+            "script",
+            "delivery"
+          ]
+        },
+        {
+          "name": "Main preview",
+          "slug": "live-preview-canvas",
+          "route": "/screencast-producer/",
+          "nav_path": "Studio > Live Preview",
+          "description": "One large preview shows the finished scene before and during the take.",
+          "feature": "The central preview displays the active scene, how the inputs are combined, the timer and the teleprompter context.",
+          "advantage": "The final picture is always in front of you while you prepare.",
+          "benefit": "You record knowing what the video will look like.",
+          "promised_land": "Which means the result looks deliberate from the very first second.",
+          "tags": [
+            "live preview",
+            "canvas",
+            "composition"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Projects and takes",
+      "slug": "projects-and-takes",
+      "nav_path": "Workspace > Projects",
+      "summary": "Keep recordings together, confirm each take was kept, and reopen the result later.",
+      "features": [
+        {
+          "name": "Automatic project saving",
+          "slug": "project-creation",
+          "route": "/screencast-producer/",
+          "nav_path": "Workspace > Projects",
+          "description": "Every finished recording is filed into a project you can open again.",
+          "feature": "When you stop recording, the app confirms the project and lists it in the Projects area.",
+          "advantage": "There is always an obvious place to look once the take is done.",
+          "benefit": "You never wonder where a recording ended up.",
+          "promised_land": "Which means pressing Stop really does mean saved and ready.",
+          "tags": [
+            "projects",
+            "saved recordings",
+            "workflow"
+          ]
+        },
+        {
+          "name": "Take history",
+          "slug": "takes-library",
+          "route": "/screencast-producer/",
+          "nav_path": "Workspace > Projects > Takes",
+          "description": "Look back through every take recorded for a project.",
+          "feature": "Each project keeps its takes side by side so you can review them and pick the version to export.",
+          "advantage": "Trying again does not litter your desktop with stray files.",
+          "benefit": "You can compare all your attempts in one spot.",
+          "promised_land": "Which means the better take is easy to find when the first one misses.",
+          "tags": [
+            "takes",
+            "projects",
+            "review"
+          ]
+        },
+        {
+          "name": "Export a take",
+          "slug": "recording-export",
+          "route": "/screencast-producer/",
+          "nav_path": "Workspace > Projects > Export",
+          "description": "Turn a finished take into a file you can use anywhere.",
+          "feature": "From the project and its takes, send the recording out of the studio as an output file.",
+          "advantage": "Recording and handing off happen in the same flow.",
+          "benefit": "Your take is ready for editing, posting or sharing.",
+          "promised_land": "Which means the job is not over the moment you stop recording.",
+          "tags": [
+            "export",
+            "output",
+            "recording"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Workspace and look",
+      "slug": "workspace-and-appearance",
+      "nav_path": "Workspace",
+      "summary": "A tidy input column and a choice of themes keep long recording sessions comfortable.",
+      "features": [
+        {
+          "name": "Input column",
+          "slug": "source-tool-rail",
+          "route": "/screencast-producer/",
+          "nav_path": "Studio > Sources",
+          "description": "Camera, microphone, screen and computer audio controls share one narrow column on the left.",
+          "feature": "The left Sources column holds each input's preview, device picker and status light in a single list you can scan top to bottom.",
+          "advantage": "Controls stay within reach without crowding the main preview.",
+          "benefit": "You can set up a recording and still see the full picture.",
+          "promised_land": "Which means a busy scene still feels organised.",
+          "tags": [
+            "tool rail",
+            "sources",
+            "navigation"
+          ]
+        },
+        {
+          "name": "Light and dark themes",
+          "slug": "light-and-dark-mode",
+          "route": "/screencast-producer/",
+          "nav_path": "Workspace > Appearance",
+          "description": "Switch the studio between a light and a dark look, starting in light.",
+          "feature": "The appearance toggle changes the studio's theme, and new sessions open in light mode.",
+          "advantage": "The app suits a bright office, a dim room or simple preference.",
+          "benefit": "Long sessions are easier on the eyes.",
+          "promised_land": "Which means the interface stays out of the way while you focus on the delivery.",
+          "tags": [
+            "light mode",
+            "dark mode",
+            "appearance"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Desktop app",
+      "slug": "desktop-delivery",
+      "nav_path": "Desktop app",
+      "summary": "A native app for the two main desktop systems, with its own icon in the system tray.",
+      "features": [
+        {
+          "name": "Mac app",
+          "slug": "mac-package",
+          "route": "/screencast-producer/",
+          "nav_path": "Desktop app > Mac",
+          "description": "An installable Mac version for recording straight from your desktop.",
+          "feature": "The Mac version asks for camera, microphone and screen recording permissions and then runs as a regular app.",
+          "advantage": "Recording happens in a dedicated tool, not one more browser tab.",
+          "benefit": "You record on the same machine where your material already lives.",
+          "promised_land": "Which means the studio is ready the moment an idea is.",
+          "tags": [
+            "Mac",
+            "desktop",
+            "package"
+          ]
+        },
+        {
+          "name": "Windows app",
+          "slug": "windows-package",
+          "route": "/screencast-producer/",
+          "nav_path": "Desktop app > Windows",
+          "description": "An installable Windows version with the same recording flow.",
+          "feature": "The Windows version offers the same inputs, scenes, projects and takes as the Mac version.",
+          "advantage": "A team can follow one recording process on either system.",
+          "benefit": "The process goes wherever the person goes.",
+          "promised_land": "Which means the next recording can happen on whatever computer is in front of you.",
+          "tags": [
+            "Windows",
+            "desktop",
+            "package"
+          ]
+        },
+        {
+          "name": "System tray icon",
+          "slug": "system-tray-icon",
+          "route": "/screencast-producer/",
+          "nav_path": "Desktop app > System tray",
+          "description": "The app shows its own icon on the desktop and in the system tray.",
+          "feature": "Once installed, the studio keeps its icon in the system tray and the app window.",
+          "advantage": "It is easy to spot among everything else you have running.",
+          "benefit": "You can jump back to the studio in a second.",
+          "promised_land": "Which means recording is always a click away when inspiration hits.",
+          "tags": [
+            "system tray",
+            "icon",
+            "desktop"
+          ]
+        }
+      ]
+    }
+  ]
+}

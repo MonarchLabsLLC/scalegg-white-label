@@ -656,7 +656,7 @@
   };
 
   const routes = {
-    public: ["/", "/products/", "/solutions/", "/premium-templates/", "/pricing/", "/integrations-and-automations/", "/features/smart-forms/", "/video-editor/", "/tube-hero/", "/team-and-workspaces/", "/plugins/", "/plugins/developers/", "/agent-native/", "/platform-services/", "/compare/", "/about/", "/articles/", "/articles/winning-with-ai-business-operating-system/", "/articles/ai-tool-sprawl-connected-marketing-workflow/", "/articles/winning-with-ai-modern-marketing-team/", "/articles/90-day-ai-adoption-roadmap-small-business/", "/brand-kit/"],
+    public: ["/", "/products/", "/solutions/", "/premium-templates/", "/pricing/", "/integrations-and-automations/", "/features/smart-forms/", "/video-editor/", "/screencast-producer/", "/tube-hero/", "/team-and-workspaces/", "/plugins/", "/plugins/developers/", "/agent-native/", "/platform-services/", "/compare/", "/about/", "/articles/", "/articles/winning-with-ai-business-operating-system/", "/articles/ai-tool-sprawl-connected-marketing-workflow/", "/articles/winning-with-ai-modern-marketing-team/", "/articles/90-day-ai-adoption-roadmap-small-business/", "/brand-kit/"],
     productChooser: { route: "/sales-suite/", purpose: "Decide among LeadFinder, Outreach Agent and CRM", indexable: true },
     private: [],
     previews: [],

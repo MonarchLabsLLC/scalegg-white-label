@@ -722,12 +722,29 @@
       ]
     },
     {
+      "slug": "screencast-producer",
+      "name": "Screencast Producer",
+      "code": "SC",
+      "category": "core",
+      "route": "/screencast-producer/",
+      "icon": "video",
+      "theme": "coral",
+      "parent": "video",
+      "tagline": "Line up your camera, screen and microphone, then record takes you can trust.",
+      "description": "A desktop recording studio that shows your camera, microphone, screens and computer audio together, records in scenes with a teleprompter, and files every take in a project.",
+      "highlights": [
+        "Camera, microphone, screen and computer audio in one column",
+        "Moving level meter and live previews",
+        "Scenes, projects and takes on Mac or Windows"
+      ]
+    },
+    {
       "slug": "tube-hero",
       "name": "Tube Hero",
       "code": "TH",
-      "category": "ai",
+      "category": "core",
       "route": "/tube-hero/",
-      "icon": "studio",
+      "icon": "video",
       "theme": "peach",
       "tagline": "From topic to an upload-ready long video: your agent makes it, you approve it.",
       "description": "A desktop app for long YouTube videos. Your own agent researches, writes, builds and checks the film. You approve the script, then the storyboard with its price.",
@@ -736,7 +753,7 @@
         "Two approvals before anything is bought by the piece",
         "Film, thumbnails, titles, chapters, captions and tags ready to upload"
       ],
-      "parent": "studio",
+      "parent": "video",
       "status": "preview",
       "statusNote": "This Atlas covers version 0.1.0 of Tube Hero, read from the app itself. No installer is published yet."
     }
