@@ -25,6 +25,9 @@
     <loc>https://example.com/video-editor/</loc>
   </url>
   <url>
+    <loc>https://example.com/screencast-producer/</loc>
+  </url>
+  <url>
     <loc>https://example.com/team-and-workspaces/</loc>
   </url>
   <url>
@@ -295,6 +298,9 @@
     <loc>https://example.com/videos/video/</loc>
   </url>
   <url>
+    <loc>https://example.com/videos/screencast-producer/</loc>
+  </url>
+  <url>
     <loc>https://example.com/videos/webinar/</loc>
   </url>
   <url>
@@ -425,6 +431,9 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/video/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/webinar/</loc>
@@ -3659,6 +3668,63 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/video/user-guide/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/camera-preview/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/microphone-selector/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/screen-preview/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/multiple-display-capture/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/microphone-level-meter/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/system-sound/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/active-source-feedback/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/preset-scenes/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/custom-scenes/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/teleprompter/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/live-preview-canvas/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/project-creation/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/takes-library/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/recording-export/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/source-tool-rail/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/light-and-dark-mode/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/mac-package/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/windows-package/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/screencast-producer/system-tray-icon/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/webinar/dashboard-totals/</loc>

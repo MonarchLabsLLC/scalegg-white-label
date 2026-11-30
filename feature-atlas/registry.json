@@ -720,6 +720,23 @@
         "Clips and Shorts from long recordings",
         "Brand guides and your cloned voice"
       ]
+    },
+    {
+      "slug": "screencast-producer",
+      "name": "Screencast Producer",
+      "code": "SC",
+      "category": "core",
+      "route": "/screencast-producer/",
+      "icon": "video",
+      "theme": "coral",
+      "parent": "video",
+      "tagline": "Line up your camera, screen and microphone, then record takes you can trust.",
+      "description": "A desktop recording studio that shows your camera, microphone, screens and computer audio together, records in scenes with a teleprompter, and files every take in a project.",
+      "highlights": [
+        "Camera, microphone, screen and computer audio in one column",
+        "Moving level meter and live previews",
+        "Scenes, projects and takes on Mac or Windows"
+      ]
     }
   ]
 }

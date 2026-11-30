@@ -150,6 +150,17 @@
      "description": "Branded player themes, timed calls to action, opt-in layers, lead capture, and analytics on your viewers."
     },
     {
+     "slug": "screencast-producer",
+     "name": "Screencast Producer",
+     "title": "Introducing Screencast Producer",
+     "youtubeId": "K_0ILV484UY",
+     "duration": "1:39",
+     "uploadDate": "2026-11-29",
+     "poster": "screencast-producer-poster",
+     "page": "/screencast-producer/",
+     "description": "A quick walkthrough of the desktop studio: line up camera, microphone and screen, record a scene, and find the take in its project."
+    },
+    {
      "slug": "webinar",
      "name": "Webinar",
      "title": "Introducing Webinar",
