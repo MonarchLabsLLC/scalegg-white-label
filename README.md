@@ -80,6 +80,8 @@ with your real domain (canonical URLs, sitemap, Open Graph tags).
 | --- | --- | --- | --- | --- |
 | Pay | `/pay/` | | Calendar | `/calendar/` |
 | Mail | `/mail/` | | Invoices | `/invoices/` |
+| Mail Reply | `/mail-reply/` | | Tube Hero | `/tube-hero/` |
+| Screencast Producer | `/screencast-producer/` | | Video Editor | `/video-editor/` |
 | Pages | `/pages/` | | Documents | `/documents/` |
 | Courses | `/courses/` | | Studio | `/studio/` |
 | Campaigns | `/campaigns/` | | Images | `/images/` |

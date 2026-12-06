@@ -587,6 +587,9 @@
       slug: "click-ads", name: "Ads", route: "/ads/", parentSlug: "clickcampaigns", tier: "included", status: "available", category: "Campaigns & Strategy", menuGroup: "campaigns", icon: "clickads", menuOrder: 16, theme: "magenta", visualSource: "verified-local-capture-sample-campaign", officialSite: "https://app.example.com/api/login?returnTo=%2Fads", aiMechanism: "An 11-step guided wizard that writes the Ideal Client Profile, Unique Mechanism, No-Fail Offer, lead magnet titles, headlines and ad copy, places each ad on a proven image design, and builds the landing page and optional follow-up emails", navDetail: "Facebook ad campaigns within Campaigns", eyebrow: "Facebook ads within Campaigns", tagline: "Step by step, shape your brand into a Facebook ad campaign that is ready to run.", description: "Your brand kit is the starting point. Ads guides you through 11 plain-English steps: your product, the single person you address, why it works, an offer that is easy to accept, headlines, ad copy, ad images from a gallery of proven designs, the landing page, and optional follow-up emails.", features: ["11 guided steps, each marked with a green check", "263 ready-made image ad designs in a gallery", "Landing page export with optional follow-up emails"], workflow: ["Load your brand kit", "Choose the copy and images you prefer", "Export the page and start the ads"]
     },
     {
+      slug: "mail-reply", name: "Mail Reply", route: "/mail-reply/", parentSlug: "mailbaser", tier: "included", status: "available", category: "Campaigns & Strategy", menuGroup: "campaigns", icon: "reply", menuOrder: 46, theme: "mint", visualSource: "html-ui-composition", officialSite: "https://app.example.com/", aiMechanism: "Rules-based Instagram and Facebook comment-to-DM, Story reply, follow-gate, tracked link button, and 1-click Smart Form automation inside Mail", navDetail: "Instagram & Facebook comment-to-DM automation", eyebrow: "Social DM automation inside Mail", tagline: "Turn Instagram & Facebook comments into instant DMs and Mail leads.", description: "Automate Instagram comment-to-DM, Story replies, and Facebook Page comment-to-Messenger flows with follow-gates, up to two tracked link buttons, rotating public replies, 1-click Mail Smart Forms, Live DM Inbox, and Bring-Your-Own Meta App or Zernio API—with zero per-contact ManyChat fees.", features: ["Instagram comment-to-DM, Story replies & Facebook Messenger automation", "Follow-gates, 2 tracked link buttons with CTR & rotating public replies", "1-click Mail Smart Forms, Live DM Inbox & BYO Meta App or Zernio"], workflow: ["Connect Meta App or Zernio", "Set keywords, follow-gate & DM", "Track clicks, leads & inbox"]
+    },
+    {
       slug: "forms", name: "Forms", route: "/forms/", parentSlug: "mailbaser", tier: "included", status: "available", category: "Websites & Audience", menuGroup: "websites", icon: "forms", menuOrder: 45, theme: "mint", visualSource: "verified-ui-composition-pending-capture", aiMechanism: "Rules-based audience capture inside Mail; not a separate generative-AI product", navDetail: "Forms within Mail", eyebrow: "Audience capture within Mail", tagline: "Capture the lead and set off the right Mail action.", description: "Pick from 25 templates or begin with a blank canvas. Publish a hosted or embedded form, then link every submission to the supported lists, tags, sequences, notifications, and redirects of your choice.", features: ["25 starter templates and a blank canvas", "Hosted forms and embedded forms", "Opt-in actions and reports on submissions"], workflow: ["Style the form", "Select the opt-in action", "Go live and read submissions"]
     },
     {
@@ -710,6 +713,7 @@
           "scalegg",
           "pagebuilder",
           "mailbaser",
+          "mail-reply",
           "courses",
           "mystore",
           "webinarbaser",
@@ -842,6 +846,13 @@
             "name": "Audience Segments",
             "appSlug": "mailbaser",
             "area": "Email Marketing"
+          },
+          {
+            "id": "mail-reply",
+            "name": "Instagram & Facebook Comment-to-DM",
+            "appSlug": "mail-reply",
+            "area": "Social DM Automation",
+            "route": "/mail-reply/"
           },
           {
             "id": "automated-webinars",

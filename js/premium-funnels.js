@@ -589,9 +589,9 @@
     else if (event.key === "ArrowLeft" && !/input|select|textarea/i.test(event.target.tagName)) stepBy(-1);
   });
 
-  // ---------- Tabs: Website Templates / Funnels / Landing Pages ----------
+  // ---------- Tabs: Website Templates / Agency Grade Websites / Funnels / Landing Pages ----------
 
-  var TAB_HASHES = { websites: "website-templates", funnel: "funnels", landing: "landing-pages" };
+  var TAB_HASHES = { websites: "website-templates", "agency-grade": "agency-grade-websites", funnel: "funnels", landing: "landing-pages" };
 
   function setupTabs(root) {
     var tabs = Array.prototype.slice.call(root.querySelectorAll("[data-pf-tab]"));
@@ -604,11 +604,12 @@
         tab.setAttribute("aria-selected", active ? "true" : "false");
         tab.tabIndex = active ? 0 : -1;
       });
+      var targetPanel = name === "funnel" || name === "landing" ? "funnels" : name;
       scope.querySelectorAll("[data-pf-panel]").forEach(function (panel) {
         var panelName = panel.getAttribute("data-pf-panel");
-        panel.hidden = name === "websites" ? panelName !== "websites" : panelName !== "funnels";
+        panel.hidden = panelName !== targetPanel;
       });
-      if (name !== "websites") {
+      if (name === "funnel" || name === "landing") {
         scope.querySelectorAll("[data-premium-funnels]").forEach(function (node) {
           if (node._pfGallery) {
             node._pfGallery.setKind(name);
@@ -616,7 +617,10 @@
           }
         });
       }
-      if (!fromHash && root.hasAttribute("data-pf-tabs-hash")) setHash(TAB_HASHES[name]);
+      if (typeof CustomEvent === "function") {
+        scope.dispatchEvent(new CustomEvent("pf-tab-change", { detail: { tab: name } }));
+      }
+      if (!fromHash && root.hasAttribute("data-pf-tabs-hash") && TAB_HASHES[name]) setHash(TAB_HASHES[name]);
     }
     root.addEventListener("click", function (event) {
       var tab = event.target.closest("[data-pf-tab]");

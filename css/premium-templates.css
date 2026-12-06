@@ -1,6 +1,6 @@
 /* Premium Templates page (/premium-templates/) and the shared template section on the
-   Pages and Campaigns product pages. The galleries themselves are styled by
-   premium-websites.css and premium-funnels.css (copied from Campaigns). */
+   PageBuilder and ClickCampaigns product pages. The galleries themselves are styled by
+   premium-websites.css and premium-funnels.css (copied from ClickCampaigns). */
 
 .pt-hero {
   position: relative;
@@ -35,12 +35,12 @@
 
 .pt-proof {
   display: grid;
-  max-width: 860px;
+  max-width: 1020px;
   margin: clamp(40px, 5vw, 60px) auto 0;
   padding: 0;
   list-style: none;
   gap: 12px;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
 }
 
 .pt-proof li {
@@ -60,7 +60,7 @@
 .pt-kind-grid {
   display: grid;
   gap: 16px;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
 .pt-kind {
@@ -74,8 +74,9 @@
   text-decoration: none;
 }
 
-.pt-kind:nth-child(2) { background: var(--peach); }
-.pt-kind:nth-child(3) { background: var(--mint); }
+.pt-kind:nth-child(2) { background: #fdecc8; }
+.pt-kind:nth-child(3) { background: var(--peach); }
+.pt-kind:nth-child(4) { background: var(--mint); }
 .pt-kind small { font-size: 12px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; }
 .pt-kind h3 { margin: 0; font-size: clamp(24px, 2.3vw, 32px); line-height: 1.08; letter-spacing: -0.03em; }
 .pt-kind p { margin: 0; color: rgba(5, 5, 5, 0.7); font-size: 16px; line-height: 1.5; }
@@ -375,6 +376,10 @@
   .pt-fab, .pt-agent-libs ul { grid-template-columns: 1fr; }
   .pt-fab li:not(:last-child)::after { display: none; }
   .pt-agent-soon { margin: 8px 0 0; }
+}
+
+@media (max-width: 1100px) {
+  .pt-kind-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 900px) {

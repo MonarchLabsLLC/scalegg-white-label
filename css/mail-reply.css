@@ -1,0 +1,246 @@
+/* Mail Reply dedicated product page accents */
+
+.mr-flow-card {
+  position: relative;
+  display: grid;
+  gap: 14px;
+  padding: 24px;
+  border: 1px solid var(--line, rgba(16, 17, 20, 0.12));
+  border-radius: 26px;
+  background: linear-gradient(155deg, #f3faf5 0%, #ffffff 55%, #f5f2fe 100%);
+  box-shadow: 0 24px 60px rgba(16, 17, 20, 0.08);
+}
+
+.mr-flow-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line, rgba(16, 17, 20, 0.1));
+}
+
+.mr-flow-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.mr-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 620;
+  letter-spacing: -0.01em;
+  background: #fff;
+  color: var(--ink, #101114);
+  border: 1px solid rgba(16, 17, 20, 0.12);
+}
+
+.mr-pill--live {
+  background: var(--mint, #c8e6cd);
+  border-color: rgba(16, 17, 20, 0.08);
+}
+
+.mr-pill--live::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #137a3a;
+}
+
+.mr-flow-step {
+  display: grid;
+  gap: 6px;
+  padding: 15px 17px;
+  border-radius: 18px;
+  background: #fff;
+  border: 1px solid rgba(16, 17, 20, 0.09);
+}
+
+.mr-flow-step--dm {
+  background: #101114;
+  color: #fff;
+  border-color: #101114;
+}
+
+.mr-flow-step-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted, #5c606c);
+}
+
+.mr-flow-step--dm .mr-flow-step-head {
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.mr-flow-step strong {
+  font-size: 15px;
+  font-weight: 620;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+}
+
+.mr-flow-step p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--muted, #5c606c);
+}
+
+.mr-flow-step--dm p {
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.mr-dm-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.mr-dm-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 9px 12px;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.mr-dm-btn--primary {
+  background: var(--mint, #c8e6cd);
+  color: #101114;
+}
+
+.mr-flow-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  padding-top: 4px;
+}
+
+.mr-metric {
+  padding: 12px 14px;
+  border-radius: 15px;
+  background: #fff;
+  border: 1px solid rgba(16, 17, 20, 0.09);
+}
+
+.mr-metric b {
+  display: block;
+  font-size: 20px;
+  font-weight: 650;
+  letter-spacing: -0.04em;
+  color: var(--ink, #101114);
+}
+
+.mr-metric span {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--muted, #5c606c);
+}
+
+.mr-connect-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 32px;
+}
+
+.mr-connect-card {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  padding: 32px;
+  border-radius: 26px;
+  border: 1px solid var(--line, rgba(16, 17, 20, 0.12));
+  background: #fff;
+}
+
+.mr-connect-card--mint {
+  background: var(--mint, #c8e6cd);
+}
+
+.mr-connect-card--lilac {
+  background: var(--lilac, #e7dfff);
+}
+
+.mr-connect-card h3 {
+  margin: 0;
+  font-size: clamp(24px, 2.4vw, 30px);
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+}
+
+.mr-connect-card p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink, #101114);
+  opacity: 0.86;
+}
+
+.mr-connect-list {
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.mr-connect-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--ink, #101114);
+}
+
+.mr-connect-list li::before {
+  content: "✓";
+  flex: 0 0 auto;
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: rgba(16, 17, 20, 0.1);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+@media (max-width: 820px) {
+  .mr-connect-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .mr-dm-buttons,
+  .mr-flow-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .mr-flow-card,
+  .mr-connect-card {
+    padding: 20px;
+  }
+}

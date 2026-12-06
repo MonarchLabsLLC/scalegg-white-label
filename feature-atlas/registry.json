@@ -753,9 +753,26 @@
         "Two approvals before anything is bought by the piece",
         "Film, thumbnails, titles, chapters, captions and tags ready to upload"
       ],
-      "parent": "video",
-      "status": "preview",
-      "statusNote": "This Atlas covers version 0.1.0 of Tube Hero, read from the app itself. No installer is published yet."
+      "parent": "video"
+    },
+    {
+      "slug": "mail-reply",
+      "name": "Mail Reply",
+      "code": "MR",
+      "category": "core",
+      "route": "/mail-reply/",
+      "site": "https://app.example.com/",
+      "appUrl": "https://app.example.com/",
+      "icon": "chat",
+      "theme": "mint",
+      "parent": "mail",
+      "tagline": "Turn Instagram and Facebook comments, story replies, and DMs into tracked clicks and email subscribers.",
+      "description": "Comment-to-DM and Messenger automation built directly inside Mail. Match keywords on Instagram posts, reels, stories, boosted ads, and Facebook Pages, verify follows, send tracked link buttons or 1-click Mail Smart Forms, reply publicly in rotation, and manage conversations in one live inbox.",
+      "highlights": [
+        "Instagram posts, reels, stories, boosted ads, and Facebook Page comment-to-DM triggers",
+        "Follow-gate verification, tracked DM link buttons, and 1-click Mail Smart Form capture",
+        "Live DM inbox, delivery logs, shareable campaign reports, and atomic hourly pacing"
+      ]
     }
   ]
 }

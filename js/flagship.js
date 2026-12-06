@@ -44,6 +44,7 @@
     blog: '<svg viewBox="0 0 24 24"><path d="M5 4h10l4 4v12H5V4Z"/><path d="M15 4v5h4M8 13h8M8 16h6"/></svg>',
     affiliate: '<svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.1.1l2-2a5 5 0 0 0-7.1-7.1l-1.1 1.1"/><path d="M14 11a5 5 0 0 0-7.1-.1l-2 2A5 5 0 0 0 12 20l1.1-1.1"/></svg>',
     mail: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>',
+    reply: '<svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="m11 8-3 3 3 3M8 11h6a3 3 0 0 1 3 3"/></svg>',
     studio: '<svg viewBox="0 0 24 24"><path d="m12 3 1.2 3.8L17 8l-3.8 1.2L12 13l-1.2-3.8L7 8l3.8-1.2L12 3ZM18 14l.7 2.3L21 17l-2.3.7L18 20l-.7-2.3L15 17l2.3-.7L18 14ZM5 13l.7 2.3L8 16l-2.3.7L5 19l-.7-2.3L2 16l2.3-.7L5 13Z"/></svg>',
     image: '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m4 17 5-5 4 4 2-2 5 4"/></svg>',
     video: '<svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3v-4Z"/></svg>',
@@ -113,7 +114,7 @@
   }
 
   function navigationResources() {
-    const features = ["click-ads", "ideal-client-profile-generator", "forms", "automations", "dynamic-sequencing-follow-up", "proof-widget"].map((slug) => (data.featurePages || []).find((entry) => entry.slug === slug)).filter(Boolean);
+    const features = ["click-ads", "mail-reply", "ideal-client-profile-generator", "forms", "automations", "dynamic-sequencing-follow-up", "proof-widget"].map((slug) => (data.featurePages || []).find((entry) => entry.slug === slug)).filter(Boolean);
     return `<div class="nav-explorer-resources">
       <div class="nav-resource-group nav-resource-features"><strong><span aria-hidden="true">${navIcon("gpts")}</span>Built-in features</strong><div>${features.map((entry) => `<a href="${entry.route}">${navEscape(entry.name)}</a>`).join("")}<a href="/features/smart-forms/">Smart Forms</a><a href="/video-editor/">Video Editor</a><a href="/screencast-producer/">Screencast Producer</a><a href="/tube-hero/">Tube Hero</a></div></div>
       <div class="nav-resource-group nav-resource-connect"><strong><span aria-hidden="true">${navIcon("automation")}</span>Connect &amp; collaborate</strong><div><a href="/integrations-and-automations/">Integrations &amp; Automations</a><a href="/team-and-workspaces/">Team &amp; Workspaces</a></div>${megaIntegrationCallout()}</div>

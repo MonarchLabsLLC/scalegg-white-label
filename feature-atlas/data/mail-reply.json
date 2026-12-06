@@ -1,0 +1,430 @@
+{
+  "app": "Mail Reply",
+  "slug": "mail-reply",
+  "site_page": "/mail-reply/",
+  "tagline": "Turn Instagram and Facebook comments, story replies, and DMs into tracked clicks and email subscribers.",
+  "elevator_pitch": "Mail Reply is comment-to-DM and Messenger automation built directly inside Mail. Match keywords on Instagram posts, reels, stories, boosted ads, and Facebook Pages, verify follows before releasing links, send up to two tracked link buttons or a 1-click Mail Smart Form that feeds contacts straight into Mail lists, sequences, and Sales Suite, post rotating public comment replies, and manage everything from one live DM inbox with atomic hourly pacing and encrypted BYOK credentials.",
+  "in_app_guide_route": "/user-guide",
+  "areas": [
+    {
+      "name": "Overview & Templates",
+      "slug": "overview-and-templates",
+      "nav_path": "Tool rail > Reply > Overview",
+      "summary": "See connected Instagram and Facebook accounts, campaign metrics, recent DM deliveries, and ready-made campaign templates in one command view.",
+      "features": [
+        {
+          "name": "Reply overview dashboard",
+          "slug": "reply-overview-dashboard",
+          "route": "/reply",
+          "nav_path": "Tool rail > Reply > Overview",
+          "description": "See active campaigns, DMs delivered, tracked link clicks, click-through rate, connected accounts, and recent activity at a glance.",
+          "feature": "A dedicated Reply dashboard inside Mail that summarizes live campaigns, total triggers, DMs sent, tracked clicks, CTR, connected Instagram and Facebook accounts, and recent delivery logs.",
+          "advantage": "You see which posts, reels, and campaigns are driving clicks without opening separate social tools or spreadsheets.",
+          "benefit": "You spot your highest-converting social calls to action in seconds.",
+          "promised_land": "Which means every comment-to-DM campaign stays measurable right beside your email marketing.",
+          "tags": [
+            "mail",
+            "mail reply",
+            "dashboard",
+            "overview",
+            "dm automation",
+            "instagram",
+            "facebook"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Campaign quick-start templates",
+          "slug": "campaign-templates",
+          "route": "/reply/campaigns",
+          "nav_path": "Tool rail > Reply > Overview > Templates",
+          "description": "Start a new comment-to-DM or Story automation from pre-configured templates instead of a blank screen.",
+          "feature": "Ready-made Reply campaign templates pre-fill trigger types, keyword rules, DM copy, and follow-up structure when you open the campaign builder.",
+          "advantage": "You skip repetitive setup for common lead-magnet, webinar, and link-drop campaigns.",
+          "benefit": "You launch a working automation in a couple of minutes before publishing your next reel or post.",
+          "promised_land": "Which means you never delay posting because setting up the DM flow felt like a chore.",
+          "tags": [
+            "mail reply",
+            "templates",
+            "campaigns",
+            "quick start",
+            "dm automation"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Triggers & Keyword Matching",
+      "slug": "triggers-and-matching",
+      "nav_path": "Tool rail > Reply > Campaigns",
+      "summary": "Automatically trigger DMs from Instagram posts, reels, boosted ads, stories, inbound DMs, and Facebook Page comments or Messenger chats.",
+      "features": [
+        {
+          "name": "Instagram post & reel comment-to-DM automation",
+          "slug": "instagram-comment-to-dm",
+          "route": "/reply/campaigns",
+          "nav_path": "Tool rail > Reply > Campaigns > New campaign",
+          "description": "Send an automated Instagram DM whenever someone comments a trigger keyword on a specific post or reel, or across any post on your account.",
+          "feature": "Attach a campaign to a chosen Instagram post or reel—or all posts on the connected account—so matching comments automatically queue and send your DM.",
+          "advantage": "Every interested viewer receives your link or resource immediately while their attention is on your content.",
+          "benefit": "You turn organic views and comments into direct conversations without manually messaging anyone.",
+          "promised_land": "Which means a single reel can deliver hundreds of links while you are off your phone.",
+          "tags": [
+            "mail reply",
+            "instagram",
+            "comment-to-dm",
+            "reels",
+            "posts",
+            "triggers"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Whole-word, partial, and match-any-word keyword rules",
+          "slug": "keyword-matching-modes",
+          "route": "/reply/campaigns",
+          "nav_path": "Tool rail > Reply > Campaigns > Keywords",
+          "description": "Control how strictly Mail Reply matches trigger words: exact whole-word boundaries, partial substring matches, or any comment at all.",
+          "feature": "Configure case-insensitive keyword lists with three matching modes—whole-word, partial match, or match-any-word—per campaign.",
+          "advantage": "Whole-word matching prevents false triggers inside unrelated words, while partial and match-any-word catch typos, emojis, and open-ended prompts.",
+          "benefit": "Your DMs fire for the people who asked and stay quiet when someone leaves an unrelated comment.",
+          "promised_land": "Which means higher response relevance and fewer awkward off-topic automated messages.",
+          "tags": [
+            "mail reply",
+            "keywords",
+            "whole-word",
+            "partial match",
+            "match-any-word",
+            "triggers"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Boosted ad original-media matching",
+          "slug": "boosted-ad-original-media-matching",
+          "route": "/reply/campaigns",
+          "nav_path": "Tool rail > Reply > Campaigns > Post selection",
+          "description": "Match comments on boosted Instagram posts and reels back to the original organic media so paid traffic triggers the exact same DM automation.",
+          "feature": "When an organic Instagram post or reel is boosted as an ad, Mail Reply resolves the ad comment back to the underlying original media ID and runs the attached campaign.",
+          "advantage": "Paid ad comments do not fall into a dead zone when Meta serves the promoted copy under a separate ad media reference.",
+          "benefit": "Your ad spend converts comments into DMs and leads automatically without rebuilding duplicate rules.",
+          "promised_land": "Which means boosting a winning reel multiplies your DM pipeline without missing a single paid comment.",
+          "tags": [
+            "mail reply",
+            "boosted ads",
+            "instagram ads",
+            "original media",
+            "comment-to-dm"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Instagram Story reply & inbound DM keyword triggers",
+          "slug": "instagram-story-and-dm-triggers",
+          "route": "/reply/campaigns",
+          "nav_path": "Tool rail > Reply > Campaigns > Story & DM triggers",
+          "description": "Trigger automated replies when followers reply to an Instagram Story or send an inbound DM containing your keyword.",
+          "feature": "Listen for Story reply webhooks and direct inbound Instagram messages matching your campaign keywords and respond automatically with your DM and buttons.",
+          "advantage": "You capture warm leads from daily Stories and bio calls to action like 'DM me GUIDE' with the same workflow as post comments.",
+          "benefit": "Every Story mention and keyword DM gets an instant, consistent reply day or night.",
+          "promised_land": "Which means your Stories work like a 24/7 opt-in channel instead of disappearing after 24 hours.",
+          "tags": [
+            "mail reply",
+            "instagram",
+            "story reply",
+            "inbound dm",
+            "keyword triggers"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Facebook Page comment-to-Messenger & inbound Messenger DM automation",
+          "slug": "facebook-page-comment-and-messenger",
+          "route": "/reply/campaigns",
+          "nav_path": "Tool rail > Reply > Campaigns > Facebook Page",
+          "description": "Automate Messenger replies from Facebook Page post comments and direct inbound Messenger keyword messages.",
+          "feature": "Connect your Facebook Page to match keywords on Page post comments or inbound Messenger DMs and send automated Messenger responses with link buttons.",
+          "advantage": "Instagram and Facebook Page comment-to-DM workflows live side by side in the same campaign builder.",
+          "benefit": "You convert your Facebook Page audience into Messenger conversations and clicks using the same rules you already know.",
+          "promised_land": "Which means you grow from both Meta platforms without paying for or learning a second automation app.",
+          "tags": [
+            "mail reply",
+            "facebook",
+            "facebook page",
+            "messenger",
+            "comment-to-dm",
+            "inbound dm"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "DM Actions, Follow-Gate & Lead Capture",
+      "slug": "actions-and-lead-capture",
+      "nav_path": "Tool rail > Reply > Campaigns",
+      "summary": "Grow followers with follow-gate checks, track clicks on DM link buttons, attach Mail Smart Forms in one click, and rotate public comment replies.",
+      "features": [
+        {
+          "name": "Follow-gate verification before releasing links",
+          "slug": "follow-gate-verification",
+          "route": "/reply/campaigns",
+          "nav_path": "Tool rail > Reply > Campaigns > Follow gate",
+          "description": "Verify that a commenter follows your Instagram account before delivering your protected link or resource.",
+          "feature": "Enable Follow Gate on a campaign so non-followers first receive a friendly prompt asking them to follow and tap a confirmation button; once verified as a follower, Mail Reply automatically sends the reward DM.",
+          "advantage": "Viral reels and boosted posts build your permanent follower base instead of handing out links to drive-by commenters.",
+          "benefit": "Every lead magnet drop grows both your follower count and your click volume at the same time.",
+          "promised_land": "Which means one high-performing post compounds your audience for every future launch.",
+          "tags": [
+            "mail reply",
+            "follow gate",
+            "follower verification",
+            "instagram",
+            "growth"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Tracked DM link buttons with click & CTR analytics",
+          "slug": "tracked-dm-link-buttons",
+          "route": "/reply/campaigns",
+          "nav_path": "Tool rail > Reply > Campaigns > Link buttons",
+          "description": "Add up to two tracked call-to-action link buttons to every DM and measure exact clicks and click-through rate.",
+          "feature": "Configure up to 2 button labels and destination URLs per DM; each button routes through a tracked /reply/r/[slug] redirect that logs clicks and calculates per-campaign CTR.",
+          "advantage": "You get clean, tappable buttons inside Instagram and Messenger DMs plus reliable click attribution without third-party link shorteners.",
+          "benefit": "You know exactly how many people clicked each offer, webinar link, or checkout page from every post.",
+          "promised_land": "Which means you can double down on the hooks and offers that actually produce clicks.",
+          "tags": [
+            "mail reply",
+            "tracked links",
+            "dm buttons",
+            "ctr",
+            "click analytics",
+            "redirect"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "1-click Mail Smart Form attachment",
+          "slug": "smart-form-attachment",
+          "route": "/reply/campaigns",
+          "nav_path": "Tool rail > Reply > Campaigns > Smart Form",
+          "description": "Attach any Mail Smart Form to a Reply campaign in one click to turn social commenters into email subscribers and CRM leads.",
+          "feature": "Pick an existing Mail Smart Form right inside the Reply campaign builder; commenters tap the DM button, submit their email and answers on your hosted Smart Form, and automatically enter your Mail lists, tags, sequences, automations, and Sales Suite.",
+          "advantage": "No webhook glue, Zapier zaps, or manual CSV exports are needed between your social DMs and your email list.",
+          "benefit": "Social traffic moves straight into owned email follow-up and CRM pipelines in one connected system.",
+          "promised_land": "Which means an Instagram comment today becomes a tagged subscriber in your welcome sequence seconds later.",
+          "tags": [
+            "mail",
+            "mail reply",
+            "smart forms",
+            "lead capture",
+            "email opt-in",
+            "lists",
+            "sequences",
+            "crm"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Rotating public comment replies",
+          "slug": "rotating-public-comment-replies",
+          "route": "/reply/campaigns",
+          "nav_path": "Tool rail > Reply > Campaigns > Public replies",
+          "description": "Post varied public replies beneath matched Instagram and Facebook comments so every commenter gets an acknowledgment without repetitive copy.",
+          "feature": "Add multiple public comment reply variations to a campaign; Mail Reply rotates through them automatically under each matched comment on Instagram and Facebook Pages.",
+          "advantage": "Your comment thread stays active and human-sounding instead of repeating the exact same 'Sent you a DM!' line fifty times.",
+          "benefit": "Commenters know to check their inbox, and the extra thread activity supports organic post engagement.",
+          "promised_land": "Which means your posts look lively and personal even when automation handles every reply.",
+          "tags": [
+            "mail reply",
+            "public replies",
+            "comment rotation",
+            "instagram",
+            "facebook",
+            "engagement"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Live Inbox, Logs & Reporting",
+      "slug": "inbox-logs-and-reports",
+      "nav_path": "Tool rail > Reply > DM Inbox",
+      "summary": "Read and reply to Instagram and Facebook Messenger conversations live, audit every automated delivery, and share read-only campaign reports.",
+      "features": [
+        {
+          "name": "Live DM Inbox for Instagram & Facebook Messenger",
+          "slug": "live-dm-inbox",
+          "route": "/reply/inbox",
+          "nav_path": "Tool rail > Reply > DM Inbox",
+          "description": "View and reply to live Instagram DM and Facebook Messenger threads from connected accounts inside Mail.",
+          "feature": "Switch between connected Instagram and Facebook accounts, browse active conversation threads, see automated and inbound messages in order, and send manual follow-up replies.",
+          "advantage": "When automation starts a warm conversation and a prospect asks a question, you answer right where the campaign lives.",
+          "benefit": "Your team handles social DM follow-ups without sharing phone logins or switching between Meta apps.",
+          "promised_land": "Which means hot leads who reply to an automated DM get a fast human answer that closes the deal.",
+          "tags": [
+            "mail reply",
+            "dm inbox",
+            "instagram",
+            "facebook messenger",
+            "conversations",
+            "live chat"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Filterable DM Delivery Logs",
+          "slug": "dm-delivery-logs",
+          "route": "/reply/logs",
+          "nav_path": "Tool rail > Reply > DM Logs",
+          "description": "Inspect every triggered comment, Story reply, and DM delivery with status filters and campaign visibility.",
+          "feature": "Search and filter delivery logs by campaign, channel, and status (queued, sent, skipped, or failed) with timestamps and error details when a send cannot complete.",
+          "advantage": "You never have to guess whether a comment matched, waited for pacing, or hit a Meta permission rule.",
+          "benefit": "You verify live campaigns in seconds and troubleshoot any edge case with clear evidence.",
+          "promised_land": "Which means total confidence that your automation is delivering every promised link.",
+          "tags": [
+            "mail reply",
+            "dm logs",
+            "delivery logs",
+            "audit",
+            "troubleshooting",
+            "filters"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Shareable read-only campaign reports",
+          "slug": "shareable-campaign-reports",
+          "route": "/reply/reports/[shareSlug]",
+          "nav_path": "Tool rail > Reply > Campaigns > Share report",
+          "description": "Share a live, read-only performance report link for any Reply campaign with clients, partners, or teammates.",
+          "feature": "Each campaign can generate a clean read-only report page at /reply/reports/[shareSlug] displaying triggers, DMs sent, tracked clicks, and CTR without exposing account controls.",
+          "advantage": "Stakeholders and agency clients see real-time results without needing a Mail login or manual screenshots.",
+          "benefit": "Reporting on a launch or client campaign takes one copied link.",
+          "promised_land": "Which means clients see the exact ROI of your social DM campaigns whenever they want.",
+          "tags": [
+            "mail reply",
+            "reports",
+            "shareable report",
+            "client reporting",
+            "analytics",
+            "ctr"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Pacing, Credentials & Team Security",
+      "slug": "pacing-and-settings",
+      "nav_path": "Tool rail > Reply > Instagram & Settings",
+      "summary": "Protect connected accounts with atomic hourly rate limiting, encrypted BYOK Meta or Zernio credentials, workspace role guards, and live diagnostics.",
+      "features": [
+        {
+          "name": "Atomic hourly rate-limiting & pacing worker",
+          "slug": "atomic-hourly-pacing-worker",
+          "route": "/reply/diagnostics",
+          "nav_path": "Tool rail > Reply > Diagnostics",
+          "description": "Pace outbound DMs through a dedicated background worker with atomic per-account hourly rate limits.",
+          "feature": "The mail-reply-worker enforces atomic hourly send quotas per connected account and queues burst traffic during viral comment spikes for steady, compliant delivery.",
+          "advantage": "A sudden wave of comments never floods Meta's API in one second or drops messages when an hourly cap is reached.",
+          "benefit": "Your connected Instagram and Facebook accounts stay protected while every queued commenter still receives their DM.",
+          "promised_land": "Which means you can welcome a viral reel without worrying about rate-limit blocks or lost leads.",
+          "tags": [
+            "mail reply",
+            "rate limiting",
+            "pacing",
+            "worker",
+            "queue",
+            "deliverability"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Bring-Your-Own Meta App credentials or Zernio BYOK (AES-256-GCM encrypted)",
+          "slug": "byok-meta-and-zernio-credentials",
+          "route": "/reply/settings",
+          "nav_path": "Tool rail > Reply > Instagram & Settings",
+          "description": "Connect Instagram and Facebook using your own Meta App credentials or a Zernio BYOK API key, encrypted at rest with AES-256-GCM.",
+          "feature": "Enter your own Meta App ID and App Secret or connect a Zernio API key in Reply Settings; credentials and OAuth tokens are encrypted at rest with AES-256-GCM, and one-click OAuth flows link your Instagram and Facebook Page accounts.",
+          "advantage": "You own your API relationship and app credentials directly while keeping secrets encrypted in storage.",
+          "benefit": "Agencies and brands can connect their own Meta or Zernio setup cleanly with full credential isolation per workspace.",
+          "promised_land": "Which means direct control over your social infrastructure without sharing keys across clients.",
+          "tags": [
+            "mail reply",
+            "byok",
+            "meta app",
+            "zernio",
+            "encryption",
+            "aes-256-gcm",
+            "oauth",
+            "settings"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "The CRM Platform Team Workspace role guards",
+          "slug": "workspace-role-guards",
+          "route": "/reply/settings",
+          "nav_path": "Avatar menu > Workspace / Settings > Team",
+          "description": "Keep Reply campaigns, connected social accounts, inbox threads, and credentials scoped to each The CRM Platform Team Workspace with role-based access.",
+          "feature": "Every Reply page and API route enforces The CRM Platform Team Workspace isolation and role guards so only authorized workspace members can manage credentials, edit campaigns, or reply to DMs.",
+          "advantage": "Client brands and team members never see or alter another workspace's connected Instagram or Facebook accounts.",
+          "benefit": "You can collaborate with a team or manage multiple brands safely under one login.",
+          "promised_land": "Which means agency-grade separation built in from day one.",
+          "tags": [
+            "mail",
+            "mail reply",
+            "workspaces",
+            "team",
+            "roles",
+            "permissions",
+            "security"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Reply Diagnostics & Meta data-deletion compliance",
+          "slug": "reply-diagnostics-and-compliance",
+          "route": "/reply/diagnostics",
+          "nav_path": "Tool rail > Reply > Diagnostics",
+          "description": "Verify webhook readiness, connected account health, worker status, and built-in Meta data-deletion compliance from one screen.",
+          "feature": "Diagnostics checks connected accounts, credential status, webhook endpoints, and pacing worker health, alongside a built-in /reply/data-deletion compliance endpoint for Meta app review requirements.",
+          "advantage": "You confirm everything is wired properly before launching a live campaign or submitting your Meta app.",
+          "benefit": "Setup issues surface clearly in one checklist instead of silently failing on a live post.",
+          "promised_land": "Which means fewer launch-day surprises and faster approval when using your own Meta App.",
+          "tags": [
+            "mail reply",
+            "diagnostics",
+            "webhooks",
+            "data deletion",
+            "compliance",
+            "health"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

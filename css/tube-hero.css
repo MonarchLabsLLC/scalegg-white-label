@@ -4,7 +4,7 @@
 .tbh h1, .tbh h2, .tbh h3 { text-wrap: balance; }
 .tbh .tbh-diamond { display: inline-block; flex: none; width: .62em; height: .62em; border-radius: 2px; background: var(--coral); transform: rotate(45deg); }
 
-.tbh-page .pb-brand::before { width: 26px; height: 26px; border: 0; border-radius: 0; background: url("/images/tube-hero/mark.svg?v=20261130th1") center / contain no-repeat; box-shadow: none; }
+.tbh-page .pb-brand::before { width: 26px; height: 26px; border: 0; border-radius: 0; background: url("/images/scale-tubehero/mark.svg?v=20261130th1") center / contain no-repeat; box-shadow: none; }
 
 /* ---------------------------------------------------------------- hero */
 .tbh-hero { overflow-x: clip; padding: clamp(44px, 6vw, 92px) 0 clamp(40px, 4vw, 60px); background: var(--tbh-night); color: #fff; }
@@ -15,7 +15,10 @@
 .tbh-hero-copy > p { max-width: 35em; margin: 0; color: #e4e1f3; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.5; }
 .tbh-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 30px; }
 .tbh-cta .button { min-height: 52px; padding-inline: 26px; font-size: 16px; }
-.tbh .tbh-soon { border-color: var(--coral); background: var(--coral); color: var(--ink); cursor: default; opacity: 1; }
+.tbh .tbh-get { border-color: var(--coral); background: var(--coral); color: var(--ink); }
+.tbh .tbh-get:hover, .tbh .tbh-get:focus-visible { border-color: var(--ink); background: var(--ink); color: #fff; }
+.tbh-hero .tbh-get:hover, .tbh-hero .tbh-get:focus-visible { border-color: #fff; background: #fff; color: var(--ink); }
+.tbh-cta-note a { color: #fff; text-underline-offset: 4px; }
 .tbh .tbh-ghost { border-color: rgba(255, 255, 255, .5); background: transparent; color: #fff; }
 .tbh-hero-copy > .tbh-cta-note { margin-top: 16px; color: var(--tbh-soft); font-size: 16px; }
 
@@ -76,6 +79,7 @@
 .tbh-plate--lime { background: var(--lime); }
 .tbh-plate--mint { background: var(--mint); }
 .tbh-plate--night { background: var(--tbh-night); }
+.tbh-app { margin-top: clamp(28px, 5vw, 72px); }
 .tbh-plate img { display: block; width: 100%; height: auto; border-radius: 14px; }
 .tbh-plate figcaption { margin-top: 13px; color: rgba(5, 5, 5, .68); font-size: 14px; line-height: 1.4; }
 .tbh-plate--night figcaption { color: var(--tbh-soft); }
@@ -145,6 +149,56 @@
 .tbh-first ul { margin: 0; padding-left: 20px; }
 .tbh-first li { margin-bottom: 10px; font-size: 18px; line-height: 1.45; }
 
+/* Reverse Engineer, in order. */
+.tbh-turns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px clamp(20px, 2.6vw, 44px); margin: clamp(30px, 4vw, 52px) 0 0; padding: 0; list-style: none; counter-reset: turn; }
+.tbh-turns li { padding-top: 18px; border-top: 3px solid var(--tbh-night); counter-increment: turn; }
+.tbh-turns b { display: block; font-size: 20px; font-weight: 620; letter-spacing: -.03em; line-height: 1.25; }
+.tbh-turns b::before { content: counter(turn) ". "; }
+.tbh-turns span { display: block; margin-top: 7px; color: #3b3940; font-size: 17px; line-height: 1.45; }
+.tbh-plain-note { max-width: 46em; margin: 28px 0 0; color: #3b3940; font-size: 18px; line-height: 1.5; }
+.tbh-plain-note a { text-underline-offset: 4px; }
+/* What you can bring. */
+.tbh-own { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(24px, 3.4vw, 56px); margin: clamp(30px, 4vw, 52px) 0 0; }
+.tbh-own--two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.tbh-own > div { padding: 22px 0; border-top: 1px solid rgba(5, 5, 5, .18); }
+.tbh-own dt { font-size: 23px; font-weight: 620; letter-spacing: -.035em; line-height: 1.2; }
+.tbh-own dd { margin: 7px 0 0; color: #3b3940; font-size: 18px; line-height: 1.5; }
+.tbh-goals { margin-top: clamp(26px, 3.4vw, 44px); padding: clamp(24px, 3vw, 42px); border-radius: 24px; background: var(--lilac); }
+.tbh-goals h3 { margin: 0 0 18px; font-size: clamp(25px, 2.3vw, 33px); font-weight: 620; letter-spacing: -.045em; line-height: 1.1; }
+.tbh-goals ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px clamp(20px, 3vw, 44px); margin: 0; padding: 0; list-style: none; }
+.tbh-goals li b { display: block; font-size: 20px; letter-spacing: -.03em; }
+.tbh-goals li span { display: block; margin-top: 4px; font-size: 17px; line-height: 1.45; }
+.tbh-goals p { margin: 20px 0 0; font-size: 17px; }
+/* The app's own sample pictures of the new designs. */
+.tbh-designs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(28px, 3.4vw, 52px) clamp(20px, 2.6vw, 40px); margin-top: clamp(30px, 4vw, 52px); }
+.tbh-designs figure { min-width: 0; margin: 0; }
+.tbh-designs img { display: block; width: 100%; height: auto; border: 1px solid rgba(5, 5, 5, .1); border-radius: 18px; }
+.tbh-designs figcaption { margin-top: 16px; color: #3b3940; font-size: 18px; line-height: 1.5; }
+.tbh-designs b { display: block; margin-bottom: 4px; color: var(--ink); font-size: 23px; font-weight: 620; letter-spacing: -.035em; line-height: 1.2; }
+/* Tall samples of custom Shorts. */
+.tbh-design-lead { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); align-items: center; gap: clamp(24px, 3.4vw, 56px); margin: clamp(30px, 4vw, 52px) 0 0; }
+.tbh-design-lead img, .tbh-design-trio img { display: block; width: 100%; height: auto; border: 1px solid rgba(5, 5, 5, .1); border-radius: 18px; }
+.tbh-design-lead figcaption { color: #3b3940; font-size: 18px; line-height: 1.5; }
+.tbh-design-lead b { display: block; margin-bottom: 8px; color: var(--ink); font-size: clamp(26px, 2.6vw, 36px); font-weight: 620; letter-spacing: -.04em; line-height: 1.1; }
+.tbh-design-trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 2.6vw, 40px); margin-top: clamp(20px, 2.6vw, 36px); }
+.tbh-design-trio figure { min-width: 0; margin: 0; }
+.tbh-design-trio figcaption { margin-top: 12px; color: var(--ink); font-size: 17px; font-weight: 620; letter-spacing: -.02em; line-height: 1.25; }
+.tbh-shorts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 2.2vw, 32px); margin-top: clamp(30px, 4vw, 52px); }
+.tbh-shorts figure { min-width: 0; margin: 0; }
+.tbh-shorts img { display: block; width: 100%; height: auto; border: 1px solid rgba(5, 5, 5, .1); border-radius: clamp(14px, 1.8vw, 24px); }
+.tbh-shorts figcaption { margin-top: 12px; font-size: 17px; font-weight: 620; letter-spacing: -.02em; line-height: 1.25; }
+.tbh-shorts-note { margin: 18px 0 0; color: #4c4a52; font-size: 16px; line-height: 1.45; }
+/* Downloads. */
+.tbh-get-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: clamp(28px, 3.6vw, 48px); }
+.tbh-get-card { min-width: 0; padding: clamp(24px, 2.4vw, 34px); border-radius: 22px; background: var(--soft); }
+.tbh-get-card h3 { margin: 0; font-size: 30px; font-weight: 620; letter-spacing: -.045em; }
+.tbh-get-card > p { margin: 4px 0 18px; color: #4c4a52; font-size: 17px; }
+.tbh-get-card .button { width: 100%; min-height: 52px; font-size: 16px; }
+.tbh-get-card > .tbh-get-sub { margin: 24px 0 8px; color: var(--ink); font-weight: 620; }
+.tbh-get-card ol { margin: 0; padding-left: 22px; }
+.tbh-get-card li { margin-bottom: 9px; font-size: 17px; line-height: 1.45; overflow-wrap: anywhere; }
+.tbh-get-card code { font-size: 15px; }
+
 .tbh-table { margin: clamp(26px, 3.4vw, 44px) 0 0; }
 .tbh-table > div { display: grid; grid-template-columns: minmax(170px, 300px) minmax(0, 1fr); gap: 4px 40px; padding: 19px 0; border-top: 1px solid rgba(5, 5, 5, .16); }
 .tbh-table dt { font-size: 20px; font-weight: 620; letter-spacing: -.03em; }
@@ -174,7 +228,9 @@
   .tbh-hero h1 { max-width: 14ch; }
   .tbh-step-grid, .tbh-step--flip .tbh-step-grid, .tbh-kit, .tbh-parts { grid-template-columns: minmax(0, 1fr); }
   .tbh-step--flip .tbh-step-copy { order: 0; }
-  .tbh-family { grid-template-columns: minmax(0, 1fr); }
+  .tbh-family, .tbh-get-grid, .tbh-turns { grid-template-columns: minmax(0, 1fr); }
+  .tbh-turns { gap: 24px; }
+  .tbh-own { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 760px) {
   .tbh-hero { padding-top: 34px; }
@@ -187,13 +243,14 @@
   .tbh-road span { max-width: none; }
   .tbh-road > p { margin-top: 6px; }
   .tbh-part--agent ul { columns: 1; }
-  .tbh-flags, .tbh-who, .tbh-first { grid-template-columns: minmax(0, 1fr); }
+  .tbh-flags, .tbh-who, .tbh-first, .tbh-designs, .tbh-design-lead, .tbh-design-trio, .tbh-own, .tbh-own--two, .tbh-goals ul { grid-template-columns: minmax(0, 1fr); }
   .tbh-kit li, .tbh-table > div { grid-template-columns: minmax(0, 1fr); }
+  .tbh-shorts { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 26px; }
   .tbh-cards { grid-template-columns: minmax(0, 1fr); }
   .tbh-cardlet { display: grid; grid-template-columns: 112px minmax(0, 1fr); align-items: center; }
   .tbh-cardlet .tbh-pic { height: 100%; object-fit: cover; }
   .tbh-ui-foot, .tbh-mix { flex-direction: column; align-items: flex-start; }
   .tbh-plate { border-radius: 20px; }
-  .tbh-plate .tbh-home { aspect-ratio: 811 / 770; object-fit: cover; }
+  .tbh-plate .tbh-home { aspect-ratio: 811 / 830; object-fit: cover; }
 }
 @media (prefers-reduced-motion: reduce) { .tbh-slate-clap { animation: none; } }

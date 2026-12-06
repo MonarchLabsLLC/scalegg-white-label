@@ -128,6 +128,19 @@
      "description": "Email design, audience segments, automations, Smart Forms, and follow-up together in one streamlined workspace."
     },
     {
+     "slug": "mail-reply",
+     "name": "Mail Reply",
+     "title": "Introducing Mail Reply",
+     "youtubeId": "POq55eq71lM",
+     "duration": "2:16",
+     "uploadDate": "2026-12-04",
+     "poster": "mail-reply-poster",
+     "playX": "50%",
+     "playY": "52%",
+     "page": "/mail-reply/",
+     "description": "Turn Instagram and Facebook comments, Story replies, and DMs into instant replies, tracked clicks, and 1-click Mail Smart Form leads—with zero per-contact fees."
+    },
+    {
      "slug": "blog",
      "name": "Blog",
      "title": "Introducing Blog",
@@ -282,6 +295,20 @@
      "poster": "video-editor-poster",
      "page": "/video-editor/",
      "description": "Write down the video you need and your AI agent produces it: sales videos, demos, 3D, cartoons, clips, Shorts, and short-form social videos."
+    },
+    {
+     "slug": "tube-hero",
+     "name": "Tube Hero",
+     "title": "Introducing Tube Hero: From Topic to Finished YouTube Video",
+     "youtubeId": "A-hKP3HV32I",
+     "duration": "2:11",
+     "uploadDate": "2026-11-30",
+     "poster": "tube-hero-poster",
+     "playX": "47.5%",
+     "playY": "47.5%",
+     "page": "/tube-hero/",
+     "pageLabel": "Explore Tube Hero",
+     "description": "Bring a topic and leave with a finished long-form video. Your own AI agent researches, writes, designs, and edits it, and you approve the plan, the script, and the storyboard."
     },
     {
      "slug": "images",

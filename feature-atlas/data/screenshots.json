@@ -3656,81 +3656,81 @@
     "rank": 7
   },
   "tube-hero/home": {
-    "src": "/images/atlas/tube-hero/home.webp",
-    "src768": "/images/atlas/tube-hero/home-768.webp",
+    "src": "/images/atlas/tube-hero/home.webp?v=20261201th15",
+    "src768": "/images/atlas/tube-hero/home-768.webp?v=20261201th15",
     "width": 1080,
-    "height": 800,
+    "height": 860,
     "title": "Home",
-    "alt": "Home screen with the ways to start, the start box and the list of videos that need you, with sample data",
+    "alt": "Home screen with Free Flow, Wizard and Reverse Engineer, the start box, the story format choice and the tick for custom Shorts, with sample data",
     "caption": "What needs you, the next video, and the last ones.",
     "kind": "screenshot",
     "rank": 1
   },
   "tube-hero/free-flow": {
-    "src": "/images/atlas/tube-hero/free-flow.webp",
-    "src768": "/images/atlas/tube-hero/free-flow-768.webp",
+    "src": "/images/atlas/tube-hero/free-flow.webp?v=20261204mbr1",
+    "src768": "/images/atlas/tube-hero/free-flow-768.webp?v=20261204mbr1",
     "width": 1080,
     "height": 800,
     "title": "Free Flow",
     "alt": "Free Flow page with the words Tell me about your video and the start box",
     "caption": "Say it the way you would say it to a producer.",
     "kind": "screenshot",
-    "rank": 2
+    "rank": 9
   },
   "tube-hero/start-context": {
-    "src": "/images/atlas/tube-hero/start-context.webp",
-    "src768": "/images/atlas/tube-hero/start-context-768.webp",
+    "src": "/images/atlas/tube-hero/start-context.webp?v=20261204mbr1",
+    "src768": "/images/atlas/tube-hero/start-context-768.webp?v=20261204mbr1",
     "width": 1080,
     "height": 800,
     "title": "Add context",
-    "alt": "Start box with the context form open for notes, links and files",
-    "caption": "Notes, links and files, each with what it is for.",
+    "alt": "Start box with the context form open for notes and files",
+    "caption": "Notes and files, each with what it is for.",
     "kind": "screenshot",
-    "rank": 3
+    "rank": 10
   },
   "tube-hero/auto-mode": {
-    "src": "/images/atlas/tube-hero/auto-mode.webp",
-    "src768": "/images/atlas/tube-hero/auto-mode-768.webp",
+    "src": "/images/atlas/tube-hero/auto-mode.webp?v=20261204mbr1",
+    "src768": "/images/atlas/tube-hero/auto-mode-768.webp?v=20261204mbr1",
     "width": 1080,
     "height": 800,
     "title": "How to work",
-    "alt": "End of the plan with the quality goals, of which 90 and 95 are marked Coming, the Auto mode tick and the spending limit",
+    "alt": "End of the plan with the quality goals 80, 90 and 95, the ideas tick, the Auto mode tick and the spending limit",
     "caption": "Quality goal, ideas first, Auto mode and the limit.",
     "kind": "screenshot",
-    "rank": 5
+    "rank": 11
   },
   "tube-hero/script-beats": {
-    "src": "/images/atlas/tube-hero/script-beats.webp",
-    "src768": "/images/atlas/tube-hero/script-beats-768.webp",
+    "src": "/images/atlas/tube-hero/script-beats.webp?v=20261204mbr1",
+    "src768": "/images/atlas/tube-hero/script-beats-768.webp?v=20261204mbr1",
     "width": 1080,
     "height": 800,
     "title": "The script",
     "alt": "Script step with numbered lines, section roles, times and a source under a line",
     "caption": "Numbered lines with their sources.",
     "kind": "screenshot",
-    "rank": 6
+    "rank": 5
   },
   "tube-hero/edit-line": {
-    "src": "/images/atlas/tube-hero/edit-line.webp",
-    "src768": "/images/atlas/tube-hero/edit-line-768.webp",
+    "src": "/images/atlas/tube-hero/edit-line.webp?v=20261204mbr1",
+    "src768": "/images/atlas/tube-hero/edit-line-768.webp?v=20261204mbr1",
     "width": 1080,
     "height": 800,
     "title": "Edit the words",
     "alt": "A script line open for editing in place",
     "caption": "Change the sentence where it stands.",
     "kind": "screenshot",
-    "rank": 7
+    "rank": 12
   },
   "tube-hero/flags-panel": {
-    "src": "/images/atlas/tube-hero/flags-panel.webp",
-    "src768": "/images/atlas/tube-hero/flags-panel-768.webp",
+    "src": "/images/atlas/tube-hero/flags-panel.webp?v=20261204mbr1",
+    "src768": "/images/atlas/tube-hero/flags-panel-768.webp?v=20261204mbr1",
     "width": 1080,
     "height": 800,
     "title": "Flags",
-    "alt": "Flags panel with rows for copied words, hot topic, facts and original value",
+    "alt": "Flags panel with rows for copied words, hot topic and facts",
     "caption": "Early warnings. You decide.",
     "kind": "screenshot",
-    "rank": 8
+    "rank": 6
   },
   "tube-hero/busy-row": {
     "src": "/images/atlas/tube-hero/busy-row.webp",
@@ -3744,59 +3744,59 @@
     "rank": 9
   },
   "tube-hero/voice-player": {
-    "src": "/images/atlas/tube-hero/voice-player.webp",
-    "src768": "/images/atlas/tube-hero/voice-player-768.webp",
+    "src": "/images/atlas/tube-hero/voice-player.webp?v=20261204mbr1",
+    "src768": "/images/atlas/tube-hero/voice-player-768.webp?v=20261204mbr1",
     "width": 1080,
     "height": 800,
     "title": "Listen to the script",
     "alt": "Approved script with the voice player and real times",
     "caption": "Hear it before the pictures are made.",
     "kind": "screenshot",
-    "rank": 10
+    "rank": 13
   },
   "tube-hero/stop": {
-    "src": "/images/atlas/tube-hero/stop.webp",
-    "src768": "/images/atlas/tube-hero/stop-768.webp",
+    "src": "/images/atlas/tube-hero/stop.webp?v=20261204mbr1",
+    "src768": "/images/atlas/tube-hero/stop-768.webp?v=20261204mbr1",
     "width": 1080,
     "height": 800,
     "title": "Stop and Continue",
     "alt": "Video step after a stop, with a Continue button",
     "caption": "Stop anytime and keep what was made.",
     "kind": "screenshot",
-    "rank": 11
+    "rank": 14
   },
   "tube-hero/finish-step": {
-    "src": "/images/atlas/tube-hero/finish-step.webp",
-    "src768": "/images/atlas/tube-hero/finish-step-768.webp",
+    "src": "/images/atlas/tube-hero/finish-step.webp?v=20261204mbr1",
+    "src768": "/images/atlas/tube-hero/finish-step-768.webp?v=20261204mbr1",
     "width": 1080,
     "height": 800,
     "title": "Finish",
-    "alt": "Finish step with the film, the check and three thumbnails shown as sample pictures",
+    "alt": "Finish step with the film, the check, what was not checked, and the Shorts button",
     "caption": "Everything for the upload on one page.",
     "kind": "screenshot",
-    "rank": 12
+    "rank": 8
   },
   "tube-hero/titles": {
-    "src": "/images/atlas/tube-hero/titles.webp",
-    "src768": "/images/atlas/tube-hero/titles-768.webp",
+    "src": "/images/atlas/tube-hero/titles.webp?v=20261204mbr1",
+    "src768": "/images/atlas/tube-hero/titles-768.webp?v=20261204mbr1",
     "width": 1080,
     "height": 800,
     "title": "Titles",
     "alt": "Three titles in Finish with their reasons and copy buttons",
     "caption": "Three titles that differ, each with its reason.",
     "kind": "screenshot",
-    "rank": 13
+    "rank": 15
   },
   "tube-hero/chapters": {
-    "src": "/images/atlas/tube-hero/chapters.webp",
-    "src768": "/images/atlas/tube-hero/chapters-768.webp",
+    "src": "/images/atlas/tube-hero/chapters.webp?v=20261204mbr1",
+    "src768": "/images/atlas/tube-hero/chapters-768.webp?v=20261204mbr1",
     "width": 1080,
     "height": 800,
     "title": "Chapters, captions and tags",
     "alt": "End of Finish with the chapters, the captions file and the tags",
     "caption": "Chapters, captions and tags, ready to copy.",
     "kind": "screenshot",
-    "rank": 14
+    "rank": 16
   },
   "tube-hero/output-states": {
     "src": "/images/atlas/tube-hero/output-states.webp",
@@ -3810,14 +3810,223 @@
     "rank": 15
   },
   "tube-hero/settings-page": {
-    "src": "/images/atlas/tube-hero/settings-page.webp",
-    "src768": "/images/atlas/tube-hero/settings-page-768.webp",
+    "src": "/images/atlas/tube-hero/settings-page.webp?v=20261204mbr1",
+    "src768": "/images/atlas/tube-hero/settings-page-768.webp?v=20261204mbr1",
     "width": 1080,
     "height": 800,
     "title": "Settings",
-    "alt": "Settings page with the quality goal, spending limits by length and the tools on this computer",
-    "caption": "Quality goal, spending limits and tools.",
+    "alt": "Settings page with the quality goal, spending limits by length and messages from your computer",
+    "caption": "Quality goal, spending limits and messages.",
     "kind": "screenshot",
-    "rank": 16
+    "rank": 20
+  },
+  "tube-hero/wizard": {
+    "src": "/images/atlas/tube-hero/wizard.webp?v=20261201th14",
+    "src768": "/images/atlas/tube-hero/wizard-768.webp?v=20261201th14",
+    "width": 1080,
+    "height": 800,
+    "title": "Wizard",
+    "alt": "Wizard on the page Design, with the switch Let the agent decide turned off and cards for Agent decides, Scale, Stickman Simple, Stickman Colorful, Product Demo, and Dark desk with a lamp",
+    "caption": "Skip a page, or make the choice yourself.",
+    "kind": "screenshot",
+    "rank": 2
+  },
+  "tube-hero/reverse-engineer": {
+    "src": "/images/atlas/tube-hero/reverse-engineer.webp?v=20261201th14",
+    "src768": "/images/atlas/tube-hero/reverse-engineer-768.webp?v=20261201th14",
+    "width": 1080,
+    "height": 900,
+    "title": "Reverse Engineer",
+    "alt": "Reverse Engineer with the heading Learn what worked. Make something of your own, and three cards: Same niche, same topic; Same niche, new topic; New niche, same idea",
+    "caption": "First say what you want to make.",
+    "kind": "screenshot",
+    "rank": 3
+  },
+  "tube-hero/add-links": {
+    "src": "/images/atlas/tube-hero/add-links.webp?v=20261204mbr1",
+    "src768": "/images/atlas/tube-hero/add-links-768.webp?v=20261204mbr1",
+    "width": 1080,
+    "height": 800,
+    "title": "Add links",
+    "alt": "Start box with a web page and an X post, each with the boxes Context and On-screen visual",
+    "caption": "Read it, show it, or both.",
+    "kind": "screenshot",
+    "rank": 4
+  },
+  "tube-hero/approve-storyboard": {
+    "src": "/images/atlas/tube-hero/approve-storyboard.webp?v=20261204mbr1",
+    "src768": "/images/atlas/tube-hero/approve-storyboard-768.webp?v=20261204mbr1",
+    "width": 1080,
+    "height": 800,
+    "title": "Storyboard and cost",
+    "alt": "Storyboard step with the estimated price of pictures and thumbnails, the chosen design and the approve button",
+    "caption": "The price is there before you approve.",
+    "kind": "screenshot",
+    "rank": 7
+  },
+  "tube-hero/library-screen": {
+    "src": "/images/atlas/tube-hero/library-screen.webp?v=20261201th17",
+    "src768": "/images/atlas/tube-hero/library-screen-768.webp?v=20261201th17",
+    "width": 1080,
+    "height": 800,
+    "title": "Library",
+    "alt": "Library with Story formats, Designs, Intros and outros, Starting choices, and Templates, open on Story formats",
+    "caption": "The things you use each time.",
+    "kind": "screenshot",
+    "rank": 17
+  },
+  "tube-hero/project-page": {
+    "src": "/images/atlas/tube-hero/project-page.webp?v=20261204mbr1",
+    "src768": "/images/atlas/tube-hero/project-page-768.webp?v=20261204mbr1",
+    "width": 1080,
+    "height": 800,
+    "title": "Project",
+    "alt": "Project page with Videos, Proof, Past episodes and Starting choices",
+    "caption": "One page for one channel.",
+    "kind": "screenshot",
+    "rank": 18
+  },
+  "tube-hero/channel-check": {
+    "src": "/images/atlas/tube-hero/channel-check.webp?v=20261204mbr1",
+    "src768": "/images/atlas/tube-hero/channel-check-768.webp?v=20261204mbr1",
+    "width": 1080,
+    "height": 800,
+    "title": "Channel Check",
+    "alt": "Channel Check with the form to add an earlier video by its title and its words",
+    "caption": "Compare with your own earlier videos.",
+    "kind": "screenshot",
+    "rank": 19
+  },
+  "tube-hero/story-formats-in-the-app": {
+    "src": "/images/atlas/tube-hero/story-formats-in-the-app.webp?v=20261201th17",
+    "src768": "/images/atlas/tube-hero/story-formats-in-the-app-768.webp?v=20261201th17",
+    "width": 1080,
+    "height": 800,
+    "kind": "screenshot",
+    "title": "Story formats",
+    "alt": "Story formats in the Library: a card of your own marked Custom story, then the groups All 15, Teach, Story, Opinion, Review, News, and Sell, and the cards Teach one thing and The big question",
+    "caption": "The order of a story, kept for another subject.",
+    "rank": 21
+  },
+  "tube-hero/make-channel-profile": {
+    "src": "/images/atlas/tube-hero/make-channel-profile.webp?v=20261201th14",
+    "src768": "/images/atlas/tube-hero/make-channel-profile-768.webp?v=20261201th14",
+    "width": 1080,
+    "height": 800,
+    "kind": "screenshot",
+    "title": "Channel profiles",
+    "alt": "Channel profiles on the Brand page, with the button Make a profile and no profile yet",
+    "caption": "Who your channel is for, and what worked on it.",
+    "rank": 22
+  },
+  "tube-hero/choose-from-cards": {
+    "src": "/images/atlas/tube-hero/choose-from-cards.webp?v=20261201th16",
+    "src768": "/images/atlas/tube-hero/choose-from-cards-768.webp?v=20261201th16",
+    "width": 1080,
+    "height": 800,
+    "kind": "screenshot",
+    "title": "Choose from cards",
+    "alt": "The pop-up The design of your video, with filters for the kind of video and cards for Scale, Stickman Simple, and Stickman Colorful",
+    "caption": "Filter by kind, and see a design before you choose it.",
+    "rank": 23
+  },
+  "tube-hero/start-story-format": {
+    "src": "/images/atlas/tube-hero/start-story-format.webp?v=20261201th16",
+    "src768": "/images/atlas/tube-hero/start-story-format-768.webp?v=20261201th16",
+    "width": 1080,
+    "height": 800,
+    "kind": "screenshot",
+    "title": "Choose a story format",
+    "alt": "The pop-up Choose a story format, with filters for the kind of video and cards for Teach one thing, The big question, and Fix this one thing",
+    "caption": "Every story format as a card, with its parts.",
+    "rank": 24
+  },
+  "tube-hero/scale-design": {
+    "src": "/images/atlas/tube-hero/scale-design.webp?v=20261201th14",
+    "src768": "/images/atlas/tube-hero/scale-design-768.webp?v=20261201th14",
+    "width": 1080,
+    "height": 800,
+    "kind": "screenshot",
+    "title": "Scale",
+    "alt": "See it for the Scale design, with sample pictures of a title, a list, a chart, a quote, a lower third, and an end card",
+    "caption": "The sample pictures of one design, in a larger size.",
+    "rank": 25
+  },
+  "tube-hero/product-demo-design": {
+    "src": "/images/atlas/tube-hero/product-demo-design.webp?v=20261201th14",
+    "src768": "/images/atlas/tube-hero/product-demo-design-768.webp?v=20261201th14",
+    "width": 960,
+    "height": 540,
+    "kind": "screenshot",
+    "title": "Product Demo",
+    "alt": "A sample title in the Product Demo design, with a floating window of a made-up app named Example CRM",
+    "caption": "A sample picture from the app, with made-up words.",
+    "rank": 26
+  },
+  "tube-hero/stickman-simple-design": {
+    "src": "/images/atlas/tube-hero/stickman-simple-design.webp?v=20261201th14",
+    "src768": "/images/atlas/tube-hero/stickman-simple-design-768.webp?v=20261201th14",
+    "width": 960,
+    "height": 540,
+    "kind": "screenshot",
+    "title": "Stickman Simple",
+    "alt": "A sample title in the Stickman Simple design, with a stick figure that holds a light bulb on a cream page",
+    "caption": "A sample picture from the app, with made-up words.",
+    "rank": 27
+  },
+  "tube-hero/stickman-colorful-design": {
+    "src": "/images/atlas/tube-hero/stickman-colorful-design.webp?v=20261201th14",
+    "src768": "/images/atlas/tube-hero/stickman-colorful-design-768.webp?v=20261201th14",
+    "width": 960,
+    "height": 540,
+    "kind": "screenshot",
+    "title": "Stickman Colorful",
+    "alt": "A sample title in the Stickman Colorful design, with a cheering stick figure and a trophy in front of a yellow sun",
+    "caption": "A sample picture from the app, with made-up words.",
+    "rank": 28
+  },
+  "tube-hero/custom-shorts": {
+    "src": "/images/atlas/tube-hero/custom-shorts.webp?v=20261201th15",
+    "src768": "/images/atlas/tube-hero/custom-shorts-768.webp?v=20261201th15",
+    "width": 1080,
+    "height": 860,
+    "kind": "screenshot",
+    "title": "Custom Shorts",
+    "alt": "Home screen with the tick Also make custom Shorts, up to 59 seconds, on and 3 chosen under How many",
+    "caption": "Tick one box and choose how many.",
+    "rank": 29
+  },
+  "tube-hero/short-endings": {
+    "src": "/images/atlas/tube-hero/short-endings.webp?v=20261201th15",
+    "src768": "/images/atlas/tube-hero/short-endings-768.webp?v=20261201th15",
+    "width": 535,
+    "height": 497,
+    "kind": "screenshot",
+    "title": "Endings of Shorts",
+    "alt": "The ending on Plan, with ticks for YouTube, TikTok, Instagram and Facebook, and the line for YouTube with a shorter one offered",
+    "caption": "The app offers a shorter line when one does not fit in 5 seconds.",
+    "rank": 30
+  },
+  "tube-hero/tall-pictures": {
+    "src": "/images/atlas/tube-hero/tall-pictures.webp?v=20261201th15",
+    "src768": "/images/atlas/tube-hero/tall-pictures-768.webp?v=20261201th15",
+    "width": 1080,
+    "height": 480,
+    "kind": "screenshot",
+    "title": "Tall pictures",
+    "alt": "Four tall sample pictures: a title in the Scale design, paper cards under a desk lamp, a stick figure at a bridge, and an ending for YouTube",
+    "caption": "Sample pictures drawn by the app, with made-up words.",
+    "rank": 31
+  },
+  "tube-hero/plain-question-design": {
+    "src": "/images/atlas/tube-hero/plain-question-design.webp?v=20261201th16",
+    "src768": "/images/atlas/tube-hero/plain-question-design-768.webp?v=20261201th16",
+    "width": 960,
+    "height": 540,
+    "kind": "screenshot",
+    "title": "Plain Question design",
+    "alt": "A sample title in the Plain Question design, with the words Who pays for a short week? in large letters on a dark wall",
+    "caption": "A sample picture of the app, with made-up words.",
+    "rank": 32
   }
 }

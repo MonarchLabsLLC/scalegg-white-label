@@ -250,6 +250,9 @@
     <loc>https://example.com/ads/</loc>
   </url>
   <url>
+    <loc>https://example.com/mail-reply/</loc>
+  </url>
+  <url>
     <loc>https://example.com/forms/</loc>
   </url>
   <url>
@@ -295,6 +298,9 @@
     <loc>https://example.com/videos/mail/</loc>
   </url>
   <url>
+    <loc>https://example.com/videos/mail-reply/</loc>
+  </url>
+  <url>
     <loc>https://example.com/videos/blog/</loc>
   </url>
   <url>
@@ -332,6 +338,9 @@
   </url>
   <url>
     <loc>https://example.com/videos/video-editor/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/videos/tube-hero/</loc>
   </url>
   <url>
     <loc>https://example.com/videos/images/</loc>
@@ -428,6 +437,9 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/mail/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail-reply/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/blog/</loc>
@@ -3187,6 +3199,60 @@
     <loc>https://example.com/feature-atlas/mail/hosted-pages/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/mail-reply/reply-overview-dashboard/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail-reply/campaign-templates/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail-reply/instagram-comment-to-dm/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail-reply/keyword-matching-modes/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail-reply/boosted-ad-original-media-matching/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail-reply/instagram-story-and-dm-triggers/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail-reply/facebook-page-comment-and-messenger/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail-reply/follow-gate-verification/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail-reply/tracked-dm-link-buttons/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail-reply/smart-form-attachment/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail-reply/rotating-public-comment-replies/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail-reply/live-dm-inbox/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail-reply/dm-delivery-logs/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail-reply/shareable-campaign-reports/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail-reply/atomic-hourly-pacing-worker/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail-reply/byok-meta-and-zernio-credentials/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail-reply/workspace-role-guards/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail-reply/reply-diagnostics-and-compliance/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/blog/all-blogs-dashboard/</loc>
   </url>
   <url>
@@ -3694,6 +3760,9 @@
     <loc>https://example.com/feature-atlas/tube-hero/start-context/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/tube-hero/add-links/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/tube-hero/start-agent-picker/</loc>
   </url>
   <url>
@@ -3709,6 +3778,9 @@
     <loc>https://example.com/feature-atlas/tube-hero/start-knowledge-picker/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/tube-hero/start-story-format/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/tube-hero/where-it-is-saved/</loc>
   </url>
   <url>
@@ -3719,6 +3791,63 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/setup-banner/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/wizard/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/let-agent-decide-page/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/wizard-review/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/wizard-saved/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/reverse-engineer/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/what-to-make/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/how-close/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/same-outline/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/my-own-work/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/safety-test/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/give-the-videos/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/paste-transcripts/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/where-to-find-winners/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/scan-visual-format/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/locked-words/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/two-agents/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/steer/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/change-the-kind/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/copy-check-reverse/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/left-bar/</loc>
@@ -3835,6 +3964,15 @@
     <loc>https://example.com/feature-atlas/tube-hero/context-links/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/tube-hero/link-cards/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/x-posts/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/youtube-words/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/tube-hero/context-files/</loc>
   </url>
   <url>
@@ -3877,6 +4015,39 @@
     <loc>https://example.com/feature-atlas/tube-hero/proof-guard/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/tube-hero/source-rights/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/media/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/own-audio/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/part-audio/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/long-pauses/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/match-voice/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/producer-recording/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/place-a-clip/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/camera-footage/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/camera-places/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/presenter-from-clip/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/tube-hero/script-writer/</loc>
   </url>
   <url>
@@ -3893,6 +4064,9 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/edit-line/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/correct-words/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/line-notes/</loc>
@@ -3934,10 +4108,16 @@
     <loc>https://example.com/feature-atlas/tube-hero/hot-topic-check/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/tube-hero/fair-to-people/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/tube-hero/facts-flags/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/original-value-check/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/channel-flag/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/other-flags/</loc>
@@ -3985,6 +4165,9 @@
     <loc>https://example.com/feature-atlas/tube-hero/approve-without-notes/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/tube-hero/fact-no-source/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/tube-hero/mix-panel/</loc>
   </url>
   <url>
@@ -3992,6 +4175,30 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/mix-update/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/free-pictures/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/free-film-clips/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/choose-another/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/picture-credits/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/quoted-clips/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/quote-sound/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/music/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/intros-and-outros/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/lamplight-desk/</loc>
@@ -4021,6 +4228,33 @@
     <loc>https://example.com/feature-atlas/tube-hero/pace-rule/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/tube-hero/ten-looks/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/choose-from-cards/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/scale-design/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/product-demo-design/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/stickman-simple-design/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/stickman-colorful-design/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/plain-question-design/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/change-a-look/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/style-guide-design/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/tube-hero/section-build/</loc>
   </url>
   <url>
@@ -4040,6 +4274,9 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/new-film-numbers/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/section-recovery/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/check-list/</loc>
@@ -4064,6 +4301,12 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/checks-at-80/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/checks-at-90/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/checks-at-95/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/video-step/</loc>
@@ -4099,10 +4342,16 @@
     <loc>https://example.com/feature-atlas/tube-hero/thumbnails/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/tube-hero/face-photo/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/tube-hero/thumbnail-sets/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/titles/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/true-titles/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/description/</loc>
@@ -4121,6 +4370,81 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/youtube-txt/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/custom-shorts-finish/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/custom-shorts/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/how-many-shorts-fit/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/approve-custom-shorts/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/change-custom-short/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/tall-pictures/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/short-endings/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/shorts-own-recording/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/shorts/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/short-captions/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/short-layout/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/short-again/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/project-page/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/manage-projects/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/project-proof/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/library-screen/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/templates/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/starting-choices/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/channel-check/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/earlier-videos/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/keep-a-story-format/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/use-a-story-format/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/story-formats-in-the-app/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/change-a-story-format/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/hard-question-format/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/spending-limits/</loc>
@@ -4147,6 +4471,9 @@
     <loc>https://example.com/feature-atlas/tube-hero/agents-list/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/tube-hero/agent-differences/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/tube-hero/access/</loc>
   </url>
   <url>
@@ -4165,6 +4492,9 @@
     <loc>https://example.com/feature-atlas/tube-hero/setup-page/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/tube-hero/elevenlabs-key/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/tube-hero/install-part/</loc>
   </url>
   <url>
@@ -4174,22 +4504,28 @@
     <loc>https://example.com/feature-atlas/tube-hero/tools-list/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/tube-hero/found-in-video-editor/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/tube-hero/toolkit-folder/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/settings-page/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/tube-hero/picture-library-keys/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/help-tips/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/tube-hero/quality-setting/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/tube-hero/computer-messages/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/tube-hero/voices-settings/</loc>
-  </url>
-  <url>
-    <loc>https://example.com/feature-atlas/tube-hero/presenter-setting/</loc>
-  </url>
-  <url>
-    <loc>https://example.com/feature-atlas/tube-hero/ai-video-setting/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/projects-folder/</loc>
@@ -4214,6 +4550,21 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/brand-knowledge/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/make-channel-profile/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/use-channel-profile/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/update-channel-profile/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/pick-an-idea/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/saved-ideas/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/plans/</loc>
