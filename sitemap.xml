@@ -22,7 +22,13 @@
     <loc>https://example.com/features/smart-forms/</loc>
   </url>
   <url>
+    <loc>https://example.com/video-studio/</loc>
+  </url>
+  <url>
     <loc>https://example.com/video-editor/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/ai-editor/</loc>
   </url>
   <url>
     <loc>https://example.com/screencast-producer/</loc>

@@ -139,13 +139,15 @@
 .home-rotor-more a:hover .home-rotor-more-arrow, .home-rotor-more a:focus-visible .home-rotor-more-arrow { transform: translateX(3px); }
 .home-rotor-more a:focus-visible { outline: 2px solid #1b1b1b; outline-offset: 3px; border-radius: 4px; }
 
-/* At 1280px and up all tabs fit on one row. Below that the row becomes a
+/* At 1380px and up all tabs fit on one row. Below that the row becomes a
    single-line swipe strip: snap, faded edges, no scrollbar, never wraps. */
-@media (min-width: 1280px) {
-  .home-rotor-tabs { flex-wrap: nowrap; gap: 5px; }
+@media (min-width: 1380px) {
+  .home-rotor-tabs { width: min(100% - 24px, 1416px); flex-wrap: nowrap; gap: 4px; }
   .home-rotor-tabs > li { flex: none; }
+  .home-rotor-tab { padding: 7px 9px; font-size: 12.5px; }
+  .home-rotor-all { padding: 7px 10px; font-size: 12.5px; }
 }
-@media (max-width: 1279px) {
+@media (max-width: 1379px) {
   .home-rotor-tabs {
     flex-wrap: nowrap;
     justify-content: flex-start;
