@@ -930,16 +930,18 @@
               "name": "Order bumps",
               "slug": "order-bumps",
               "route": "/vendor/sales-flow/:id",
-              "nav_path": "Canvas > order bump card",
-              "description": "Add-ons shown as checkboxes on the checkout.",
-              "feature": "A one-click extra offered just as the buyer is saying yes.",
-              "advantage": "Orders grow larger on average.",
+              "nav_path": "Sales Funnel Builder > Main product card > Order bumps",
+              "description": "Up to 3 checkbox add-ons on the checkout for one-time main products. Buyers tick a box to add them to the same payment, and vendors can refund a single bump item without refunding the entire order.",
+              "feature": "Up to three one-click extras at the moment the buyer is already saying yes.",
+              "advantage": "Bigger average order value with individual item-level refund control.",
               "benefit": "Each buyer is worth more profit.",
               "promised_land": "Which means the same ad budget returns more money.",
               "tags": [
                 "order bump",
                 "aov",
-                "add-on"
+                "add-on",
+                "checkout",
+                "item refund"
               ],
               "screenshot": null,
               "children": []
@@ -995,6 +997,89 @@
                 "receipt",
                 "thank you",
                 "billing"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Free price points (opt-in checkout)",
+              "slug": "free-price-points",
+              "route": "/vendor/sales-flow/:id",
+              "nav_path": "Sales Funnel Builder > card > Pricing > Free (opt-in, no card)",
+              "description": "Offer any main product, upsell, or downsell as Free ($0, no card required). The checkout becomes an opt-in form asking only for name and email, while recording a $0 order so affiliate credit, webhooks, delivery, and receipts still run. Ticking a paid order bump brings the card form back for the bump only, and all-free campaigns can go Live before connecting Stripe or PayPal. Supported in Pay Agent sales-flow drafts.",
+              "feature": "Turn any checkout into a tracked, zero-friction opt-in form.",
+              "advantage": "Lead magnets and free giveaways use the exact same affiliate tracking, webhooks, and delivery pipeline as paid sales.",
+              "benefit": "Launch free offers fast without connecting a payment processor first.",
+              "promised_land": "Which means every free lead magnet can grow your affiliate-driven buyer list from day one.",
+              "tags": [
+                "free",
+                "opt-in",
+                "lead magnet",
+                "zero dollar",
+                "no card",
+                "pricing"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Buyer quantity selector",
+              "slug": "buyer-quantity-selector",
+              "route": "/vendor/sales-flow/:id",
+              "nav_path": "Sales Funnel Builder > card > Pricing > Quantity",
+              "description": "Let buyers choose a quantity at checkout with minus/plus buttons and a typed number field, optional minimum and maximum limits, and custom singular/plural unit names (such as license and licenses). Totals, renewals, installments, and trials scale by quantity, and Pay Agent sales-flow drafts accept quantity settings.",
+              "feature": "Sell multiple licenses, seats, or units in a single order.",
+              "advantage": "Buyers pick the exact count they need with live totals and custom unit labels.",
+              "benefit": "Capture larger multi-seat orders without separate checkout links.",
+              "promised_land": "Which means one team buyer can check out with 10 seats in a single click.",
+              "tags": [
+                "quantity",
+                "licenses",
+                "seats",
+                "units",
+                "bulk",
+                "checkout"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "One-click post-purchase add-on",
+              "slug": "one-click-add-on",
+              "route": "/vendor/sales-flow/:id",
+              "nav_path": "Sales Funnel Builder > card > Order bumps / One-click add-on",
+              "description": "Offer one extra product immediately after payment in a pop-up or side drawer, with headline, copy, up to 8 bullet points, image, compare-at price, Video or YouTube video, and optional affiliate commission override. Clicking Yes charges the saved card or PayPal as its own sale with receipt, delivery, and commission. Supported in Pay Agent sales-flow drafts.",
+              "feature": "A post-payment pop-up or side-drawer offer charged in one click.",
+              "advantage": "Works even with subscriptions and installment plans, and lets you pitch with copy, images, bullets, and video.",
+              "benefit": "Boost order value right after peak buying momentum without adding checkout friction.",
+              "promised_land": "Which means every completed sale gets a second, friction-free chance to grow.",
+              "tags": [
+                "add-on",
+                "one-click",
+                "post-purchase",
+                "popup",
+                "drawer",
+                "upsell"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "One-click and two-click upsells",
+              "slug": "one-click-upsells",
+              "route": "/vendor/sales-flow/:id",
+              "nav_path": "Sales Funnel Builder > upsell or downsell card > One-click",
+              "description": "Upsells and downsells default to one-click charging on the card or PayPal the buyer just used (for one-time, subscription, installment, and trial offers on Stripe, saved PayPal, NMI, and Commas). Optionally enable a two-click confirmation step showing amount and saved card. Supported in Pay Agent sales-flow drafts.",
+              "feature": "No card form required after the initial purchase, with an optional confirmation box.",
+              "advantage": "Reduces friction across every upsell and downsell step while keeping buyer consent clear.",
+              "benefit": "Higher funnel take rates.",
+              "promised_land": "Which means more buyers accept your follow-up offers without reaching for their wallet again.",
+              "tags": [
+                "one-click upsell",
+                "two-click",
+                "upsell",
+                "downsell",
+                "saved card"
               ],
               "screenshot": null,
               "children": []
@@ -1219,7 +1304,7 @@
               "slug": "sales-proof-widget",
               "route": "/vendor/tools?campaign=:id",
               "nav_path": "Tools > Sales Proof",
-              "description": "A 'Someone just purchased\u2026' popup for your sales pages, added with a single script tag.",
+              "description": "A 'Someone just purchased…' popup for your sales pages, added with a single script tag.",
               "feature": "Actual purchase activity from your campaign, displayed live on your page.",
               "advantage": "Visitors watch other people buy.",
               "benefit": "Cautious buyers feel more secure.",
@@ -2399,9 +2484,9 @@
           "slug": "settings",
           "route": "/settings",
           "nav_path": "Settings > Preferences",
-          "description": "Notification switches that apply instantly, Dark mode, sign-in security handled through your The CRM Platform account, and the option to delete your account.",
-          "feature": "Notifications, appearance, and security share one tidy column.",
-          "advantage": "Your account is secured and set in your own language.",
+          "description": "Notification switches that save at once, Dark mode, sign-in security through your CRM Platform account, and account deletion. Pay's public site, signed-in dashboards, and member/notification emails are available in 6 languages: English, French, Spanish, German, Italian, and Portuguese (pt-PT).",
+          "feature": "Notifications, appearance, language, and security in one clean column.",
+          "advantage": "Your account is locked down and works in your language.",
           "benefit": "Ease and safety.",
           "promised_land": "Which means you use the language you think in, and your earnings stay safe.",
           "tags": [
@@ -2409,7 +2494,10 @@
             "notifications",
             "dark mode",
             "security",
-            "delete account"
+            "delete account",
+            "language",
+            "portuguese",
+            "pt-PT"
           ],
           "screenshot": null,
           "children": []
@@ -2466,6 +2554,27 @@
             "notifications",
             "refund request",
             "save the sale"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Portuguese (pt-PT) localization",
+          "slug": "portuguese-localization",
+          "route": "/pt",
+          "nav_path": "Public site > Flag language menu > Português (PT)",
+          "description": "Full Portuguese (Portugal, pt-PT) support across the public marketing site (/pt), signed-in vendor and affiliate dashboards, member and notification emails, SEO metadata, and sign-in/sign-up links. Pay now offers 6 full languages (English, French, Spanish, German, Italian, and Portuguese), with browser language detection, a saved pay_site_locale cookie, and a Portuguese Profile phone example (+351 912 345 678). Checkouts separately support 42 buyer languages.",
+          "feature": "A complete Portuguese (Portugal) experience across the marketing site, dashboards, and account emails.",
+          "advantage": "Portuguese-speaking vendors and affiliates navigate Pay, manage sales, and read payout and invite emails in their own language.",
+          "benefit": "Faster onboarding and fewer mistakes for Portuguese-speaking partners.",
+          "promised_land": "Which means you can grow an affiliate army in Portugal and across Portuguese-speaking markets without language friction.",
+          "tags": [
+            "portuguese",
+            "pt-PT",
+            "language",
+            "localization",
+            "i18n",
+            "emails"
           ],
           "screenshot": null,
           "children": []
@@ -2641,6 +2750,61 @@
             "support",
             "ai insights",
             "payment gateways"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Pay Agent",
+      "slug": "scalegg-agent",
+      "nav_path": "Top bar > Agent",
+      "summary": "An account-scoped AI assistant that answers questions and proposes changes you approve.",
+      "features": [
+        {
+          "name": "Agent chat",
+          "slug": "agent-chat",
+          "route": "/vendor/dashboard",
+          "nav_path": "Top bar > Agent > Chat",
+          "description": "Ask questions like 'How did my campaigns do last week?' and draft full sales flows. Agent-drafted sales flows now accept Free ($0 opt-in) prices, buyer quantity settings (min/max and unit labels), up to 3 checkout order bumps, one-click/two-click upsells, and post-purchase one-click add-ons (pop-up or side drawer with copy, bullets, image, compare-at price, video, and optional affiliate overrides).",
+          "feature": "An account-scoped AI assistant that answers data questions and drafts complete sales funnels matching the server schema.",
+          "advantage": "Complex funnel drafts no longer fail validation before reaching your review queue.",
+          "benefit": "Go from plain-English prompt to full funnel draft faster.",
+          "promised_land": "Which means you can spin up opt-ins, multi-seat offers, bumps, and one-click upsells in one conversation.",
+          "tags": [
+            "ai",
+            "agent",
+            "chat",
+            "assistant",
+            "sales flow draft",
+            "free price",
+            "quantity",
+            "one-click",
+            "add-on"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "Chat panel over the dashboard shows AI help in context.",
+            "data_needed": "A real question with an answer citing the user's campaign numbers.",
+            "url_hint": "/vendor/dashboard"
+          },
+          "children": []
+        },
+        {
+          "name": "Agent approvals",
+          "slug": "agent-approvals",
+          "route": "/vendor/dashboard",
+          "nav_path": "Top bar > Agent > Approvals",
+          "description": "Proposed live changes wait in Approvals; a badge counts pending items.",
+          "feature": "Nothing changes until you approve.",
+          "advantage": "AI help without AI surprises.",
+          "benefit": "You stay in charge.",
+          "promised_land": "Which means you can let the agent do the busywork and still sleep at night.",
+          "tags": [
+            "approvals",
+            "human in the loop",
+            "ai"
           ],
           "screenshot": null,
           "children": []

@@ -960,6 +960,29 @@
               "children": []
             }
           ]
+        },
+        {
+          "name": "Prepare Invoice Drafts with SuperPowers",
+          "slug": "invoice-drafts-superpowers",
+          "route": "/app/invoices",
+          "nav_path": "SuperPowers > Invoicer > Invoices",
+          "description": "Connect your owned Invoicer workspace to SuperPowers so the business owner can list customers and invoices, read full invoice details, and create or revise unsent one-time invoice drafts without sending, scheduling, charging, or enabling AutoPay.",
+          "feature": "Six signed first-party SuperPowers actions let business owners discover their owned workspace, list active customers (with company currency and default tax rate), list invoices, read full invoice details, and create or update one-time SP-prefixed draft invoices using company tax rules.",
+          "advantage": "Every save is idempotent and owner-scoped, drafts enforce active customers, company currency, up to 40 line items, and positive totals up to 1,000,000, and revision checks block stale updates if an invoice changes elsewhere.",
+          "benefit": "Turn a quick plain-language request into an accurate, unsent invoice draft while keeping full control over payment options and when the invoice goes out.",
+          "promised_land": "Which means you can prep client bills in seconds from SuperPowers and still review every line and hit Send yourself in Invoicer.",
+          "tags": [
+            "superpowers",
+            "promax",
+            "drafts",
+            "invoices",
+            "customers",
+            "read",
+            "revision check",
+            "unsent"
+          ],
+          "screenshot": null,
+          "children": []
         }
       ]
     },

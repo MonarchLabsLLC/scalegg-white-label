@@ -858,6 +858,56 @@
               ],
               "screenshot": null,
               "children": []
+            },
+            {
+              "name": "Funnels & Landing Pages Look Gallery (245 Looks)",
+              "slug": "funnel-landing-looks",
+              "route": "/brand-kits/new",
+              "nav_path": "Create Brand Kit > 2. Visual Guide > Funnels & Landing Pages",
+              "description": "245 premium funnel and landing page looks (80 funnels and 165 landing pages) with live scaled card previews, search, and filters by type, goal, and industry. Selecting a look fills the brand kit's DESIGN.md and theme and keeps its template source when imported into Campaigns.",
+              "feature": "Browse 245 premium funnel and landing page looks (80 funnels and 165 landing pages) with live card previews, search, and filters for type, goal, and industry.",
+              "advantage": "Every look comes from real Campaigns funnel and landing page CSS and stores its template source so your DESIGN.md stays linked when imported back into Campaigns.",
+              "benefit": "You turn a proven funnel or landing page style into your brand's design guide in one click, with colors and fonts already matched.",
+              "promised_land": "Which means your brand kit and your live funnels share the exact same polished look from day one, with no designer handoff.",
+              "tags": [
+                "funnels",
+                "landing pages",
+                "design.md",
+                "templates",
+                "gallery",
+                "campaigns",
+                "visual guide"
+              ],
+              "screenshot": {
+                "priority": 1,
+                "why": "A browsable gallery of 245 real funnel and landing page looks with live card previews and goal/industry filters.",
+                "data_needed": "Funnels & Landing Pages tab open in the Brand Kit builder with cards loaded, filter dropdowns visible, and one look marked Selected.",
+                "url_hint": "/brand-kits/new"
+              },
+              "children": [
+                {
+                  "name": "Multi-Page Funnel & Landing Page Preview",
+                  "slug": "funnel-look-preview-modal",
+                  "route": "/brand-kits/new",
+                  "nav_path": "Funnels & Landing Pages > Preview",
+                  "description": "Preview every page of a funnel or landing page look inside a sandboxed frame at desktop, tablet, or phone width, then click Use this look to attach its DESIGN.md and theme.",
+                  "feature": "An interactive preview dialog shows every page of a funnel or landing page look at desktop, tablet, or phone width.",
+                  "advantage": "Multi-step funnels let you switch between every page and screen size before committing, and duplicate visual looks are labeled so you never miss a shared style.",
+                  "benefit": "You know how every step looks on desktop and mobile before making it your brand's design guide.",
+                  "promised_land": "Which means you pick a funnel style with total confidence instead of rebuilding pages later.",
+                  "tags": [
+                    "preview",
+                    "responsive",
+                    "mobile",
+                    "tablet",
+                    "desktop",
+                    "funnel pages",
+                    "design.md"
+                  ],
+                  "screenshot": null,
+                  "children": []
+                }
+              ]
             }
           ]
         },

@@ -1088,6 +1088,45 @@
           ],
           "screenshot": null,
           "children": []
+        },
+        {
+          "name": "Leads from Quiz",
+          "slug": "leads-from-quizfunnels",
+          "route": "/settings/integrations",
+          "nav_path": "Settings > Integrations > API key",
+          "description": "Paste a workspace key into Quiz and each quiz lead becomes a contact.",
+          "feature": "Repeat quiz takers update the same person and add a note.",
+          "advantage": "Quiz leads land in the CRM with no middleman tool.",
+          "benefit": "Your funnel feeds your pipeline on its own.",
+          "promised_land": "Which means every quiz taker who opts in lands in your pipeline without a manual import.",
+          "tags": [
+            "quizfunnels",
+            "api key",
+            "lead capture"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Leads from Outreach Agent",
+          "slug": "leads-from-outreach-agent",
+          "route": "/crm/contacts",
+          "nav_path": "Outreach Agent > Hand-off to Leads",
+          "description": "Interested replies, booked meetings and manual hand-offs from Outreach Agent arrive as contacts with company, tags, one up-to-date note, the email thread on the Conversation tab and an optional deal.",
+          "feature": "Matched by email (or Outreach lead ID) with only blank fields filled. Tags include Outreach Agent plus your chosen tags, and Do not contact when the person opted out. One note is rewritten from the latest hand-off, email messages are stored once as history without triggering replied workflows, and optional deals avoid duplicates and skip opted-out contacts.",
+          "advantage": "Cold-email conversations land straight in the sender's own CRM workspace with full context and safe opt-out handling.",
+          "benefit": "No manual copy-paste, no duplicate leads, and no accidental follow-up to someone who asked not to be contacted.",
+          "promised_land": "Which means warm replies from Outreach Agent turn into organized CRM opportunities the moment they raise their hand.",
+          "tags": [
+            "outreach agent",
+            "integration",
+            "handoff",
+            "leads",
+            "conversation",
+            "opt-out"
+          ],
+          "screenshot": null,
+          "children": []
         }
       ]
     },

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Sunlight falls across an uncluttered kitchen counter, a bowl of oranges and a coffee pot">
+<defs>
+ <linearGradient id="wall" x2="1" y2=".4"><stop stop-color="#d98861"/><stop offset="1" stop-color="#ffdb9d"/></linearGradient>
+ <linearGradient id="pot"><stop stop-color="#276756"/><stop offset=".58" stop-color="#103a37"/><stop offset=".6" stop-color="#285149"/><stop offset="1" stop-color="#142f29"/></linearGradient>
+ <radialGradient id="fruit" cx=".28" cy=".22" r=".8"><stop stop-color="#ffbb32"/><stop offset=".62" stop-color="#ff7a17"/><stop offset="1" stop-color="#d04b18"/></radialGradient>
+ <pattern id="tile" width="65" height="51" patternUnits="userSpaceOnUse"><path d="M0 51V0H65" fill="none" stroke="#fff5cf" stroke-width="4"/></pattern>
+ <pattern id="cloth" width="17" height="21" patternUnits="userSpaceOnUse" patternTransform="skewX(-42)"><rect width="17" height="21" fill="#fff3d8"/><path d="M5 0v21" stroke="#bf5843" stroke-width="4"/></pattern>
+ <clipPath id="arch"><path d="M73 296V120a125 125 0 0 1 250 0v176Z"/></clipPath>
+ <g id="orange"><circle r="33" fill="url(#fruit)"/><path d="M-17-18q3-6 11-7" stroke="#ffda77" stroke-linecap="round" stroke-width="4" fill="none"/><path d="M-1-29q-9-23-33-21 12 21 33 21" fill="#2a5938"/></g>
+ <g id="sprig" fill="#315e41"><path d="M0 0Q-3-75-51-137" fill="none" stroke="#31482f" stroke-width="3"/><path d="M-37-114Q-86-118-91-155Q-41-146-37-114M-12-65Q-44-55-72-99Q-26-99-12-65M-6-39Q25-40 31-84Q-1-75-6-39M-25-91Q-37-126-12-159Q0-117-25-91"/></g>
+ <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<path fill="url(#wall)" d="M0 0H640V400H0Z"/>
+<path fill="#ffdfa7" d="M95 302 446 0h165L268 302Zm198 0L637 0h3v90L397 302Z"/>
+<path fill="url(#tile)" d="M0 153H640V306H0Z"/>
+<path fill="#b06647" d="M42 305V125a156 156 0 0 1 312 0v180"/>
+<path fill="#fff4d6" d="M52 305V116a146 146 0 0 1 292 0v189"/>
+<g clip-path="url(#arch)">
+<path fill="#addad8" d="M0 0h370v300H0z"/><circle cx="148" cy="84" r="42" fill="#fff8d6"/>
+<path fill="#6aa09d" d="M0 170q130-120 400 35v100H0"/>
+<path fill="#edb26a" d="M42 202Q300 90 400 144v175H42"/>
+<path fill="#889644" d="M0 173q200-25 350 112v20H0"/>
+<path fill="#43684b" d="M0 315q170-100 350-110v115"/>
+<path fill="#244f42" d="M100 290q-30-3-5-159 37 156 5 159m35 0q-22 0-4-127 28 127 4 127m145 0q-28-10-3-180 35 170 3 180"/>
+<path stroke="#fff1ce" stroke-width="12" d="M196 0v300M0 153h340"/>
+</g>
+<path fill="#fff1cf" d="M24 279h340v21H24"/>
+<path fill="#b16745" d="M24 292h340v14H24"/>
+<path fill="#fbe0ac" d="M0 306h640v94H0Z"/>
+<path fill="#bb634a" opacity=".32" d="M0 307h103L0 388Zm146 0h22L54 400H32Zm200 0h294v93H229Z"/>
+<path fill="url(#cloth)" d="M0 400v-23l97-71h151l-115 94"/>
+<g transform="translate(527 199)"><use href="#sprig" transform="rotate(-23)"/><use href="#sprig" transform="rotate(25) scale(1.1)"/><use href="#sprig" transform="rotate(68) scale(.9)"/></g>
+<ellipse cx="542" cy="318" rx="90" ry="10" fill="#ad6446"/>
+<path fill="#ca5b38" d="M496 174h60q-10 24 9 41 51 48-4 101h-68q-48-56-5-100 20-16 8-42"/>
+<path fill="#fc995e" d="M496 174h31v144h-34q-48-56-5-102 20-16 8-42"/>
+<path fill="none" stroke="#ffe3ad" stroke-width="6" d="M469 245q54 14 116 0m-120 15q55 16 122 0"/>
+<ellipse cx="238" cy="339" rx="111" ry="13" fill="#713528" opacity=".32"/>
+<path d="M132 214 96 188l17 45 34 12M215 212q73-21 11 52" fill="none" stroke="#162e2c" stroke-width="13" stroke-linejoin="round"/>
+<path fill="url(#pot)" d="m118 198 13 75-12 58q49 15 99 0l-11-58 11-75-49-19Z"/>
+<path fill="#58917a" d="m118 198 28-2 5 78-4 61-28-4 12-58Z"/>
+<path fill="#133733" d="M113 197h112v6H113zm14 70h83v11h-83zm34-86-5-17h26l-6 17z"/>
+<circle cx="168" cy="296" r="5" fill="#ffbc63"/>
+<ellipse cx="411" cy="361" rx="141" ry="15" fill="#ac6644" opacity=".64"/>
+<use href="#orange" x="331" y="287"/><use href="#orange" x="418" y="286"/><use href="#orange" x="376" y="264"/><use href="#orange" x="365" y="301"/>
+<path fill="#fff5db" d="M273 290q92 8 201 0-19 68-100 70-80-1-101-70"/>
+<path fill="#e6ab72" d="M384 294h90q-21 82-138 62 81-6 48-62"/>
+<path d="M285 312q93 10 176 0" stroke="#254e54" stroke-width="5" fill="none"/>
+<use href="#orange" transform="translate(525 342) rotate(52) scale(.83)"/>
+<path filter="url(#paper)" opacity=".115" d="M0 0h640v400H0Z"/>
+</svg>

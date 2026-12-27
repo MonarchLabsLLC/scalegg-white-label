@@ -318,6 +318,27 @@
               "children": []
             }
           ]
+        },
+        {
+          "name": "Draft and revise quizzes with SuperPowers",
+          "slug": "quizzes-superpowers",
+          "route": "/dashboard/quizzes",
+          "nav_path": "SuperPowers > Personal Quiz workspace",
+          "description": "Ask SuperPowers to list your quizzes, inspect questions, create unpublished multiple-choice scored quiz drafts (1 to 20 questions, 2 to 8 unique scored answers worth 0 to 100 points each), and revise its own untouched drafts in your personal Quiz workspace. Finish outcomes, results pages, and publishing in My Quizzes.",
+          "feature": "Signed first-party SuperPowers actions (workspaces, list quizzes, inspect quiz, create quiz draft, update quiz draft) scoped to your personal Quiz workspace, with revision conflict checks and full approval before saving.",
+          "advantage": "Drafts stay unpublished and SuperPowers automatically refuses to edit or replace questions once a draft is published, receives submissions, or adds outcomes, a results page, branching, images, follow-ups, or linked automations.",
+          "benefit": "Go from a plain-English quiz idea to a saved, scored multiple-choice draft without risking live funnels, responses, or automations.",
+          "promised_land": "Which means you can spin up new lead-capture quiz drafts in seconds and still keep total control over outcomes, design, and when anything goes live.",
+          "tags": [
+            "superpowers",
+            "promax",
+            "ai agent",
+            "drafts",
+            "multiple choice",
+            "approval"
+          ],
+          "screenshot": null,
+          "children": []
         }
       ]
     },

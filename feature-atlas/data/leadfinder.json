@@ -239,6 +239,47 @@
           ],
           "screenshot": null,
           "children": []
+        },
+        {
+          "name": "ScalePlus Apps launcher",
+          "slug": "scaleplus-app-launcher",
+          "route": "/",
+          "nav_path": "Header > Apps",
+          "description": "Opens any app in your CRM Platform account.",
+          "feature": "A launcher grid of your CRM Platform apps in the header.",
+          "advantage": "One sign-in reaches the whole family.",
+          "benefit": "You jump to email, pages or courses without a new login.",
+          "promised_land": "Which means your marketing stack behaves like one product you own.",
+          "tags": [
+            "launcher",
+            "platform login",
+            "sso",
+            "apps"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Lead sources: Apify, Firecrawl and treg",
+          "slug": "lead-sources-popover",
+          "route": "/",
+          "nav_path": "Header > Lead sources",
+          "description": "Toggle Apify, Firecrawl and treg from a scrollable header popover; each source only fills gaps the earlier ones missed.",
+          "feature": "All three lead sources default on. Order of work is search, then Firecrawl, then treg. With Apify off (or when Apify returns nothing), People and Domain searches run on treg. Email and phone lookups fall back to treg using its fast Flash route (up to five lookups in parallel). Each treg find is capped per find and billed only for kept results; treg emails are marked Possible email until verified. Approved Agent jobs never use treg.",
+          "advantage": "Multiple data providers fill missing contact details without forcing you to manage separate provider keys or pay for duplicate misses.",
+          "benefit": "Higher email and phone coverage on every list while keeping full control over which sources are active.",
+          "promised_land": "Which means more of your searches turn straight into reachable leads without manual hunting across databases.",
+          "tags": [
+            "lead sources",
+            "apify",
+            "firecrawl",
+            "treg",
+            "email finder",
+            "phone finder",
+            "enrichment"
+          ],
+          "screenshot": null,
+          "children": []
         }
       ]
     },
@@ -253,22 +294,22 @@
           "slug": "agent-front-door",
           "route": "/lead-search/new-search",
           "nav_path": "Lead Search > New Search",
-          "description": "A large prompt box with quick-start chips, suggested prompts and your recent conversations.",
-          "feature": "Describe your ideal prospects in your own words, or tap Find people, local businesses, companies or creators.",
-          "advantage": "You skip learning filter forms, because the agent chooses the search for you.",
-          "benefit": "One sentence takes you from an idea to a lead search.",
+          "description": "One focused view at a time: a big prompt box with four starting points, examples that only fill the box after you pick one, a link to Fill in a short form instead, your last three searches, and earlier chats.",
+          "feature": "Type who you want in your own words, or tap Find people, Find local businesses, Find companies or Find creators to reveal three editable examples. Clicking an example only fills the box so nothing is sent or charged until you press send. Once a conversation opens, nothing else sits on the page.",
+          "advantage": "No filter wall beside the chat and no accidental charges from clicking an example prompt.",
+          "benefit": "You go from idea to a reviewed lead search in one calm screen.",
           "promised_land": "Which means prospecting is like briefing an assistant, not fighting a database.",
           "tags": [
             "agent",
             "ai",
             "natural language",
-            "agent",
-            "conversation"
+            "conversation",
+            "examples"
           ],
           "screenshot": {
             "priority": 1,
-            "why": "Hero prompt box with chips and suggestions",
-            "data_needed": "Suggested prompts and 3-5 recent conversations listed below",
+            "why": "Focused hero prompt box with four starting points and editable examples",
+            "data_needed": "A starting point selected showing three editable examples plus short-form link",
             "url_hint": "/lead-search/new-search"
           },
           "children": [
@@ -362,8 +403,8 @@
               "slug": "agent-upsell-card",
               "route": "/lead-search/new-search",
               "nav_path": "Lead Search > New Search",
-              "description": "With the agent switched off, Describe who you want still works, and a short card explains what the agent does.",
-              "feature": "A clear boundary between guided search and the extras the agent provides.",
+              "description": "your plan both open the Lead Finder Agent. Say who you want stays there too.",
+              "feature": "Use the agent or the short search forms, in either plan.",
               "advantage": "Nothing breaks and you never hit a dead end.",
               "benefit": "What the agent contributes is obvious.",
               "promised_land": "Which means you pick your search method knowing the tradeoffs.",
@@ -509,14 +550,14 @@
       "summary": "Five kinds of search, a search builder that takes plain language, examples, cost estimates, lists that name themselves and a history of recent searches.",
       "features": [
         {
-          "name": "Describe who you want",
+          "name": "Say who you want",
           "slug": "describe-search",
           "route": "/lead-search/new-search",
-          "nav_path": "Lead Search > New Search > Describe who you want",
-          "description": "Write a plain description and Set up my search selects the right search and fills in its form.",
-          "feature": "It gives its reasoning in a single line and fills in only what you described; nothing runs until you click Continue.",
-          "advantage": "You do not have to guess which search type fits.",
-          "benefit": "A form that is ready within seconds.",
+          "nav_path": "Lead Search > New Search > Say who you want",
+          "description": "Type a plain description and press Next; Leads opens the matching short form already filled in.",
+          "feature": "Replaces the old Set up my search flow with a single Next step into the matching short form. Press Look for something else to switch search types; nothing runs until you press Find my leads.",
+          "advantage": "No guessing which search type fits and no giant form cluttering the page.",
+          "benefit": "A ready-to-review search in seconds.",
           "promised_land": "Which means anybody on the team can run a solid search from their first day.",
           "tags": [
             "ai",
@@ -525,42 +566,43 @@
           ],
           "screenshot": {
             "priority": 2,
-            "why": "Prompt turns into a pre-filled form",
+            "why": "Prompt opens a pre-filled short form",
             "data_needed": "A description like 'dentists in Tampa, FL' and its filled Local form",
             "url_hint": "/lead-search/new-search"
           },
           "children": []
         },
         {
-          "name": "Search type cards with examples",
+          "name": "Fill in a short form instead",
           "slug": "search-type-cards",
-          "route": "/lead-search/new-search",
-          "nav_path": "Lead Search > New Search",
-          "description": "Five cards that spell out what each search finds, who it suits, what you receive and the current price, plus Try examples.",
-          "feature": "Every card lists the live price per result and offers example searches you can run in one click.",
-          "advantage": "Clicking a real example is how you learn.",
-          "benefit": "You choose the correct search on the first attempt.",
-          "promised_land": "Which means even your first search looks like an expert's work.",
+          "route": "/lead-search/new-search?form=choose",
+          "nav_path": "Lead Search > New Search > Fill in a short form instead",
+          "description": "Five plain choices open a short 1-2 question form in place of the chat, with extra filters tucked under More options.",
+          "feature": "Replaces the five-card grid and filter wall with one view at a time. Each choice asks one or two plain questions, tells you what is missing when incomplete, and puts advanced filters under More options. Browser Back and the Back link preserve any open conversation.",
+          "advantage": "You answer only what matters instead of scanning dozens of filters before your first search.",
+          "benefit": "Faster, less intimidating searches for every role on the team.",
+          "promised_land": "Which means your first search feels effortless instead of like configuring a spreadsheet.",
           "tags": [
             "search types",
-            "examples",
+            "short form",
+            "more options",
             "pricing"
           ],
           "screenshot": {
             "priority": 2,
-            "why": "Five illustrated cards with prices",
-            "data_needed": "Live pricing loaded",
-            "url_hint": "/lead-search/new-search"
+            "why": "Five clean choices opening short 1-2 question forms",
+            "data_needed": "Short form chooser view",
+            "url_hint": "/lead-search/new-search?form=choose"
           },
           "children": [
             {
               "name": "People Search",
               "slug": "people-search",
               "route": "/lead-search/new-search",
-              "nav_path": "New Search > People Search",
-              "description": "Look up individuals by description, location and a results cap, with 15+ advanced filters available.",
-              "feature": "Filter by job title, department, management level, skills, experience, company, industry, education and other fields.",
-              "advantage": "Aim at the exact decision maker instead of a whole company.",
+              "nav_path": "New Search > Fill in a short form instead > Find people by their job",
+              "description": "Answer What is their job? and Where?, with 15+ extra filters tucked under More options.",
+              "feature": "Starts with two plain questions; optional filters under More options cover industry, company, exact job title, department, skills, school, company size, seniority, years of experience and recent job change.",
+              "advantage": "Target the exact decision maker without facing a wall of filters.",
               "benefit": "You get to the person with the power to say yes.",
               "promised_land": "Which means fewer emails that go nowhere and more genuine conversations.",
               "tags": [
@@ -571,8 +613,8 @@
               ],
               "screenshot": {
                 "priority": 1,
-                "why": "Rich filter form",
-                "data_needed": "Advanced filters expanded with a title and location",
+                "why": "Short two-question People form with More options folded",
+                "data_needed": "People short form with a job and location",
                 "url_hint": "/lead-search/new-search"
               },
               "children": []
@@ -581,17 +623,19 @@
               "name": "Local Search",
               "slug": "local-search",
               "route": "/lead-search/new-search",
-              "nav_path": "New Search > Local Search",
-              "description": "Look up local businesses by their type and the area.",
-              "feature": "The easiest search: pick a business type and a place; you pay nothing when no email is found.",
-              "advantage": "Made for agencies that sell to Main Street.",
-              "benefit": "Local prospect lists in a matter of minutes.",
-              "promised_land": "Which means you can enter your town's market holding a full call sheet.",
+              "nav_path": "New Search > Fill in a short form instead > Find local businesses",
+              "description": "Find local businesses worldwide by business type and location.",
+              "feature": "Two plain questions: What kind of business? and Where? Restricts Google Maps results to the country named in your chosen location (such as Malaysia, Brunei or Indonesia), defaulting to the US only when no country is named. No charge when no email comes back.",
+              "advantage": "Built for agencies selling to local businesses in any country, not just the US.",
+              "benefit": "Accurate local prospect lists worldwide in minutes.",
+              "promised_land": "Which means you can enter any city's market anywhere with a full call sheet.",
               "tags": [
                 "local",
                 "smb",
                 "business type",
-                "location"
+                "location",
+                "international",
+                "country"
               ],
               "screenshot": null,
               "children": []
@@ -600,10 +644,10 @@
               "name": "Company Search",
               "slug": "company-search",
               "route": "/lead-search/new-search",
-              "nav_path": "New Search > Company Search",
-              "description": "Look up companies using description, location, radius, industry, domain, technologies, keywords, employee count and revenue.",
-              "feature": "Filters for technology and company size surface the companies that suit what you sell.",
-              "advantage": "Leave out companies that are too small or run the wrong stack.",
+              "nav_path": "New Search > Fill in a short form instead > Find companies",
+              "description": "Answer What kind of company? and Where?, with size, industry, software and keyword filters under More options.",
+              "feature": "Starts simple; More options adds number of employees, industry, company name, website, software they use and descriptive keywords.",
+              "advantage": "Skip companies too small or on the wrong stack without cluttering simple searches.",
               "benefit": "You only pursue accounts that suit you.",
               "promised_land": "Which means your pipeline holds buyers rather than window shoppers.",
               "tags": [
@@ -619,9 +663,9 @@
               "name": "Domain Search",
               "slug": "domain-search",
               "route": "/lead-search/new-search",
-              "nav_path": "New Search > Domain Search",
-              "description": "Enter a company name or website to see the contacts there who have public emails.",
-              "feature": "A single domain gives you the team and their public emails.",
+              "nav_path": "New Search > Fill in a short form instead > Find people at one company",
+              "description": "Enter a company website or name to find contacts with public emails there.",
+              "feature": "One question (Which company?) returns the team with public emails; can fall back to treg when Apify is off.",
               "advantage": "Map out a target account in one move.",
               "benefit": "Multiple routes into a single account.",
               "promised_land": "Which means a single closed door will not end the deal.",
@@ -638,10 +682,10 @@
               "name": "Influencer Search",
               "slug": "influencer-search",
               "route": "/lead-search/new-search",
-              "nav_path": "New Search > Influencer Search",
-              "description": "Look for Instagram, TikTok or YouTube creators by hashtag, follower count, engagement, audience and more, or by username.",
-              "feature": "Creator filters including engagement rate, verified status, sponsored posts and audience demographics.",
-              "advantage": "Judge creators on fit, not follower numbers alone.",
+              "nav_path": "New Search > Fill in a short form instead > Find social media creators",
+              "description": "Choose Instagram, TikTok or YouTube, what they post about and country or city, with extra filters under More options.",
+              "feature": "Three quick questions up front; follower range, category, hashtags, language, account type, minimum engagement, account-name keyword and verified accounts sit under More options.",
+              "advantage": "Find creators by fit without staring at a dense creator filter wall.",
               "benefit": "A shortlist of creators who suit your brand.",
               "promised_land": "Which means your next partnership gets in front of the right audience.",
               "tags": [
@@ -653,8 +697,8 @@
               ],
               "screenshot": {
                 "priority": 2,
-                "why": "Platform tabs and creator filters",
-                "data_needed": "Instagram tab with filters set",
+                "why": "Platform choice and short creator form with More options",
+                "data_needed": "Instagram creator short form",
                 "url_hint": "/lead-search/new-search"
               },
               "children": []
@@ -700,10 +744,10 @@
           "name": "Cost estimate before you run",
           "slug": "search-cost-estimate",
           "route": "/lead-search/new-search",
-          "nav_path": "New Search > under Continue",
-          "description": "Displays the maximum a search might cost, with a link to the Credit Wallet if that is more than your balance.",
-          "feature": "The worst-case figure changes as you adjust the results limit; you are charged only for results actually found.",
-          "advantage": "There are no billing surprises.",
+          "nav_path": "New Search > above Find my leads",
+          "description": "Shows the most a search can cost in plain English directly above the Find my leads button, with a Credit Wallet link if it exceeds your balance.",
+          "feature": "States the worst-case total clearly above Find my leads and updates live as you change how many leads you want; you only pay for leads found.",
+          "advantage": "No surprise bills or buried pricing math.",
           "benefit": "You decide what to spend before you hit go.",
           "promised_land": "Which means your prospecting stays within a budget you picked.",
           "tags": [
@@ -719,15 +763,16 @@
           "name": "Recent searches",
           "slug": "recent-searches",
           "route": "/lead-search/new-search",
-          "nav_path": "New Search > Recent searches",
-          "description": "Your six most recent searches, each with Open list and Run again.",
-          "feature": "Summaries in everyday English, along with result counts and times.",
-          "advantage": "Rerun the searches that worked in a single click.",
-          "benefit": "Weekly routines take a few seconds.",
-          "promised_land": "Which means whatever worked last week can work again today.",
+          "nav_path": "New Search > Your recent searches",
+          "description": "Your last three searches with See leads and Search again.",
+          "feature": "Shows your last three searches with lead counts. Search again now opens the filled-in short form with the same list so you can review the cost and press Find my leads yourself instead of charging immediately.",
+          "advantage": "Reuse winning searches without accidental double-spending.",
+          "benefit": "Weekly routines take seconds and stay completely safe.",
+          "promised_land": "Which means what worked last week works again today without surprise charges.",
           "tags": [
             "recent",
             "history",
+            "search again",
             "rerun"
           ],
           "screenshot": null,
@@ -771,7 +816,7 @@
           "route": "/lead-search/saved-lists/[listId]",
           "nav_path": "Saved Lists > [List]",
           "description": "Each lead appears with name, AI menu, score, contact details, company, Send to, labels and creation time.",
-          "feature": "Research, contact data, AI tools and next steps share a single row for each lead.",
+          "feature": "Research, contact data, AI and next steps sit in one row per lead, with unverified treg emails clearly flagged as Possible email.",
           "advantage": "No more juggling a spreadsheet and a pile of tabs.",
           "benefit": "Everything about a lead is handled from one spot.",
           "promised_land": "Which means an hour of prospecting yields actual outreach and not busywork.",
@@ -811,14 +856,15 @@
               "route": "/lead-search/saved-lists/[listId]",
               "nav_path": "Results table > Contact Info",
               "description": "Email found, Possible email or No email, with an explanation on hover.",
-              "feature": "Badges in plain language; none of them claim an address is verified.",
-              "advantage": "You can judge how far to trust each address.",
+              "feature": "Plain-language badges; Possible email now covers both website guesses and addresses returned by treg's email providers. Nothing claims verification.",
+              "advantage": "You know how much to trust each address before sending.",
               "benefit": "Better decisions about whom to email.",
               "promised_land": "Which means your sender reputation stays safe.",
               "tags": [
                 "email",
                 "status",
-                "badges"
+                "badges",
+                "treg"
               ],
               "screenshot": null,
               "children": []
@@ -1077,6 +1123,31 @@
             "mail",
             "handoff",
             "sales suite",
+            "email"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Split buttons in each row",
+            "data_needed": "A connected account with Send to column visible",
+            "url_hint": "/lead-search/saved-lists/[listId]"
+          },
+          "children": []
+        },
+        {
+          "name": "Send to Leads and Mail",
+          "slug": "send-to-crm-mail",
+          "route": "/lead-search/saved-lists/[listId]",
+          "nav_path": "Results table > Send to; Bulk actions",
+          "description": "One-click add to your CRM (with optional deal, pipeline, stage and tags) or to Mail lists and tags.",
+          "feature": "Remembers your choices; updates existing CRM contacts instead of duplicating; Mail adds prospects, not subscribers.",
+          "advantage": "No export-import dance.",
+          "benefit": "Found leads land where you work them.",
+          "promised_land": "Which means a lead goes from found to followed up in the same minute.",
+          "tags": [
+            "crm",
+            "mail",
+            "handoff",
+            "leads",
             "email"
           ],
           "screenshot": {

@@ -416,18 +416,20 @@
               "name": "Provider fulfillment panels",
               "slug": "order-pod-fulfillment",
               "route": "/admin/orders/$orderId",
-              "nav_path": "Order > Lulu Direct / ShineOn / Shipments",
-              "description": "Print job status, costs, tracking, and the Hold / Ready / Cancel controls for provider orders.",
-              "feature": "The order itself shows the provider's fulfillment status, along with whatever actions that provider permits.",
-              "advantage": "Stop a Lulu print job or put a ShineOn order on hold without leaving Store.",
+              "nav_path": "Order > Printful / Lulu Direct / ShineOn / Shipments",
+              "description": "Print job status, costs, tracking, and provider controls on the order page, including the Printful fulfillment card with Printful order number, draft/confirmed mode, status, Open in Printful link, failure reason, and Retry.",
+              "feature": "Provider fulfillment status shown right on the order, with Retry for failed Printful dispatches and Hold / Ready / Cancel controls where the provider allows.",
+              "advantage": "Spot and retry a failed Printful order, jump straight to Printful, or manage Lulu/ShineOn jobs without leaving Store.",
               "benefit": "Production is managed from the same screen as the sale.",
-              "promised_land": "Which means when a customer changes their mind at the last minute, you click once and avoid a scramble.",
+              "promised_land": "Which means a fulfillment hiccup or customer change is a click, not a scramble.",
               "tags": [
+                "printful",
                 "lulu",
                 "shineon",
                 "tracking",
                 "shipments",
-                "print job"
+                "print job",
+                "retry"
               ],
               "screenshot": null,
               "children": []
@@ -447,6 +449,27 @@
                 "cart notes",
                 "order notes",
                 "new-order email"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Shipping & tracking",
+              "slug": "order-shipping-tracking",
+              "route": "/admin/orders/$orderId",
+              "nav_path": "Order > Shipping & tracking",
+              "description": "Save a carrier, tracking number, and https:// tracking link to move a Paid order to Shipped and send the customer a one-time shipping email. Printful shipments fill in automatically every 2 hours without overwriting seller-entered tracking.",
+              "feature": "Dedicated Shipping & tracking card on the order page with one-time customer email delivery (plus Send shipping email retry), fulfil-order agent parity, and 2-hour Printful tracking polling.",
+              "advantage": "Tracking updates show on the order status page and customer account immediately, and buyers never get duplicate shipping emails if you fix a typo.",
+              "benefit": "Customers know where their package is without you sending manual emails or juggling provider dashboards.",
+              "promised_land": "Which means fewer 'Where is my order?' tickets and smoother post-purchase trust.",
+              "tags": [
+                "shipping",
+                "tracking",
+                "carrier",
+                "shipping email",
+                "printful",
+                "fulfil-order"
               ],
               "screenshot": null,
               "children": []
@@ -1003,16 +1026,19 @@
               "slug": "product-seo",
               "route": "/admin/products/$productId",
               "nav_path": "Product > SEO",
-              "description": "An SEO title and description, along with product schema added automatically to the page HTML.",
-              "feature": "Product pages prepared for search and AI answers, with actual price, stock, and variants.",
-              "advantage": "Search engines and AI tools can read your product details directly.",
-              "benefit": "Your products appear where people are searching.",
-              "promised_land": "Which means customers find you without you paying for each click.",
+              "description": "SEO title and description, automatic product schema in the page HTML, and per-product Shopping feed gender override (Use the store default, Unisex, Female, or Male) for Google Merchant Center.",
+              "feature": "Search and AI-answer-ready product pages with real price, stock, variants, and per-product Google feed gender override when an item differs from the store default.",
+              "advantage": "Search engines, AI tools, and Google Merchant Center receive accurate product and apparel attributes without splitting catalogs.",
+              "benefit": "Fewer Merchant Center disapprovals and better placement where shoppers search.",
+              "promised_land": "Which means mixed-gender stores list cleanly on Google Shopping and get found without extra work.",
               "tags": [
                 "seo",
                 "schema",
                 "meta",
-                "ai search"
+                "ai search",
+                "google shopping",
+                "merchant feed",
+                "gender"
               ],
               "screenshot": null,
               "children": []
@@ -1648,20 +1674,23 @@
               "slug": "printful",
               "route": "/admin/print-on-demand/printful",
               "nav_path": "Print on Demand > Printful",
-              "description": "Import products with mockups mapped automatically, size guides, refresh reports, and a retry option.",
-              "feature": "Mockups tagged to the matching colors, with supplier size charts on the product pages.",
-              "advantage": "Imports come ready to sell, and shoppers choose the right size.",
-              "benefit": "Fewer returns caused by wrong sizes.",
-              "promised_land": "Which means your merch looks professional and fits on the first try.",
+              "description": "Import products with auto-mapped mockups, size guides, refresh reports, and retry. Automatically send paid orders' Printful items to Printful as drafts to confirm (default) or confirmed for production, with automatic 2-hour tracking sync.",
+              "feature": "Mockups tagged to the right colors, supplier size charts on product pages, and per-store Paid orders dispatch (draft or confirmed) with duplicate-order protection and automatic outage retries.",
+              "advantage": "Paid Printful items flow to Printful once without manual re-entry, while you stay in control of when Printful charges and starts production.",
+              "benefit": "Fewer returns from wrong sizes and zero missed or double-submitted Printful orders.",
+              "promised_land": "Which means your merch looks pro, fits the first time, and fulfills itself reliably.",
               "tags": [
                 "printful",
                 "mockups",
                 "size guide",
-                "refresh"
+                "refresh",
+                "paid orders",
+                "draft",
+                "auto-fulfillment"
               ],
               "screenshot": {
                 "priority": 1,
-                "why": "Catalog of real products with Add to store.",
+                "why": "Catalog of real products with Add to store and Paid orders mode setting.",
                 "data_needed": "Connected Printful account with several published products",
                 "url_hint": "/admin/print-on-demand/printful"
               },
@@ -1689,14 +1718,23 @@
               "slug": "gelato",
               "route": "/admin/print-on-demand/gelato",
               "nav_path": "Print on Demand > Gelato",
-              "description": "Browse the catalogs available on the connected Gelato account.",
-              "feature": "Production networks close to the buyer, through Gelato.",
-              "advantage": "Orders can be printed nearer to your buyers.",
-              "benefit": "Quicker delivery for shoppers abroad.",
-              "promised_land": "Which means customers around the world do not wait for weeks.",
+              "description": "Connect your Gelato account and use the My Gelato Products tab to fetch connected stores and import your existing designed store products (variants, options, SKUs, mockups, print files, retail pricing, and fulfillment metadata), or use the Product Catalogs tab to browse catalogs with attribute filters, search, pagination, and live estimated base costs.",
+              "feature": "Two-tab Gelato hub: My Gelato Products automatically loads connected Gelato stores via the Ecommerce API v1 (with manual Gelato Store ID entry and save), searches and paginates designed store products, and imports them via Add to Store with mockups, print artwork URLs, variants, options, SKUs, estimated base costs, retail pricing, and Active/Draft status; Product Catalogs preserves catalog browsing with attribute filters, loaded-product search, pagination, and region-aware base cost lookup. Both tabs display an Added badge to prevent duplicate imports.",
+              "advantage": "Orders print closer to buyers through Gelato's local production network, and you can import both ready-made designed products from your Gelato store and generic catalog items without re-uploading artwork or leaving Store.",
+              "benefit": "Faster international delivery, zero manual re-entry of variants/SKUs/mockups when moving designed Gelato merch into Store, and clear margin visibility before publishing.",
+              "promised_land": "Which means global buyers stop waiting weeks and every product you already designed in Gelato can go live in your store in minutes without duplicates.",
               "tags": [
                 "gelato",
-                "local production"
+                "local production",
+                "my gelato products",
+                "store product import",
+                "ecommerce api",
+                "variants",
+                "mockups",
+                "print files",
+                "catalog",
+                "base cost",
+                "attribute filters"
               ],
               "screenshot": null,
               "children": []
@@ -2391,16 +2429,19 @@
               "slug": "store-advanced",
               "route": "/admin/settings/store",
               "nav_path": "Store Settings > Custom Code / Feeds & Sitemaps / Demo Mode",
-              "description": "Approved code embeds, links to the product feed and sitemap, and a demo mode with sample data.",
-              "feature": "Advanced tools for embeds, shopping feeds, and risk-free practice.",
-              "advantage": "Test features on sample data and supply shopping channels with a feed.",
-              "benefit": "Assurance before you go live.",
-              "promised_land": "Which means you can learn the store with no risk to real orders.",
+              "description": "Approved code embeds, product feed and sitemap links, and a sample-data demo mode. The Google Merchant Center feed includes per-variant links, color, size, store-level age group and gender (overridable per product), and .jpg JPEG copies for store-hosted images.",
+              "feature": "Advanced tools for embeds, compliant Google Merchant Center feeds (with automatic JPEG image conversion at /api/merchant-feed-image/<key>.jpg), and safe practice.",
+              "advantage": "Feed images and apparel attributes meet Google Merchant Center encoding and catalog requirements automatically.",
+              "benefit": "Higher feed approval rates without re-uploading images or manually editing XML.",
+              "promised_land": "Which means your catalog gets listed on shopping channels cleanly the first time.",
               "tags": [
                 "custom code",
                 "feeds",
                 "sitemap",
-                "demo mode"
+                "demo mode",
+                "google merchant center",
+                "jpeg",
+                "gender"
               ],
               "screenshot": null,
               "children": []

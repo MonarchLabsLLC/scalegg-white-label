@@ -150,6 +150,27 @@
               "children": []
             }
           ]
+        },
+        {
+          "name": "Manage Videos and Categories with SuperPowers",
+          "slug": "superpowers-video-management",
+          "route": "/videos",
+          "nav_path": "ScalePlus ProMax SuperPowers > Video",
+          "description": "Let your connected AI agent organize categories, inspect videos, save unpublished YouTube drafts, and update draft player settings, with title and description edits only on published videos.",
+          "feature": "Through ScalePlus ProMax SuperPowers connected to your owner account, your agent can list videos and categories, create or rename categories (while protecting the default category), save unpublished YouTube drafts, and change draft details, colors, and playback settings. On published videos, only the title and description can change. Publishing, deleting, media uploads, and shared workspaces stay out of reach.",
+          "advantage": "Every change is bound to one owner account, revision-checked so stale edits fail, and reviewed by you before it saves.",
+          "benefit": "You set up drafts and keep categories tidy through your assistant without handing over full publish or delete access.",
+          "promised_land": "Which means your video library stays organized and draft-ready while you keep the final say on what goes live.",
+          "tags": [
+            "superpowers",
+            "promax",
+            "ai agent",
+            "drafts",
+            "categories",
+            "automation"
+          ],
+          "screenshot": null,
+          "children": []
         }
       ]
     },
@@ -534,6 +555,27 @@
                 "4k",
                 "adaptive",
                 "buffering"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Compact Phone Controls",
+              "slug": "compact-phone-controls",
+              "route": "/watch/:id",
+              "nav_path": "Player Controls > Phone-sized players (< 480px)",
+              "description": "Automatic compact player controls on phones and narrow embeds under 480px wide.",
+              "feature": "Below 480 pixels wide, the player switches to a smaller center play and pause button, a single-row control bar, and a semi-transparent control bar tinted with your saved primary color when your theme uses a primary-colored bar. Players 480px and wider stay unchanged.",
+              "advantage": "Controls stop wrapping onto two rows or covering the middle of a small screen.",
+              "benefit": "Mobile visitors and narrow embeds see more of your video and find playback controls easily.",
+              "promised_land": "Which means your pitch looks clean and watchable on a phone without needing a separate mobile player.",
+              "tags": [
+                "mobile",
+                "phone",
+                "compact",
+                "controls",
+                "responsive",
+                "embed"
               ],
               "screenshot": null,
               "children": []

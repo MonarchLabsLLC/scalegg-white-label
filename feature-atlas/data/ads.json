@@ -16,36 +16,42 @@
           "name": "Campaigns dashboard",
           "slug": "campaigns-dashboard",
           "nav_path": "Ads > Campaigns",
-          "description": "The Ads home screen lists each campaign, shows its progress and points to the next move.",
-          "feature": "Your home screen puts unfinished campaigns under Keep going, each showing its progress, its next step and a Continue button, while completed ones sit under Finished. If a campaign has ad sets, it appears as one card with a count of them.",
-          "advantage": "Every card names the next step, so you never need to figure out where you stopped.",
-          "benefit": "Any campaign reopens right at the point you left it.",
-          "promised_land": "Which means a campaign begun late on a Tuesday is waiting for you, untouched, on Saturday morning.",
+          "description": "Refreshed two-column lavender campaign cards with stable SVG marks, green completion checks, navy Launch kit actions, search, Needs me filter, ad set details, and a top video library.",
+          "feature": "Shows Unfinished and Finished campaigns in two-column cards with a magnifying-glass search across campaigns and ad sets, a Needs me filter, per-ad-set Details menu, Launch kit/Open/Download everything actions, a Ads top tab that always links to /ads, and a collapsible Dashboard Video Library.",
+          "advantage": "You see which campaign or ad set needs attention immediately without losing access to finished launch kits.",
+          "benefit": "Jump back into the exact urgent task, ad set, or video lesson in one click.",
+          "promised_land": "Which means managing ten campaigns feels as calm as managing one.",
           "tags": [
             "dashboard",
             "campaigns",
-            "keep going",
-            "progress"
+            "search",
+            "needs me",
+            "launch kit",
+            "cards"
           ],
           "screenshot": null,
-          "children": []
+          "children": [],
+          "route": "/ads"
         },
         {
           "name": "Name a new campaign",
           "slug": "new-campaign",
-          "nav_path": "Ads > New campaign",
-          "description": "Give the campaign a name, then pick how it gets built.",
-          "feature": "New campaign first asks for a name, then for your build style: Guide me step by step, which takes you through each step so you pick up the method, or Do it all for me.",
-          "advantage": "No setup form stands between you and the work.",
-          "benefit": "Within a minute of deciding to begin, you are already on your first ad.",
-          "promised_land": "Which means the toughest part, getting going, costs you a single click.",
+          "nav_path": "Ads > Campaigns > New campaign",
+          "description": "Start a campaign with Funnel First, Do it all for me (with customizable approval checkpoints), or Work with an agent; Walk me through this removed from new starts.",
+          "feature": "New campaign presents Funnel First and Do it all for me as the two builder starts (plus Work with an agent for chat-based planning), removes Walk me through this while keeping existing Step by Step campaigns intact, offers Explain each choice, and lets you delegate or keep individual checkpoints under Ask before key choices.",
+          "advantage": "Fewer confusing starting paths while keeping granular control over which decisions you approve.",
+          "benefit": "Pick the fastest way to launch and choose exactly where the AI pauses for you.",
+          "promised_land": "Which means you move from idea to approved campaign plan without second-guessing the setup.",
           "tags": [
             "new campaign",
-            "create",
-            "start"
+            "funnel first",
+            "do it all for me",
+            "work with an agent",
+            "approvals"
           ],
           "screenshot": null,
-          "children": []
+          "children": [],
+          "route": "/ads"
         },
         {
           "name": "Do it all for me",
@@ -153,6 +159,89 @@
           ],
           "screenshot": null,
           "children": []
+        },
+        {
+          "name": "Work with an agent",
+          "slug": "work-with-an-agent",
+          "route": "/ads",
+          "nav_path": "Ads > Campaigns > New campaign > Work with an agent",
+          "description": "Conversational campaign agent that opens directly in Help & Agent → Agent → Start a campaign to plan new campaigns in chat, attach documents, and carry approved briefs into drafts.",
+          "feature": "Opens the Help & Agent side panel directly at Agent → Start a campaign instead of a separate dialog, backed by Ads marketing skills and native ProMax actions. Choose a starter question, attach documents, compare audiences, suggest a funnel, reuse a previous campaign, save approved headlines individually, use Clear chat without losing saved campaigns or headlines (closing the panel keeps your draft on the current page), and start draft creation only after clicking Approve and build drafts.",
+          "advantage": "You think through strategy in plain conversation before spending credits to generate ads and pages.",
+          "benefit": "Get a sharper, approved campaign brief without jumping between blank forms.",
+          "promised_land": "Which means you launch with a strategist beside you instead of guessing alone.",
+          "tags": [
+            "agent",
+            "chat",
+            "brief",
+            "headlines",
+            "approve and build drafts",
+            "start a campaign",
+            "clear chat"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Dashboard Video Library",
+          "slug": "dashboard-video-library",
+          "route": "/ads",
+          "nav_path": "Ads > Campaigns > Video library",
+          "description": "Featured philosophy lesson, dashboard tour, and full walkthrough on the Ads dashboard in responsive 16:9 players up to 1500 px wide.",
+          "feature": "Highlights the Ads philosophy lesson with its thumbnail, a direct link to the full walkthrough, and the dashboard tour. Plays in centered responsive 16:9 dialogs up to 1500 px wide with room reserved for title, actions, and close controls on shorter screens. Remembers collapse state per device and hides temporarily during campaign search.",
+          "advantage": "You can read every slide and screen clearly without needing fullscreen mode.",
+          "benefit": "Learn the campaign philosophy right where you build, then tuck the library away once you know the ropes.",
+          "promised_land": "Which means training is always one click away and never in the way of your work.",
+          "tags": [
+            "video library",
+            "philosophy",
+            "tour",
+            "walkthrough",
+            "responsive player"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Funnel First Guided Builder",
+          "slug": "funnel-first-guided-builder",
+          "route": "/ads",
+          "nav_path": "Ads > Campaigns > Funnel First",
+          "description": "Choose from all 13 funnels first, follow the Next arrow across completed ingredients, and swap headline, hook, or Signature Offer independently before building.",
+          "feature": "Displays all 13 funnels upfront, reviews the campaign outcome and plan, shows completed choices above the next question with a red Next arrow and green checks, surfaces step tutorial videos, and makes headline, hook, and Signature Offer swaps independent in Quick check before creating drafts (with optional follow-up emails and safe retry recovery).",
+          "advantage": "You never lose finished choices when retrying or tweaking just one headline, hook, or offer.",
+          "benefit": "Build a complete funnel campaign faster with clear visual progress at every step.",
+          "promised_land": "Which means going from chosen funnel to ready-to-review ads feels effortless.",
+          "tags": [
+            "funnel first",
+            "13 funnels",
+            "quick check",
+            "signature offer",
+            "recovery"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Agent Emily and Apps launcher",
+          "slug": "agent-emily-apps-launcher",
+          "route": "/ads",
+          "nav_path": "Ads > Top bar > Agent Emily / Apps",
+          "description": "Shared ScalePlus Agent Emily and Apps switcher mounted beside the Campaigns | Ads switcher while preserving Help & Agent, with launcher cache refreshed to 1.11.0.",
+          "feature": "Mounts Agent Emily beside the Campaigns | Ads top-bar switcher for ScalePlus questions and Apps to jump between apps. On phones, Emily's photo and the app grid appear below the switcher. Keeps Help & Agent dedicated to campaign advice and tutorials, and loads the refreshed shared launcher script (v1.11.0).",
+          "advantage": "Ask general ScalePlus questions or switch apps right from Ads without leaving your campaign screen or mixing chats.",
+          "benefit": "Get fast cross-app help and one-click navigation while keeping campaign advice separated inside Help & Agent.",
+          "promised_land": "Which means every ScalePlus app and answer stays one click away from every ad campaign.",
+          "tags": [
+            "agent emily",
+            "apps",
+            "launcher",
+            "switcher",
+            "mobile",
+            "1.11.0"
+          ],
+          "screenshot": null,
+          "children": []
         }
       ]
     },
@@ -163,23 +252,24 @@
       "summary": "Ten steps grouped into four chapters, with optional follow-up emails on top, each carrying a green check, a clear explanation and tabs of its own.",
       "features": [
         {
-          "name": "Campaign map",
+          "name": "Campaign Overview and section navigation",
           "slug": "step-list",
-          "nav_path": "Campaign > Campaign map",
-          "description": "One map shows all ten steps in four chapters and the status of each.",
-          "feature": "Open a campaign and you arrive at its Campaign map. It shows all ten steps divided into four chapters (Who you are, Who you help, Why your way works, Your ads), the status of each, and Up next beside whichever is due. While inside a step, a thin strip says Step 6 of 10 with a dot for each.",
-          "advantage": "You can always see how much is done and how much remains.",
-          "benefit": "What to do next is never in doubt.",
-          "promised_land": "Which means the campaign gets completed rather than abandoned halfway.",
+          "nav_path": "Ads > Campaign > Overview",
+          "description": "Campaign Overview replaces the old flat map with direct links to ads, pictures, pages, emails, Decisions on the left, and a keyboard-accessible section picker.",
+          "feature": "Separates Overview from All campaigns, puts Decisions on the left, adds a keyboard-accessible section picker beside Overview showing completed checks and locked steps, links straight to saved pictures, pages, emails, and earlier decisions, and protects edits with server-side version checks and single-writer locks.",
+          "advantage": "Jump directly to any material or decision in one click instead of stepping through screens in sequence.",
+          "benefit": "Review and adjust finished campaigns confidently without overwriting earlier work.",
+          "promised_land": "Which means every piece of your campaign stays organized and one click away.",
           "tags": [
-            "campaign map",
-            "steps",
-            "progress",
-            "chapters",
-            "up next"
+            "overview",
+            "decisions",
+            "section picker",
+            "navigation",
+            "version checks"
           ],
           "screenshot": null,
-          "children": []
+          "children": [],
+          "route": "/ads"
         },
         {
           "name": "Plan your campaign, then make it",
@@ -381,6 +471,42 @@
           ],
           "screenshot": null,
           "children": []
+        },
+        {
+          "name": "Import from Campaigns or describe your business",
+          "slug": "import-from-campaigns",
+          "nav_path": "Ads > Campaign > Your Brand",
+          "description": "Reuse an existing Campaigns brand kit or choose Describe your business to create a reusable kit on the spot.",
+          "feature": "Brings over your Campaigns brand kit (colors, voice, and business details) or lets users without a kit choose Describe your business, enter a name, what they offer, and who it helps, and save a reusable kit.",
+          "advantage": "New members can start right away without leaving Ads to build a brand kit first.",
+          "benefit": "Go from zero saved brand files to ready-to-generate campaigns in under a minute.",
+          "promised_land": "Which means nothing slows down your very first ad campaign.",
+          "tags": [
+            "brand kit",
+            "describe your business",
+            "onboarding"
+          ],
+          "screenshot": null,
+          "children": [],
+          "route": "/ads"
+        },
+        {
+          "name": "Import from Brands",
+          "slug": "import-from-brands",
+          "nav_path": "Your Brand > Import from Brands",
+          "description": "Bring in a Brands brand kit, with its colors and any Ideal Client Profiles.",
+          "feature": "The Your Brand step brings in a Brands brand kit: who you help, what you sell, why you are different, your colors and any Ideal Client Profiles that came with it.",
+          "advantage": "A Brands kit answers the exact questions Ads reads.",
+          "benefit": "Your ads come out sharper because they start from a complete picture of your business.",
+          "promised_land": "Which means you describe your business once and every ad sounds like you.",
+          "tags": [
+            "brands",
+            "brand kit",
+            "import",
+            "recommended"
+          ],
+          "screenshot": null,
+          "children": []
         }
       ]
     },
@@ -526,23 +652,23 @@
           "children": []
         },
         {
-          "name": "No-Fail Offer",
+          "name": "Your Offer (Signature Offer)",
           "slug": "no-fail-offer",
-          "nav_path": "No-Fail Offer > What they get, Guarantee, Preview",
-          "description": "Assemble your offer, pick your guarantee, then review the summary.",
-          "feature": "The No-Fail Offer step assembles what the buyer gets: the promised result, everything included with its values, bonuses and the worry each one addresses, and the total value alongside your price. A live summary appears beside it, and your landing page, ads and emails all use it.",
-          "advantage": "Each type suits a different way of running a business, and the step tells you which fits whom.",
-          "benefit": "Your buyer feels safe saying yes.",
-          "promised_land": "Which means a bigger share of the people who click turn into customers.",
+          "nav_path": "Ads > Campaign > Your Offer",
+          "description": "Renamed from No-Fail Offer to Your Offer in the wizard and Signature Offer in saved results, exports, and Quick check.",
+          "feature": "Crafts what buyers get, your guarantee, and summary under the clearer Your Offer step name and Signature Offer result label across Quick check, My Ingredients, exports, tutorials, translations, and guides while keeping all existing saved identifiers intact.",
+          "advantage": "Clearer, consistent language across every screen and saved campaign without breaking older work.",
+          "benefit": "Understand your core offer instantly whether you are building a new campaign or revisiting an old one.",
+          "promised_land": "Which means your offer reads like a polished promise everywhere it appears.",
           "tags": [
-            "no-fail offer",
-            "guarantee",
-            "money-back",
-            "trial",
-            "offer"
+            "your offer",
+            "signature offer",
+            "offer",
+            "guarantee"
           ],
           "screenshot": null,
-          "children": []
+          "children": [],
+          "route": "/ads"
         },
         {
           "name": "Six ways to take the risk away",
@@ -1449,21 +1575,23 @@
       "summary": "The Help & Agent button opens a single panel with three tabs: Agent, Marketing advice and Tutorial.",
       "features": [
         {
-          "name": "Tutorial",
+          "name": "Tutorials & videos",
           "slug": "tutorial",
-          "nav_path": "Side panel > Tutorial",
-          "description": "A step-by-step guide to using Ads, with a link to each step.",
-          "feature": "The Tutorial tab walks through getting started, what each step asks of you and why it matters, using Open this step links and answers to common questions. On the campaigns page, a Watch the tutorial drawer plays the walkthrough video.",
-          "advantage": "Help sits beside your work instead of in another tab.",
-          "benefit": "You never have to wonder what comes next.",
-          "promised_land": "Which means you can complete a campaign by yourself.",
+          "nav_path": "Ads > Help & Agent > Tutorials & videos",
+          "description": "Guides, short videos, step walkthroughs, and FAQ inside Help & Agent; external Facebook launch setup moved to Launch kit.",
+          "feature": "Houses Start here, short videos, step-by-step guides (marking your current step with You're here and Open this step), and common questions without spending credits. Moves external Facebook setup out of the panel and into Launch kit.",
+          "advantage": "Video help stays focused on learning the workflow while Facebook launch steps live right beside your finished campaign assets.",
+          "benefit": "Watch step guidance free of charge and find launch instructions exactly when you are ready to launch.",
+          "promised_land": "Which means every stage of learning and launching is in the place you expect it.",
           "tags": [
-            "tutorial",
-            "help",
-            "guide"
+            "tutorials",
+            "videos",
+            "help and agent",
+            "launch kit"
           ],
           "screenshot": null,
-          "children": []
+          "children": [],
+          "route": "/ads"
         },
         {
           "name": "Marketing advice",
@@ -1486,20 +1614,23 @@
         {
           "name": "Agent",
           "slug": "agent",
-          "nav_path": "Side panel > Agent",
-          "description": "Launch your completed ads on Facebook using your own AI assistant and the SuperPowers plugin. Part of your plan.",
-          "feature": "The Agent tab walks you through launching with your own AI assistant: install the SuperPowers plugin, connect Facebook's own Ads connector, and paste a ready-made sentence for your campaign. It also shows the Facebook status of each campaign. Ads are only ever made in the campaign steps, never in chat.",
-          "advantage": "Your assistant handles the Facebook setup and checks with you before anything happens.",
-          "benefit": "You get from finished ads to ads in your account without learning Ads Manager.",
-          "promised_land": "Which means the final step, often the toughest, comes down to pasting a sentence.",
+          "nav_path": "Ads > Help & Agent > Agent",
+          "description": "Unified side panel combining marketing advice, document attachments, saved history, campaign review, headline saving, pending approvals, and Markdown replies.",
+          "feature": "Combines the former Marketing advice and Agent tabs into one Help & Agent > Agent chat. Sends the active step as context, supports up to 3 attached documents (4 MB each), saves history per campaign, lets you review existing campaigns and save suggested headlines, surfaces pending approvals, and renders safe Markdown in assistant replies while keeping user messages literal.",
+          "advantage": "One conversation remembers your advice, attached documents, and campaign decisions instead of splitting them across tabs.",
+          "benefit": "Ask strategic questions and apply approved improvements in the exact same clean, readable chat.",
+          "promised_land": "Which means your campaign partner knows what you are looking at and helps right on the spot.",
           "tags": [
             "agent",
-            "superpowers plugin",
-            "everything plan",
-            "ai assistant"
+            "help and agent",
+            "markdown",
+            "attachments",
+            "marketing advice",
+            "approvals"
           ],
           "screenshot": null,
-          "children": []
+          "children": [],
+          "route": "/ads"
         }
       ]
     },

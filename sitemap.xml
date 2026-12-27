@@ -874,6 +874,18 @@
     <loc>https://example.com/feature-atlas/campaigns/superpowers-plugin-setup/cli-authentication-tokens/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/campaigns/superpowers-plugin-setup/beast-mode-across-scalegg/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/campaigns/superpowers-plugin-setup/mail-welcome-drafts-pilot/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/campaigns/superpowers-plugin-setup/emily-background-agent/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/campaigns/superpowers-plugin-setup/promax-hosted-approval/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/campaigns/user-guide/</loc>
   </url>
   <url>
@@ -919,6 +931,18 @@
     <loc>https://example.com/feature-atlas/ads/product-switcher/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/ads/work-with-an-agent/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/ads/dashboard-video-library/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/ads/funnel-first-guided-builder/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/ads/agent-emily-apps-launcher/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/ads/step-list/</loc>
   </url>
   <url>
@@ -953,6 +977,12 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/ads/product-proof/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/ads/brand-and-product-import-from-campaigns/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/ads/brand-and-product-import-from-brands/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/ads/use-existing-profile/</loc>
@@ -1267,6 +1297,12 @@
     <loc>https://example.com/feature-atlas/pages/import-your-sites/whole-site-templates/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/pages/import-your-sites/import-campaigns-2/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/pages/import-your-sites/import-zip-html/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/pages/whole-site-publishing/</loc>
   </url>
   <url>
@@ -1402,6 +1438,9 @@
     <loc>https://example.com/feature-atlas/pages/template-libraries/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/pages/template-libraries/premium-funnels-shared-workspaces/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/pages/legacy-page-library/</loc>
   </url>
   <url>
@@ -1532,6 +1571,9 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/pages/custom-domains/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/pages/custom-domains/force-https-hsts/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/pages/export/</loc>
@@ -1754,6 +1796,9 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/store/order-details/order-custom-fields-notes/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/store/order-details/order-shipping-tracking/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/store/returns-refunds/</loc>
@@ -2194,6 +2239,9 @@
     <loc>https://example.com/feature-atlas/courses/community-feed/weekly-summary/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/courses/community-feed/delete-comments/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/courses/classroom/</loc>
   </url>
   <url>
@@ -2204,6 +2252,9 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/courses/community-calendar/add-to-calendar/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/courses/community-calendar/manage-repeating-events/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/courses/member-directory/</loc>
@@ -2324,6 +2375,9 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/courses/settings-plans/external-checkout/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/courses/settings-plans/plan-card-order-headings/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/courses/grant-access/</loc>
@@ -2665,6 +2719,18 @@
     <loc>https://example.com/feature-atlas/pay/cart-checkout/purchase-receipt/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/pay/cart-checkout/free-price-points/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/pay/cart-checkout/buyer-quantity-selector/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/pay/cart-checkout/one-click-add-on/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/pay/cart-checkout/one-click-upsells/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/pay/affiliate-portals/</loc>
   </url>
   <url>
@@ -2875,6 +2941,9 @@
     <loc>https://example.com/feature-atlas/pay/vendor-notifications/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/pay/portuguese-localization/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/pay/agent-chat/</loc>
   </url>
   <url>
@@ -2899,6 +2968,12 @@
     <loc>https://example.com/feature-atlas/pay/admin-support-ai/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/pay/scalegg-agent-agent-chat/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/pay/scalegg-agent-agent-approvals/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/mail/sign-in/</loc>
   </url>
   <url>
@@ -2918,6 +2993,9 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/mail/app-launcher/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail/app-launcher/agent-emily-launcher/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/mail/dashboard-overview/</loc>
@@ -3203,6 +3281,24 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/mail/hosted-pages/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail/mail-agent-agent-chat/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail/mail-agent-agent-approvals/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail/promax-superpowers/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail/promax-superpowers/superpowers-welcome-drafts-pilot/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail/promax-superpowers/superpowers-nine-connected-apps/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/mail/mail-reply-workspace/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/mail-reply/reply-overview-dashboard/</loc>
@@ -3616,6 +3712,9 @@
     <loc>https://example.com/feature-atlas/video/video-library/mux-status-badges/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/video/superpowers-video-management/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/video/add-youtube/</loc>
   </url>
   <url>
@@ -3668,6 +3767,9 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/video/player-controls/adaptive-quality/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/video/player-controls/compact-phone-controls/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/video/end-action/</loc>
@@ -3854,6 +3956,9 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/copy-check-reverse/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/tube-hero/website-and-document-sources/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/tube-hero/left-bar/</loc>
@@ -5209,6 +5314,12 @@
     <loc>https://example.com/feature-atlas/leadfinder/avatar-menu/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/leadfinder/scalegg-app-launcher/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/leadfinder/lead-sources-popover/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/leadfinder/agent-front-door/</loc>
   </url>
   <url>
@@ -5327,6 +5438,9 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/leadfinder/send-to-crm-mail/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/leadfinder/saved-lists-send-to-crm-mail/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/leadfinder/label-manager/</loc>
@@ -5725,6 +5839,12 @@
     <loc>https://example.com/feature-atlas/outreach-agent/user-guide/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/outreach-agent/calendarbug/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/outreach-agent/integrations-not-mail/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/crm/client-services-suite/</loc>
   </url>
   <url>
@@ -5885,6 +6005,12 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/crm/leads-from-quiz/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/crm/leads-from-quizfunnels/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/crm/leads-from-outreach-agent/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/crm/companies-list/</loc>
@@ -6119,6 +6245,9 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/calendar/unified-calendar/calendar-delete-event/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/calendar/unified-calendar/calendar-manage-booking/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/calendar/create-meeting-type/</loc>
@@ -6503,6 +6632,9 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/invoices/invoice-send-email/invoice-save-draft/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/invoices/invoice-drafts-superpowers/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/invoices/recurring-template/</loc>
@@ -7717,6 +7849,12 @@
     <loc>https://example.com/feature-atlas/brands/brand-kit-builder/kit-live-preview/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/brands/brand-kit-builder/funnel-landing-looks/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/brands/brand-kit-builder/funnel-landing-looks/funnel-look-preview-modal/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/brands/brand-kit-view/</loc>
   </url>
   <url>
@@ -8299,6 +8437,9 @@
     <loc>https://example.com/feature-atlas/terms-docs/documents-editor/documents-editor-live-embed/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/terms-docs/documents-superpowers/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/terms-docs/template-gallery/</loc>
   </url>
   <url>
@@ -8429,6 +8570,9 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/quiz/quiz-library/quiz-card-shortcuts/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/quiz/quizzes-superpowers/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/quiz/builder-stepper/</loc>
@@ -9130,6 +9274,9 @@
     <loc>https://example.com/feature-atlas/affiliate-pages/saved-landing-pages/</loc>
   </url>
   <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/superpowers-drafts/</loc>
+  </url>
+  <url>
     <loc>https://example.com/feature-atlas/affiliate-pages/tw-dashboard/</loc>
   </url>
   <url>
@@ -9212,6 +9359,63 @@
   </url>
   <url>
     <loc>https://example.com/feature-atlas/affiliate-pages/account-platform-switch/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/blog-workspace-tw-dashboard/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/blog-workspace-tw-section-generators/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/blog-workspace-tw-section-generators/tw-features/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/blog-workspace-tw-section-generators/tw-pricing/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/blog-workspace-tw-section-generators/tw-pros-cons/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/blog-workspace-tw-section-generators/tw-coupons/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/blog-workspace-tw-section-generators/tw-testimonials/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/blog-workspace-tw-section-generators/tw-faqs/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/blog-workspace-tw-section-generators/tw-reviews/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/blog-workspace-tw-section-generators/tw-introduction/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/blog-workspace-tw-section-generators/tw-conclusion/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/blog-workspace-tw-landing-page-builder/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/blog-workspace-tw-landing-page-builder/tw-lp-starting-point/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/blog-workspace-tw-landing-page-builder/tw-lp-arrange-sections/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/blog-workspace-tw-landing-page-builder/tw-lp-save-template/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/blog-workspace-tw-landing-page-builder/tw-lp-content/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/blog-workspace-tw-landing-page-builder/tw-lp-preview-export/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/blog-workspace-tw-saved-pages/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/feature-atlas/affiliate-pages/blog-workspace-tw-brand-directory/</loc>
   </url>
   <url>
     <loc>https://example.com/feature-atlas/testing/scale-plus-sign-on/</loc>

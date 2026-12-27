@@ -562,6 +562,26 @@
               ],
               "screenshot": null,
               "children": []
+            },
+            {
+              "name": "Delete Comments from Feed and Post Page",
+              "slug": "delete-comments",
+              "route": "/community/[slug]/feed",
+              "nav_path": "Community > Post > Comment menu > Delete",
+              "description": "Comment authors and active community owners, admins, or moderators can delete comments directly from the community feed as well as the full post page.",
+              "feature": "Each eligible comment shows Delete in its three-dot menu. Selecting it opens a Delete this comment? confirmation dialog that warns when replies will also be removed, shows deletion progress, and immediately updates the thread and reply count. Server-side authorization enforces active membership and blocks unauthorized callers.",
+              "advantage": "Members fix typos and moderators remove off-topic replies right from the feed without leaving the conversation.",
+              "benefit": "Cleaner discussions and faster moderation across every community post.",
+              "promised_land": "Which means keeping your feed welcoming takes one tap instead of hunting down every stray reply.",
+              "tags": [
+                "comments",
+                "delete",
+                "moderation",
+                "community feed",
+                "replies"
+              ],
+              "screenshot": null,
+              "children": []
             }
           ]
         },
@@ -644,6 +664,28 @@
                 "google calendar",
                 "ics",
                 "reminder"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Edit and Delete Repeating Events",
+              "slug": "manage-repeating-events",
+              "route": "/community/[slug]/calendar",
+              "nav_path": "Community > Calendar > Repeating event > Edit / Delete",
+              "description": "Edit or delete a single occurrence, this and following occurrences, or every occurrence in a repeating community event series, including previously created recurring events.",
+              "feature": "Repeating event cards display a Repeating badge. When creators or admins edit or delete a repeating event, a scope selector offers This event only, This and following events, or All events in series (with the total occurrence count). Changing the date on a series edit shifts matching occurrences by the same number of days, while keeping the current date preserves scheduled dates. RSVPs for removed occurrences are deleted alongside the event.",
+              "advantage": "Update a rescheduled weekly call or cancel remaining sessions in one action instead of editing every date separately.",
+              "benefit": "Your community calendar stays accurate with a fraction of the admin work.",
+              "promised_land": "Which means moving your weekly coaching call takes ten seconds instead of ten minutes of tedious cleanup.",
+              "tags": [
+                "calendar",
+                "events",
+                "repeating",
+                "recurring",
+                "series",
+                "edit event",
+                "delete event"
               ],
               "screenshot": null,
               "children": []
@@ -990,15 +1032,17 @@
           "slug": "course-page",
           "route": "/courses/[courseId]",
           "nav_path": "My Courses > Course",
-          "description": "A course overview showing curriculum, instructor, FAQ, awards, and favorites.",
-          "feature": "Buyers see what they will get before they enroll.",
-          "advantage": "Expectations are clear.",
-          "benefit": "Enrollments come with more confidence.",
-          "promised_land": "Which means students begin the course already convinced it will work.",
+          "description": "Course overview with curriculum, instructor, FAQ, awards, favorites, and an above-the-curriculum Enroll button on phones.",
+          "feature": "Buyers see what they get before enrolling. On phones and smaller screens, visitors who can enroll directly (free or built-in Courses checkout) see the Enroll Now or Enroll Now - Free button right under the course stats above the locked curriculum, paired with Enroll to unlock every lesson.",
+          "advantage": "Clear expectations and an immediately visible Enroll button on mobile without scrolling past every locked module.",
+          "benefit": "More confident enrollments from links and QR codes opened on phones.",
+          "promised_land": "Which means students start the course right away instead of bouncing before they find the Enroll button.",
           "tags": [
             "course page",
             "curriculum",
-            "faq"
+            "faq",
+            "mobile",
+            "enroll"
           ],
           "screenshot": null,
           "children": []
@@ -1470,6 +1514,28 @@
                 "webhook",
                 "plans",
                 "access"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Plan Card Order and Headings",
+              "slug": "plan-card-order-headings",
+              "route": "/community/[slug]/settings",
+              "nav_path": "Settings > Plans > Plan > Included > Order on the plan card",
+              "description": "Arrange included courses and custom features in one custom order on membership plan cards and add section headings such as Core programmes, Bonuses, or Support.",
+              "feature": "Inside the plan editor's Included tab, Order on the plan card lists every ticked course and custom feature together with Move up and Move down arrow buttons. Owners can add heading rows (up to 120 characters), rename them inline, reposition them, or remove them, and choose Use default order to reset to courses first, then features. Empty headings stay hidden from buyers, removed courses or features are skipped, and newly added items append at the end. Both plan cards and promotional pages follow this order, while member course access stays strictly tied to ticked courses.",
+              "advantage": "Present your flagship courses first and separate bonuses or support items cleanly instead of showing courses in creation order.",
+              "benefit": "Clearer, higher-converting membership plan cards and promotional pages.",
+              "promised_land": "Which means buyers immediately see your main offer at the top, not buried beneath a bonus course.",
+              "tags": [
+                "plans",
+                "plan card",
+                "order",
+                "headings",
+                "included courses",
+                "features",
+                "promotional page"
               ],
               "screenshot": null,
               "children": []
@@ -2508,17 +2574,20 @@
         {
           "name": "Legacy Platform Import",
           "slug": "legacy-import",
-          "route": "/community/[slug]/settings",
-          "nav_path": "Settings > Legacy platform",
-          "description": "Link your legacy platform account, import its membership courses, match its checkout products to courses, and fix imports.",
-          "feature": "Move legacy courses and their buyers across, and access is granted automatically.",
-          "advantage": "A guided migration in place of a rebuild.",
-          "benefit": "Nothing has to be rebuilt by hand.",
-          "promised_land": "Which means courses you have already made are open to students once more.",
+          "route": "/settings?tab=integrations",
+          "nav_path": "Settings > Integrations / Community > Settings > Legacy platform",
+          "description": "Connect your legacy platform account from account Settings > Integrations (no community needed) or Community Settings > Legacy platform to sync and import membership courses, map checkout products to courses, and repair imports.",
+          "feature": "Creators can connect their legacy platform account right from account Settings > Integrations, click Sync Courses to refresh available courses, and click Import Courses to copy modules, lessons, videos, and files straight into the Course Library without creating a community first. Importing copies course content only, leaving source courses, members, and progress untouched. Community Settings > Legacy platform continues to support importing directly into a community, mapping checkout products to courses, and repairing older imports.",
+          "advantage": "Migrate existing courses into your Course Library immediately, even before setting up a community.",
+          "benefit": "Guided migration without rebuilding lessons by hand or creating a placeholder community.",
+          "promised_land": "Which means courses you already made are ready to review and publish in minutes, with or without a community.",
           "tags": [
             "import",
             "migration",
-            "legacy courses"
+            "legacy courses",
+            "integrations",
+            "course library",
+            "sync courses"
           ],
           "screenshot": null,
           "children": []

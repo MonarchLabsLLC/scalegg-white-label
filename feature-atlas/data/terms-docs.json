@@ -537,6 +537,28 @@
               "children": []
             }
           ]
+        },
+        {
+          "name": "Drafts with SuperPowers",
+          "slug": "documents-superpowers",
+          "route": "/documents",
+          "nav_path": "SuperPowers > Personal Terms Docs > Documents",
+          "description": "Use SuperPowers to list your documents and business profiles, read an owned document, or create and update private document drafts inside your personal Terms Docs workspace.",
+          "feature": "Signed first-party SuperPowers actions let you discover your personal Terms Docs workspace, list documents and business profiles, read an owned document, create a private draft (optionally linked to one of your business profiles), and apply approved title or full-text updates to drafts with revision conflict checks.",
+          "advantage": "Review the title and full replacement text before approving any change, while published documents stay read-only in SuperPowers and cannot be overwritten.",
+          "benefit": "Draft and refine legal pages from SuperPowers without risking live embedded policies or accidentally firing downstream saved-document automations.",
+          "promised_land": "Which means you can get new policy drafts prepared and updated faster while keeping full control over what gets published to your websites.",
+          "tags": [
+            "superpowers",
+            "promax",
+            "drafts",
+            "documents",
+            "business profiles",
+            "approval",
+            "private"
+          ],
+          "screenshot": null,
+          "children": []
         }
       ]
     },

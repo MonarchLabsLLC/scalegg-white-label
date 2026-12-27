@@ -358,6 +358,32 @@
               ],
               "screenshot": null,
               "children": []
+            },
+            {
+              "name": "Edit, reschedule, and cancel booked meetings",
+              "slug": "calendar-manage-booking",
+              "route": "/calendar",
+              "nav_path": "Sidebar > Calendar > Booked Meeting > Edit / Reschedule or Cancel / Delete",
+              "description": "Click any Calendar booking on your Calendar—even when shown from Google Calendar, Outlook, Apple Calendar, or CalDAV—to reschedule it, edit guest details and notes, or cancel and delete it while keeping connected calendars in sync.",
+              "feature": "Edit / Reschedule opens Reschedule Meeting to update Start Date & Time (End Date & Time updates automatically from the meeting duration), guest Name and Email, Status (Confirmed or Pending), Message, and Meeting Notes. Cancel / Delete lets you choose Keep Meeting, Cancel Meeting, or Cancel & Delete (or Delete Meeting when already cancelled). Updates, cancellations, and deletions sync to connected calendars, and confirmed bookings whose external event is deleted are reconciled as cancelled.",
+              "advantage": "Manage booked meetings directly from your calendar grid instead of switching to Booked Meetings or each external calendar app.",
+              "benefit": "Every calendar stays accurate automatically with fewer missed updates or stale holds.",
+              "promised_land": "Which means moving or cancelling a call takes seconds from whichever view you are already looking at, and every connected calendar stays in step.",
+              "tags": [
+                "calendar",
+                "reschedule",
+                "edit",
+                "cancel",
+                "delete",
+                "sync",
+                "google calendar",
+                "outlook",
+                "apple calendar",
+                "caldav",
+                "reconcile"
+              ],
+              "screenshot": null,
+              "children": []
             }
           ]
         }
@@ -715,7 +741,7 @@
               "name": "Edit and Delete",
               "slug": "edit-delete-meeting-type",
               "route": "/scheduling",
-              "nav_path": "Meeting Types > \u22ef > Edit / Copy Link / Delete",
+              "nav_path": "Meeting Types > ⋯ > Edit / Copy Link / Delete",
               "description": "Edit settings (the link is unchanged) or delete a meeting type.",
               "feature": "Changes never invalidate links you have already sent.",
               "advantage": "Refine offers whenever you like.",
@@ -993,7 +1019,7 @@
           "feature": "Everything about a call sits in one window, including the place it was booked from.",
           "advantage": "Go in ready.",
           "benefit": "You avoid a last-minute scramble.",
-          "promised_land": "Which means you can open each call with 'I saw you mentioned\u2026' rather than 'so what brings you here?'",
+          "promised_land": "Which means you can open each call with 'I saw you mentioned…' rather than 'so what brings you here?'",
           "tags": [
             "details",
             "notes",
@@ -1192,7 +1218,7 @@
               "name": "Templates and copy shortcuts",
               "slug": "availability-templates",
               "route": "/availability",
-              "nav_path": "Availability > Copy Mon \u2192 All Weekdays / Templates",
+              "nav_path": "Availability > Copy Mon → All Weekdays / Templates",
               "description": "Copy Monday to every weekday; templates for 9-5 Weekdays, Weekends Only, and Clear All, each with confirmation.",
               "feature": "Fill out a full week in a single click.",
               "advantage": "Setup done within seconds.",

@@ -942,6 +942,29 @@
             "url_hint": "/user/landing-pages"
           },
           "children": []
+        },
+        {
+          "name": "SuperPowers Personal Workspace & Drafts",
+          "slug": "superpowers-drafts",
+          "route": "/user/landing-pages",
+          "nav_path": "SuperPowers > Personal Affiliate Pages > Landing Pages",
+          "description": "Signed first-party SuperPowers integration for personal Affiliate Pages workspaces (requires ProMax and an active paid Affiliate Pages subscription linked to your CRM Platform login; guest workspaces are excluded). List owned brand and page metadata without exposing private content, and — when draft creation is enabled — save new unpublished, HTML-escaped plain-text landing page drafts inside an owned brand for review in My Saved Landing Pages.",
+          "feature": "Signed HS256 SuperPowers actions let eligible members list their personal brand IDs (with creation dates and primary flag), list page IDs and publication status for an owned brand, and create new unpublished plain-text drafts (unique name up to 120 chars without angle brackets or line breaks, headline up to 180 chars, body up to 4,000 chars).",
+          "advantage": "Private details stay private on reads (no brand names, affiliate links, knowledge sources, or page content returned), drafts are insert-only with safe idempotent replay and automatic HTML escaping, and existing or published pages are never modified or published by the agent.",
+          "benefit": "Capture new landing page drafts straight from SuperPowers into your own brand without risking live pages or exposing private research.",
+          "promised_land": "Which means you can spin up review drafts wherever you already work in SuperPowers and keep full editorial control in My Saved Landing Pages.",
+          "tags": [
+            "superpowers",
+            "promax",
+            "drafts",
+            "personal workspace",
+            "landing pages",
+            "brands",
+            "unpublished",
+            "idempotent"
+          ],
+          "screenshot": null,
+          "children": []
         }
       ]
     },
@@ -1484,6 +1507,371 @@
           "tags": [
             "workspace",
             "switch"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Blog Workspace",
+      "slug": "blog-workspace",
+      "nav_path": "Dashboard switcher > Blog",
+      "summary": "A second workspace that builds ready-styled HTML for Blog pages, using the same brands and Knowledge Base: its own dashboard, 9 generators, landing-page builder, and saved pages.",
+      "features": [
+        {
+          "name": "Blog Dashboard",
+          "slug": "tw-dashboard",
+          "route": "/brand-pages",
+          "nav_path": "Blog > Sidebar > Dashboard",
+          "description": "Quick actions and a card for each Blog generator.",
+          "feature": "A home screen tuned for Blog output.",
+          "advantage": "Everything for Blog pages in one place.",
+          "benefit": "No mixing up WordPress and Blog output.",
+          "promised_land": "Which means the HTML you paste always fits the site you are building.",
+          "tags": [
+            "blog",
+            "dashboard"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Blog Section Generators",
+          "slug": "tw-section-generators",
+          "route": "/brand-pages/{generator}",
+          "nav_path": "Blog > Sidebar > Section Templates",
+          "description": "Nine generators: hover a template to preview, Generate with AI, describe what you want, then Copy Code.",
+          "feature": "Hover previews and click-to-copy make the loop very fast.",
+          "advantage": "Works with or without a trained brand; uses brand knowledge when available.",
+          "benefit": "Sections for Blog pages in seconds.",
+          "promised_land": "Which means Blog users get the same speed without adapting WordPress code.",
+          "tags": [
+            "blog",
+            "tailwind",
+            "generators"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Template hover preview grid is visual.",
+            "data_needed": "Template gallery with hover preview; one generated section.",
+            "url_hint": "/brand-pages/features"
+          },
+          "children": [
+            {
+              "name": "Features",
+              "slug": "tw-features",
+              "route": "/brand-pages/features",
+              "nav_path": "Blog > Sidebar > Section Templates > Features",
+              "description": "Ready-styled Features section for a Blog page.",
+              "feature": "A Features generator that outputs ready-styled HTML for Blog.",
+              "advantage": "Same brand research, styled for Blog instead of WordPress.",
+              "benefit": "You get a Features section that drops cleanly into a Blog page.",
+              "promised_land": "Which means your Blog pages get the same research-backed sections without any restyling.",
+              "tags": [
+                "blog",
+                "tailwind",
+                "features"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Pricing",
+              "slug": "tw-pricing",
+              "route": "/brand-pages/pricing",
+              "nav_path": "Blog > Sidebar > Section Templates > Pricing",
+              "description": "Ready-styled Pricing section for a Blog page.",
+              "feature": "A Pricing generator that outputs ready-styled HTML for Blog.",
+              "advantage": "Same brand research, styled for Blog instead of WordPress.",
+              "benefit": "You get a Pricing section that drops cleanly into a Blog page.",
+              "promised_land": "Which means your Blog pages get the same research-backed sections without any restyling.",
+              "tags": [
+                "blog",
+                "tailwind",
+                "pricing"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Pros & Cons",
+              "slug": "tw-pros-cons",
+              "route": "/brand-pages/pros-cons",
+              "nav_path": "Blog > Sidebar > Section Templates > Pros & Cons",
+              "description": "Ready-styled Pros & Cons section for a Blog page.",
+              "feature": "A Pros & Cons generator that outputs ready-styled HTML for Blog.",
+              "advantage": "Same brand research, styled for Blog instead of WordPress.",
+              "benefit": "You get a Pros & Cons section that drops cleanly into a Blog page.",
+              "promised_land": "Which means your Blog pages get the same research-backed sections without any restyling.",
+              "tags": [
+                "blog",
+                "tailwind",
+                "pros & cons"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Coupons Block",
+              "slug": "tw-coupons",
+              "route": "/brand-pages/coupons",
+              "nav_path": "Blog > Sidebar > Section Templates > Coupons Block",
+              "description": "Ready-styled Coupons Block section for a Blog page.",
+              "feature": "A Coupons Block generator that outputs ready-styled HTML for Blog.",
+              "advantage": "Same brand research, styled for Blog instead of WordPress.",
+              "benefit": "You get a Coupons Block section that drops cleanly into a Blog page.",
+              "promised_land": "Which means your Blog pages get the same research-backed sections without any restyling.",
+              "tags": [
+                "blog",
+                "tailwind",
+                "coupons block"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Testimonials",
+              "slug": "tw-testimonials",
+              "route": "/brand-pages/testimonials",
+              "nav_path": "Blog > Sidebar > Section Templates > Testimonials",
+              "description": "Ready-styled Testimonials section for a Blog page.",
+              "feature": "A Testimonials generator that outputs ready-styled HTML for Blog.",
+              "advantage": "Same brand research, styled for Blog instead of WordPress.",
+              "benefit": "You get a Testimonials section that drops cleanly into a Blog page.",
+              "promised_land": "Which means your Blog pages get the same research-backed sections without any restyling.",
+              "tags": [
+                "blog",
+                "tailwind",
+                "testimonials"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "FAQ",
+              "slug": "tw-faqs",
+              "route": "/brand-pages/faqs",
+              "nav_path": "Blog > Sidebar > Section Templates > FAQ",
+              "description": "Ready-styled FAQ section for a Blog page.",
+              "feature": "A FAQ generator that outputs ready-styled HTML for Blog.",
+              "advantage": "Same brand research, styled for Blog instead of WordPress.",
+              "benefit": "You get a FAQ section that drops cleanly into a Blog page.",
+              "promised_land": "Which means your Blog pages get the same research-backed sections without any restyling.",
+              "tags": [
+                "blog",
+                "tailwind",
+                "faq"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Reviews",
+              "slug": "tw-reviews",
+              "route": "/brand-pages/reviews",
+              "nav_path": "Blog > Sidebar > Section Templates > Reviews",
+              "description": "Ready-styled Reviews section for a Blog page.",
+              "feature": "A Reviews generator that outputs ready-styled HTML for Blog.",
+              "advantage": "Same brand research, styled for Blog instead of WordPress.",
+              "benefit": "You get a Reviews section that drops cleanly into a Blog page.",
+              "promised_land": "Which means your Blog pages get the same research-backed sections without any restyling.",
+              "tags": [
+                "blog",
+                "tailwind",
+                "reviews"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Introduction",
+              "slug": "tw-introduction",
+              "route": "/brand-pages/introduction",
+              "nav_path": "Blog > Sidebar > Section Templates > Introduction",
+              "description": "Ready-styled Introduction section for a Blog page.",
+              "feature": "An Introduction generator that outputs ready-styled HTML for Blog.",
+              "advantage": "Same brand research, styled for Blog instead of WordPress.",
+              "benefit": "You get a Introduction section that drops cleanly into a Blog page.",
+              "promised_land": "Which means your Blog pages get the same research-backed sections without any restyling.",
+              "tags": [
+                "blog",
+                "tailwind",
+                "introduction"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Conclusion",
+              "slug": "tw-conclusion",
+              "route": "/brand-pages/conclusion",
+              "nav_path": "Blog > Sidebar > Section Templates > Conclusion",
+              "description": "Ready-styled Conclusion section for a Blog page.",
+              "feature": "A Conclusion generator that outputs ready-styled HTML for Blog.",
+              "advantage": "Same brand research, styled for Blog instead of WordPress.",
+              "benefit": "You get a Conclusion section that drops cleanly into a Blog page.",
+              "promised_land": "Which means your Blog pages get the same research-backed sections without any restyling.",
+              "tags": [
+                "blog",
+                "tailwind",
+                "conclusion"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Blog Landing Page Builder",
+          "slug": "tw-landing-page-builder",
+          "route": "/brand-pages/landing-page",
+          "nav_path": "Blog > Sidebar > Landing Pages > Create Landing Page",
+          "description": "Four steps: Templates, Name & Brand, Content, Preview.",
+          "feature": "Build a page from individual section templates, drag them into order, and save the layout as your own template.",
+          "advantage": "Reuse your best page structure on every new offer.",
+          "benefit": "Full Blog pages with a reusable layout.",
+          "promised_land": "Which means your winning page structure becomes a system you can repeat for every new product.",
+          "tags": [
+            "blog",
+            "landing page",
+            "builder",
+            "templates"
+          ],
+          "screenshot": {
+            "priority": 1,
+            "why": "Drag-and-drop section builder with progress bar and preview.",
+            "data_needed": "Trained brand, 6 sections selected, several generated, progress bar visible.",
+            "url_hint": "/brand-pages/landing-page"
+          },
+          "children": [
+            {
+              "name": "Choose a Starting Point",
+              "slug": "tw-lp-starting-point",
+              "route": "/brand-pages/landing-page",
+              "nav_path": "Create Landing Page > Templates",
+              "description": "Load Template (a saved layout) or Start from Scratch.",
+              "feature": "Start from your own proven layout.",
+              "advantage": "Skip rebuilding the structure every time.",
+              "benefit": "Faster pages that follow your best format.",
+              "promised_land": "Which means page ten takes a fraction of the effort page one did.",
+              "tags": [
+                "load template",
+                "scratch"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Add and Arrange Section Templates",
+              "slug": "tw-lp-arrange-sections",
+              "route": "/brand-pages/landing-page",
+              "nav_path": "Create Landing Page > Templates > Add Section Templates",
+              "description": "Pick sections, drag them into order, preview or remove each one.",
+              "feature": "Visual control over the page structure.",
+              "advantage": "Page flow set in seconds.",
+              "benefit": "Pages built your way.",
+              "promised_land": "Which means the page reads the way you would sell it in person.",
+              "tags": [
+                "drag and drop",
+                "sections"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Save Template",
+              "slug": "tw-lp-save-template",
+              "route": "/brand-pages/landing-page",
+              "nav_path": "Create Landing Page > Templates > Save Template",
+              "description": "Save the current layout as a reusable page template.",
+              "feature": "Turn a layout into a one-click starting point.",
+              "advantage": "Reuse structures that work.",
+              "benefit": "Consistent pages across offers.",
+              "promised_land": "Which means your site has one strong look instead of a patchwork.",
+              "tags": [
+                "save template",
+                "reuse"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Content Generation",
+              "slug": "tw-lp-content",
+              "route": "/brand-pages/landing-page",
+              "nav_path": "Create Landing Page > Content",
+              "description": "Generate All with AI, or Configure one section with instructions; Clear to discard; progress bar shows AI Working / Generated.",
+              "feature": "Bulk or section-by-section, with live progress.",
+              "advantage": "Draft the whole page or perfect one part.",
+              "benefit": "Speed and control together.",
+              "promised_land": "Which means you never have to pick between fast and good.",
+              "tags": [
+                "generate all",
+                "progress",
+                "configure"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Save and Preview / Copy to Blog",
+              "slug": "tw-lp-preview-export",
+              "route": "/brand-pages/landing-page",
+              "nav_path": "Create Landing Page > Preview",
+              "description": "Save and Preview, then Copy Code and Head to Blog, or Create Another Page.",
+              "feature": "Saved page plus copy-and-go export.",
+              "advantage": "Paste the finished page into a Blog post right away.",
+              "benefit": "Page done, saved, and on its way to your site.",
+              "promised_land": "Which means the gap between 'finished' and 'live' is one paste.",
+              "tags": [
+                "export",
+                "copy",
+                "preview"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Saved Blog Pages",
+          "slug": "tw-saved-pages",
+          "route": "/brand-pages/tw-compiled-pages",
+          "nav_path": "Blog > Sidebar > Landing Pages > My Saved Landing Pages",
+          "description": "Name, brand, date, and size; Filter by Brand; View; Copy HTML; Delete one or many.",
+          "feature": "Filter by brand and bulk delete keep a big library tidy.",
+          "advantage": "Find and re-copy any Blog page fast.",
+          "benefit": "Your pages stay organized as you scale.",
+          "promised_land": "Which means a library of fifty pages feels as easy to manage as five.",
+          "tags": [
+            "saved pages",
+            "filter",
+            "bulk delete",
+            "copy html"
+          ],
+          "screenshot": {
+            "priority": 3,
+            "why": "List view with filter.",
+            "data_needed": "Several saved Blog pages across brands.",
+            "url_hint": "/brand-pages/tw-compiled-pages"
+          },
+          "children": []
+        },
+        {
+          "name": "Blog Brand Directory and Knowledge Base",
+          "slug": "tw-brand-directory",
+          "route": "/brand-pages/brand-directory",
+          "nav_path": "Blog > Sidebar > Brand Directory",
+          "description": "The same brands and research, reached from the Blog workspace.",
+          "feature": "Shared brands across both workspaces.",
+          "advantage": "Train a brand once, use it in either workspace.",
+          "benefit": "No duplicate setup.",
+          "promised_land": "Which means switching platforms costs you nothing.",
+          "tags": [
+            "brands",
+            "shared",
+            "blog"
           ],
           "screenshot": null,
           "children": []

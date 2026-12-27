@@ -266,25 +266,21 @@
               "slug": "task-catalog",
               "route": "/create-campaign",
               "nav_path": "Dashboard > New Campaign > Campaign Wizard > Step 1 Select Work",
-              "description": "Two tabs: Choose Funnel Type covers complete funnels, and Choose Tasks covers single items like emails, ads, copy, and custom tasks.",
-              "feature": "A catalog of funnel types and marketing tasks split across tabs, with a live summary in a sidebar.",
-              "advantage": "You pick deliverables off a menu and skip writing prompts from nothing.",
-              "benefit": "A whole campaign's worth of work gets ordered within minutes.",
-              "promised_land": "Which means you no longer stare at an empty prompt box unsure what to request.",
+              "description": "Two tabs with funnels grouped into six goal sections, unified search across funnels and tasks, plain outcome-focused task descriptions, and refreshed Live Webinar and High Ticket illustrations.",
+              "feature": "Step 1 organizes all 23 funnels into six goal groups (Get leads, Book calls, Make sales, Launch something new, Run a webinar or event, and Grow through other people), searches funnels, task categories, and individual tasks together, explains plainly what each task produces, refreshes the Live Webinar and High Ticket illustrations, and prompts you to pick at least one item before Save & Continue advances.",
+              "advantage": "You find the right funnel or deliverable by goal instead of scanning a flat 23-item list or switching tabs to search.",
+              "benefit": "You start campaigns faster and never move into Step 2 with an empty selection by mistake.",
+              "promised_land": "Which means choosing your whole campaign takes seconds instead of hunting through menus.",
               "tags": [
                 "catalog",
                 "tasks",
                 "funnels",
-                "emails",
-                "ads",
-                "copywriting"
+                "grouped by goal",
+                "search",
+                "live webinar",
+                "high ticket"
               ],
-              "screenshot": {
-                "priority": 1,
-                "why": "Colorful tile grid of funnel types and task categories.",
-                "data_needed": "Funnels tab with 3-4 tiles selected and the summary sidebar listing picked pages.",
-                "url_hint": "/create-campaign"
-              },
+              "screenshot": null,
               "children": [
                 {
                   "name": "Funnel Types and Page Picker",
@@ -2330,6 +2326,93 @@
                 "cli",
                 "token",
                 "auth"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Beast Mode Across The CRM Platform",
+              "slug": "beast-mode-across-scaleplus",
+              "route": "/settings?tab=superpowers",
+              "nav_path": "Dashboard > Settings > Superpowers > Beast Mode",
+              "description": "Reviewed cross-app execution through SuperPowers 0.4.0 and 0.4.1 with native approvals, single-use receipts, connected automation apps, a dedicated Leads Outreach toolset, and draft actions for four workspace apps.",
+              "feature": "Pins 455 reviewed MCP descriptors across 36 groups with guided plans, native human approvals, and single-use receipts. Adds Outreach (now split into its own dedicated /mcp/leadsoutreach toolset separate from /mcp/engage, selected automatically by SuperPowers), Affiliate Pages, nine connected automation apps bound to 39 signed Mail projections (Imager, High Ticket Offers, Terms Docs, Creator Studio, ScaleGPT, Funnel Mapping, Quiz, Invoicer, Video), 32 dashboard web product names, six local Video Studio workspace guides, and 26 direct native operations across Quiz, Terms Docs, Invoicer, and Video (11 draft/write actions requiring live entitlement, an approval form, and duplicate protection).",
+              "advantage": "Your desktop AI assistant follows reviewed schemas and waits for your explicit approval before every write or draft.",
+              "benefit": "Work safely across your whole The CRM Platform suite from one connection without risking accidental sends or edits.",
+              "promised_land": "Which means one trusted assistant can coordinate campaigns, drafts, and checks across every connected app you own.",
+              "tags": [
+                "superpowers",
+                "beast mode",
+                "quizfunnels",
+                "tosdocs",
+                "invoicer",
+                "video",
+                "affiliatepages",
+                "outreach",
+                "video studio"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Mail Welcome Drafts Pilot",
+              "slug": "mail-welcome-drafts-pilot",
+              "route": "/settings?tab=superpowers",
+              "nav_path": "Dashboard > Settings > Superpowers > Mail Welcome Pilot",
+              "description": "Opt-in SuperPowers 0.3.8 beta that explains, plans, and creates two linked inactive drafts for a three-email tag-triggered Mail welcome series.",
+              "feature": "Uses dedicated router discovery, planning, and creation steps against an exact workspace and tag grant (including the signed loopback bridge when configured). Saves one three-email sequence (0, 1, and 1 day waits) and one tag-triggered automation together as inactive drafts with zero sending or enrollment.",
+              "advantage": "Every prerequisite—workspace, tag, and sender readiness—is verified with a 10-minute plan before any draft is saved.",
+              "benefit": "Launch a complete welcome automation draft in one controlled step while leaving activation entirely in your hands.",
+              "promised_land": "Which means a new tag-triggered welcome flow is ready to review in minutes without touching live contacts.",
+              "tags": [
+                "superpowers",
+                "mail",
+                "welcome drafts",
+                "beast mode",
+                "pilot"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Emily Background Partner",
+              "slug": "emily-background-agent",
+              "route": "/settings?tab=superpowers",
+              "nav_path": "Dashboard > Settings > Superpowers > Emily",
+              "description": "Run Emily asynchronously as a background SuperPowers agent with encrypted job tracking, per-action approvals, private text attachments, and marketing consultations.",
+              "feature": "Connects through a signed dashboard-only gateway with encrypted job status and results, workspace checks, reviewable per-action approval cards, private text file downloads, Mike Filsaime Expert marketing consultations, a 10x Emily model credit charge, and stricter approval requirements on ten reconciled Ads tool definitions.",
+              "advantage": "Long tasks continue in the background while every change, draft, export, or file save pauses for your explicit review card.",
+              "benefit": "Get strategy guidance and safe multi-step help across your apps without keeping a chat locked or guessing what changed.",
+              "promised_land": "Which means Emily handles the heavy lifting quietly while you stay the final yes on every action.",
+              "tags": [
+                "emily",
+                "superpowers",
+                "background agent",
+                "approvals",
+                "click ads"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "ProMax Hosted Approval Page",
+              "slug": "promax-hosted-approval",
+              "route": "/promax/approve",
+              "nav_path": "Superpowers > AI Tool Approval Link (/promax/approve?ticket=...)",
+              "description": "Signed-in browser approval page for ProMax Beast Mode actions when an AI tool cannot show an inline MCP approval form or a prompt times out after 45 seconds. Displays the app name, tool name, warning banner, scope tags, sanitized request preview, expiration time, Approve once (with optional single-use approval token), and Decline controls for the account owner.",
+              "feature": "A dedicated browser page where the account owner reviews and approves or declines a pending ProMax Beast Mode action one time, with an optional single-use approval token when inline MCP approval forms are unavailable or time out.",
+              "advantage": "Inline MCP approval prompts stay attached to the active tool call with a 45-second timeout, and if a client cannot complete the form inline, the hosted fallback keeps every write bound to the exact plan digest and restricted to the account owner.",
+              "benefit": "You can still safely approve cross-app ProMax actions from AI tools that lack inline approval forms, without hanging sessions or skipping review.",
+              "promised_land": "Which means your AI assistant never gets stuck waiting on a broken prompt, and nothing changes, publishes, or spends credits until you review the exact request and click Approve once.",
+              "tags": [
+                "superpowers",
+                "promax",
+                "beast mode",
+                "approval",
+                "mcp",
+                "elicitation",
+                "hosted fallback",
+                "security"
               ],
               "screenshot": null,
               "children": []

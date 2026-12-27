@@ -2243,15 +2243,18 @@
           "slug": "suite-agent",
           "route": "/settings/team/agent",
           "nav_path": "Settings > Team > Suite agent",
-          "description": "Whatever a person can do here, the suite's AI agent can do too, through the approve-first pattern the CRM uses.",
-          "feature": "The suite's AI agent can do in Outreach Agent whatever a person can, using the same approve-first pattern as CRM. It never approves for you without a visible proposal.",
-          "advantage": "You can run outreach just by asking, while still approving each change that matters to you.",
-          "benefit": "Direct your outreach by asking The CRM Platform agent.",
-          "promised_land": "Which means outreach fits the way you already work with AI.",
+          "description": "Ask The CRM Platform suite agent through ScalePlus ProMax SuperPowers about one Outreach workspace and let it prepare approve-first proposals.",
+          "feature": "Through ScalePlus ProMax SuperPowers (separate from CRM and Lead Finder), you can list your Leads Outreach workspaces, ask read-only questions about a named workspace, and prepare changes such as pausing sending, stopping a sequence, adding leads, adding do-not-contact entries, or handing a lead to CRM. Every request requires live your plan entitlement bound to your signed account and an active seat in the selected workspace; unknown workspaces are rejected. Proposals wait 30 minutes for approval in Settings > Team > Suite agent, and the agent never approves, edits, or sends Outbox emails.",
+          "advantage": "Workspace-scoped reads and live entitlement verification keep multi-workspace teams isolated, and every proposed change stays reviewable before anything changes.",
+          "benefit": "Check outreach status and prepare safe changes from your AI tool without mixing up Leads Outreach and CRM.",
+          "promised_land": "Which means you can steer the right workspace through SuperPowers while keeping every send and final decision in your hands.",
           "tags": [
             "ai agent",
             "suite",
-            "approvals"
+            "superpowers",
+            "scaleplus promax",
+            "approvals",
+            "workspaces"
           ],
           "screenshot": null,
           "children": []
@@ -2326,6 +2329,43 @@
             "help",
             "user guide",
             "documentation"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Calendar booking",
+          "slug": "calendarbug",
+          "route": "/company",
+          "nav_path": "Your company > Sender identity",
+          "description": "Pick your booking link from your Calendar meeting types; a booked meeting stops the sequence and hands the lead to the CRM.",
+          "feature": "Choose one of your Calendar meeting types as your booking link. When a lead books, the sequence stops, the conversation moves to its next stage and the lead goes to CRM.",
+          "advantage": "A booking ends the selling emails on its own, so no one gets a follow-up after saying yes with their calendar.",
+          "benefit": "Booked meetings stop the emails and start the deal, on their own.",
+          "promised_land": "Which means a prospect's calendar click goes straight into your pipeline.",
+          "tags": [
+            "calendarbug",
+            "booking",
+            "meetings",
+            "handoff"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "Sends from your mailbox, not Mail",
+          "slug": "not-mail",
+          "route": "/settings/mailboxes",
+          "nav_path": "Settings > Mailboxes",
+          "description": "Cold email never goes through Mail.",
+          "feature": "Cold email is always sent from your own connected mailbox and never through Mail.",
+          "advantage": "Your cold outreach stays separate from your marketing email, so each keeps its own reputation.",
+          "benefit": "Cold outreach that never puts your newsletter's reputation at risk.",
+          "promised_land": "Which means your marketing email keeps landing while outreach does its job.",
+          "tags": [
+            "mail",
+            "deliverability",
+            "sending"
           ],
           "screenshot": null,
           "children": []

@@ -138,14 +138,14 @@
           "slug": "start-context",
           "route": "",
           "nav_path": "Tube Hero > Home > Start box > Add context",
-          "description": "Add context opens a small form with notes and files.",
-          "feature": "Add context opens a small form with notes and files. Each item can carry a short note that says what it is for. Links have their own button, Add links.",
-          "advantage": "A file called \"draft2\" means nothing to an agent. \"Use the numbers on page 4\" does.",
-          "benefit": "Notes, links and files, each with a word on what it is for",
-          "promised_land": "Which means the agent uses each thing for the reason you added it.",
-          "how": "Press Add context. Type or paste the notes, choose files, and say what each one is for.",
+          "description": "Add context opens a form for notes, pasted transcripts, articles, scripts, and files.",
+          "feature": "Add context opens a form for notes, pasted transcripts, articles, scripts, and files. Each item can carry a short note that says what it is for. Links have their own button, Add links.",
+          "advantage": "With room for up to 200,000 characters, you can paste a full transcript, article, or draft directly instead of splitting it up.",
+          "benefit": "Full transcripts, articles, notes, and files before you start",
+          "promised_land": "Which means the agent reads your complete source material before writing a single word.",
+          "how": "Press Add context. Paste notes, a transcript, an article, or a script, choose files, and say what each one is for.",
           "cost": "No charge by the piece. It runs in the app on your computer.",
-          "limits": "Notes are up to 8,000 characters here. A text of someone else should say so in its note, so the app can compare your script with it.",
+          "limits": "Notes accept up to 200,000 characters on Home, Wizard, and Plan. A text of someone else should say so in its note, so the app can compare your script with it.",
           "related": [
             "add-links",
             "start-add-files"
@@ -153,7 +153,9 @@
           "tags": [
             "context",
             "notes",
-            "links"
+            "links",
+            "transcript",
+            "article"
           ],
           "children": []
         },
@@ -162,23 +164,26 @@
           "slug": "add-links",
           "route": "",
           "nav_path": "Tube Hero > Home > Add links",
-          "description": "Add links takes news stories, X posts and YouTube videos, up to 12.",
-          "feature": "Add links takes news stories, X posts and YouTube videos, up to 12. Each has two boxes: Context, and On-screen visual.",
-          "advantage": "A source and a picture are two things. You say which one a link is.",
-          "benefit": "Read it, show it, or both",
-          "promised_land": "Which means a story you saw today is in the video, with its source.",
-          "how": "Press Add links, paste one or more on their own lines, and tick what each is for.",
+          "description": "Add links takes news stories, X posts, and YouTube videos, up to 12, with optional custom YouTube transcripts.",
+          "feature": "Add links takes news stories, X posts, and YouTube videos, up to 12. Each has two boxes: Context, and On-screen visual. Expand Use my transcript with this video to supply your own transcript for a single YouTube link and skip automatic captions.",
+          "advantage": "Supply cleaner transcripts without waiting on caption extraction, while still keeping the public title and channel attribution for on-screen visuals.",
+          "benefit": "Read it, show it, or supply your own transcript",
+          "promised_land": "Which means a story or video you saw today enters the project accurately with its source.",
+          "how": "Press Add links, paste one or more links on their own lines, and tick what each is for. For one YouTube link, open Use my transcript with this video to paste the transcript. On Home, click Paste text or choose a file instead to switch back to notes and files.",
           "cost": "Uses your own agent plan. The app adds no charge by the piece.",
-          "limits": "12 links. The app does not sign in and does not go around a paywall. Of a YouTube video it reads the title, the channel and the captions. It does not read the video itself.",
+          "limits": "12 links. The app does not sign in and does not go around a paywall. Of a YouTube video it reads the title, the channel, and the captions unless you supply a transcript (up to 60,000 characters for one YouTube link).",
           "related": [
             "link-cards",
             "x-posts",
-            "context-links"
+            "context-links",
+            "youtube-words"
           ],
           "tags": [
             "links",
             "x",
-            "news"
+            "news",
+            "youtube",
+            "transcript"
           ],
           "children": []
         },
@@ -625,23 +630,26 @@
           "name": "My own work",
           "slug": "my-own-work",
           "route": "",
-          "nav_path": "Tube Hero > Reverse Engineer > Links > My own work",
-          "description": "My own work remakes a talk or a video of yours.",
-          "feature": "My own work remakes a talk or a video of yours. Give it as a link, as pasted words or as a text file, and choose Light polish or Rewrite for today.",
-          "advantage": "Your agent works on your real words. Facts that can be old are looked up again, and a fact that nobody could check becomes a blank for you to fill in.",
-          "benefit": "An old talk with your points, ready for today",
-          "promised_land": "Which means a talk with bad audio can become a new video.",
-          "how": "Move the slider to My own work, give the talk, tick that it is yours, and press Read it. Choose Light polish or Rewrite for today in Steer.",
+          "nav_path": "Tube Hero > Reverse Engineer > Sources > My own work",
+          "description": "My own work remakes a talk, video, document, or public article of yours.",
+          "feature": "My own work remakes your own material using any Source type: YouTube, Paste text or file, or Website. Choose Light polish or Rewrite for today in Steer, and optionally pair a YouTube link with your own transcript or file for visual study.",
+          "advantage": "Your agent works on your real words, whether they live in a video, a Word or RTF document, a transcript file, or an updated article online. Facts that may be outdated are flagged for optional review.",
+          "benefit": "An old talk, document, or article, ready for today",
+          "promised_land": "Which means a talk with bad audio or an older article can become a new video with your points intact.",
+          "how": "Move the slider to My own work, pick YouTube, Paste text or file, or Website, confirm that the work is yours, and press Start: Remake My Own Video. Choose Light polish or Rewrite for today in Steer.",
           "cost": "Uses your own agent plan. The app adds no charge by the piece.",
-          "limits": "Only for a video that you made or may rewrite. The app does not check who owns it. If it is not yours, the owner can file a copyright claim. A text file has at most 2 MB and 40 words or more.",
+          "limits": "Only for work that you made or may rewrite. The app does not check who owns it. Files support TXT, MD, RTF, DOCX, SRT, and VTT up to 2 MB, at least 40 words, and at most 200,000 characters. Save older Word files as DOCX first. Text-only and website-only studies skip audio, frame sampling, and motion style analysis.",
           "related": [
             "how-close",
-            "steer"
+            "steer",
+            "give-the-videos"
           ],
           "tags": [
             "reverse engineer",
             "own work",
-            "transcript"
+            "transcript",
+            "document",
+            "article"
           ],
           "children": []
         },
@@ -668,26 +676,34 @@
           "children": []
         },
         {
-          "name": "Give the videos",
+          "name": "Give the sources",
           "slug": "give-the-videos",
           "route": "",
-          "nav_path": "Tube Hero > Reverse Engineer > Videos",
-          "description": "You paste the links of one to five videos, each from a different channel.",
-          "feature": "You paste the links of one to five videos, each from a different channel. The app shows the title and the channel of each, what it read, and what is wrong. With one or two, you can press Find two more.",
-          "advantage": "Different channels mean that no single video leads.",
-          "benefit": "One to five, each from another channel",
-          "promised_land": "Which means you learn what a subject needs and not what one person did.",
-          "how": "Paste one link in each row. With one or two links, press Find two more, and accept or swap each one. Then press Study them.",
+          "nav_path": "Tube Hero > Reverse Engineer > Sources",
+          "description": "Mix up to five sources in Reverse Engineer: YouTube videos, pasted text or documents, and public website articles.",
+          "feature": "Each source row has three Source type choices: YouTube, Paste text or file, and Website. You can mix up to five sources in multi-source modes, or pair a YouTube video with your own pasted transcript or document so the app skips automatic captions while keeping visuals.",
+          "advantage": "Turn an article, document, or transcript into a video without downloading footage when you only need text. Mix sources to learn structure across videos and written material.",
+          "benefit": "Start from videos, transcripts, documents, or public articles",
+          "promised_land": "Which means any piece you own or research can start a video right away, with or without downloading footage.",
+          "how": "Choose YouTube, Paste text or file, or Website on each row. Select Use text, Choose file (or drag and drop), or Read article. Tick Also use a YouTube video for visuals (or click Use my transcript with this video on a YouTube row) to combine your words with video visual study. From Design extraction, click Start a text study instead (no visual style).",
           "cost": "No charge by the piece. It runs in the app on your computer.",
-          "limits": "Three to five work best. One or two need the tick I understand. Normal public videos only: no Shorts, no live streams and no private videos. The app downloads a video only when you tick Scan video for visual format.",
+          "limits": "Three to five sources work best in multi-source modes; Same outline and My own work take one source. Files support TXT, MD, RTF, DOCX, SRT, and VTT up to 2 MB (save older Word files as DOCX first). Each source needs at least 40 words and at most 200,000 characters. Public articles behind a login or loaded dynamically must be pasted instead. Text-only and website-only studies skip audio, frame sampling, and motion style analysis.",
           "related": [
             "paste-transcripts",
             "reverse-engineer",
-            "scan-visual-format"
+            "scan-visual-format",
+            "my-own-work"
           ],
           "tags": [
             "youtube",
-            "links"
+            "links",
+            "transcript",
+            "document",
+            "docx",
+            "rtf",
+            "article",
+            "website",
+            "reverse engineer"
           ],
           "children": []
         },
@@ -738,15 +754,15 @@
           "name": "Scan video for visual format",
           "slug": "scan-visual-format",
           "route": "",
-          "nav_path": "Tube Hero > Reverse Engineer > Links",
-          "description": "A tick that lets the app find what kinds of pictures the studied videos show, and how much of each.",
-          "feature": "A tick that lets the app find what kinds of pictures the studied videos show, and how much of each. It downloads a small copy of each video for a short time, without sound where YouTube has one, takes one picture every 15 seconds, and deletes the copy when the scan ends.",
-          "advantage": "Only the kinds of pictures are kept. The script does not use them, and your storyboard follows them only if you tick it.",
+          "nav_path": "Tube Hero > Reverse Engineer > Sources",
+          "description": "A tick that lets the app find what kinds of pictures the studied YouTube videos show, and how much of each.",
+          "feature": "A tick that lets the app find what kinds of pictures the studied YouTube videos show, and how much of each. It downloads a small copy of each video for a short time, without sound where YouTube has one, takes one picture every 15 seconds, and deletes the copy when the scan ends.",
+          "advantage": "Only the kinds of pictures are kept. The script does not use them, and your storyboard follows them only if you tick it. Text-only studies automatically skip it.",
           "benefit": "Your storyboard can follow the same kinds of pictures",
           "promised_land": "Which means you can learn how a video looks and not only what it says.",
           "how": "Tick Scan video for visual format before the study, or press it in Study. Then tick Use this visual format for my storyboard in Study or Steer.",
           "cost": "Uses your Claude plan. The app adds no charge by the piece.",
-          "limits": "Off until you tick it. YouTube's terms do not allow downloads without permission, so you decide. It needs yt-dlp and FFmpeg. A video over 60 minutes or a copy over 400 MB is skipped. A change that is shorter than 15 seconds can be missed.",
+          "limits": "Off until you tick it. YouTube's terms do not allow downloads without permission, so you decide. It needs yt-dlp and FFmpeg. A video over 60 minutes or a copy over 400 MB is skipped. Skipped automatically when all sources are pasted text, documents, or website articles; in a mixed study, only YouTube links provide visuals.",
           "related": [
             "give-the-videos",
             "steer",
@@ -872,6 +888,37 @@
             "originality",
             "copy check"
           ],
+          "children": []
+        },
+        {
+          "name": "Public website articles and document imports",
+          "slug": "website-and-document-sources",
+          "route": "",
+          "nav_path": "Tube Hero > Reverse Engineer > Sources",
+          "description": "Extract visible article text from public URLs or import TXT, MD, RTF, DOCX, SRT, and VTT files directly into Reverse Engineer.",
+          "feature": "Paste a public article or blog URL and click Read article to extract its main visible text without navigation, footers, ads, or scripts. Or paste text and upload or drag-and-drop TXT, MD, RTF, DOCX, SRT, or VTT files up to 2 MB. Pair any text or document with a YouTube link to study visuals without fetching automatic captions.",
+          "advantage": "Refresh older talks from updated blog posts, Word documents, or cleaned transcripts in one step without needing caption scraping or video downloads.",
+          "benefit": "Study written sources and documents straight inside Reverse Engineer",
+          "promised_land": "Which means your research notes, scripts, and published articles turn into structured videos in minutes.",
+          "how": "In Reverse Engineer, select Paste text or file to paste text or choose a document, or select Website and click Read article. Check the word count and click Use text when ready.",
+          "cost": "No charge by the piece. It runs in the app on your computer.",
+          "limits": "At least 40 words and at most 200,000 characters per source; files up to 2 MB (save older .doc Word files as .docx first). Pages that require login or load text dynamically cannot be read automatically; paste the article text instead. Text-only studies skip audio, frame sampling, and motion style analysis, leaving Find public sources mentioned in the text enabled.",
+          "related": [
+            "give-the-videos",
+            "my-own-work",
+            "paste-transcripts"
+          ],
+          "tags": [
+            "website",
+            "article",
+            "docx",
+            "rtf",
+            "srt",
+            "vtt",
+            "document",
+            "text study"
+          ],
+          "screenshot": null,
           "children": []
         }
       ]
@@ -1787,21 +1834,22 @@
           "slug": "youtube-words",
           "route": "",
           "nav_path": "Tube Hero > Video > Plan > Links",
-          "description": "The app reads the captions of a YouTube link you tick for Context.",
-          "feature": "The app reads the captions of a YouTube link you tick for Context and gives them to your agent. Your agent is told not to open YouTube itself. If there are no captions, you paste the words.",
-          "advantage": "There is nothing to copy, and the times are taken out for you.",
-          "benefit": "You choose what is used from a video",
-          "promised_land": "Which means the agent has the words and you know where they came from.",
-          "how": "Add the link and tick Context. If the card asks, press Paste the words and follow the steps.",
+          "description": "The app reads the captions of a YouTube link you tick for Context, or accepts your own transcript directly.",
+          "feature": "The app reads the captions of a YouTube link you tick for Context and gives them to your agent. When adding a single YouTube link, expand Use my transcript with this video to skip automatic captions while keeping title and channel attribution. Existing YouTube link cards with Context ticked also show Paste the words so you can replace captions anytime.",
+          "advantage": "Clean transcripts you already have override auto-generated captions immediately, with times stripped automatically.",
+          "benefit": "Use automatic captions or swap in your own transcript anytime",
+          "promised_land": "Which means your script works from clean, accurate words instead of flawed auto-captions.",
+          "how": "Add the link and tick Context, or expand Use my transcript with this video before adding. On an existing card, press Paste the words to supply or replace the transcript.",
           "cost": "No charge by the piece. It runs in the app on your computer.",
-          "limits": "It needs yt-dlp, a free tool. Captions can have wrong words. Use words you may use. A fact that stands only on them is flagged. The video itself is not shown.",
+          "limits": "Automatic captions need yt-dlp, a free tool. Supplied transcripts accept up to 60,000 characters for one YouTube link. Use words you may use. A fact that stands only on them is flagged. The video itself is not shown.",
           "related": [
             "add-links",
             "context-links"
           ],
           "tags": [
             "youtube",
-            "links"
+            "links",
+            "transcript"
           ],
           "children": []
         },

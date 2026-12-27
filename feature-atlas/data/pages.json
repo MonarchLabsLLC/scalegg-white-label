@@ -78,7 +78,7 @@
               "name": "Project menu",
               "slug": "project-menu",
               "route": "/",
-              "nav_path": "Dashboard > Project card > \u2022\u2022\u2022",
+              "nav_path": "Dashboard > Project card > •••",
               "description": "Edit, Move to folder, Update Screenshot, Analytics, Rename, and Delete are all found in one menu.",
               "feature": "All the actions for a project sit behind one three-dot menu.",
               "advantage": "You skip digging through settings just to file, rename, or check on a project.",
@@ -844,6 +844,46 @@
                 "templates",
                 "premium templates",
                 "funnels"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Import from Campaigns",
+              "slug": "import-campaigns",
+              "route": "/",
+              "nav_path": "New Project > Whole Site > Import",
+              "description": "Bring the finished pages of a Campaigns campaign, funnel, brand website, or Ads campaign into a new site or a folder of one you already have. Ads can also send its landing pages straight to a site as drafts. The campaign's brand kit becomes the site's style guide.",
+              "feature": "Campaign pages turned into a site.",
+              "advantage": "No publish-then-copy step in between.",
+              "benefit": "A campaign becomes a real website in one move.",
+              "promised_land": "Which means what you built to sell keeps working as your site.",
+              "tags": [
+                "campaigns",
+                "import",
+                "campaign",
+                "click ads"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "Import or replace pages from a ZIP or HTML",
+              "slug": "import-zip-html",
+              "route": "/editor/:id",
+              "nav_path": "New Project > From a ZIP file or Paste HTML (or Editor > Page menu > Import from a ZIP file)",
+              "description": "Upload a ZIP of web pages (up to 50 MB) or paste HTML for a page or section, with no credits used. When importing into a site's main pages, any page matching an existing address is marked replaces: choose Replace those pages to swap in the new code while keeping its address, SEO settings, header/footer choice, and Version history backup, or Add them as new pages to keep both. Links to existing site pages stay connected.",
+              "feature": "ZIP and pasted-HTML page import with optional in-place page replacement.",
+              "advantage": "Matching pages update inside the same file so page SEO settings (title, description, social image) and Version history stay intact, and links to existing site pages resolve automatically.",
+              "benefit": "You refresh finished pages from Stitch or HTML exports without rebuilding SEO or creating duplicate URLs.",
+              "promised_land": "Which means updating a live site from exported designs takes seconds without losing your search setup.",
+              "tags": [
+                "zip import",
+                "paste html",
+                "replace pages",
+                "seo",
+                "version history",
+                "stitch"
               ],
               "screenshot": null,
               "children": []
@@ -1751,7 +1791,28 @@
             "data_needed": "Funnels library filtered to webinars with a funnel preview open",
             "url_hint": "/editor/:id"
           },
-          "children": []
+          "children": [
+            {
+              "name": "Premium Funnels in shared workspaces",
+              "slug": "premium-funnels-shared-workspaces",
+              "route": "/editor/:id",
+              "nav_path": "Templates & Blocks > Templates > Premium Funnels",
+              "description": "Team members working in a shared workspace with Pages access can browse, preview, and import templates from the Premium Funnels and landing pages library. If loading fails, an error state explains what happened with a Try again button.",
+              "feature": "Shared-workspace access to the Premium Funnels and landing pages library with clear retry feedback.",
+              "advantage": "Scoped to library browsing, previews, and owner-scoped imports without opening admin or credential routes, and distinguishes load failures from an empty catalog.",
+              "benefit": "Teammates build funnels in client workspaces just as easily as in their own account.",
+              "promised_land": "Which means agencies and teams launch funnels inside shared workspaces without waiting on the account owner.",
+              "tags": [
+                "premium funnels",
+                "shared workspace",
+                "landing pages",
+                "templates",
+                "team"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
         },
         {
           "name": "Legacy page-builder library",
@@ -1914,7 +1975,7 @@
           "nav_path": "Editor > Tool Rail > Images",
           "description": "Choose All Images or This Project, search by filename, view 60 at a time, delete in bulk, and insert.",
           "feature": "All the images you have ever uploaded, together.",
-          "advantage": "Reuse images across projects. Uploads are converted to WebP automatically, and you can produce OG 1200\u00d7630 or 1600px web versions.",
+          "advantage": "Reuse images across projects. Uploads are converted to WebP automatically, and you can produce OG 1200×630 or 1600px web versions.",
           "benefit": "Pages load faster and you never upload twice.",
           "promised_land": "Which means your brand photos go with you into every new project.",
           "tags": [
@@ -1957,7 +2018,7 @@
               "feature": "The precise picture you want, produced on demand.",
               "advantage": "It is stored in your library the same way an upload is.",
               "benefit": "You get custom visuals and no photographer.",
-              "promised_land": "Which means your page shows your own idea and not a stock-photo clich\u00e9.",
+              "promised_land": "Which means your page shows your own idea and not a stock-photo cliché.",
               "tags": [
                 "ai images",
                 "generate"
@@ -2627,7 +2688,31 @@
             "buy domain"
           ],
           "screenshot": null,
-          "children": []
+          "children": [
+            {
+              "name": "Force HTTPS (HSTS)",
+              "slug": "force-https-hsts",
+              "route": "/editor/:id",
+              "nav_path": "Editor > Settings > Domains > Force HTTPS (HSTS)",
+              "description": "Per-site toggle (off by default, available on every account) that tells browsers to always open your connected custom domain and its www subdomain over HTTPS for one year, without affecting other subdomains. Turning it off sends a clearing rule for one year and displays the date in Domains.",
+              "feature": "One-switch HSTS enforcement for your custom domain and its www.",
+              "advantage": "Host-only (never includeSubDomains or preload), applies across Legacy and upgraded Pages 2.0 sites, and clears safely with a one-year countdown if you turn it off. Every .pages.gg address already sends it by default.",
+              "benefit": "Visitors always reach your custom domain over a secure HTTPS connection, without breaking other subdomains on your domain.",
+              "promised_land": "Which means your site earns browser security trust with one switch and zero server config.",
+              "tags": [
+                "force https",
+                "hsts",
+                "https",
+                "ssl",
+                "security",
+                "custom domain",
+                "domains",
+                "strict-transport-security"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
         },
         {
           "name": "Export to page builders",
@@ -2655,14 +2740,14 @@
     {
       "name": "Analytics",
       "slug": "analytics",
-      "nav_path": "Dashboard > Project \u2022\u2022\u2022 > Analytics",
+      "nav_path": "Dashboard > Project ••• > Analytics",
       "summary": "Each project has built-in analytics covering views, visitors, countries, devices, and top pages.",
       "features": [
         {
           "name": "Project analytics dashboard",
           "slug": "project-analytics",
           "route": "/analytics/:projectId",
-          "nav_path": "Dashboard > Project \u2022\u2022\u2022 > Analytics",
+          "nav_path": "Dashboard > Project ••• > Analytics",
           "description": "A Traffic Over Time chart of page views and unique visitors, plus top stats, devices, and top pages.",
           "feature": "Traffic figures come built in, with nothing to set up.",
           "advantage": "Choose from Today through This year, or define a custom range.",

@@ -1,0 +1,153 @@
+/* The invitation sits between the proof strip and the introductory video. */
+.emily-home-invite { background: var(--explore-lilac); color: var(--explore-lilac-ink); }
+.emily-home-invite a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(.625rem, 1.5vw, 1.25rem);
+  padding-block: .85rem;
+  font-size: clamp(.94rem, 1.5vw, 1.18rem);
+  line-height: 1.35;
+  letter-spacing: -.02em;
+  text-decoration: none;
+}
+.emily-home-invite a > span:last-child { font-size: 1.65rem; }
+.emily-home-invite a:is(:hover, :focus-visible) strong { text-decoration: underline; text-underline-offset: .2em; }
+.emily-home-invite a:focus-visible { outline-offset: -3px; outline-color: var(--navy); }
+.emily-home-invite img, .emily-home .eh-identity img {
+  flex: none;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  background: var(--cream);
+}
+
+.emily-home {
+  --eh-spruce: #154d41;
+  --eh-butter: #fff4cc;
+  --eh-apricot: #ffbc83;
+  --eh-serif: Georgia, "Times New Roman", serif;
+  overflow-wrap: anywhere;
+}
+.emily-home .eh-identity { display: flex; align-items: center; gap: .9rem; line-height: 1.35; }
+.emily-home .eh-identity strong { display: block; font-weight: 570; }
+.emily-home .eh-identity img { border: 2px solid var(--explore-lilac); }
+.emily-home .eh-intro h2 {
+  font-size: clamp(2.45rem, 5.2vw, 4.65rem);
+  line-height: 1.02;
+  margin-top: 1.6rem;
+}
+.emily-home .eh-intro em { color: var(--explore-lilac); font-style: normal; }
+.emily-home blockquote {
+  max-width: 34rem;
+  margin: 1.7rem 0 0;
+  padding-inline-start: 1.1rem;
+  border-inline-start: 3px solid var(--coral);
+  font-size: clamp(1.12rem, 1.7vw, 1.45rem);
+  line-height: 1.42;
+  letter-spacing: -.02em;
+}
+.emily-home .an-home-lede { font-size: clamp(1rem, 1.35vw, 1.15rem); }
+.emily-home .an-home-cta { max-width: 100%; margin-top: 1.7rem; line-height: 1.25; text-align: center; }
+.emily-home .an-home-cta:focus-visible { outline-color: white; }
+
+/* The previews share a grid cell so switching drafts keeps the page still. */
+.emily-home .eh-demo {
+  min-inline-size: 0;
+  width: 100%;
+  max-width: 43rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 1.25rem;
+  color: var(--eh-spruce);
+  background: white;
+  box-shadow: 0 2rem 5rem #09081e66;
+}
+.emily-home .eh-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  padding: 0;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+.emily-home .eh-picker {
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) minmax(0, .8fr);
+  position: relative;
+  border-radius: inherit;
+  overflow: hidden;
+}
+.emily-home .eh-picker label {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: .45rem;
+  min-height: 48px;
+  padding: 1rem .25rem;
+  border-bottom: 3px solid transparent;
+  color: #5b635f;
+  font-weight: 620;
+  font-size: clamp(.8125rem, 2.85cqi, 1rem);
+  line-height: 1.25;
+  cursor: pointer;
+  text-align: center;
+}
+.emily-home .eh-picker svg { flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+.emily-home .eh-picker label:hover { background: #f4f8f3; }
+.emily-home .eh-picker input:checked + label { color: var(--eh-spruce); background: #ebf3ec; border-color: currentColor; }
+.emily-home .eh-picker input:focus-visible + label { outline: 3px solid var(--navy); outline-offset: -5px; }
+.emily-home .eh-previews { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr); }
+.emily-home .eh-previews > div { grid-area: 1 / 1; visibility: hidden; opacity: 0; }
+.emily-home #eh-page:checked ~ .eh-previews .eh-page,
+.emily-home #eh-email:checked ~ .eh-previews .eh-email,
+.emily-home #eh-ad:checked ~ .eh-previews .eh-ad { visibility: visible; opacity: 1; }
+
+.emily-home .eh-previews :is(h3, p) { margin: 0; }
+.emily-home .eh-previews p { font-size: clamp(.95rem, 3.2cqi, 1.125rem); line-height: 1.48; }
+.emily-home .eh-eyebrow { font-size: .74rem; font-weight: 720; letter-spacing: .14em; text-transform: uppercase; }
+.emily-home .eh-page { display: grid; grid-template-rows: 1fr auto; align-items: center; background: var(--eh-butter); text-align: center; }
+.emily-home .eh-content { padding: 6cqi 5cqi; }
+.emily-home .eh-content h3 {
+  font: 400 clamp(2rem, 10cqi, 4.35rem)/.98 var(--eh-serif);
+  letter-spacing: -.06em;
+  margin: .7rem auto 1rem;
+  text-wrap: balance;
+}
+.emily-home .eh-content em { display: block; }
+.emily-home .eh-content p { max-width: 32ch; margin-inline: auto; text-wrap: balance; }
+.emily-home .eh-page img, .emily-home .eh-ad img { width: 100%; height: 48cqi; object-fit: cover; object-position: center 60%; }
+.emily-home .eh-email { padding: 8cqi; border-top: 1px solid #e4eae5; }
+.emily-home .eh-email h3 { margin: .8rem 0 1.25rem; font-size: clamp(1.55rem, 6.3cqi, 2.5rem); line-height: 1.1; }
+.emily-home .eh-envelope { font-weight: 650; padding-block: 1rem; border-block: 1px solid #d4dfd9; }
+.emily-home .eh-envelope span { font-size: .9rem; font-weight: 400; color: #535e57; margin-inline-start: .4rem; }
+.emily-home .eh-email p + p { margin-top: 1em; }
+.emily-home .eh-ad { display: grid; grid-template-rows: auto 1fr auto auto; align-items: center; border-top: 1px solid #e4eae5; }
+.emily-home .eh-sponsor { display: flex; align-items: center; gap: .75rem; padding: 5cqi 6cqi 0; font-size: .84rem; line-height: 1.4; }
+.emily-home .eh-sponsor strong { display: block; font-size: 1rem; }
+.emily-home .eh-sponsor > span { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; font: italic 1.6rem var(--eh-serif); color: var(--eh-butter); background: var(--eh-spruce); }
+.emily-home .eh-ad p { padding: 4cqi 6cqi; }
+.emily-home .eh-ad img { height: 39cqi; }
+.emily-home .eh-caption { padding: 4cqi 6cqi; background: var(--eh-apricot); }
+.emily-home .eh-caption h3 { margin-top: .35rem; font: 400 clamp(1.4rem, 5.6cqi, 2.3rem)/1.08 var(--eh-serif); letter-spacing: -.045em; }
+
+@container (max-width: 26rem) {
+  .emily-home .eh-picker label svg { display: none; }
+  .emily-home .eh-page img { height: 62.5cqi; }
+  .emily-home .eh-ad img { height: 50cqi; }
+  .emily-home .eh-email { padding: 6cqi; }
+  .emily-home .eh-email p + p { margin-top: .7em; }
+}
+@media (max-width: 980px) {
+  .emily-home .an-home-grid { max-width: 43rem; }
+  .emily-home .eh-intro h2 { font-size: clamp(2.35rem, 8vw, 3.75rem); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .emily-home-invite a > span:last-child { transition: transform .18s ease; }
+  .emily-home-invite a:hover > span:last-child { transform: translateX(4px); }
+  .emily-home .eh-previews > div { transition: opacity .2s ease; }
+}

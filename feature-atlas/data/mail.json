@@ -150,7 +150,29 @@
             "switcher"
           ],
           "screenshot": null,
-          "children": []
+          "children": [
+            {
+              "name": "Agent Emily and specialist menu",
+              "slug": "agent-emily-launcher",
+              "route": "/dashboard",
+              "nav_path": "Top bar > App launcher > Agent Emily",
+              "description": "Open Agent Emily and the specialist menu from The CRM Platform app launcher on desktop, with linked popup sign-in across authenticated Mail workspace pages.",
+              "feature": "Desktop access to Agent Emily and the specialist menu inside The CRM Platform app launcher (refreshed to launcher v1.11.0), backed by linked popup sign-in on authenticated Mail workspace pages so Emily stays connected docked on the right, floated in a separate window, or opened full page.",
+              "advantage": "Keeping the sign-in popup linked on core workspace pages lets you confirm sign-in once and keep working in Mail without leaving the screen or hitting stale cached launcher versions.",
+              "benefit": "Help and specialist workflows stay beside your campaigns, contacts, lists, forms, and reports in one click.",
+              "promised_land": "Which means getting a hand on any Mail task never interrupts your flow or forces you to juggle separate windows.",
+              "tags": [
+                "agent emily",
+                "ask emily",
+                "specialist menu",
+                "app launcher",
+                "platform login",
+                "desktop"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
         }
       ]
     },
@@ -2135,6 +2157,156 @@
             "hosted form",
             "view in browser",
             "landing"
+          ],
+          "screenshot": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Mail Agent",
+      "slug": "mail-agent",
+      "nav_path": "Top bar > Agent",
+      "summary": "An AI assistant that reads reports and drafts work; anything that emails people or changes lists waits for your approval.",
+      "features": [
+        {
+          "name": "Agent chat",
+          "slug": "agent-chat",
+          "route": "/dashboard",
+          "nav_path": "Top bar > Agent > Chat",
+          "description": "Answers from reports, finds lists, tags, segments, senders, templates, campaigns, forms, and contacts; creates drafts with links.",
+          "feature": "A chat assistant that answers questions and builds drafts: broadcasts, sequences, templates, lists, tags, segments, and switched-off automations.",
+          "advantage": "It drafts the whole sequence, every email and wait, and links you to it.",
+          "benefit": "You describe the campaign and get a working draft back.",
+          "promised_land": "Which means the blank page is gone; you edit instead of starting from zero.",
+          "tags": [
+            "ai agent",
+            "assistant",
+            "drafts",
+            "chat"
+          ],
+          "screenshot": {
+            "priority": 2,
+            "why": "Chat drafting a sequence with links to the drafts is a strong AI moment.",
+            "data_needed": "A conversation where the agent drafts a 3-email sequence and links to it",
+            "url_hint": "/dashboard"
+          },
+          "children": []
+        },
+        {
+          "name": "Approvals",
+          "slug": "agent-approvals",
+          "route": "/dashboard",
+          "nav_path": "Top bar > Agent > Approvals",
+          "description": "Sends, activations, and list changes show a preview with exact people counts; approve in chat or Approvals; previews expire in 30 minutes.",
+          "feature": "An approvals tab where every send or list change waits for you, with the exact number of people.",
+          "advantage": "AI can never email your list on its own.",
+          "benefit": "You get AI speed with human control.",
+          "promised_land": "Which means you use AI without lying awake about what it might send.",
+          "tags": [
+            "approvals",
+            "human in the loop",
+            "safety"
+          ],
+          "screenshot": null,
+          "children": []
+        },
+        {
+          "name": "ProMax Superpowers access",
+          "slug": "promax-superpowers",
+          "route": "n/a",
+          "nav_path": "Your AI assistant via Campaigns",
+          "description": "The same agent actions from your own AI assistant through Campaigns ProMax Superpowers.",
+          "feature": "The same Mail actions from your AI coding or chat assistant.",
+          "advantage": "Work in the AI tool you already use.",
+          "benefit": "You run email marketing from one chat window.",
+          "promised_land": "Which means your whole launch can be planned and drafted in one conversation.",
+          "tags": [
+            "mcp",
+            "codex",
+            "cursor",
+            "promax"
+          ],
+          "screenshot": null,
+          "children": [
+            {
+              "name": "SuperPowers welcome drafts pilot",
+              "slug": "superpowers-welcome-drafts-pilot",
+              "route": "/campaigns/sequences",
+              "nav_path": "Your AI assistant via Campaigns > Welcome drafts",
+              "description": "Check an existing tag name, sender readiness, and draft access without changing data, then save a three-email welcome sequence (one day apart) and a matching switched-off tag automation together in one step.",
+              "feature": "In an enabled workspace (or for authenticated members when rollout is enabled), SuperPowers runs a read-only readiness check (`plan-welcome-drafts`) and then atomically saves a three-email welcome sequence spaced one day apart plus a matching tag-triggered automation (`create-welcome-drafts`) with duplicate-safe plan IDs.",
+              "advantage": "Read-only planning confirms a single exact tag match before anything is written, and repeating a plan ID never creates duplicate drafts; both items stay switched off until reviewed.",
+              "benefit": "You turn a welcome idea into a matched sequence and automation pair in one step without risking accidental sends or enrollments.",
+              "promised_land": "Which means a new subscriber welcome flow goes from prompt to ready-to-review drafts in seconds with full human control before activation.",
+              "tags": [
+                "superpowers",
+                "promax",
+                "welcome sequence",
+                "automation",
+                "drafts",
+                "pilot",
+                "ai agent"
+              ],
+              "screenshot": null,
+              "children": []
+            },
+            {
+              "name": "SuperPowers connected app checks and approved changes",
+              "slug": "superpowers-nine-connected-apps",
+              "route": "/integrations",
+              "nav_path": "Your AI assistant via Campaigns > Connected apps",
+              "description": "Discover and run 25 read-only checks across nine connected The CRM Platform apps and let workspace owners and admins preview and approve five targeted changes using existing Integrations connections.",
+              "feature": "Bridges SuperPowers to existing active Mail Integrations connections across Imager, High Ticket Offers, Terms Docs, Creator Studio, ScaleGPT, Funnel Mapping, Quiz, Invoicer, and Video (25 read-only checks; Quiz, Invoicer, and Video look up an existing workspace contact sharing only its ID and email; Terms Docs is read-only), plus five owner/admin approval-gated changes: favorite/unfavorite an Imager image, rename a High Ticket Offers conversation, rename a Creator Studio asset, rename a Funnel Mapping funnel, or clone an owned ScaleGPT assistant into a private draft.",
+              "advantage": "Every operation stays scoped to the selected workspace's existing active connection, and every write requires explicit owner or admin preview and approval before executing.",
+              "benefit": "You check activity and make safe small edits across nine connected apps from one SuperPowers conversation without switching tabs.",
+              "promised_land": "Which means your connected marketing stack responds to one assistant while keeping workspace boundaries and approvals airtight.",
+              "tags": [
+                "superpowers",
+                "promax",
+                "integrations",
+                "imager",
+                "highticketgpt",
+                "tosdocs",
+                "creator studio",
+                "scalegpt",
+                "funnelmapper",
+                "quizfunnels",
+                "invoicer",
+                "video"
+              ],
+              "screenshot": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mail Reply (Social DM Automation)",
+      "slug": "mail-reply",
+      "nav_path": "Tool rail > Reply",
+      "summary": "Instagram and Facebook comment-to-DM, Story reply, and Messenger automation built directly inside Mail, with its own dedicated Feature Atlas map.",
+      "features": [
+        {
+          "name": "Mail Reply workspace",
+          "slug": "mail-reply-workspace",
+          "route": "/reply",
+          "nav_path": "Tool rail > Reply > Overview",
+          "description": "Launch Instagram post, reel, Story, boosted ad, and Facebook Page comment-to-DM automations with follow-gate verification, tracked link buttons, 1-click Smart Form capture, rotating public replies, live DM inbox, delivery logs, shareable reports, atomic hourly pacing, and encrypted BYOK Meta or Zernio credentials.",
+          "feature": "A full social DM automation suite inside Mail's Reply rail—covering Overview, Campaigns, DM Inbox, DM Logs, Instagram & Settings, and Diagnostics—mapped in detail in the Mail Reply Feature Atlas.",
+          "advantage": "Social commenters move straight from Instagram or Facebook comments into your Mail Smart Forms, lists, sequences, and Leads Suite without third-party connectors.",
+          "benefit": "You run email marketing and Instagram/Facebook comment-to-DM lead capture from one workspace and one login.",
+          "promised_land": "Which means every social post feeds your owned email list automatically.",
+          "tags": [
+            "mail",
+            "mail reply",
+            "comment-to-dm",
+            "instagram",
+            "facebook",
+            "messenger",
+            "smart forms",
+            "dm automation"
           ],
           "screenshot": null,
           "children": []
